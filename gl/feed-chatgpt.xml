@@ -9,6 +9,33 @@
   <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Diario de IA Educativa · ChatGPT-IA-edu</title><link>https://diarioiaeducativa.github.io/gl/</link></image>
   <item>
+    <title>Escoller unha ferramenta para a aula empeza por saber que datos do alumnado trata</title>
+    <link>https://diarioiaeducativa.github.io/gl/2026-11-28/semaforo-intef-datos-alumnado.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/gl/2026-11-28/semaforo-intef-datos-alumnado.html</guid>
+    <pubDate>Sun, 29 Nov 2026 06:00:00 +0000</pubDate>
+    <category>A reportaxe do domingo</category>
+    <description>O INTEF clasifica 1144 ferramentas dixitais cun semáforo segundo como tratan os datos persoais, e unha web creada por un docente permite consultalo en segundos. Este reportaxe explica que significa cada cor, quen responde da decisión segundo o INTEF, a AEPD e as consellarías, e que preguntas facerse ante unha aplicación que non está na lista, como moitas das de intelixencia artificial.</description>
+    <media:content url="https://diarioiaeducativa.github.io/gl/ilustraciones/2026-11-28-semaforo-intef-datos-alumnado.svg" medium="image" type="image/svg+xml"><media:description>Un semáforo vertical coas súas tres luces e, xunto a cada unha, o seu significado: «Non co alumnado» na vermella, «Con permiso» na ámbar e «Pódese usar» na verde. Á dereita, a figura dunha persoa co rótulo «Só o docente». Debaixo, o rótulo «Cinco preguntas» e cinco iconas en fila: unha tarxeta de identidade, unha nube con frecha, un mapa, un ollo e un calendario. Ao pé, unha frecha leva de «Docente» a «Dirección» e de aí a «Delegado de datos».</media:description></media:content>
+  </item>
+  <item>
+    <title>As skills xa están en Claude gratuíto, en Gemini e en ChatGPT Enterprise e Edu</title>
+    <link>https://diarioiaeducativa.github.io/gl/2026-11-28/skills-planes-gratuitos.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/gl/2026-11-28/skills-planes-gratuitos.html</guid>
+    <pubDate>Sun, 29 Nov 2026 06:00:00 +0000</pubDate>
+    <category>Ferramentas</category>
+    <description>Unha dúbida no grupo ChatGPT-IA-edu sobre se as skills funcionan en todos os asistentes leva a revisar o que ofrece cada un sen pagar.</description>
+    <media:content url="https://diarioiaeducativa.github.io/gl/ilustraciones/2026-11-28-skills-planes-gratuitos.svg" medium="image" type="image/svg+xml"><media:description>Tres tarxetas, rotuladas Claude, Gemini e ChatGPT, baixo o rótulo SKILL.md; cada unha mostra un ficheiro de texto e un cadeado: aberto en Claude, a medio abrir en Gemini e pechado, en vermello, en ChatGPT.</media:description></media:content>
+  </item>
+  <item>
+    <title>De un problema de Erdős resolto a medias a unha conxectura de 1946 refutada pola IA</title>
+    <link>https://diarioiaeducativa.github.io/gl/2026-11-28/problemas-erdos-ia.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/gl/2026-11-28/problemas-erdos-ia.html</guid>
+    <pubDate>Sun, 29 Nov 2026 06:00:00 +0000</pubDate>
+    <category>Hai un ano</category>
+    <description>En novembro de 2025 celebrábase que un sistema de IA demostrara por si só un problema matemático aberto desde había uns 30 anos. Resultou ser un avance parcial; en 2026, a IA xa achega resultados que os matemáticos dan por bos.</description>
+    <media:content url="https://diarioiaeducativa.github.io/gl/ilustraciones/2026-11-28-problemas-erdos-ia.svg" medium="image" type="image/svg+xml"><media:description>Díptico partido por unha liña vertical. Á esquerda, «nov. 2025»: un documento co rótulo «Problema 124» e un círculo medio cheo co rótulo «Parcial». Á dereita, «maio 2026»: o mesmo documento, co rótulo «Conxectura de 1946», e un selo azul de verificación co rótulo «Refutada».</media:description></media:content>
+  </item>
+  <item>
     <title>Google esixirá desde febreiro de 2027 que os axentes de IA usen as súas propias ferramentas</title>
     <link>https://diarioiaeducativa.github.io/gl/2026-11-27/google-workspace-agentes-mcp.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/gl/2026-11-27/google-workspace-agentes-mcp.html</guid>
@@ -423,33 +450,6 @@
     <category>Institucións e empresas</category>
     <description>Microsoft Classroom reúne tarefas, cualificacións e ferramentas de IA nunha soa pantalla para primaria, secundaria e educación superior. Chegará en 2027 sen custo adicional para centros con certos plans.</description>
     <media:content url="https://diarioiaeducativa.github.io/gl/ilustraciones/2026-11-12-microsoft-classroom.svg" medium="image" type="image/svg+xml"><media:description>Un panel rotulado «Classroom» do que saen catro frechas cara a catro recadros rotulados «Tarefas», «Notas», «Caderno» e «IA».</media:description></media:content>
-  </item>
-  <item>
-    <title>O regulador universitario inglés pide máis avaliación sen IA e reabre a discusión sobre como comprobar a autoría</title>
-    <link>https://diarioiaeducativa.github.io/gl/2026-11-12/ofs-evaluacion-sin-ia.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/gl/2026-11-12/ofs-evaluacion-sin-ia.html</guid>
-    <pubDate>Fri, 13 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Debates</category>
-    <description>A Office for Students recomenda formatos seguros como exames presenciais ou orais. No grupo debateuse que se pode e que non se pode detectar.</description>
-    <media:content url="https://diarioiaeducativa.github.io/gl/ilustraciones/2026-11-12-ofs-evaluacion-sin-ia.svg" medium="image" type="image/svg+xml"><media:description>Esquema en dúas metades: á esquerda, baixo o rótulo «Formatos seguros», tres iconas rotuladas «Oral» (un micrófono), «Presentación» (un encerado) e «Práctica» (un lapis); á dereita, unha lupa riscada en vermello co rótulo «Detector».</media:description></media:content>
-  </item>
-  <item>
-    <title>A UNESCO propón cinco unidades para que o alumnado de 13 a 15 anos cuestione as respostas da IA e decida por si mesmo</title>
-    <link>https://diarioiaeducativa.github.io/gl/2026-11-12/unesco-ia-decides.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/gl/2026-11-12/unesco-ia-decides.html</guid>
-    <pubDate>Fri, 13 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Biblioteca</category>
-    <description>«AI answers. You decide» é unha guía complementaria do currículo de alfabetización mediática e informacional da UNESCO, con debates e actividades para a aula que se poden usar por separado.</description>
-    <media:content url="https://diarioiaeducativa.github.io/gl/ilustraciones/2026-11-12-unesco-ia-decides.svg" medium="image" type="image/svg+xml"><media:description>Esquema de tres círculos concéntricos: no centro «Ti», arredor «Sistemas de IA» e no anel exterior «Persoas e institucións»; dúas frechas curvas unen os dous primeiros e unha frecha vermella sinala desde fóra a pregunta «Onde podo opinar?». Debaixo, o rótulo «Cinco preguntas» e cinco caixas, unha por cada pregunta da guía.</media:description></media:content>
-  </item>
-  <item>
-    <title>O regulador universitario inglés aclara que prácticas con IA encaixan nas súas condicións de calidade e publica o estudo no que se apoia</title>
-    <link>https://diarioiaeducativa.github.io/gl/2026-11-12/ofs-ia-educacion-superior.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/gl/2026-11-12/ofs-ia-educacion-superior.html</guid>
-    <pubDate>Fri, 13 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Biblioteca</category>
-    <description>A Office for Students e Advance HE reúnen un informe de 48 páxinas, baseado en máis de 300 estudantes e docentes, e unha guía que traduce os seus achados ás condicións B1, B2 e B4 de rexistro.</description>
-    <media:content url="https://diarioiaeducativa.github.io/gl/ilustraciones/2026-11-12-ofs-ia-educacion-superior.svg" medium="image" type="image/svg+xml"><media:description>Esquema de esquerda a dereita: un documento rotulado «Informe» leva a un libro aberto rotulado «Guía B1 B2 B4», que se bifurca en dous carrís de avaliación: un cadeado pechado rotulado «Pechado» e un cadeado aberto rotulado «Aberto».</media:description></media:content>
   </item>
 </channel>
 </rss>

@@ -9,6 +9,24 @@
   <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Diario de IA Educativa · Vibe coding</title><link>https://diarioiaeducativa.github.io/</link></image>
   <item>
+    <title>Una web con visor 3D, realidad aumentada y virtual enseña las posiciones de soldeo en FP</title>
+    <link>https://diarioiaeducativa.github.io/2026-11-28/posiciones-soldeo-3d.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-11-28/posiciones-soldeo-3d.html</guid>
+    <pubDate>Sun, 29 Nov 2026 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>Un docente de Formación Profesional comparte una aplicación para estudiar tipos de junta y posiciones de soldeo, pensada para proyectar en la pizarra digital.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-11-28-posiciones-soldeo-3d.svg" medium="image" type="image/svg+xml"><media:description>Una pantalla con una junta en T de dos chapas soldadas y un cubo para girarla en 3D, rotulada Junta en T, con el rótulo Visor 3D debajo; una flecha lleva a unas gafas de realidad virtual rotuladas Gafas VR.</media:description></media:content>
+  </item>
+  <item>
+    <title>Forxa permite diseñar piezas en milímetros reales y fabricarlas con impresora 3D o cortadora láser</title>
+    <link>https://diarioiaeducativa.github.io/2026-11-28/forxa.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-11-28/forxa.html</guid>
+    <pubDate>Sun, 29 Nov 2026 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>Luis Vilela Acuña ha creado una aplicación web para diseñar en el aula desde 3.º de Primaria y exportar el resultado como STL o SVG, que según su autor funciona sin cuentas ni servidor.</description>
+    <media:content url="https://diarioiaeducativa.github.io/capturas/2026-11-28-forxa.jpg" medium="image" type="image/png"><media:description>Editor de Forxa con una cuadrícula en milímetros, una barra de figuras a la izquierda (Rectángulo, Círculo, Polígono, Estrella, Corazón, Texto, Más formas, Dibujar, Traer dibujo), las pestañas Impresora 3D y Cortadora láser arriba y el panel «Así quedará» con una vista en 3D a la derecha.</media:description></media:content>
+  </item>
+  <item>
     <title>Sentit reúne comprensiones orales en catalán con voces sintéticas y fichas para imprimir</title>
     <link>https://diarioiaeducativa.github.io/2026-11-27/sentit-comprension-oral-catalan.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-11-27/sentit-comprension-oral-catalan.html</guid>
@@ -269,6 +287,15 @@
     <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-11-12-relleu-obert.svg" medium="image" type="image/svg+xml"><media:description>Tres pasos unidos por flechas: un mapa rotulado «Mapa», una montaña rotulada «Relieve» y una impresora rotulada «Maqueta».</media:description></media:content>
   </item>
   <item>
+    <title>Reloj EDUmind reúne temporizadores para el aula, los grupos y el estudio autónomo</title>
+    <link>https://diarioiaeducativa.github.io/2026-11-12/reloj-edumind.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-11-12/reloj-edumind.html</guid>
+    <pubDate>Fri, 13 Nov 2026 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>Luis ha creado una aplicación web instalable con tres modos de temporizador, pensada para gestionar el tiempo en clase de Infantil a Formación Profesional.</description>
+    <media:content url="https://diarioiaeducativa.github.io/capturas/2026-11-12-reloj-edumind.jpg" medium="image" type="image/png"><media:description>Portada de Reloj EDUmind con el título «Tiempos claros para aprender», botones para elegir la etapa (Infantil, Primaria, ESO, Bachillerato, FP) y tres tarjetas: Aula, Grupos y Autogestión.</media:description></media:content>
+  </item>
+  <item>
     <title>Una herramienta ayuda a aplicar el orden de prelación en la admisión a los conservatorios valencianos</title>
     <link>https://diarioiaeducativa.github.io/2026-11-12/prelacion-admision-conservatorios-cv.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-11-12/prelacion-admision-conservatorios-cv.html</guid>
@@ -285,14 +312,6 @@
     <category>Vibe coding</category>
     <description>«El comerç de les espècies» propone nueve capítulos interactivos, pensados según su autor para secundaria y bachillerato.</description>
     <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-11-12-comerc-especies.svg" medium="image" type="image/svg+xml"><media:description>Una ruta con nueve puntos que va de un barco, con el rótulo «Marco Polo», a un globo terráqueo, con el rótulo «Hoy»; encima, el rótulo «Nueve capítulos».</media:description></media:content>
-  </item>
-  <item>
-    <title>Reloj EDUmind reúne temporizadores para el aula, los grupos y el estudio autónomo</title>
-    <link>https://diarioiaeducativa.github.io/2026-11-12/reloj-edumind.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-11-12/reloj-edumind.html</guid>
-    <pubDate>Fri, 13 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>Luis ha creado una aplicación web instalable con tres modos de temporizador, pensada para gestionar el tiempo en clase de Infantil a Formación Profesional.</description>
   </item>
   <item>
     <title>Anthropic recomienda decir a Fable 5.2 que el código es suyo si se quiere que lo reorganice</title>
@@ -437,24 +456,6 @@
     <category>Vibe coding</category>
     <description>Un banco de 252 problemas permite al profesorado de primaria y de los primeros cursos de ESO elegir enunciados, ordenarlos e imprimir la ficha o guardarla en PDF.</description>
     <media:content url="https://diarioiaeducativa.github.io/capturas/2026-11-05-fil-i-compte.jpg" medium="image" type="image/png"><media:description>Pantalla del banco de problemas con filtros de nivel, dificultad y contenidos a la izquierda y tarjetas de problemas en catalán a la derecha.</media:description></media:content>
-  </item>
-  <item>
-    <title>Un proyecto abierto ofrece 54 lecciones interactivas en 3D de ciencias para secundaria superior, en chino</title>
-    <link>https://diarioiaeducativa.github.io/2026-11-04/tongjiang-lab-3d.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-11-04/tongjiang-lab-3d.html</guid>
-    <pubDate>Thu, 05 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>Tongjiang Lab reúne lecciones de física, química, biología y geografía en archivos HTML que funcionan sin conexión; en el grupo se señaló como ejemplo de lo que se podrá hacer con IA.</description>
-    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-11-04-tongjiang-lab-3d.svg" medium="image" type="image/svg+xml"><media:description>Una barra dividida en cuatro tramos de ancho proporcional, bajo el rótulo «54 lecciones»; sobre cada tramo un icono: un átomo sobre «Física», un matraz sobre «Química» (el tramo más largo, en azul), una hélice de ADN sobre «Biología» (el más corto) y un globo terráqueo sobre «Geografía».</media:description></media:content>
-  </item>
-  <item>
-    <title>Una herramienta forma al azar los grupos base y de expertos de la técnica Jigsaw</title>
-    <link>https://diarioiaeducativa.github.io/2026-11-04/rompecabezas-tecnica-jigsaw.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-11-04/rompecabezas-tecnica-jigsaw.html</guid>
-    <pubDate>Thu, 05 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>«Rompecabezas – Técnica Jigsaw» recibe la lista del alumnado y los subtemas y reparte los grupos de forma equilibrada. Se abre en el navegador y está disponible en cinco lenguas.</description>
-    <media:content url="https://diarioiaeducativa.github.io/capturas/2026-11-04-rompecabezas-tecnica-jigsaw.jpg" medium="image" type="image/png"><media:description>Pantalla de inicio con un cuadro para escribir los nombres del alumnado, cuatro subtemas con colores, un campo de tema general y el botón «Formar grupos».</media:description></media:content>
   </item>
 </channel>
 </rss>

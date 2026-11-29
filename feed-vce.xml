@@ -9,6 +9,24 @@
   <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Diario de IA Educativa · Vibe Coding Educativo</title><link>https://diarioiaeducativa.github.io/</link></image>
   <item>
+    <title>Una web con visor 3D, realidad aumentada y virtual enseña las posiciones de soldeo en FP</title>
+    <link>https://diarioiaeducativa.github.io/2026-11-28/posiciones-soldeo-3d.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-11-28/posiciones-soldeo-3d.html</guid>
+    <pubDate>Sun, 29 Nov 2026 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>Un docente de Formación Profesional comparte una aplicación para estudiar tipos de junta y posiciones de soldeo, pensada para proyectar en la pizarra digital.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-11-28-posiciones-soldeo-3d.svg" medium="image" type="image/svg+xml"><media:description>Una pantalla con una junta en T de dos chapas soldadas y un cubo para girarla en 3D, rotulada Junta en T, con el rótulo Visor 3D debajo; una flecha lleva a unas gafas de realidad virtual rotuladas Gafas VR.</media:description></media:content>
+  </item>
+  <item>
+    <title>Forxa permite diseñar piezas en milímetros reales y fabricarlas con impresora 3D o cortadora láser</title>
+    <link>https://diarioiaeducativa.github.io/2026-11-28/forxa.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-11-28/forxa.html</guid>
+    <pubDate>Sun, 29 Nov 2026 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>Luis Vilela Acuña ha creado una aplicación web para diseñar en el aula desde 3.º de Primaria y exportar el resultado como STL o SVG, que según su autor funciona sin cuentas ni servidor.</description>
+    <media:content url="https://diarioiaeducativa.github.io/capturas/2026-11-28-forxa.jpg" medium="image" type="image/png"><media:description>Editor de Forxa con una cuadrícula en milímetros, una barra de figuras a la izquierda (Rectángulo, Círculo, Polígono, Estrella, Corazón, Texto, Más formas, Dibujar, Traer dibujo), las pestañas Impresora 3D y Cortadora láser arriba y el panel «Así quedará» con una vista en 3D a la derecha.</media:description></media:content>
+  </item>
+  <item>
     <title>Sentit reúne comprensiones orales en catalán con voces sintéticas y fichas para imprimir</title>
     <link>https://diarioiaeducativa.github.io/2026-11-27/sentit-comprension-oral-catalan.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-11-27/sentit-comprension-oral-catalan.html</guid>
@@ -369,6 +387,15 @@
     <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-11-12-relleu-obert.svg" medium="image" type="image/svg+xml"><media:description>Tres pasos unidos por flechas: un mapa rotulado «Mapa», una montaña rotulada «Relieve» y una impresora rotulada «Maqueta».</media:description></media:content>
   </item>
   <item>
+    <title>Reloj EDUmind reúne temporizadores para el aula, los grupos y el estudio autónomo</title>
+    <link>https://diarioiaeducativa.github.io/2026-11-12/reloj-edumind.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-11-12/reloj-edumind.html</guid>
+    <pubDate>Fri, 13 Nov 2026 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>Luis ha creado una aplicación web instalable con tres modos de temporizador, pensada para gestionar el tiempo en clase de Infantil a Formación Profesional.</description>
+    <media:content url="https://diarioiaeducativa.github.io/capturas/2026-11-12-reloj-edumind.jpg" medium="image" type="image/png"><media:description>Portada de Reloj EDUmind con el título «Tiempos claros para aprender», botones para elegir la etapa (Infantil, Primaria, ESO, Bachillerato, FP) y tres tarjetas: Aula, Grupos y Autogestión.</media:description></media:content>
+  </item>
+  <item>
     <title>Una herramienta ayuda a aplicar el orden de prelación en la admisión a los conservatorios valencianos</title>
     <link>https://diarioiaeducativa.github.io/2026-11-12/prelacion-admision-conservatorios-cv.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-11-12/prelacion-admision-conservatorios-cv.html</guid>
@@ -396,14 +423,6 @@
     <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-11-12-cli-app-claude-debate.svg" medium="image" type="image/svg+xml"><media:description>Tres iconos rotulados «Web», «Aplicación» y «Consola» cuyas líneas confluyen en un mismo recuadro rotulado «Resultado».</media:description></media:content>
   </item>
   <item>
-    <title>Reloj EDUmind reúne temporizadores para el aula, los grupos y el estudio autónomo</title>
-    <link>https://diarioiaeducativa.github.io/2026-11-12/reloj-edumind.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-11-12/reloj-edumind.html</guid>
-    <pubDate>Fri, 13 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>Luis ha creado una aplicación web instalable con tres modos de temporizador, pensada para gestionar el tiempo en clase de Infantil a Formación Profesional.</description>
-  </item>
-  <item>
     <title>Anthropic aconseja a Fable 5.2 que, para que conserve la responsabilidad sobre una acción, se escriba…</title>
     <link>https://diarioiaeducativa.github.io/2026-11-12/breve-1.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-11-12/breve-1.html</guid>
@@ -427,24 +446,6 @@
     <category>Vibe coding</category>
     <description>La guía de Anthropic para Fable 5.2 explica que el modelo se comporta distinto según quién figure como dueño del código, con un coste en tokens.</description>
     <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-11-11-prompt-propiedad-codigo-fable.svg" medium="image" type="image/svg+xml"><media:description>Dos columnas: a la izquierda, dos bloques de código idénticos y los rótulos «Añade» y «Menos del 10 %»; a la derecha, un icono de fusión sobre un solo bloque de código y los rótulos «Unifica» y «75 %».</media:description></media:content>
-  </item>
-  <item>
-    <title>Eduvers reúne simulaciones interactivas de Física y Química y prepara laboratorios virtuales en 3D</title>
-    <link>https://diarioiaeducativa.github.io/2026-11-11/eduvers-simulaciones.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-11-11/eduvers-simulaciones.html</guid>
-    <pubDate>Thu, 12 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>Su autor va añadiendo simulaciones a la web y anuncia que enlazará laboratorios en 3D en las próximas semanas.</description>
-    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-11-11-eduvers-simulaciones.svg" medium="image" type="image/svg+xml"><media:description>Tres tarjetas bajo el rótulo «Simulaciones y laboratorios»: la trayectoria parabólica de una bola, «Física»; un matraz, «Química»; y un cubo en 3D, «Laboratorio 3D».</media:description></media:content>
-  </item>
-  <item>
-    <title>Una aplicación para clase de música propone colocar en el pentagrama las notas de una partitura</title>
-    <link>https://diarioiaeducativa.github.io/2026-11-10/pentagrama-maestro.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-11-10/pentagrama-maestro.html</guid>
-    <pubDate>Wed, 11 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>Pentagrama Maestro, creada por Iñaki Fernández, suena nota a nota y ofrece tres niveles y partidas sin límite.</description>
-    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-11-10-pentagrama-maestro.svg" medium="image" type="image/svg+xml"><media:description>Un pentagrama con cuatro notas que suben, con el rótulo «Pentagrama», y una flecha que lleva a un altavoz con el rótulo «Escuchar»; abajo, tres barras de altura creciente con el rótulo «3 niveles».</media:description></media:content>
   </item>
 </channel>
 </rss>

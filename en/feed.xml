@@ -9,6 +9,60 @@
   <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Educational AI Daily</title><link>https://diarioiaeducativa.github.io/en/</link></image>
   <item>
+    <title>Choosing a classroom tool starts with knowing what student data it handles</title>
+    <link>https://diarioiaeducativa.github.io/en/2026-11-28/semaforo-intef-datos-alumnado.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-11-28/semaforo-intef-datos-alumnado.html</guid>
+    <pubDate>Sun, 29 Nov 2026 06:00:00 +0000</pubDate>
+    <category>The Sunday feature</category>
+    <description>INTEF, Spain’s national institute for educational technology and teacher training, classifies 1,144 digital tools with a traffic-light system according to how they handle personal data, and a website created by a teacher lets you look them up in seconds. This report explains what each colour means, who is responsible for the decision according to INTEF, the data protection agency (AEPD) and the regional education ministries, and what questions to ask about an app that is not on the list, as many AI ones are not.</description>
+    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-11-28-semaforo-intef-datos-alumnado.svg" medium="image" type="image/svg+xml"><media:description>A vertical traffic light with its three lights and, next to each, its meaning: “Not with students” on the red, “With permission” on the amber and “Can be used” on the green. On the right, the figure of a person labelled “Teacher only”. Below, the label “Five questions” and five icons in a row: an ID card, a cloud with an arrow, a map, an eye and a calendar. At the bottom, an arrow leads from “Teacher” to “Management” and from there to “Data officer”.</media:description></media:content>
+  </item>
+  <item>
+    <title>Skills are now in free Claude, in Gemini and in ChatGPT Enterprise and Edu</title>
+    <link>https://diarioiaeducativa.github.io/en/2026-11-28/skills-planes-gratuitos.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-11-28/skills-planes-gratuitos.html</guid>
+    <pubDate>Sun, 29 Nov 2026 06:00:00 +0000</pubDate>
+    <category>Tools</category>
+    <description>A question in the ChatGPT-IA-edu group about whether skills work in every assistant leads to a check of what each one offers without paying.</description>
+    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-11-28-skills-planes-gratuitos.svg" medium="image" type="image/svg+xml"><media:description>Three cards, labelled Claude, Gemini and ChatGPT, beneath the label SKILL.md; each shows a text file and a padlock: open on Claude, half-open on Gemini and closed, in red, on ChatGPT.</media:description></media:content>
+  </item>
+  <item>
+    <title>A website with a 3D viewer, augmented and virtual reality teaches welding positions in vocational training</title>
+    <link>https://diarioiaeducativa.github.io/en/2026-11-28/posiciones-soldeo-3d.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-11-28/posiciones-soldeo-3d.html</guid>
+    <pubDate>Sun, 29 Nov 2026 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>A vocational training teacher shares an app for studying joint types and welding positions, designed to be projected on the interactive whiteboard.</description>
+    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-11-28-posiciones-soldeo-3d.svg" medium="image" type="image/svg+xml"><media:description>A screen showing a T-joint of two welded plates and a cube for rotating it in 3D, labelled T-joint, with the label 3D viewer beneath; an arrow leads to a pair of virtual reality glasses labelled VR headset.</media:description></media:content>
+  </item>
+  <item>
+    <title>Forxa lets you design parts in real millimetres and make them with a 3D printer or laser cutter</title>
+    <link>https://diarioiaeducativa.github.io/en/2026-11-28/forxa.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-11-28/forxa.html</guid>
+    <pubDate>Sun, 29 Nov 2026 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>Luis Vilela Acuña has created a web app for classroom design from the third year of primary school (ages 8 to 9), exporting the result as STL or SVG; according to its author, it works without accounts or a server.</description>
+    <media:content url="https://diarioiaeducativa.github.io/capturas/2026-11-28-forxa.jpg" medium="image" type="image/png"><media:description>Forxa editor with a millimetre grid, a shape bar on the left (Rectangle, Circle, Polygon, Star, Heart, Text, More shapes, Draw, Import drawing), the 3D printer and Laser cutter tabs at the top and the “This is how it will look” panel with a 3D view on the right.</media:description></media:content>
+  </item>
+  <item>
+    <title>Vheer generates images and video in the browser with a free plan and no watermark</title>
+    <link>https://diarioiaeducativa.github.io/en/2026-11-28/vheer-imagenes-y-video-gratis.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-11-28/vheer-imagenes-y-video-gratis.html</guid>
+    <pubDate>Sun, 29 Nov 2026 06:00:00 +0000</pubDate>
+    <category>Multimedia</category>
+    <description>This website brings image and video generators and several editing tools together in one place. It is worth reading its terms of use first.</description>
+    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-11-28-vheer-imagenes-y-video-gratis.svg" medium="image" type="image/svg+xml"><media:description>A card with a written sentence, labelled “Sentence”, leads with an arrow to two results of the same scene, “Image” and “Video”; a hand labelled “Teacher” chooses between them and ticks the image.</media:description></media:content>
+  </item>
+  <item>
+    <title>From a half-solved Erdős problem to a 1946 conjecture disproved by AI</title>
+    <link>https://diarioiaeducativa.github.io/en/2026-11-28/problemas-erdos-ia.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-11-28/problemas-erdos-ia.html</guid>
+    <pubDate>Sun, 29 Nov 2026 06:00:00 +0000</pubDate>
+    <category>A year ago</category>
+    <description>In November 2025, people celebrated an AI system having single-handedly proved a mathematical problem that had been open for some 30 years. It turned out to be partial progress; in 2026, AI is producing results that mathematicians accept as sound.</description>
+    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-11-28-problemas-erdos-ia.svg" medium="image" type="image/svg+xml"><media:description>Diptych split by a vertical line. On the left, “Nov. 2025”: a document labelled “Problem 124” and a half-filled circle labelled “Partial”. On the right, “May 2026”: the same document, labelled “1946 conjecture”, and a blue verification seal labelled “Disproved”.</media:description></media:content>
+  </item>
+  <item>
     <title>From February 2027, Google will require AI agents to use its own tools</title>
     <link>https://diarioiaeducativa.github.io/en/2026-11-27/google-workspace-agentes-mcp.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-11-27/google-workspace-agentes-mcp.html</guid>
@@ -832,58 +886,6 @@
     <category>Institutions &amp; Industry</category>
     <description>Orchestrator combines Hydrogen with more powerful models; access depends on Google’s paid plan.</description>
     <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-11-15-gemini4-hydrogen-orchestrator.svg" medium="image" type="image/svg+xml"><media:description>Under the title “Orchestrator”, two boxes: on the left one with a branching diagram, labelled “Carbon plans”, and on the right one with a code file, labelled “Hydrogen edits”. An arrow carries the work from the first to the second and a red arrow goes back, labelled “If it gets stuck”.</media:description></media:content>
-  </item>
-  <item>
-    <title>Seedream 5.5 promises to keep an image stable across 100 rounds of editing</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-11-15/seedream-55.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-11-15/seedream-55.html</guid>
-    <pubDate>Mon, 16 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Multimedia</category>
-    <description>ByteDance presents a version of its image generator designed for retouching the same image again and again without changing what is left untouched, and which generates transparent backgrounds.</description>
-    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-11-15-seedream-55.svg" medium="image" type="image/svg+xml"><media:description>Under the title “Seedream 5.5”, an image passes through circular arrows, labelled “100 rounds”, and comes out the same as it went in. On the right, a blue circle on a background of alternating squares, labelled “Transparent background”.</media:description></media:content>
-  </item>
-  <item>
-    <title>Cross-checking several AIs was a homemade trick; today Perplexity does it in a single query</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-11-15/contrastar-varias-ia-model-council.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-11-15/contrastar-varias-ia-model-council.html</guid>
-    <pubDate>Mon, 16 Nov 2026 06:00:00 +0000</pubDate>
-    <category>A year ago</category>
-    <description>In November 2025, the advice for trusting an answer was to ask two or three artificial intelligences and use another to look for the discrepancies. In February 2026, Perplexity turned that method into a feature.</description>
-    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-11-15-contrastar-varias-ia-model-council.svg" medium="image" type="image/svg+xml"><media:description>Diptych split by a vertical line. On the left, “Nov. 2025”: three answers from three AIs that a person, drawn with head and shoulders and labelled “By hand”, compares. On the right, “Today”: the same three answers go into a single blue box with two zones, “Agree”, with a tick, and “Differ”.</media:description></media:content>
-  </item>
-  <item>
-    <title>According to the Financial Times, reported by Deseret News, Spotify is preparing for early 2027 a paid…</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-11-15/breve-1.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-11-15/breve-1.html</guid>
-    <pubDate>Mon, 16 Nov 2026 06:00:00 +0000</pubDate>
-    <category>In brief</category>
-    <description>According to the Financial Times, reported by Deseret News, Spotify is preparing for early 2027 a paid add-on ($4 to $5 a month, according to that report) to create AI remixes and covers, with agreements with Universal, Merlin and Believe. Spotify has confirmed neither date nor price; in August it had already announced the project with Universal and Merlin.</description>
-  </item>
-  <item>
-    <title>Intelética, IBERAMIA’s open-access journal on artificial intelligence, ethics and society, accepts…</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-11-15/breve-2.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-11-15/breve-2.html</guid>
-    <pubDate>Mon, 16 Nov 2026 06:00:00 +0000</pubDate>
-    <category>In brief</category>
-    <description>Intelética, IBERAMIA’s open-access journal on artificial intelligence, ethics and society, accepts articles in Spanish, Portuguese and English.</description>
-  </item>
-  <item>
-    <title>AI-text detectors are not proof, and institutions propose assessing the process instead</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-11-14/detectores-ia-evaluar-proceso.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-11-14/detectores-ia-evaluar-proceso.html</guid>
-    <pubDate>Sun, 15 Nov 2026 06:00:00 +0000</pubDate>
-    <category>The Sunday feature</category>
-    <description>Programs that promise to reveal whether a piece of work was written by artificial intelligence get it wrong, including for students who have not used it, and even their own makers advise against punishing anyone on their say-so. This report explains what the studies, the European Regulation, data protection authorities and education guidelines say, and sets out a no-cost plan for assessing fairly in any subject: state which uses are allowed, ask for evidence of the process and listen to students.</description>
-    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-11-14-detectores-ia-evaluar-proceso.svg" medium="image" type="image/svg+xml"><media:description>Two-column infographic. On the left, under the label “Detector”, a document with a percentage bar and a question mark, and three warnings (an alert triangle, two speech bubbles and a half-and-half box) representing false positives, poorer results in a second language and failures with mixed texts; below, the label “Indication, not proof”. An arrow leads to the right, under the label “Process”, where four steps in a staircase labelled “Declared uses”, “Drafts”, “In stages” and “Oral explanation” lead to a person holding a scale and the label “A person decides”.</media:description></media:content>
-  </item>
-  <item>
-    <title>A teacher asks Codex to model Industrial Revolution machines in Blender</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-11-14/revolucion-industrial-blender-codex.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-11-14/revolucion-industrial-blender-codex.html</guid>
-    <pubDate>Sun, 15 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>Felip Sarroca i Gil says his computer cannot open Blender, but Codex can operate it, and it has generated 3D models for his website for fourth-year ESO students.</description>
-    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-11-14-revolucion-industrial-blender-codex.svg" medium="image" type="image/svg+xml"><media:description>A diagram from left to right: a speech bubble labelled “Request” leads to a cog labelled “Codex + Blender”, which leads to a cube with three dots labelled “3D model”; a curved red arrow, labelled “More realism”, returns from the model to the request.</media:description></media:content>
   </item>
 </channel>
 </rss>

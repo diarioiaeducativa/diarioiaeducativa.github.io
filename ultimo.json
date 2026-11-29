@@ -1,31 +1,31 @@
 {
- "numero": 27,
- "sale": "2026-11-28",
+ "numero": 28,
+ "sale": "2026-11-29",
  "idiomas": {
   "es": {
    "url": "https://diarioiaeducativa.github.io/",
    "titulo": "Diario de IA Educativa",
-   "titular": "Google exigirá desde febrero de 2027 que los agentes de IA usen sus propias herramientas"
+   "titular": "Las skills ya están en Claude gratuito, en Gemini y en ChatGPT Enterprise y Edu"
   },
   "ca": {
    "url": "https://diarioiaeducativa.github.io/ca/",
    "titulo": "Diari d'IA Educativa",
-   "titular": "Google exigirà a partir del febrer del 2027 que els agents d'IA facin servir les seves eines pròpies"
+   "titular": "Les skills ja són a Claude gratuït, a Gemini i a ChatGPT Enterprise i Edu"
   },
   "gl": {
    "url": "https://diarioiaeducativa.github.io/gl/",
    "titulo": "Diario de IA Educativa",
-   "titular": "Google esixirá desde febreiro de 2027 que os axentes de IA usen as súas propias ferramentas"
+   "titular": "As skills xa están en Claude gratuíto, en Gemini e en ChatGPT Enterprise e Edu"
   },
   "eu": {
    "url": "https://diarioiaeducativa.github.io/eu/",
    "titulo": "Hezkuntzako AA Egunkaria",
-   "titular": "Googlek eskatuko du 2027ko otsailetik AA agenteek bere tresnak erabil ditzaten"
+   "titular": "Skill-ak Claude doakoan, Geminin eta ChatGPT Enterprise eta Edu planetan daude jada"
   },
   "en": {
    "url": "https://diarioiaeducativa.github.io/en/",
    "titulo": "Educational AI Daily",
-   "titular": "From February 2027, Google will require AI agents to use its own tools"
+   "titular": "Skills are now in free Claude, in Gemini and in ChatGPT Enterprise and Edu"
   }
  }
 }

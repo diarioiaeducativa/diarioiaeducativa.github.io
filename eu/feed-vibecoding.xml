@@ -9,6 +9,24 @@
   <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Hezkuntzako AA Egunkaria · Vibe coding</title><link>https://diarioiaeducativa.github.io/eu/</link></image>
   <item>
+    <title>3D ikuskatzailea, errealitate areagotua eta birtuala dituen webgune batek soldadura-posizioak irakasten ditu LHn</title>
+    <link>https://diarioiaeducativa.github.io/eu/2026-11-28/posiciones-soldeo-3d.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/eu/2026-11-28/posiciones-soldeo-3d.html</guid>
+    <pubDate>Sun, 29 Nov 2026 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>Lanbide Heziketako irakasle batek elkarbanatu du junta motak eta soldadura-posizioak aztertzeko aplikazio bat, arbel digitalean proiektatzeko pentsatua.</description>
+    <media:content url="https://diarioiaeducativa.github.io/eu/ilustraciones/2026-11-28-posiciones-soldeo-3d.svg" medium="image" type="image/svg+xml"><media:description>Pantaila batek bi xaflaz osatutako T-junta bat erakusten du, 3Dn biratzeko kubo batekin, T-junta etiketaduna, eta haren azpian 3D ikuskatzailea etiketa; gezi batek errealitate birtualeko betaurreko batzuetara garamatza, VR betaurrekoak etiketadunak.</media:description></media:content>
+  </item>
+  <item>
+    <title>Forxak milimetro errealetan piezak diseinatzeko eta 3D inprimagailuz edo laser-ebakitzailez fabrikatzeko aukera ematen du</title>
+    <link>https://diarioiaeducativa.github.io/eu/2026-11-28/forxa.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/eu/2026-11-28/forxa.html</guid>
+    <pubDate>Sun, 29 Nov 2026 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>Luis Vilela Acuñak web-aplikazio bat sortu du gelan Lehen Hezkuntzako 3. mailatik diseinatzeko eta emaitza STL edo SVG formatuan esportatzeko; egilearen arabera, konturik eta zerbitzaririk gabe dabil.</description>
+    <media:content url="https://diarioiaeducativa.github.io/capturas/2026-11-28-forxa.jpg" medium="image" type="image/png"><media:description>Forxaren editorea, milimetrotan zatitutako sareta batekin, ezkerrean irudien barra bat (Rectángulo, Círculo, Polígono, Estrella, Corazón, Texto, Más formas, Dibujar, Traer dibujo), goian Impresora 3D eta Cortadora láser fitxak eta eskuinean «Así quedará» panela, 3D ikuspegi batekin.</media:description></media:content>
+  </item>
+  <item>
     <title>Sentit-ek katalanezko entzumen-ulermenak biltzen ditu ahots sintetikoekin eta inprimatzeko fitxekin</title>
     <link>https://diarioiaeducativa.github.io/eu/2026-11-27/sentit-comprension-oral-catalan.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/eu/2026-11-27/sentit-comprension-oral-catalan.html</guid>
@@ -269,6 +287,15 @@
     <media:content url="https://diarioiaeducativa.github.io/eu/ilustraciones/2026-11-12-relleu-obert.svg" medium="image" type="image/svg+xml"><media:description>Gezien bidez lotutako hiru urrats: «Mapa» errotuluko mapa bat, «Erliebea» errotuluko mendi bat eta «Maketa» errotuluko inprimagailu bat.</media:description></media:content>
   </item>
   <item>
+    <title>Reloj EDUmind-ek gelarako, taldeetarako eta ikasketa autonomorako tenporizadoreak biltzen ditu</title>
+    <link>https://diarioiaeducativa.github.io/eu/2026-11-12/reloj-edumind.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/eu/2026-11-12/reloj-edumind.html</guid>
+    <pubDate>Fri, 13 Nov 2026 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>Luisek instalatzeko modukoa den web-aplikazio bat sortu du, hiru tenporizadore-moduduna, Haur Hezkuntzatik Lanbide Heziketara bitarteko ikasgelan denbora kudeatzeko pentsatua.</description>
+    <media:content url="https://diarioiaeducativa.github.io/capturas/2026-11-12-reloj-edumind.jpg" medium="image" type="image/png"><media:description>Reloj EDUmind-en hasierako orria, «Tiempos claros para aprender» izenburuarekin, etapa aukeratzeko botoiekin (Infantil, Primaria, ESO, Bachillerato, FP) eta hiru txartelekin: Aula, Grupos eta Autogestión.</media:description></media:content>
+  </item>
+  <item>
     <title>Tresna batek Valentziako kontserbatorioetako onarpenean lehentasun-hurrenkera aplikatzen laguntzen du</title>
     <link>https://diarioiaeducativa.github.io/eu/2026-11-12/prelacion-admision-conservatorios-cv.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/eu/2026-11-12/prelacion-admision-conservatorios-cv.html</guid>
@@ -285,14 +312,6 @@
     <category>Vibe coding</category>
     <description>«El comerç de les espècies» webguneak bederatzi kapitulu interaktibo proposatzen ditu, bere egilearen arabera bigarren hezkuntzarako eta batxilergorako pentsatuak.</description>
     <media:content url="https://diarioiaeducativa.github.io/eu/ilustraciones/2026-11-12-comerc-especies.svg" medium="image" type="image/svg+xml"><media:description>Bederatzi punturekin egindako ibilbide bat, «Marco Polo» errotuluko ontzi batetik «Gaur» errotuluko globo lurrekora doana; gainean, «Bederatzi kapitulu» errotulua.</media:description></media:content>
-  </item>
-  <item>
-    <title>Reloj EDUmind-ek gelarako, taldeetarako eta ikasketa autonomorako tenporizadoreak biltzen ditu</title>
-    <link>https://diarioiaeducativa.github.io/eu/2026-11-12/reloj-edumind.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/eu/2026-11-12/reloj-edumind.html</guid>
-    <pubDate>Fri, 13 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>Luisek instalatzeko modukoa den web-aplikazio bat sortu du, hiru tenporizadore-moduduna, Haur Hezkuntzatik Lanbide Heziketara bitarteko ikasgelan denbora kudeatzeko pentsatua.</description>
   </item>
   <item>
     <title>Anthropicek gomendatzen du Fable 5.2ri kodea berea dela esatea, berrantolatzea nahi bada</title>
@@ -437,24 +456,6 @@
     <category>Vibe coding</category>
     <description>252 problemako banku batek aukera ematen die Lehen Hezkuntzako eta DBHko lehen mailetako irakasleei enuntziatuak aukeratzeko, ordenatzeko eta fitxa inprimatzeko edo PDF gisa gordetzeko.</description>
     <media:content url="https://diarioiaeducativa.github.io/capturas/2026-11-05-fil-i-compte.jpg" medium="image" type="image/png"><media:description>Problema-bankuaren pantaila: ezkerrean maila, zailtasun eta edukien iragazkiak, eta eskuinean katalanezko problema-txartelak.</media:description></media:content>
-  </item>
-  <item>
-    <title>Proiektu ireki batek 3D zientzia-ikasgai interaktiboak eskaintzen ditu, 54, batxilergorako, txineraz</title>
-    <link>https://diarioiaeducativa.github.io/eu/2026-11-04/tongjiang-lab-3d.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/eu/2026-11-04/tongjiang-lab-3d.html</guid>
-    <pubDate>Thu, 05 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>Tongjiang Labek fisika, kimika, biologia eta geografiako ikasgaiak biltzen ditu konexiorik gabe funtzionatzen duten HTML fitxategietan; taldean, AArekin egin ahalko denaren adibide gisa aipatu zen.</description>
-    <media:content url="https://diarioiaeducativa.github.io/eu/ilustraciones/2026-11-04-tongjiang-lab-3d.svg" medium="image" type="image/svg+xml"><media:description>Lau zatitan banatutako barra bat, zabalera proportzionaleko zatiak dituena, «54 ikasgai» errotuluaren azpian; zati bakoitzaren gainean ikono bat: atomo bat «Fisika» gainean, matraze bat «Kimika» gainean (zatirik luzeena, urdinez), ADN-helize bat «Biologia» gainean (laburrena) eta lurreko globo bat «Geografia» gainean.</media:description></media:content>
-  </item>
-  <item>
-    <title>Tresna batek ausaz osatzen ditu Jigsaw teknikaren oinarri-taldeak eta aditu-taldeak</title>
-    <link>https://diarioiaeducativa.github.io/eu/2026-11-04/rompecabezas-tecnica-jigsaw.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/eu/2026-11-04/rompecabezas-tecnica-jigsaw.html</guid>
-    <pubDate>Thu, 05 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>«Rompecabezas – Técnica Jigsaw» tresnak ikasleen zerrenda eta azpigaiak jasotzen ditu, eta taldeak modu orekatuan banatzen ditu. Nabigatzailean irekitzen da eta bost hizkuntzatan dago eskuragarri.</description>
-    <media:content url="https://diarioiaeducativa.github.io/capturas/2026-11-04-rompecabezas-tecnica-jigsaw.jpg" medium="image" type="image/png"><media:description>Hasierako pantaila: ikasleen izenak idazteko koadro bat, koloredun lau azpigai, gai orokorrerako eremu bat eta «Formar grupos» botoia.</media:description></media:content>
   </item>
 </channel>
 </rss>

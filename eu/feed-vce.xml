@@ -9,6 +9,24 @@
   <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Hezkuntzako AA Egunkaria · Vibe Coding Educativo</title><link>https://diarioiaeducativa.github.io/eu/</link></image>
   <item>
+    <title>3D ikuskatzailea, errealitate areagotua eta birtuala dituen webgune batek soldadura-posizioak irakasten ditu LHn</title>
+    <link>https://diarioiaeducativa.github.io/eu/2026-11-28/posiciones-soldeo-3d.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/eu/2026-11-28/posiciones-soldeo-3d.html</guid>
+    <pubDate>Sun, 29 Nov 2026 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>Lanbide Heziketako irakasle batek elkarbanatu du junta motak eta soldadura-posizioak aztertzeko aplikazio bat, arbel digitalean proiektatzeko pentsatua.</description>
+    <media:content url="https://diarioiaeducativa.github.io/eu/ilustraciones/2026-11-28-posiciones-soldeo-3d.svg" medium="image" type="image/svg+xml"><media:description>Pantaila batek bi xaflaz osatutako T-junta bat erakusten du, 3Dn biratzeko kubo batekin, T-junta etiketaduna, eta haren azpian 3D ikuskatzailea etiketa; gezi batek errealitate birtualeko betaurreko batzuetara garamatza, VR betaurrekoak etiketadunak.</media:description></media:content>
+  </item>
+  <item>
+    <title>Forxak milimetro errealetan piezak diseinatzeko eta 3D inprimagailuz edo laser-ebakitzailez fabrikatzeko aukera ematen du</title>
+    <link>https://diarioiaeducativa.github.io/eu/2026-11-28/forxa.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/eu/2026-11-28/forxa.html</guid>
+    <pubDate>Sun, 29 Nov 2026 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>Luis Vilela Acuñak web-aplikazio bat sortu du gelan Lehen Hezkuntzako 3. mailatik diseinatzeko eta emaitza STL edo SVG formatuan esportatzeko; egilearen arabera, konturik eta zerbitzaririk gabe dabil.</description>
+    <media:content url="https://diarioiaeducativa.github.io/capturas/2026-11-28-forxa.jpg" medium="image" type="image/png"><media:description>Forxaren editorea, milimetrotan zatitutako sareta batekin, ezkerrean irudien barra bat (Rectángulo, Círculo, Polígono, Estrella, Corazón, Texto, Más formas, Dibujar, Traer dibujo), goian Impresora 3D eta Cortadora láser fitxak eta eskuinean «Así quedará» panela, 3D ikuspegi batekin.</media:description></media:content>
+  </item>
+  <item>
     <title>Sentit-ek katalanezko entzumen-ulermenak biltzen ditu ahots sintetikoekin eta inprimatzeko fitxekin</title>
     <link>https://diarioiaeducativa.github.io/eu/2026-11-27/sentit-comprension-oral-catalan.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/eu/2026-11-27/sentit-comprension-oral-catalan.html</guid>
@@ -369,6 +387,15 @@
     <media:content url="https://diarioiaeducativa.github.io/eu/ilustraciones/2026-11-12-relleu-obert.svg" medium="image" type="image/svg+xml"><media:description>Gezien bidez lotutako hiru urrats: «Mapa» errotuluko mapa bat, «Erliebea» errotuluko mendi bat eta «Maketa» errotuluko inprimagailu bat.</media:description></media:content>
   </item>
   <item>
+    <title>Reloj EDUmind-ek gelarako, taldeetarako eta ikasketa autonomorako tenporizadoreak biltzen ditu</title>
+    <link>https://diarioiaeducativa.github.io/eu/2026-11-12/reloj-edumind.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/eu/2026-11-12/reloj-edumind.html</guid>
+    <pubDate>Fri, 13 Nov 2026 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>Luisek instalatzeko modukoa den web-aplikazio bat sortu du, hiru tenporizadore-moduduna, Haur Hezkuntzatik Lanbide Heziketara bitarteko ikasgelan denbora kudeatzeko pentsatua.</description>
+    <media:content url="https://diarioiaeducativa.github.io/capturas/2026-11-12-reloj-edumind.jpg" medium="image" type="image/png"><media:description>Reloj EDUmind-en hasierako orria, «Tiempos claros para aprender» izenburuarekin, etapa aukeratzeko botoiekin (Infantil, Primaria, ESO, Bachillerato, FP) eta hiru txartelekin: Aula, Grupos eta Autogestión.</media:description></media:content>
+  </item>
+  <item>
     <title>Tresna batek Valentziako kontserbatorioetako onarpenean lehentasun-hurrenkera aplikatzen laguntzen du</title>
     <link>https://diarioiaeducativa.github.io/eu/2026-11-12/prelacion-admision-conservatorios-cv.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/eu/2026-11-12/prelacion-admision-conservatorios-cv.html</guid>
@@ -396,14 +423,6 @@
     <media:content url="https://diarioiaeducativa.github.io/eu/ilustraciones/2026-11-12-cli-app-claude-debate.svg" medium="image" type="image/svg+xml"><media:description>«Weba», «Aplikazioa» eta «Kontsola» errotuluak dituzten hiru ikono, haien lerroak «Emaitza» errotuluko laukizuzen berean bat egiten dutenak.</media:description></media:content>
   </item>
   <item>
-    <title>Reloj EDUmind-ek gelarako, taldeetarako eta ikasketa autonomorako tenporizadoreak biltzen ditu</title>
-    <link>https://diarioiaeducativa.github.io/eu/2026-11-12/reloj-edumind.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/eu/2026-11-12/reloj-edumind.html</guid>
-    <pubDate>Fri, 13 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>Luisek instalatzeko modukoa den web-aplikazio bat sortu du, hiru tenporizadore-moduduna, Haur Hezkuntzatik Lanbide Heziketara bitarteko ikasgelan denbora kudeatzeko pentsatua.</description>
-  </item>
-  <item>
     <title>Anthropicek Fable 5.2ri aholkatzen dio, ekintza baten ardura gorde dezan, «eskatu onespena fitxategiak…</title>
     <link>https://diarioiaeducativa.github.io/eu/2026-11-12/breve-1.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/eu/2026-11-12/breve-1.html</guid>
@@ -427,24 +446,6 @@
     <category>Vibe coding</category>
     <description>Anthropicen Fable 5.2rako gidak azaltzen du eredua modu desberdinean portatzen dela kodearen jabe gisa nor agertzen den, eta tokenetan kostu bat duela.</description>
     <media:content url="https://diarioiaeducativa.github.io/eu/ilustraciones/2026-11-11-prompt-propiedad-codigo-fable.svg" medium="image" type="image/svg+xml"><media:description>Bi zutabe: ezkerrean, kode-bloke berdinak diren bi eta «Gehitzen du» eta «% 10 baino gutxiago» errotuluak; eskuinean, kode-bloke bakar baten gaineko bateratze-ikono bat eta «Bateratzen du» eta «% 75» errotuluak.</media:description></media:content>
-  </item>
-  <item>
-    <title>Eduversek Fisika eta Kimikako simulazio interaktiboak biltzen ditu eta 3Dko laborategi birtualak prestatzen ditu</title>
-    <link>https://diarioiaeducativa.github.io/eu/2026-11-11/eduvers-simulaciones.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/eu/2026-11-11/eduvers-simulaciones.html</guid>
-    <pubDate>Thu, 12 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>Egilea simulazioak gehitzen ari da webgunera eta datozen asteetan 3Dko laborategiak lotuko dituela iragarri du.</description>
-    <media:content url="https://diarioiaeducativa.github.io/eu/ilustraciones/2026-11-11-eduvers-simulaciones.svg" medium="image" type="image/svg+xml"><media:description>«Simulazioak eta laborategiak» errotuluaren azpian hiru txartel: bola baten ibilbide parabolikoa, «Fisika»; matraze bat, «Kimika»; eta 3Dko kubo bat, «3D laborategia».</media:description></media:content>
-  </item>
-  <item>
-    <title>Musika-klaserako aplikazio batek partitura bateko notak pentagraman jartzea proposatzen du</title>
-    <link>https://diarioiaeducativa.github.io/eu/2026-11-10/pentagrama-maestro.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/eu/2026-11-10/pentagrama-maestro.html</guid>
-    <pubDate>Wed, 11 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>Iñaki Fernándezek sortutako Pentagrama Maestro-k nota bakoitza jotzen du, eta hiru maila eta mugarik gabeko partidak eskaintzen ditu.</description>
-    <media:content url="https://diarioiaeducativa.github.io/eu/ilustraciones/2026-11-10-pentagrama-maestro.svg" medium="image" type="image/svg+xml"><media:description>Gora doazen lau notako pentagrama bat, «Pentagrama» errotulua duena, eta gezi bat «Entzun» errotulua duen bozgorailu batera; behean, altuera gero eta handiagoko hiru barra, «3 maila» errotulua dutenak.</media:description></media:content>
   </item>
 </channel>
 </rss>
