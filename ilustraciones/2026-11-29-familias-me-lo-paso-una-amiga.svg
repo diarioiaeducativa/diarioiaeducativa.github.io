@@ -1,0 +1,14 @@
+<svg class="ilu-d" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 340"><style>svg.ilu-d{background:var(--sec-tinte,#e6ebf8)}.ilu-d .t{stroke: var(--ilu-tinta,#16181d); fill: none; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round;}.ilu-d .a{stroke: var(--ilu-azul,#1c3faa); fill: none; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round;}.ilu-d .r{stroke: var(--ilu-rojo,#c8202c); fill: none; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round;}.ilu-d .fa{fill: var(--ilu-relleno,#c9d4f2); stroke: none;}.ilu-d .ft{fill: var(--ilu-tinta,#16181d); stroke: none;}.ilu-d .fz{fill: var(--ilu-azul,#1c3faa); stroke: none;}.ilu-d .sr{fill: #e0403a; stroke: none;}.ilu-d .sa{fill: #f2a516; stroke: none;}.ilu-d .sv{fill: #2fa84f; stroke: none;}.ilu-d .lbl{fill: var(--ilu-tinta,#16181d); font-family: 'Newsreader', Georgia, serif; font-style: italic; font-size: 18px;}.ilu-d .num{fill: var(--ilu-tinta,#16181d); font-family: 'Newsreader', Georgia, serif; font-size: 34px; font-weight: 600;}.ilu-d .num-tres{font-size: 38px; font-weight: 700;}.ilu-d .nom-chatgpt{fill: var(--c-herramientas,#1c3faa);}.ilu-d .nom-vce{fill: var(--c-comunidad,#1d7547);}.ilu-d .nom-edumedia{fill: var(--c-multimedia,#a8206f);}.ilu-d .total{fill: var(--ilu-tinta,#16181d); font-family: 'Newsreader', Georgia, serif; font-size: 60px; font-weight: 700;}.ilu-d g.li2{stroke-width: 1.25;}.ilu-d g.li3{stroke-width: 0.8333;}.ilu-d g.li4{stroke-width: 0.625;}</style>
+<g class="t li3" transform="translate(30 90) scale(3)"><!-- Lucide: video (ISC) --><path d="m16 13 5.223 3.482a.5.5 0 0 0 .777-.416V7.87a.5.5 0 0 0-.752-.432L16 10.5"/><rect x="2" y="6" width="14" height="12" rx="2"/></g>
+<path class="t" d="M112 126 H170 M158 115 L170 126 L158 137"/>
+<g class="a li3" transform="translate(180 90) scale(3)"><!-- Lucide: search (ISC) --><path d="m21 21-4.34-4.34"/><circle cx="11" cy="11" r="8"/></g>
+<path class="t" d="M262 126 H320 M308 115 L320 126 L308 137"/>
+<g class="t li3" transform="translate(330 90) scale(3)"><!-- Lucide: forward (ISC) --><path d="m15 17 5-5-5-5"/><path d="M4 18v-2a4 4 0 0 1 4-4h12"/></g>
+<path class="t" d="M412 126 H470 M458 115 L470 126 L458 137"/>
+<g class="t li3" transform="translate(480 90) scale(3)"><!-- Lucide: users (ISC) --><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><path d="M16 3.128a4 4 0 0 1 0 7.744"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><circle cx="9" cy="7" r="4"/></g>
+<text class="lbl" x="66" y="206" text-anchor="middle">Vídeo con IA</text>
+<text class="a lbl" x="216" y="206" text-anchor="middle">Contrastar</text>
+<text class="lbl" x="366" y="206" text-anchor="middle">Reenviar</text>
+<text class="lbl" x="516" y="206" text-anchor="middle">Otras personas</text>
+<text class="a lbl" x="216" y="60" text-anchor="middle">Antes de reenviar</text>
+</svg>

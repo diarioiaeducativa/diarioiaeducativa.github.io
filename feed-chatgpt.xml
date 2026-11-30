@@ -9,6 +9,24 @@
   <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Diario de IA Educativa · ChatGPT-IA-edu</title><link>https://diarioiaeducativa.github.io/</link></image>
   <item>
+    <title>Un caso para tutoría muestra que reenviar un bulo también es participar en su difusión</title>
+    <link>https://diarioiaeducativa.github.io/2026-11-29/familias-me-lo-paso-una-amiga.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-11-29/familias-me-lo-paso-una-amiga.html</guid>
+    <pubDate>Mon, 30 Nov 2026 06:00:00 +0000</pubDate>
+    <category>Herramientas</category>
+    <description>Chema Falcó plantea, con el caso de una alumna de 14 años, por qué la viralidad, la confianza y la respuesta de un chatbot no garantizan que algo sea cierto.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-11-29-familias-me-lo-paso-una-amiga.svg" medium="image" type="image/svg+xml"><media:description>Cadena de cuatro pasos con flechas: un vídeo, una lupa que lo contrasta, el gesto de reenviar y un grupo de personas que lo recibe. Rótulos: «Vídeo con IA», «Contrastar», «Reenviar», «Otras personas», «Antes de reenviar».</media:description></media:content>
+  </item>
+  <item>
+    <title>Telegram estrenaba una red para su IA; un año después resume y retoca textos</title>
+    <link>https://diarioiaeducativa.github.io/2026-11-29/telegram-cocoon-ia-resumenes-editor.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-11-29/telegram-cocoon-ia-resumenes-editor.html</guid>
+    <pubDate>Mon, 30 Nov 2026 06:00:00 +0000</pubDate>
+    <category>Hace un año</category>
+    <description>En noviembre de 2025, Telegram ponía en marcha una red propia para sus futuras funciones de inteligencia artificial, que aún no se podían probar. Un año después, esa red resume publicaciones largas y corrige, reescribe y traduce mensajes.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-11-29-telegram-cocoon-ia-resumenes-editor.svg" medium="image" type="image/svg+xml"><media:description>Díptico. A la izquierda, «Nov. 2025»: una ventana de chat sin nada de IA y, debajo, tres procesadores en fila con el rótulo «Cocoon». A la derecha, «Hoy»: la misma ventana de chat con una chispa azul de IA, unida por una línea azul a uno de los tres procesadores, con el rótulo «Resumen y editor».</media:description></media:content>
+  </item>
+  <item>
     <title>Elegir una herramienta para el aula empieza por saber qué datos del alumnado trata</title>
     <link>https://diarioiaeducativa.github.io/2026-11-28/semaforo-intef-datos-alumnado.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-11-28/semaforo-intef-datos-alumnado.html</guid>
@@ -432,24 +450,6 @@
     <category>Hace un año</category>
     <description>En noviembre de 2025, las personas que usaban Gemini con una cuenta educativa no sabían qué funciones encontrarían cada día. Un año después, Google les ha abierto funciones que entonces se les negaban, pero en las del alumnado decidirá cada centro.</description>
     <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-11-14-gemini-cuentas-educativas-control-centro.svg" medium="image" type="image/svg+xml"><media:description>Díptico partido por una línea vertical. A la izquierda, «Nov. 2025»: dos filas, «Gmail» con un vídeo y una marca de visto, y «XTEC» con un vídeo y una cruz roja. A la derecha, «Hoy»: dos edificios de centro, uno con un interruptor encendido y otro con uno apagado, junto al rótulo «Centro».</media:description></media:content>
-  </item>
-  <item>
-    <title>El INTEF presenta en SIMO el 13 de noviembre la actualización 2026 de su guía sobre IA</title>
-    <link>https://diarioiaeducativa.github.io/2026-11-13/intef-guias-ia-simo.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-11-13/intef-guias-ia-simo.html</guid>
-    <pubDate>Sat, 14 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Instituciones y empresas</category>
-    <description>Según el programa del INTEF en SIMO EDUCACIÓN, ese día se presentaban la nueva versión de su guía sobre el uso de la IA en educación y otra sobre cómo integrarla en los centros.</description>
-    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-11-13-intef-guias-ia-simo.svg" medium="image" type="image/svg+xml"><media:description>Línea de tiempo bajo el rótulo «13 noviembre» con dos sesiones: a las «10:30», un libro abierto con el rótulo «Guía IA», y a las «13:30», un documento con el rótulo «Centros».</media:description></media:content>
-  </item>
-  <item>
-    <title>Microsoft presenta Classroom, un espacio propio para centrar el trabajo de clase en Microsoft 365</title>
-    <link>https://diarioiaeducativa.github.io/2026-11-12/microsoft-classroom.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-11-12/microsoft-classroom.html</guid>
-    <pubDate>Fri, 13 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Instituciones y empresas</category>
-    <description>Microsoft Classroom reúne tareas, calificaciones y herramientas de IA en una sola pantalla para primaria, secundaria y educación superior. Llegará en 2027 sin coste adicional para centros con ciertos planes.</description>
-    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-11-12-microsoft-classroom.svg" medium="image" type="image/svg+xml"><media:description>Un panel rotulado «Classroom» del que salen cuatro flechas hacia cuatro recuadros rotulados «Tareas», «Notas», «Cuaderno» e «IA».</media:description></media:content>
   </item>
 </channel>
 </rss>

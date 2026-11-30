@@ -9,6 +9,59 @@
   <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Educational AI Daily</title><link>https://diarioiaeducativa.github.io/en/</link></image>
   <item>
+    <title>Traces shows how a Google document was written, so it can be discussed with students</title>
+    <link>https://diarioiaeducativa.github.io/en/2026-11-29/traces-proceso-escritura.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-11-29/traces-proceso-escritura.html</guid>
+    <pubDate>Mon, 30 Nov 2026 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>Felip Sarroca’s Chrome extension shows how long and on which days a document was worked on, and which parts were typed or pasted. Its page makes clear that it is not an AI detector.</description>
+    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-11-29-traces-proceso-escritura.svg" medium="image" type="image/svg+xml"><media:description>A bar representing the document, with strokes of step-by-step typing and a pasted block in the middle, beneath a magnifying glass, and below it two people talking. Labels: “Typed step by step”, “Pasted”, “Talking about the process”.</media:description></media:content>
+  </item>
+  <item>
+    <title>The Generador de Mitjos Grups splits a class into two balanced groups without sending any data</title>
+    <link>https://diarioiaeducativa.github.io/en/2026-11-29/mitjos-grups-desdoble.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-11-29/mitjos-grups-desdoble.html</guid>
+    <pubDate>Mon, 30 Nov 2026 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>David Cordones offers a tool in Catalan for dividing a primary school class into two halves, taking into account each student’s level of independence, the groups from previous terms and the pairs who are best kept apart.</description>
+    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-11-29-mitjos-grups-desdoble.svg" medium="image" type="image/svg+xml"><media:description>A class, drawn as a group of people, is split with arrows into two boxes of four people each, with a padlock showing that everything stays in the browser. Labels: “One class”, “Group A”, “Group B”, “In the browser”.</media:description></media:content>
+  </item>
+  <item>
+    <title>A tutor-time case shows that forwarding a hoax is also a way of spreading it</title>
+    <link>https://diarioiaeducativa.github.io/en/2026-11-29/familias-me-lo-paso-una-amiga.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-11-29/familias-me-lo-paso-una-amiga.html</guid>
+    <pubDate>Mon, 30 Nov 2026 06:00:00 +0000</pubDate>
+    <category>Tools</category>
+    <description>Using the case of a 14-year-old student, Chema Falcó asks why virality, trust and a chatbot’s answer do not guarantee that something is true.</description>
+    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-11-29-familias-me-lo-paso-una-amiga.svg" medium="image" type="image/svg+xml"><media:description>A chain of four steps with arrows: a video, a magnifying glass that checks it, the act of forwarding and a group of people who receive it. Labels: “AI video”, “Check it”, “Forward”, “Other people”, “Before forwarding”.</media:description></media:content>
+  </item>
+  <item>
+    <title>TTSFree turns text into speech in more than 140 languages, with no account and MP3 downloads</title>
+    <link>https://diarioiaeducativa.github.io/en/2026-11-29/ttsfree-texto-a-voz.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-11-29/ttsfree-texto-a-voz.html</guid>
+    <pubDate>Mon, 30 Nov 2026 06:00:00 +0000</pubDate>
+    <category>Multimedia</category>
+    <description>This online service generates audio from a short text for videos, reading materials or support activities. Its limits and minimum age are worth knowing.</description>
+    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-11-29-ttsfree-texto-a-voz.svg" medium="image" type="image/svg+xml"><media:description>A diagram of four steps joined by arrows: a document labelled “Text”, a set of controls labelled “Language and voice”, a sound wave labelled “MP3 audio” and a presentation board labelled “Slides”. Below, in red: “Avoid personal data”.</media:description></media:content>
+  </item>
+  <item>
+    <title>Telegram launched a network for its AI; a year later it summarises and polishes text</title>
+    <link>https://diarioiaeducativa.github.io/en/2026-11-29/telegram-cocoon-ia-resumenes-editor.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-11-29/telegram-cocoon-ia-resumenes-editor.html</guid>
+    <pubDate>Mon, 30 Nov 2026 06:00:00 +0000</pubDate>
+    <category>A year ago</category>
+    <description>In November 2025, Telegram switched on its own network for future artificial intelligence features, which could not yet be tried. A year later, that network summarises long posts and corrects, rewrites and translates messages.</description>
+    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-11-29-telegram-cocoon-ia-resumenes-editor.svg" medium="image" type="image/svg+xml"><media:description>Diptych. On the left, “Nov 2025”: a chat window with no AI and, below it, three processors in a row labelled “Cocoon”. On the right, “Today”: the same chat window with a blue AI spark, joined by a blue line to one of the three processors, labelled “Summary and editor”.</media:description></media:content>
+  </item>
+  <item>
+    <title>David Cordones has created Operacions Combinades, an app in Catalan for practising the order of operations…</title>
+    <link>https://diarioiaeducativa.github.io/en/2026-11-29/breve-1.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-11-29/breve-1.html</guid>
+    <pubDate>Mon, 30 Nov 2026 06:00:00 +0000</pubDate>
+    <category>In brief</category>
+    <description>David Cordones has created Operacions Combinades, an app in Catalan for practising the order of operations step by step in the fifth and sixth years of primary school (pupils aged 10 to 12), with challenges to place brackets and to find mistakes, and a printable report.</description>
+  </item>
+  <item>
     <title>Choosing a classroom tool starts with knowing what student data it handles</title>
     <link>https://diarioiaeducativa.github.io/en/2026-11-28/semaforo-intef-datos-alumnado.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-11-28/semaforo-intef-datos-alumnado.html</guid>
@@ -833,59 +886,6 @@
     <category>Multimedia</category>
     <description>A website lets you attach a video or animation to an image and watch it on your phone by pointing at it. The free version limits views, duration and size.</description>
     <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-11-16-eyejack-creator-realidad-aumentada.svg" medium="image" type="image/svg+xml"><media:description>Diagram in two halves. On the left, “Before”: a poster with a drawn sun and mountain, a QR code and a phone pointing at it, labelled “Poster”. On the right, “After”: the same poster with motion lines and a phone showing the animated drawing, labelled “In motion”.</media:description></media:content>
-  </item>
-  <item>
-    <title>Failed for studying from flawed ChatGPT notes; today Catalonia has 45 guidelines on use</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-11-16/apuntes-erroneos-chatgpt-orientaciones-cataluna.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-11-16/apuntes-erroneos-chatgpt-orientaciones-cataluna.html</guid>
-    <pubDate>Tue, 17 Nov 2026 06:00:00 +0000</pubDate>
-    <category>A year ago</category>
-    <description>In November 2025, a Catalan teacher said he had failed students who studied from flawed notes made with ChatGPT, and the group called for literacy and rules. A year later, the Departament d’Educació has set out how AI should enter schools.</description>
-    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-11-16-apuntes-erroneos-chatgpt-orientaciones-cataluna.svg" medium="image" type="image/svg+xml"><media:description>Diptych split by a vertical line. On the left, “Nov. 2025”: a document crossed out with an X, labelled “Flawed notes”. On the right, “Today”: the same document marked with a blue check mark, labelled “45 guidelines”.</media:description></media:content>
-  </item>
-  <item>
-    <title>ElevenLabs’ video translator page advertises more than 90 languages, although its FAQ section speaks of…</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-11-16/breve-1.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-11-16/breve-1.html</guid>
-    <pubDate>Tue, 17 Nov 2026 06:00:00 +0000</pubDate>
-    <category>In brief</category>
-    <description>ElevenLabs’ video translator page advertises more than 90 languages, although its FAQ section speaks of more than 29 and does not mention Catalan. It states a limit of one minute or 50 MB per file.</description>
-  </item>
-  <item>
-    <title>Declaring AI use: a teacher asks schools to clarify which uses are acceptable</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-11-15/declarar-uso-ia-transparencia.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-11-15/declarar-uso-ia-transparencia.html</guid>
-    <pubDate>Mon, 16 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Debates</category>
-    <description>A teacher asks whether schools, very focused on detecting AI-generated work, explain clearly enough which uses are acceptable and how to declare them.</description>
-    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-11-15-declarar-uso-ia-transparencia.svg" medium="image" type="image/svg+xml"><media:description>Diagram with the question “Which uses are allowed?” at the top. On the left, a document with a blue arrow leading to a scale, under the label “Declared process”. On the right, a document with an arrow leading to a red question mark, under the label “Hidden process”.</media:description></media:content>
-  </item>
-  <item>
-    <title>Chrome publishes Modern Web Guidance 1.0, a guide to the current web for coding agents</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-11-15/modern-web-guidance.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-11-15/modern-web-guidance.html</guid>
-    <pubDate>Mon, 16 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>The guide brings together expert-verified solutions and compatibility data to correct the outdated knowledge of models.</description>
-    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-11-15-modern-web-guidance.svg" medium="image" type="image/svg+xml"><media:description>Three boxes joined by arrows: a file with a clock, labelled “Old data”, an open book guide, labelled “Current web guide”, and a code file with a red tick, labelled “Current code”.</media:description></media:content>
-  </item>
-  <item>
-    <title>Battleships in Catalan, against the machine or online with a room code</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-11-15/enfonsar-la-flota.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-11-15/enfonsar-la-flota.html</guid>
-    <pubDate>Mon, 16 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>“Enfonsar la flota” is a web version of the classic battleships game, with a 10×10 board, which works on coordinates and strategy in primary and secondary school.</description>
-    <media:content url="https://diarioiaeducativa.github.io/capturas/2026-11-15-enfonsar-la-flota.jpg" medium="image" type="image/png"><media:description>Start screen of the game with two cards: “Partida en línia”, with a button to create a room and a code field, and “Contra la màquina”, with three difficulty levels.</media:description></media:content>
-  </item>
-  <item>
-    <title>Antigravity adds Gemini 4 Hydrogen and an Orchestrator mode that shares out the work</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-11-15/gemini4-hydrogen-orchestrator.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-11-15/gemini4-hydrogen-orchestrator.html</guid>
-    <pubDate>Mon, 16 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Institutions &amp; Industry</category>
-    <description>Orchestrator combines Hydrogen with more powerful models; access depends on Google’s paid plan.</description>
-    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-11-15-gemini4-hydrogen-orchestrator.svg" medium="image" type="image/svg+xml"><media:description>Under the title “Orchestrator”, two boxes: on the left one with a branching diagram, labelled “Carbon plans”, and on the right one with a code file, labelled “Hydrogen edits”. An arrow carries the work from the first to the second and a red arrow goes back, labelled “If it gets stuck”.</media:description></media:content>
   </item>
 </channel>
 </rss>

@@ -9,6 +9,32 @@
   <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Hezkuntzako AA Egunkaria · Vibe Coding Educativo</title><link>https://diarioiaeducativa.github.io/eu/</link></image>
   <item>
+    <title>Traces-ek Google dokumentu bat nola idatzi den erakusten du, ikasleekin komentatzeko</title>
+    <link>https://diarioiaeducativa.github.io/eu/2026-11-29/traces-proceso-escritura.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/eu/2026-11-29/traces-proceso-escritura.html</guid>
+    <pubDate>Mon, 30 Nov 2026 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>Felip Sarrocaren Chrome luzapenak dokumentu batean zenbat denbora eta zein egunetan lan egin den erakusten du, eta zein zati idatzi edo itsatsi diren. Haren orriak argitzen du ez dela AA detektagailu bat.</description>
+    <media:content url="https://diarioiaeducativa.github.io/eu/ilustraciones/2026-11-29-traces-proceso-escritura.svg" medium="image" type="image/svg+xml"><media:description>Dokumentua irudikatzen duen barra bat, pausoz pauso idatzitako trazuekin eta erdian itsatsitako bloke batekin, lupa baten azpian, eta azpian bi pertsona hizketan. Etiketak: «Pausoz pauso idatzia», «Itsatsia», «Prozesuari buruz hitz egin».</media:description></media:content>
+  </item>
+  <item>
+    <title>Generador de Mitjos Grups-ek ikasgela bi talde orekatutan banatzen du, daturik bidali gabe</title>
+    <link>https://diarioiaeducativa.github.io/eu/2026-11-29/mitjos-grups-desdoble.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/eu/2026-11-29/mitjos-grups-desdoble.html</guid>
+    <pubDate>Mon, 30 Nov 2026 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>David Cordonesek katalanezko tresna bat proposatzen du Lehen Hezkuntzako ikasgela bi erdi banatzeko, ikasle bakoitzaren autonomia, aurreko hiruhilekoetako taldeak eta bereizi komeni diren bikoteak kontuan hartuta.</description>
+    <media:content url="https://diarioiaeducativa.github.io/eu/ilustraciones/2026-11-29-mitjos-grups-desdoble.svg" medium="image" type="image/svg+xml"><media:description>Ikasgela bat, pertsona-talde gisa marraztuta, gezien bidez banatzen da lau pertsonako bi laukitan, eta kandado batek dena nabigatzailean geratzen dela adierazten du. Etiketak: «Ikasgela bat», «A taldea», «B taldea», «Nabigatzailean».</media:description></media:content>
+  </item>
+  <item>
+    <title>David Cordonesek Operacions Combinades sortu du, katalanezko aplikazio bat, Lehen Hezkuntzako 5.</title>
+    <link>https://diarioiaeducativa.github.io/eu/2026-11-29/breve-1.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/eu/2026-11-29/breve-1.html</guid>
+    <pubDate>Mon, 30 Nov 2026 06:00:00 +0000</pubDate>
+    <category>Laburrak</category>
+    <description>David Cordonesek Operacions Combinades sortu du, katalanezko aplikazio bat, Lehen Hezkuntzako 5. eta 6. mailetan eragiketen ordena pausoz pauso praktikatzeko, parentesiak jartzeko eta akatsak aurkitzeko erronkekin eta inprimatzeko moduko txosten batekin.</description>
+  </item>
+  <item>
     <title>3D ikuskatzailea, errealitate areagotua eta birtuala dituen webgune batek soldadura-posizioak irakasten ditu LHn</title>
     <link>https://diarioiaeducativa.github.io/eu/2026-11-28/posiciones-soldeo-3d.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/eu/2026-11-28/posiciones-soldeo-3d.html</guid>
@@ -421,31 +447,6 @@
     <category>Eztabaidak</category>
     <description>Taldeak eztabaidatu zuen kontsolak aplikazio grafikoak baino askatasun handiagoa ematen duen, eta ondorioztatu zuen pertsona bakoitzaren eta zereginaren araberakoa dela.</description>
     <media:content url="https://diarioiaeducativa.github.io/eu/ilustraciones/2026-11-12-cli-app-claude-debate.svg" medium="image" type="image/svg+xml"><media:description>«Weba», «Aplikazioa» eta «Kontsola» errotuluak dituzten hiru ikono, haien lerroak «Emaitza» errotuluko laukizuzen berean bat egiten dutenak.</media:description></media:content>
-  </item>
-  <item>
-    <title>Anthropicek Fable 5.2ri aholkatzen dio, ekintza baten ardura gorde dezan, «eskatu onespena fitxategiak…</title>
-    <link>https://diarioiaeducativa.github.io/eu/2026-11-12/breve-1.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/eu/2026-11-12/breve-1.html</guid>
-    <pubDate>Fri, 13 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Laburrak</category>
-    <description>Anthropicek Fable 5.2ri aholkatzen dio, ekintza baten ardura gorde dezan, «eskatu onespena fitxategiak ezabatu aurretik» idaztea «ez ezabatu inoiz fitxategirik» idatzi ordez, eta agindu zehatzarekin erantzutea «aurrera» soil baten ordez. Egunkariak kontatutako gidari jarraitzen dio.</description>
-  </item>
-  <item>
-    <title>Eskola-txirrinta musikalaren egileak bere proiektua GitHuben argitaratu du: instalazio-gida, klaustrorako…</title>
-    <link>https://diarioiaeducativa.github.io/eu/2026-11-12/breve-3.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/eu/2026-11-12/breve-3.html</guid>
-    <pubDate>Fri, 13 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Laburrak</category>
-    <description>Eskola-txirrinta musikalaren egileak bere proiektua GitHuben argitaratu du: instalazio-gida, klaustrorako eskuliburua eta kodea, kodearentzat AGPL lizentziarekin eta dokumentaziorako CC BY-SA 4.0rekin.</description>
-  </item>
-  <item>
-    <title>Anthropicek gomendatzen du Fable 5.2ri kodea berea dela esatea, berrantolatzea nahi bada</title>
-    <link>https://diarioiaeducativa.github.io/eu/2026-11-11/prompt-propiedad-codigo-fable.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/eu/2026-11-11/prompt-propiedad-codigo-fable.html</guid>
-    <pubDate>Thu, 12 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>Anthropicen Fable 5.2rako gidak azaltzen du eredua modu desberdinean portatzen dela kodearen jabe gisa nor agertzen den, eta tokenetan kostu bat duela.</description>
-    <media:content url="https://diarioiaeducativa.github.io/eu/ilustraciones/2026-11-11-prompt-propiedad-codigo-fable.svg" medium="image" type="image/svg+xml"><media:description>Bi zutabe: ezkerrean, kode-bloke berdinak diren bi eta «Gehitzen du» eta «% 10 baino gutxiago» errotuluak; eskuinean, kode-bloke bakar baten gaineko bateratze-ikono bat eta «Bateratzen du» eta «% 75» errotuluak.</media:description></media:content>
   </item>
 </channel>
 </rss>

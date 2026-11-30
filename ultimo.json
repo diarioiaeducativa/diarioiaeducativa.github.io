@@ -1,31 +1,31 @@
 {
- "numero": 28,
- "sale": "2026-11-29",
+ "numero": 29,
+ "sale": "2026-11-30",
  "idiomas": {
   "es": {
    "url": "https://diarioiaeducativa.github.io/",
    "titulo": "Diario de IA Educativa",
-   "titular": "Las skills ya están en Claude gratuito, en Gemini y en ChatGPT Enterprise y Edu"
+   "titular": "Traces muestra cómo se ha escrito un documento de Google para comentarlo con el alumnado"
   },
   "ca": {
    "url": "https://diarioiaeducativa.github.io/ca/",
    "titulo": "Diari d'IA Educativa",
-   "titular": "Les skills ja són a Claude gratuït, a Gemini i a ChatGPT Enterprise i Edu"
+   "titular": "Traces mostra com s'ha escrit un document de Google per comentar-lo amb l'alumnat"
   },
   "gl": {
    "url": "https://diarioiaeducativa.github.io/gl/",
    "titulo": "Diario de IA Educativa",
-   "titular": "As skills xa están en Claude gratuíto, en Gemini e en ChatGPT Enterprise e Edu"
+   "titular": "Traces amosa como se escribiu un documento de Google para comentalo co alumnado"
   },
   "eu": {
    "url": "https://diarioiaeducativa.github.io/eu/",
    "titulo": "Hezkuntzako AA Egunkaria",
-   "titular": "Skill-ak Claude doakoan, Geminin eta ChatGPT Enterprise eta Edu planetan daude jada"
+   "titular": "Traces-ek Google dokumentu bat nola idatzi den erakusten du, ikasleekin komentatzeko"
   },
   "en": {
    "url": "https://diarioiaeducativa.github.io/en/",
    "titulo": "Educational AI Daily",
-   "titular": "Skills are now in free Claude, in Gemini and in ChatGPT Enterprise and Edu"
+   "titular": "Traces shows how a Google document was written, so it can be discussed with students"
   }
  }
 }

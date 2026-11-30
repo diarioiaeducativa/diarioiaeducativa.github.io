@@ -9,6 +9,24 @@
   <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Hezkuntzako AA Egunkaria · Vibe coding</title><link>https://diarioiaeducativa.github.io/eu/</link></image>
   <item>
+    <title>Traces-ek Google dokumentu bat nola idatzi den erakusten du, ikasleekin komentatzeko</title>
+    <link>https://diarioiaeducativa.github.io/eu/2026-11-29/traces-proceso-escritura.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/eu/2026-11-29/traces-proceso-escritura.html</guid>
+    <pubDate>Mon, 30 Nov 2026 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>Felip Sarrocaren Chrome luzapenak dokumentu batean zenbat denbora eta zein egunetan lan egin den erakusten du, eta zein zati idatzi edo itsatsi diren. Haren orriak argitzen du ez dela AA detektagailu bat.</description>
+    <media:content url="https://diarioiaeducativa.github.io/eu/ilustraciones/2026-11-29-traces-proceso-escritura.svg" medium="image" type="image/svg+xml"><media:description>Dokumentua irudikatzen duen barra bat, pausoz pauso idatzitako trazuekin eta erdian itsatsitako bloke batekin, lupa baten azpian, eta azpian bi pertsona hizketan. Etiketak: «Pausoz pauso idatzia», «Itsatsia», «Prozesuari buruz hitz egin».</media:description></media:content>
+  </item>
+  <item>
+    <title>Generador de Mitjos Grups-ek ikasgela bi talde orekatutan banatzen du, daturik bidali gabe</title>
+    <link>https://diarioiaeducativa.github.io/eu/2026-11-29/mitjos-grups-desdoble.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/eu/2026-11-29/mitjos-grups-desdoble.html</guid>
+    <pubDate>Mon, 30 Nov 2026 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>David Cordonesek katalanezko tresna bat proposatzen du Lehen Hezkuntzako ikasgela bi erdi banatzeko, ikasle bakoitzaren autonomia, aurreko hiruhilekoetako taldeak eta bereizi komeni diren bikoteak kontuan hartuta.</description>
+    <media:content url="https://diarioiaeducativa.github.io/eu/ilustraciones/2026-11-29-mitjos-grups-desdoble.svg" medium="image" type="image/svg+xml"><media:description>Ikasgela bat, pertsona-talde gisa marraztuta, gezien bidez banatzen da lau pertsonako bi laukitan, eta kandado batek dena nabigatzailean geratzen dela adierazten du. Etiketak: «Ikasgela bat», «A taldea», «B taldea», «Nabigatzailean».</media:description></media:content>
+  </item>
+  <item>
     <title>3D ikuskatzailea, errealitate areagotua eta birtuala dituen webgune batek soldadura-posizioak irakasten ditu LHn</title>
     <link>https://diarioiaeducativa.github.io/eu/2026-11-28/posiciones-soldeo-3d.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/eu/2026-11-28/posiciones-soldeo-3d.html</guid>
@@ -438,24 +456,6 @@
     <category>Vibe coding</category>
     <description>Egileak taldean azaldu zuen nola sinkronizatzen dituen bi gailu eta zer funtzio gehitu dituela dioen LOMLOEren arabera ebaluatzeko.</description>
     <media:content url="https://diarioiaeducativa.github.io/eu/ilustraciones/2026-11-06-edumind-miclase-sincronizacion.svg" medium="image" type="image/svg+xml"><media:description>«Eramangarria» errotuluko ordenagailu eramangarri bat eta «Mugikorra» errotuluko mugikor bat, «Wifi bera» errotuluko wifi-ikurra duen norabide bikoitzeko gezi batez lotuak. Azpian, trazu etenez marraztutako eta gurutze gorri batez marratutako zerbitzari bat, «Zerbitzaririk gabe» errotuluarekin.</media:description></media:content>
-  </item>
-  <item>
-    <title>MechSimulator-ek nabigatzailean erabiltzen diren ingeniaritza mekanikoko simulatzaile doakoak biltzen ditu</title>
-    <link>https://diarioiaeducativa.github.io/eu/2026-11-05/mechsimulator.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/eu/2026-11-05/mechsimulator.html</guid>
-    <pubDate>Fri, 06 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>Taldeko kide batek 2Dko eta 3Dko simulazioen web hau nabarmendu zuen, pertsona bakar batek lor dezakeenaren adibide gisa.</description>
-    <media:content url="https://diarioiaeducativa.github.io/eu/ilustraciones/2026-11-05-mechsimulator.svg" medium="image" type="image/svg+xml"><media:description>Nabigatzaile-leiho bat engranaje, erregela eta giltza batekin, eta flexio-kurba bat azpian, «Nabigatzailean» errotuluarekin; gezi batek puntuz osatutako koadrikula batera darama, puntu bat urdinez nabarmenduta, «150 baino gehiago» errotuluarekin.</media:description></media:content>
-  </item>
-  <item>
-    <title>Fil i compte tresnarekin, matematika-problemen fitxa inprimagarriak prestatu daitezke katalanez eta gaztelaniaz, soluzioekin</title>
-    <link>https://diarioiaeducativa.github.io/eu/2026-11-05/fil-i-compte.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/eu/2026-11-05/fil-i-compte.html</guid>
-    <pubDate>Fri, 06 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>252 problemako banku batek aukera ematen die Lehen Hezkuntzako eta DBHko lehen mailetako irakasleei enuntziatuak aukeratzeko, ordenatzeko eta fitxa inprimatzeko edo PDF gisa gordetzeko.</description>
-    <media:content url="https://diarioiaeducativa.github.io/capturas/2026-11-05-fil-i-compte.jpg" medium="image" type="image/png"><media:description>Problema-bankuaren pantaila: ezkerrean maila, zailtasun eta edukien iragazkiak, eta eskuinean katalanezko problema-txartelak.</media:description></media:content>
   </item>
 </channel>
 </rss>

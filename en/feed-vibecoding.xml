@@ -9,6 +9,24 @@
   <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Educational AI Daily · Vibe coding</title><link>https://diarioiaeducativa.github.io/en/</link></image>
   <item>
+    <title>Traces shows how a Google document was written, so it can be discussed with students</title>
+    <link>https://diarioiaeducativa.github.io/en/2026-11-29/traces-proceso-escritura.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-11-29/traces-proceso-escritura.html</guid>
+    <pubDate>Mon, 30 Nov 2026 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>Felip Sarroca’s Chrome extension shows how long and on which days a document was worked on, and which parts were typed or pasted. Its page makes clear that it is not an AI detector.</description>
+    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-11-29-traces-proceso-escritura.svg" medium="image" type="image/svg+xml"><media:description>A bar representing the document, with strokes of step-by-step typing and a pasted block in the middle, beneath a magnifying glass, and below it two people talking. Labels: “Typed step by step”, “Pasted”, “Talking about the process”.</media:description></media:content>
+  </item>
+  <item>
+    <title>The Generador de Mitjos Grups splits a class into two balanced groups without sending any data</title>
+    <link>https://diarioiaeducativa.github.io/en/2026-11-29/mitjos-grups-desdoble.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-11-29/mitjos-grups-desdoble.html</guid>
+    <pubDate>Mon, 30 Nov 2026 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>David Cordones offers a tool in Catalan for dividing a primary school class into two halves, taking into account each student’s level of independence, the groups from previous terms and the pairs who are best kept apart.</description>
+    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-11-29-mitjos-grups-desdoble.svg" medium="image" type="image/svg+xml"><media:description>A class, drawn as a group of people, is split with arrows into two boxes of four people each, with a padlock showing that everything stays in the browser. Labels: “One class”, “Group A”, “Group B”, “In the browser”.</media:description></media:content>
+  </item>
+  <item>
     <title>A website with a 3D viewer, augmented and virtual reality teaches welding positions in vocational training</title>
     <link>https://diarioiaeducativa.github.io/en/2026-11-28/posiciones-soldeo-3d.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-11-28/posiciones-soldeo-3d.html</guid>
@@ -438,24 +456,6 @@
     <category>Vibe coding</category>
     <description>Its author explained in the group how it syncs two devices and which features he says he has added to assess under the LOMLOE.</description>
     <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-11-06-edumind-miclase-sincronizacion.svg" medium="image" type="image/svg+xml"><media:description>A laptop labelled “Laptop” and a mobile phone labelled “Phone”, joined by a two-way arrow with a wifi symbol and the label “Same wifi”. Below, a server drawn with a dashed line and crossed out with a red cross, labelled “No server”.</media:description></media:content>
-  </item>
-  <item>
-    <title>MechSimulator brings together free mechanical engineering simulators that run in the browser</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-11-05/mechsimulator.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-11-05/mechsimulator.html</guid>
-    <pubDate>Fri, 06 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>A group member highlighted this website of 2D and 3D simulations as an example of what one person can achieve.</description>
-    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-11-05-mechsimulator.svg" medium="image" type="image/svg+xml"><media:description>A browser window with a cogwheel, a ruler and a spanner, and a bending curve beneath them, labelled “In the browser”; an arrow leads to a grid of dots, one highlighted in blue, labelled “150+”.</media:description></media:content>
-  </item>
-  <item>
-    <title>Fil i compte lets teachers prepare printable maths problem sheets in Catalan and Spanish, with an answer key</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-11-05/fil-i-compte.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-11-05/fil-i-compte.html</guid>
-    <pubDate>Fri, 06 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>A bank of 252 problems lets primary and lower secondary teachers pick problems, put them in order and print the worksheet or save it as a PDF.</description>
-    <media:content url="https://diarioiaeducativa.github.io/capturas/2026-11-05-fil-i-compte.jpg" medium="image" type="image/png"><media:description>Screen of the problem bank with level, difficulty and content filters on the left and problem cards in Catalan on the right.</media:description></media:content>
   </item>
 </channel>
 </rss>

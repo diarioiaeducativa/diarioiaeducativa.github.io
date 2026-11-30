@@ -9,6 +9,32 @@
   <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Educational AI Daily · Vibe Coding Educativo</title><link>https://diarioiaeducativa.github.io/en/</link></image>
   <item>
+    <title>Traces shows how a Google document was written, so it can be discussed with students</title>
+    <link>https://diarioiaeducativa.github.io/en/2026-11-29/traces-proceso-escritura.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-11-29/traces-proceso-escritura.html</guid>
+    <pubDate>Mon, 30 Nov 2026 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>Felip Sarroca’s Chrome extension shows how long and on which days a document was worked on, and which parts were typed or pasted. Its page makes clear that it is not an AI detector.</description>
+    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-11-29-traces-proceso-escritura.svg" medium="image" type="image/svg+xml"><media:description>A bar representing the document, with strokes of step-by-step typing and a pasted block in the middle, beneath a magnifying glass, and below it two people talking. Labels: “Typed step by step”, “Pasted”, “Talking about the process”.</media:description></media:content>
+  </item>
+  <item>
+    <title>The Generador de Mitjos Grups splits a class into two balanced groups without sending any data</title>
+    <link>https://diarioiaeducativa.github.io/en/2026-11-29/mitjos-grups-desdoble.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-11-29/mitjos-grups-desdoble.html</guid>
+    <pubDate>Mon, 30 Nov 2026 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>David Cordones offers a tool in Catalan for dividing a primary school class into two halves, taking into account each student’s level of independence, the groups from previous terms and the pairs who are best kept apart.</description>
+    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-11-29-mitjos-grups-desdoble.svg" medium="image" type="image/svg+xml"><media:description>A class, drawn as a group of people, is split with arrows into two boxes of four people each, with a padlock showing that everything stays in the browser. Labels: “One class”, “Group A”, “Group B”, “In the browser”.</media:description></media:content>
+  </item>
+  <item>
+    <title>David Cordones has created Operacions Combinades, an app in Catalan for practising the order of operations…</title>
+    <link>https://diarioiaeducativa.github.io/en/2026-11-29/breve-1.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-11-29/breve-1.html</guid>
+    <pubDate>Mon, 30 Nov 2026 06:00:00 +0000</pubDate>
+    <category>In brief</category>
+    <description>David Cordones has created Operacions Combinades, an app in Catalan for practising the order of operations step by step in the fifth and sixth years of primary school (pupils aged 10 to 12), with challenges to place brackets and to find mistakes, and a printable report.</description>
+  </item>
+  <item>
     <title>A website with a 3D viewer, augmented and virtual reality teaches welding positions in vocational training</title>
     <link>https://diarioiaeducativa.github.io/en/2026-11-28/posiciones-soldeo-3d.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-11-28/posiciones-soldeo-3d.html</guid>
@@ -421,31 +447,6 @@
     <category>Debates</category>
     <description>The group discussed whether the terminal offers more freedom than the graphical app, and concluded that it depends on the person and the task.</description>
     <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-11-12-cli-app-claude-debate.svg" medium="image" type="image/svg+xml"><media:description>Three icons labelled “Web”, “App” and “Terminal” whose lines converge on a single box labelled “Result”.</media:description></media:content>
-  </item>
-  <item>
-    <title>Anthropic advises that, to keep Fable 5.2 responsible for an action, you should write “ask for approval…</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-11-12/breve-1.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-11-12/breve-1.html</guid>
-    <pubDate>Fri, 13 Nov 2026 06:00:00 +0000</pubDate>
-    <category>In brief</category>
-    <description>Anthropic advises that, to keep Fable 5.2 responsible for an action, you should write “ask for approval before deleting files” instead of “never delete files”, and reply with the specific instruction rather than a simple “go ahead”. It follows the guide the paper reported on.</description>
-  </item>
-  <item>
-    <title>The author of the school music bell has published their project on GitHub: an installation guide, a manual…</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-11-12/breve-3.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-11-12/breve-3.html</guid>
-    <pubDate>Fri, 13 Nov 2026 06:00:00 +0000</pubDate>
-    <category>In brief</category>
-    <description>The author of the school music bell has published their project on GitHub: an installation guide, a manual for the staff and the code, with an AGPL licence for the code and CC BY-SA 4.0 for the documentation.</description>
-  </item>
-  <item>
-    <title>Anthropic recommends telling Fable 5.2 the code is its own if you want it to reorganise it</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-11-11/prompt-propiedad-codigo-fable.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-11-11/prompt-propiedad-codigo-fable.html</guid>
-    <pubDate>Thu, 12 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>Anthropic&#x27;s guide to Fable 5.2 explains that the model behaves differently depending on who is named as the owner of the code, at a cost in tokens.</description>
-    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-11-11-prompt-propiedad-codigo-fable.svg" medium="image" type="image/svg+xml"><media:description>Two columns: on the left, two identical blocks of code and the labels “Adds” and “Under 10%”; on the right, a merge icon above a single block of code and the labels “Merges” and “75%”.</media:description></media:content>
   </item>
 </channel>
 </rss>

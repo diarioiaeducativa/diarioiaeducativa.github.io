@@ -9,6 +9,24 @@
   <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Educational AI Daily · ChatGPT-IA-edu</title><link>https://diarioiaeducativa.github.io/en/</link></image>
   <item>
+    <title>A tutor-time case shows that forwarding a hoax is also a way of spreading it</title>
+    <link>https://diarioiaeducativa.github.io/en/2026-11-29/familias-me-lo-paso-una-amiga.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-11-29/familias-me-lo-paso-una-amiga.html</guid>
+    <pubDate>Mon, 30 Nov 2026 06:00:00 +0000</pubDate>
+    <category>Tools</category>
+    <description>Using the case of a 14-year-old student, Chema Falcó asks why virality, trust and a chatbot’s answer do not guarantee that something is true.</description>
+    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-11-29-familias-me-lo-paso-una-amiga.svg" medium="image" type="image/svg+xml"><media:description>A chain of four steps with arrows: a video, a magnifying glass that checks it, the act of forwarding and a group of people who receive it. Labels: “AI video”, “Check it”, “Forward”, “Other people”, “Before forwarding”.</media:description></media:content>
+  </item>
+  <item>
+    <title>Telegram launched a network for its AI; a year later it summarises and polishes text</title>
+    <link>https://diarioiaeducativa.github.io/en/2026-11-29/telegram-cocoon-ia-resumenes-editor.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-11-29/telegram-cocoon-ia-resumenes-editor.html</guid>
+    <pubDate>Mon, 30 Nov 2026 06:00:00 +0000</pubDate>
+    <category>A year ago</category>
+    <description>In November 2025, Telegram switched on its own network for future artificial intelligence features, which could not yet be tried. A year later, that network summarises long posts and corrects, rewrites and translates messages.</description>
+    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-11-29-telegram-cocoon-ia-resumenes-editor.svg" medium="image" type="image/svg+xml"><media:description>Diptych. On the left, “Nov 2025”: a chat window with no AI and, below it, three processors in a row labelled “Cocoon”. On the right, “Today”: the same chat window with a blue AI spark, joined by a blue line to one of the three processors, labelled “Summary and editor”.</media:description></media:content>
+  </item>
+  <item>
     <title>Choosing a classroom tool starts with knowing what student data it handles</title>
     <link>https://diarioiaeducativa.github.io/en/2026-11-28/semaforo-intef-datos-alumnado.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-11-28/semaforo-intef-datos-alumnado.html</guid>
@@ -432,24 +450,6 @@
     <category>A year ago</category>
     <description>In November 2025, anyone using Gemini with an educational account could not tell which features they would find from one day to the next. A year later, Google has opened up features that were then denied to them, but for students’ accounts each school will decide.</description>
     <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-11-14-gemini-cuentas-educativas-control-centro.svg" medium="image" type="image/svg+xml"><media:description>Diptych split by a vertical line. On the left, “Nov. 2025”: two rows, “Gmail” with a video and a tick, and “XTEC” with a video and a red cross. On the right, “Today”: two school buildings, one with a switch turned on and the other with one turned off, next to the label “School”.</media:description></media:content>
-  </item>
-  <item>
-    <title>INTEF to present the 2026 update of its AI guide at SIMO on 13 November</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-11-13/intef-guias-ia-simo.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-11-13/intef-guias-ia-simo.html</guid>
-    <pubDate>Sat, 14 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Institutions &amp; Industry</category>
-    <description>According to INTEF’s programme at SIMO EDUCACIÓN, that day was to see the presentation of the new version of its guide on the use of AI in education and another on how to integrate it into schools.</description>
-    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-11-13-intef-guias-ia-simo.svg" medium="image" type="image/svg+xml"><media:description>A timeline under the label “13 November” with two sessions: at “10:30”, an open book labelled “AI guide”, and at “13:30”, a document labelled “Schools”.</media:description></media:content>
-  </item>
-  <item>
-    <title>Microsoft unveils Classroom, a dedicated space to centre classwork on Microsoft 365</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-11-12/microsoft-classroom.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-11-12/microsoft-classroom.html</guid>
-    <pubDate>Fri, 13 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Institutions &amp; Industry</category>
-    <description>Microsoft Classroom brings assignments, grades and AI tools together on a single screen for primary, secondary and higher education. It arrives in 2027 at no extra cost for schools on certain plans.</description>
-    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-11-12-microsoft-classroom.svg" medium="image" type="image/svg+xml"><media:description>A panel labelled “Classroom” with four arrows leading to four boxes labelled “Tasks”, “Grades”, “Notebook” and “AI”.</media:description></media:content>
   </item>
 </channel>
 </rss>

@@ -9,6 +9,32 @@
   <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Diario de IA Educativa · Vibe Coding Educativo</title><link>https://diarioiaeducativa.github.io/</link></image>
   <item>
+    <title>Traces muestra cómo se ha escrito un documento de Google para comentarlo con el alumnado</title>
+    <link>https://diarioiaeducativa.github.io/2026-11-29/traces-proceso-escritura.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-11-29/traces-proceso-escritura.html</guid>
+    <pubDate>Mon, 30 Nov 2026 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>La extensión de Chrome de Felip Sarroca enseña cuánto tiempo y en qué días se trabajó un documento y qué partes se escribieron o se pegaron. Su página aclara que no es un detector de IA.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-11-29-traces-proceso-escritura.svg" medium="image" type="image/svg+xml"><media:description>Una barra que representa el documento, con trazos de escritura paso a paso y un bloque pegado en medio, bajo una lupa, y debajo dos personas conversando. Rótulos: «Escrito paso a paso», «Pegado», «Conversar sobre el proceso».</media:description></media:content>
+  </item>
+  <item>
+    <title>El Generador de Mitjos Grups reparte una clase en dos grupos equilibrados sin enviar datos</title>
+    <link>https://diarioiaeducativa.github.io/2026-11-29/mitjos-grups-desdoble.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-11-29/mitjos-grups-desdoble.html</guid>
+    <pubDate>Mon, 30 Nov 2026 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>David Cordones propone una herramienta en catalán para dividir una clase de Primaria en dos mitades teniendo en cuenta la autonomía de cada estudiante, los grupos de trimestres anteriores y las parejas que conviene separar.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-11-29-mitjos-grups-desdoble.svg" medium="image" type="image/svg+xml"><media:description>Una clase, dibujada como un grupo de personas, se reparte con flechas en dos recuadros de cuatro personas cada uno, con un candado que indica que todo queda en el navegador. Rótulos: «Una clase», «Grupo A», «Grupo B», «En el navegador».</media:description></media:content>
+  </item>
+  <item>
+    <title>David Cordones ha creado Operacions Combinades, una aplicación en catalán para practicar en 5.º y 6.º de…</title>
+    <link>https://diarioiaeducativa.github.io/2026-11-29/breve-1.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-11-29/breve-1.html</guid>
+    <pubDate>Mon, 30 Nov 2026 06:00:00 +0000</pubDate>
+    <category>Breves</category>
+    <description>David Cordones ha creado Operacions Combinades, una aplicación en catalán para practicar en 5.º y 6.º de Primaria el orden de las operaciones paso a paso, con retos de colocar paréntesis y de encontrar errores, y un informe imprimible.</description>
+  </item>
+  <item>
     <title>Una web con visor 3D, realidad aumentada y virtual enseña las posiciones de soldeo en FP</title>
     <link>https://diarioiaeducativa.github.io/2026-11-28/posiciones-soldeo-3d.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-11-28/posiciones-soldeo-3d.html</guid>
@@ -421,31 +447,6 @@
     <category>Debates</category>
     <description>El grupo discutió si la consola ofrece más libertad que la aplicación gráfica, y concluyó que depende de cada persona y de la tarea.</description>
     <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-11-12-cli-app-claude-debate.svg" medium="image" type="image/svg+xml"><media:description>Tres iconos rotulados «Web», «Aplicación» y «Consola» cuyas líneas confluyen en un mismo recuadro rotulado «Resultado».</media:description></media:content>
-  </item>
-  <item>
-    <title>Anthropic aconseja a Fable 5.2 que, para que conserve la responsabilidad sobre una acción, se escriba…</title>
-    <link>https://diarioiaeducativa.github.io/2026-11-12/breve-1.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-11-12/breve-1.html</guid>
-    <pubDate>Fri, 13 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Breves</category>
-    <description>Anthropic aconseja a Fable 5.2 que, para que conserve la responsabilidad sobre una acción, se escriba «pide aprobación antes de eliminar archivos» en lugar de «nunca elimines archivos», y que se responda con la orden concreta en vez de un simple «adelante». Sigue la guía que el diario contó.</description>
-  </item>
-  <item>
-    <title>El autor del timbre musical escolar ha publicado su proyecto en GitHub: guía de instalación, manual para…</title>
-    <link>https://diarioiaeducativa.github.io/2026-11-12/breve-3.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-11-12/breve-3.html</guid>
-    <pubDate>Fri, 13 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Breves</category>
-    <description>El autor del timbre musical escolar ha publicado su proyecto en GitHub: guía de instalación, manual para el claustro y código, con licencia AGPL para el código y CC BY-SA 4.0 para la documentación.</description>
-  </item>
-  <item>
-    <title>Anthropic recomienda decir a Fable 5.2 que el código es suyo si se quiere que lo reorganice</title>
-    <link>https://diarioiaeducativa.github.io/2026-11-11/prompt-propiedad-codigo-fable.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-11-11/prompt-propiedad-codigo-fable.html</guid>
-    <pubDate>Thu, 12 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>La guía de Anthropic para Fable 5.2 explica que el modelo se comporta distinto según quién figure como dueño del código, con un coste en tokens.</description>
-    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-11-11-prompt-propiedad-codigo-fable.svg" medium="image" type="image/svg+xml"><media:description>Dos columnas: a la izquierda, dos bloques de código idénticos y los rótulos «Añade» y «Menos del 10 %»; a la derecha, un icono de fusión sobre un solo bloque de código y los rótulos «Unifica» y «75 %».</media:description></media:content>
   </item>
 </channel>
 </rss>

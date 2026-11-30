@@ -558,6 +558,22 @@ main.portada :is(.pieza, .editorial) .ilu { cursor: pointer; }
 /* Los lunes, el mismo hueco anuncia el resumen de la semana (ADR 0100), con los colores del comentario de la semana */
 .semana-anuncio { background: var(--papel-2); border-left-color: var(--azul); }
 .semana-anuncio .seccion a { color: var(--azul); }
+/* Su texto es corto y fijo: junto a una apertura alta, el rótulo, el titular y la línea arriba y «Leer el resumen» al
+   pie del recuadro, para que su texto acabe a la altura de la apertura (ADR 0041) */
+@media (min-width: 64rem) {
+  .semana-anuncio { justify-content: flex-start; }
+  .semana-anuncio .leer { margin-top: auto; padding-top: 0.9rem; }
+  /* Los dibujos de las aperturas de la semana llenan el espacio que queda (ADR 0107): no suman altura al recuadro
+     (flex-basis 0) y la rejilla, encajada en ese espacio (position: absolute), cuenta las filas enteras que caben
+     (auto-fill); las que no caben tienen altura 0. Si la apertura es baja, ninguna */
+  .semana-ilus { flex: 1 1 0; min-height: 0; position: relative; margin-top: 1rem; }
+  .semana-ilus > a { position: absolute; inset: 0; overflow: hidden; display: grid; grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(auto-fill, 4.4rem); grid-auto-rows: 0; gap: 0 0.5rem; align-content: start; }
+  .semana-ilus span { display: block; min-height: 0; overflow: hidden; }
+  .semana-ilus .ilu { margin: 0; height: 3.95rem; background: var(--sec-tinte, var(--papel)); }
+  .semana-ilus .ilu svg { width: 100%; height: 100%; display: block; }
+}
+@media (max-width: 63.99rem) { .semana-ilus { display: none; } }
 .apertura.con-opinion { display: grid; grid-template-columns: minmax(0, 1fr); gap: 1.8rem; }
 @media (min-width: 64rem) {
   .apertura.con-opinion { grid-template-columns: minmax(0, 2fr) minmax(0, 1fr); gap: 2.4rem; align-items: stretch; }
