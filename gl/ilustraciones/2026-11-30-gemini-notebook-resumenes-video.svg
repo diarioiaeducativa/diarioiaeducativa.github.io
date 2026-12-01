@@ -1,0 +1,20 @@
+<svg class="ilu-d" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 340"><style>svg.ilu-d{background:var(--sec-tinte,#fae4f0)}.ilu-d .t{stroke: var(--ilu-tinta,#16181d); fill: none; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round;}.ilu-d .a{stroke: var(--ilu-azul,#a8206f); fill: none; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round;}.ilu-d .r{stroke: var(--ilu-rojo,#c8202c); fill: none; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round;}.ilu-d .fa{fill: var(--ilu-relleno,#f2bedb); stroke: none;}.ilu-d .ft{fill: var(--ilu-tinta,#16181d); stroke: none;}.ilu-d .fz{fill: var(--ilu-azul,#a8206f); stroke: none;}.ilu-d .sr{fill: #e0403a; stroke: none;}.ilu-d .sa{fill: #f2a516; stroke: none;}.ilu-d .sv{fill: #2fa84f; stroke: none;}.ilu-d .lbl{fill: var(--ilu-tinta,#16181d); font-family: 'Newsreader', Georgia, serif; font-style: italic; font-size: 18px;}.ilu-d .num{fill: var(--ilu-tinta,#16181d); font-family: 'Newsreader', Georgia, serif; font-size: 34px; font-weight: 600;}.ilu-d .num-tres{font-size: 38px; font-weight: 700;}.ilu-d .nom-chatgpt{fill: var(--c-herramientas,#1c3faa);}.ilu-d .nom-vce{fill: var(--c-comunidad,#1d7547);}.ilu-d .nom-edumedia{fill: var(--c-multimedia,#a8206f);}.ilu-d .total{fill: var(--ilu-tinta,#16181d); font-family: 'Newsreader', Georgia, serif; font-size: 60px; font-weight: 700;}.ilu-d g.li2{stroke-width: 1.25;}.ilu-d g.li3{stroke-width: 0.8333;}.ilu-d g.li4{stroke-width: 0.625;}</style>
+<g class="t li3" transform="translate(28 60) scale(3)"><!-- Lucide: book-open (ISC) --><path d="M12 5v16"/><path d="M20.001 19A2 2 0 0022 17V5a2 2 0 00-1.999-2L16 3.002A5 5 0 0012 5a5 5 0 00-4-2H4a2 2 0 00-2 2v12a2 2 0 001.999 2H8a5 5 0 014 2 5 5 0 014-2z"/></g>
+<g class="t li3" transform="translate(28 160) scale(3)"><!-- Lucide: file-text (ISC) --><path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z"/><path d="M14 2v5a1 1 0 0 0 1 1h5"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></g>
+<text class="lbl" x="64" y="270" text-anchor="middle">Fontes</text>
+<line class="t" x1="112" y1="130" x2="160" y2="150"/>
+<line class="t" x1="112" y1="200" x2="160" y2="170"/>
+<path class="t" d="M148 140 L160 150 L146 158"/>
+<g class="a li4" transform="translate(172 112) scale(4)"><!-- Lucide: notebook (ISC) --><path d="M2 6h4"/><path d="M2 10h4"/><path d="M2 14h4"/><path d="M2 18h4"/><rect width="16" height="20" x="4" y="2" rx="2"/><path d="M16 2v20"/></g>
+<text class="a lbl" x="220" y="250" text-anchor="middle">Caderno</text>
+<line class="t" x1="282" y1="160" x2="330" y2="160"/>
+<path class="t" d="M320 150 L330 160 L320 170"/>
+<g class="t li4" transform="translate(340 112) scale(4)"><!-- Lucide: monitor-play (ISC) --><path d="M15.033 9.44a.647.647 0 0 1 0 1.12l-4.065 2.352a.645.645 0 0 1-.968-.56V7.648a.645.645 0 0 1 .967-.56z"/><path d="M12 17v4"/><path d="M8 21h8"/><rect x="2" y="3" width="20" height="14" rx="2"/></g>
+<text class="lbl" x="388" y="250" text-anchor="middle">Vídeo</text>
+<line class="t" x1="446" y1="160" x2="478" y2="160"/>
+<path class="t" d="M470 152 L478 160 L470 168"/>
+<g class="t li3" transform="translate(486 30) scale(3)"><!-- Lucide: hourglass (ISC) --><path d="M5 22h14"/><path d="M5 2h14"/><path d="M17 22v-4.172a2 2 0 0 0-.586-1.414L12 12l-4.414 4.414A2 2 0 0 0 7 17.828V22"/><path d="M7 2v4.172a2 2 0 0 0 .586 1.414L12 12l4.414-4.414A2 2 0 0 0 17 6.172V2"/></g>
+<text class="lbl" x="522" y="130" text-anchor="middle">Espera</text>
+<g class="r li3" transform="translate(486 190) scale(3)"><!-- Lucide: search (ISC) --><path d="m21 21-4.34-4.34"/><circle cx="11" cy="11" r="8"/></g>
+<text class="r lbl" x="522" y="290" text-anchor="middle">Revisar</text>
+</svg>

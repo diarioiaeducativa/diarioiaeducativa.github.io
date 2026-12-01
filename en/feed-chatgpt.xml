@@ -9,6 +9,15 @@
   <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Educational AI Daily · ChatGPT-IA-edu</title><link>https://diarioiaeducativa.github.io/en/</link></image>
   <item>
+    <title>Spain’s data protection agency makes it clear: teachers do not decide alone what to do with student data</title>
+    <link>https://diarioiaeducativa.github.io/en/2026-11-30/guia-aepd-datos-ambito-educativo.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-11-30/guia-aepd-datos-ambito-educativo.html</guid>
+    <pubDate>Tue, 01 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Special feature</category>
+    <description>On 30 November 2026 the Spanish Data Protection Agency (AEPD) published a 104-page guide with more than a hundred questions and answers on personal data in schools. It creates no new obligations, but it answers in writing the questions teachers face every day (putting a piece of work into a chatbot, recording a lesson, setting up a messaging group) and separates what the education authority decides from what a teacher can do. This report goes through it page by page, with artificial intelligence in the foreground.</description>
+    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-11-30-guia-aepd-datos-ambito-educativo.svg" medium="image" type="image/svg+xml"><media:description>Two-band infographic. At the top, three columns with an arrow from one to the next: a building with columns labelled “The controller decides”, a figure labelled “The officer advises” and a mortarboard labelled “The teacher proposes”. Below, under the red label “Discouraged or banned”, four icons: a cloud with “Data in open AI”, a phone with “Recording on your phone”, a message bubble with “Groups with students” and a face with “Emotions: banned”.</media:description></media:content>
+  </item>
+  <item>
     <title>A tutor-time case shows that forwarding a hoax is also a way of spreading it</title>
     <link>https://diarioiaeducativa.github.io/en/2026-11-29/familias-me-lo-paso-una-amiga.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-11-29/familias-me-lo-paso-una-amiga.html</guid>
@@ -441,15 +450,6 @@
     <category>The Sunday feature</category>
     <description>Programs that promise to reveal whether a piece of work was written by artificial intelligence get it wrong, including for students who have not used it, and even their own makers advise against punishing anyone on their say-so. This report explains what the studies, the European Regulation, data protection authorities and education guidelines say, and sets out a no-cost plan for assessing fairly in any subject: state which uses are allowed, ask for evidence of the process and listen to students.</description>
     <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-11-14-detectores-ia-evaluar-proceso.svg" medium="image" type="image/svg+xml"><media:description>Two-column infographic. On the left, under the label “Detector”, a document with a percentage bar and a question mark, and three warnings (an alert triangle, two speech bubbles and a half-and-half box) representing false positives, poorer results in a second language and failures with mixed texts; below, the label “Indication, not proof”. An arrow leads to the right, under the label “Process”, where four steps in a staircase labelled “Declared uses”, “Drafts”, “In stages” and “Oral explanation” lead to a person holding a scale and the label “A person decides”.</media:description></media:content>
-  </item>
-  <item>
-    <title>Gemini came and went in educational accounts; today the school switches it on or off</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-11-14/gemini-cuentas-educativas-control-centro.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-11-14/gemini-cuentas-educativas-control-centro.html</guid>
-    <pubDate>Sun, 15 Nov 2026 06:00:00 +0000</pubDate>
-    <category>A year ago</category>
-    <description>In November 2025, anyone using Gemini with an educational account could not tell which features they would find from one day to the next. A year later, Google has opened up features that were then denied to them, but for students’ accounts each school will decide.</description>
-    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-11-14-gemini-cuentas-educativas-control-centro.svg" medium="image" type="image/svg+xml"><media:description>Diptych split by a vertical line. On the left, “Nov. 2025”: two rows, “Gmail” with a video and a tick, and “XTEC” with a video and a red cross. On the right, “Today”: two school buildings, one with a switch turned on and the other with one turned off, next to the label “School”.</media:description></media:content>
   </item>
 </channel>
 </rss>

@@ -9,6 +9,67 @@
   <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Hezkuntzako AA Egunkaria</title><link>https://diarioiaeducativa.github.io/eu/</link></image>
   <item>
+    <title>AEPDk argi utzi du ikasleen datuekin irakasleak ez duela bakarrik erabakitzen</title>
+    <link>https://diarioiaeducativa.github.io/eu/2026-11-30/guia-aepd-datos-ambito-educativo.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/eu/2026-11-30/guia-aepd-datos-ambito-educativo.html</guid>
+    <pubDate>Tue, 01 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Erreportaje berezia</category>
+    <description>Datuak Babesteko Espainiako Agentziak (AEPD) 104 orrialdeko gida bat argitaratu zuen 2026ko azaroaren 30ean, ikastetxeetako datu pertsonalei buruzko ehun galdera eta erantzun baino gehiagorekin. Ez du betebehar berririk sortzen, baina eguneroko zalantzei erantzuten die idatziz (lan bat txatbot batean sartzea, ikasgela bat grabatzea, mezularitza-talde bat irekitzea) eta bereizten du administrazioak zer erabakitzen duen eta irakasleak zer egin dezakeen. Erreportaje honek orriz orri aztertzen du, adimen artifiziala (AA) lehen planoan jarrita.</description>
+    <media:content url="https://diarioiaeducativa.github.io/eu/ilustraciones/2026-11-30-guia-aepd-datos-ambito-educativo.svg" medium="image" type="image/svg+xml"><media:description>Bi bandatako infografia. Goian, hiru zutabe, bakoitzetik hurrengora gezi batekin: zutabedun eraikin bat «Arduradunak erabakitzen du» idatzita, irudi bat «Ordezkariak aholkatzen du» idatzita eta birete bat «Irakasleak proposatzen du» idatzita. Behean, gorriz «Ez gomendatua edo debekatua» idatzita, lau ikono: hodei bat «Datuak AA irekian» idatzita, mugikor bat «Zure mugikorrarekin grabatu» idatzita, mezu-globo bat «Ikasleekin taldeak» idatzita eta aurpegi bat «Emozioak: debekatuta» idatzita.</media:description></media:content>
+  </item>
+  <item>
+    <title>Garatzaile batek etxean software-fabrika bat muntatu du agenteekin, makina birtualetan</title>
+    <link>https://diarioiaeducativa.github.io/eu/2026-11-30/fabrica-software-agentes.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/eu/2026-11-30/fabrica-software-agentes.html</guid>
+    <pubDate>Tue, 01 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>Dmitry Kudryavtsevek bere blogean azaltzen du nola jartzen dituen lanean Claude Code agenteak, Anthropic-en programazio-tresna, mini-ordenagailu batean, proiektu bakoitzeko makina birtual bat eta gakoak haien eskuetatik kanpo dituela.</description>
+    <media:content url="https://diarioiaeducativa.github.io/eu/ilustraciones/2026-11-30-fabrica-software-agentes.svg" medium="image" type="image/svg+xml"><media:description>Hiru ordenagailuk, proiektu bakoitzeko batek, «Makina bat proiektuko» etiketarekin, gakorik ez dutenak («Gakorik gabe»), «Gakoak eta kodea» etiketa duen kutxa gotor batekin hizketan dute horma bateko zulo baten bidez soilik, «Leihatila» delakoaren bidez.</media:description></media:content>
+  </item>
+  <item>
+    <title>Gestor de Patisek patioko txandak esleitzen ditu irakasle bakoitzaren murrizketen arabera</title>
+    <link>https://diarioiaeducativa.github.io/eu/2026-11-30/gestor-de-patis-herramienta-de-organizac.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/eu/2026-11-30/gestor-de-patis-herramienta-de-organizac.html</guid>
+    <pubDate>Tue, 01 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>Bere orriaren arabera, Marc Gúdel Téllezen web-aplikazio honek irakasleak zaintza-txandetan esleitzen ditu, jaiegunak kudeatzen ditu eta ordutegiak inprimatzen ditu, eta nabigatzailean dabil, daturik inongo zerbitzaritara bidali gabe.</description>
+    <media:content url="https://diarioiaeducativa.github.io/capturas/2026-11-30-gestor-de-patis-herramienta-de-organizac.jpg" medium="image" type="image/png"><media:description>Gestor de Patis-en orri nagusia, ikasleez betetako eskola-patio baten aireko argazkiarekin eta katalanezko «Què és el Gestor de Patis?» testuarekin.</media:description></media:content>
+  </item>
+  <item>
+    <title>Gemini Notebook-ek ikasgelako materialen bideo-laburpenak sortzen ditu 80 hizkuntza baino gehiagotan</title>
+    <link>https://diarioiaeducativa.github.io/eu/2026-11-30/gemini-notebook-resumenes-video.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/eu/2026-11-30/gemini-notebook-resumenes-video.html</guid>
+    <pubDate>Tue, 01 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Multimedia</category>
+    <description>Googleren tresna honek, lehen NotebookLM izenekoak, ematen zaizkion dokumentuak azalpen-bideo bihurtzen ditu. Irakasleek berrikuspen-materiala prestatzeko erabil dezakete.</description>
+    <media:content url="https://diarioiaeducativa.github.io/eu/ilustraciones/2026-11-30-gemini-notebook-resumenes-video.svg" medium="image" type="image/svg+xml"><media:description>Liburu bat eta apunte batzuk («Iturriak») koaderno batean («Koadernoa») sartzen dira, eta handik bideo bat duen pantaila bat ateratzen da («Bideoa»); eskuinean, harea-erloju batek («Itxaron») eta lupa batek («Berrikusi») itxaronaldia eta emaitzaren berrikuspena adierazten dituzte.</media:description></media:content>
+  </item>
+  <item>
+    <title>Gem-ek hamar fitxategi onartzen zituzten; urtebete geroago, Googlek trebetasunekin ordezkatu ditu</title>
+    <link>https://diarioiaeducativa.github.io/eu/2026-11-30/gems-diez-archivos-habilidades.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/eu/2026-11-30/gems-diez-archivos-habilidades.html</guid>
+    <pubDate>Tue, 01 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Duela urtebete</category>
+    <description>2025eko abenduan, Geminiren laguntzaile bati onartzen zuena baino dokumentu gehiago emateko trikimailuak bilatzen ziren. Ordezkatu dituzten trebetasunek muga megabytetan neurtzen dute, eta Drive, Gemini Notebook eta Google Photoseko fitxategiak onartzen dituzte.</description>
+    <media:content url="https://diarioiaeducativa.github.io/eu/ilustraciones/2026-11-30-gems-diez-archivos-habilidades.svg" medium="image" type="image/svg+xml"><media:description>Marra bertikal batek zatitutako diptikoa. Ezkerrean, «2025 aza.»: bi lerrotan, bost-bost, hamar orri solte, «10 fitxategi» errotuluarekin. Eskuinean, «Gaur»: kutxa urdin bat, karpeta bat, dokumentu bat eta irudi bat dituena, «100 MB» errotuluarekin.</media:description></media:content>
+  </item>
+  <item>
+    <title>Felip Sarrocak, Traces luzapenaren egileak, jakinarazi du 2.1 bertsioa ingelesez, gaztelaniaz, italieraz,…</title>
+    <link>https://diarioiaeducativa.github.io/eu/2026-11-30/breve-1.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/eu/2026-11-30/breve-1.html</guid>
+    <pubDate>Tue, 01 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Laburrak</category>
+    <description>Felip Sarrocak, Traces luzapenaren egileak, jakinarazi du 2.1 bertsioa ingelesez, gaztelaniaz, italieraz, frantsesez, euskaraz eta portugesez egongo dela berrikuspena onartzen denean.</description>
+  </item>
+  <item>
+    <title>Lenny Rachitskyrekin izandako podcast batean, Simon Willisonek dio programazio-agenteekin desagertzen dena…</title>
+    <link>https://diarioiaeducativa.github.io/eu/2026-11-30/breve-2.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/eu/2026-11-30/breve-2.html</guid>
+    <pubDate>Tue, 01 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Laburrak</category>
+    <description>Lenny Rachitskyrekin izandako podcast batean, Simon Willisonek dio programazio-agenteekin desagertzen dena kodea eskuz idaztea dela, ez zer eraiki erabakitzeko ingeniaritza-irizpidea.</description>
+  </item>
+  <item>
     <title>Traces-ek Google dokumentu bat nola idatzi den erakusten du, ikasleekin komentatzeko</title>
     <link>https://diarioiaeducativa.github.io/eu/2026-11-29/traces-proceso-escritura.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/eu/2026-11-29/traces-proceso-escritura.html</guid>
@@ -825,67 +886,6 @@
     <category>Multimedia</category>
     <description>Flow-ren laguntza-orriak etorkizuneko proiektuetarako Omni Flash 1.2ra edo Veo 3.1 Litera pasatzea gomendatzen du.</description>
     <media:content url="https://diarioiaeducativa.github.io/eu/ilustraciones/2026-11-17-flow-retirada-veo-omni.svg" medium="image" type="image/svg+xml"><media:description>Gorriz marraztutako egutegi batek, «Abe 5» errotulua duenak, bi klaketa-multzo gidatzen ditu: ezkerrean, hiru, «Kentzen dira» errotulua dutenak; eskuinean, bi, «Omni Flash 1.2» eta «Veo 3.1 Lite» errotuluak dituztenak, «Mantentzen dira» errotuluaren azpian.</media:description></media:content>
-  </item>
-  <item>
-    <title>AAren laguntzaz prestatutako testu bat kalifikatzeko, idatzizko lagin propio bat behar da</title>
-    <link>https://diarioiaeducativa.github.io/eu/2026-11-17/calificar-con-ia-muestra-propia.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/eu/2026-11-17/calificar-con-ia-muestra-propia.html</guid>
-    <pubDate>Wed, 18 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Iritzia</category>
-    <description>Ikasleei AA nola erabili duten azaltzeko eskatzeak zentzua du, hasi aurretik arauak ezagutzen badituzte. Nota jartzeko, ordea, zerbait gehiago behar da, baita adierazpena guztiz zintzoa denean ere.</description>
-  </item>
-  <item>
-    <title>Scholar Labs, itxaron-zerrendatik eta ingelesetik hizkuntza guztietara irekitzera</title>
-    <link>https://diarioiaeducativa.github.io/eu/2026-11-17/scholar-labs-lista-espera.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/eu/2026-11-17/scholar-labs-lista-espera.html</guid>
-    <pubDate>Wed, 18 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Duela urtebete</category>
-    <description>2025eko azaroan, Scholar Labsek ingelesezko galderak soilik onartzen zituen eta jende askok itxaron-zerrenda batean izena eman behar zuen. 2026ko ekainetik saioa hasita duen edozein erabiltzailerentzat dago irekita, eta hizkuntza guztietako galderak onartzen ditu.</description>
-    <media:content url="https://diarioiaeducativa.github.io/eu/ilustraciones/2026-11-17-scholar-labs-lista-espera.svg" medium="image" type="image/svg+xml"><media:description>Diptikoa lerro bertikal batez erdibituta. Ezkerrean, «2025 aza.»: giltzarrapo itxi bat, «Itxaron-zerrenda» eta «Ingelesez soilik» errotuluekin. Eskuinean, «Gaur»: giltzarrapo ireki bat, urdinez, «Hizkuntza guztiak» errotuluarekin eta itzulpen-ikonoarekin.</media:description></media:content>
-  </item>
-  <item>
-    <title>Hego Koreak betaurreko guztiak aztertuko ditu unibertsitatera sartzeko azterketan (Suneung),…</title>
-    <link>https://diarioiaeducativa.github.io/eu/2026-11-17/breve-1.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/eu/2026-11-17/breve-1.html</guid>
-    <pubDate>Wed, 18 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Laburrak</category>
-    <description>Hego Koreak betaurreko guztiak aztertuko ditu unibertsitatera sartzeko azterketan (Suneung), zerga-kontulariaren azterketako lehen sailkatuak mikrokamera bat eta AA sortzaile bat erabili zituela aitortu ostean kopiatzeko. The Next Web-en arabera, azterketa 500 000 ikaslek baino gehiagok egiten dute 1 300 ikastetxetan.</description>
-  </item>
-  <item>
-    <title>Paletizatze-gelaxka robotizatu bat nabigatzailean simulatzen da, eta eszena .glb formatuan esportatzen du</title>
-    <link>https://diarioiaeducativa.github.io/eu/2026-11-16/celda-paletizado-3d.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/eu/2026-11-16/celda-paletizado-3d.html</guid>
-    <pubDate>Tue, 17 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>Eskuratu duen pertsonaren mezuaren arabera, aplikazioa AA ereduekin egin zen; industria-gelaxka birtual bat gelditu, berrabiarazi eta zaintzeko aukera ematen du, eta eszena Blenderrentzat esportatzeko ere bai.</description>
-    <media:content url="https://diarioiaeducativa.github.io/eu/ilustraciones/2026-11-16-celda-paletizado-3d.svg" medium="image" type="image/svg+xml"><media:description>Ezkerretik eskuinera doan eskema: nabigatzaile-leiho bat gelaxka robotizatu batekin (kutxadun zinta, besoa robotikoa eta paleta) eta segurtasun-ate optikoa markatzen duen lerro gorri bertikal bat; gezi urdin bat 3Dko kubo batera. Errotuluak: «Gelaxka nabigatzailean», «Ate optikoa», «.glb» eta «Blender».</media:description></media:content>
-  </item>
-  <item>
-    <title>INTEFek eguneratu du hezkuntzako AAri buruzko gida: hamar printzipio etiko eta ikastetxeek txertatzeko fasekako plan bat</title>
-    <link>https://diarioiaeducativa.github.io/eu/2026-11-16/intef-guia-ia-v2.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/eu/2026-11-16/intef-guia-ia-v2.html</guid>
-    <pubDate>Tue, 17 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Liburutegia</category>
-    <description>Hezkuntza Ministerioaren gidaren 2.0 bertsioak, 2026ko irailean argitaratuak, AAren erabilera hiru profiletan antolatzen du (ikasleak, irakasleak eta ikastetxea) eta gelarako prest dauden eranskinak gehitzen ditu.</description>
-    <media:content url="https://diarioiaeducativa.github.io/eu/ilustraciones/2026-11-16-intef-guia-ia-v2.svg" medium="image" type="image/svg+xml"><media:description>Giza figura bat duten hiru txartel, «Ikasleak», «Irakasleak» eta «Ikastetxea» izenekoak, «Hiru profil» izeneko oinarri baten gainean; ikastetxearen txartelaren gainean, «Zazpi fase» izeneko zazpi mailako eskailera bat igotzen da, berrikuspen-gezi bat duen zirkulu batean amaitzen dena.</media:description></media:content>
-  </item>
-  <item>
-    <title>Tramak 206 irakurgai eskaintzen ditu, irakurmen-ulermeneko fitxak prestatzeko galderekin</title>
-    <link>https://diarioiaeducativa.github.io/eu/2026-11-16/trama-comprensio-lectora.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/eu/2026-11-16/trama-comprensio-lectora.html</guid>
-    <pubDate>Tue, 17 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>Katalanezko eta gaztelaniazko katalogoa batez ere Lehen Hezkuntzako 4. mailatik 6.era arteko ikasleentzat pentsatuta dago, eta fitxa inprimatu edo PDF gisa deskargatu aurretik galderak aukeratzeko aukera ematen du.</description>
-    <media:content url="https://diarioiaeducativa.github.io/capturas/2026-11-16-trama-comprensio-lectora.jpg" medium="image" type="image/png"><media:description>Tramaren irakurgai-katalogoa: ezkerrean iragazkiak, eta eskuinean irudia, izenburua, maila, zailtasuna eta «Prepara la fitxa» botoia dituzten txartelak.</media:description></media:content>
-  </item>
-  <item>
-    <title>EyeJack Creator: irudi bati mugimendua ematea mugikorrean, errealitate areagotuarekin</title>
-    <link>https://diarioiaeducativa.github.io/eu/2026-11-16/eyejack-creator-realidad-aumentada.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/eu/2026-11-16/eyejack-creator-realidad-aumentada.html</guid>
-    <pubDate>Tue, 17 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Multimedia</category>
-    <description>Web batek irudi bati bideo edo animazio bat lotzeko aukera ematen du, mugikorrarekin irudira zuzenduta ikusteko. Doako bertsioak ikustaldiak, iraupena eta tamaina mugatzen ditu.</description>
-    <media:content url="https://diarioiaeducativa.github.io/eu/ilustraciones/2026-11-16-eyejack-creator-realidad-aumentada.svg" medium="image" type="image/svg+xml"><media:description>Bi erditan banatutako eskema. Ezkerrean, «Lehen»: eguzki bat eta mendi bat marraztuta dituen kartel bat, QR kode bat eta hari zuzendutako mugikor bat, «Kartela» errotuluarekin. Eskuinean, «Gero»: kartel bera mugimendu-lerroekin eta marrazki animatua erakusten duen mugikor batekin, «Mugimenduan» errotuluarekin.</media:description></media:content>
   </item>
 </channel>
 </rss>

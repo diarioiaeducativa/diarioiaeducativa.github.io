@@ -9,6 +9,15 @@
   <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Hezkuntzako AA Egunkaria · ChatGPT-IA-edu</title><link>https://diarioiaeducativa.github.io/eu/</link></image>
   <item>
+    <title>AEPDk argi utzi du ikasleen datuekin irakasleak ez duela bakarrik erabakitzen</title>
+    <link>https://diarioiaeducativa.github.io/eu/2026-11-30/guia-aepd-datos-ambito-educativo.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/eu/2026-11-30/guia-aepd-datos-ambito-educativo.html</guid>
+    <pubDate>Tue, 01 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Erreportaje berezia</category>
+    <description>Datuak Babesteko Espainiako Agentziak (AEPD) 104 orrialdeko gida bat argitaratu zuen 2026ko azaroaren 30ean, ikastetxeetako datu pertsonalei buruzko ehun galdera eta erantzun baino gehiagorekin. Ez du betebehar berririk sortzen, baina eguneroko zalantzei erantzuten die idatziz (lan bat txatbot batean sartzea, ikasgela bat grabatzea, mezularitza-talde bat irekitzea) eta bereizten du administrazioak zer erabakitzen duen eta irakasleak zer egin dezakeen. Erreportaje honek orriz orri aztertzen du, adimen artifiziala (AA) lehen planoan jarrita.</description>
+    <media:content url="https://diarioiaeducativa.github.io/eu/ilustraciones/2026-11-30-guia-aepd-datos-ambito-educativo.svg" medium="image" type="image/svg+xml"><media:description>Bi bandatako infografia. Goian, hiru zutabe, bakoitzetik hurrengora gezi batekin: zutabedun eraikin bat «Arduradunak erabakitzen du» idatzita, irudi bat «Ordezkariak aholkatzen du» idatzita eta birete bat «Irakasleak proposatzen du» idatzita. Behean, gorriz «Ez gomendatua edo debekatua» idatzita, lau ikono: hodei bat «Datuak AA irekian» idatzita, mugikor bat «Zure mugikorrarekin grabatu» idatzita, mezu-globo bat «Ikasleekin taldeak» idatzita eta aurpegi bat «Emozioak: debekatuta» idatzita.</media:description></media:content>
+  </item>
+  <item>
     <title>Tutoretzarako kasu batek erakusten du gezurra birbidaltzea ere haren hedapenean parte hartzea dela</title>
     <link>https://diarioiaeducativa.github.io/eu/2026-11-29/familias-me-lo-paso-una-amiga.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/eu/2026-11-29/familias-me-lo-paso-una-amiga.html</guid>
@@ -441,15 +450,6 @@
     <category>Igandeko erreportajea</category>
     <description>Lan bat adimen artifizial batek idatzi duen jakitea agintzen duten programek akatsak egiten dituzte, baita AA erabili ez duen jendearekin ere, eta ez dute beren fabrikatzaileek ere gomendatzen horiekin zigortzea. Erreportaje honek azaltzen du zer dioten ikerketek, Europako Erregelamenduak, datuen babesak eta hezkuntza-gidek, eta kosturik gabeko plan bat proposatzen du edozein irakasgaitan bermeekin ebaluatzeko: zer erabilera onartzen diren adierazi, prozesuaren ebidentziak eskatu eta ikasleei entzun.</description>
     <media:content url="https://diarioiaeducativa.github.io/eu/ilustraciones/2026-11-14-detectores-ia-evaluar-proceso.svg" medium="image" type="image/svg+xml"><media:description>Bi zutabeko infografia. Ezkerrean, «Detektagailua» izenburuaren azpian, ehuneko-barra eta galdera-ikurra dituen dokumentu bat, eta hiru ohar (alerta-triangelu bat, bi globo eta erdi eta erdi banatutako laukizuzen bat) positibo faltsuak, bigarren hizkuntzan emaitza okerragoak eta testu mistoetako akatsak irudikatzen dituztenak; azpian, «Zantzua, ez froga» izenburua. Gezi batek eskuinera eramaten du, «Prozesua» izenburuaren azpira, non «Erabilera adierazia», «Zirriborroak», «Faseka» eta «Ahozko azalpena» izenburuko lau urratsek eskailera batean balantza duen pertsona batera eramaten duten, «Pertsonak erabakitzen du» izenburuarekin.</media:description></media:content>
-  </item>
-  <item>
-    <title>Gemini etorri eta joan egiten zen hezkuntza-kontuetan; gaur ikastetxeak piztu edo itzaltzen du</title>
-    <link>https://diarioiaeducativa.github.io/eu/2026-11-14/gemini-cuentas-educativas-control-centro.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/eu/2026-11-14/gemini-cuentas-educativas-control-centro.html</guid>
-    <pubDate>Sun, 15 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Duela urtebete</category>
-    <description>2025eko azaroan, hezkuntza-kontu batekin Gemini erabiltzen zutenek ez zekiten egunero zer funtzio aurkituko zituzten. Urtebete geroago, Googlek orduan ukatzen zizkien funtzioak ireki dizkie, baina ikasleenak ikastetxe bakoitzak erabakiko ditu.</description>
-    <media:content url="https://diarioiaeducativa.github.io/eu/ilustraciones/2026-11-14-gemini-cuentas-educativas-control-centro.svg" medium="image" type="image/svg+xml"><media:description>Diptikoa lerro bertikal batez erdibituta. Ezkerrean, «2025 aza.»: bi errenkada, «Gmail» bideo batekin eta ikusi-marka batekin, eta «XTEC» bideo batekin eta gurutze gorri batekin. Eskuinean, «Gaur»: ikastetxeko bi eraikin, bata etengailu piztuarekin eta bestea itzalitakoarekin, «Ikastetxea» errotuluaren ondoan.</media:description></media:content>
   </item>
 </channel>
 </rss>

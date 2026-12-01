@@ -9,6 +9,49 @@
   <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Educational AI Daily · Vibe Coding Educativo</title><link>https://diarioiaeducativa.github.io/en/</link></image>
   <item>
+    <title>A developer builds a home software factory with agents in virtual machines</title>
+    <link>https://diarioiaeducativa.github.io/en/2026-11-30/fabrica-software-agentes.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-11-30/fabrica-software-agentes.html</guid>
+    <pubDate>Tue, 01 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>Dmitry Kudryavtsev describes on his blog how he sets Claude Code agents, Anthropic’s coding tool, to work on a mini PC, with one virtual machine per project and the keys kept out of their reach.</description>
+    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-11-30-fabrica-software-agentes.svg" medium="image" type="image/svg+xml"><media:description>Three computers, one per project, labelled “One machine per project” and holding no keys (“No keys”), communicate with a strongbox labelled “Keys and code” only through a gap in a wall, the “Hatch”.</media:description></media:content>
+  </item>
+  <item>
+    <title>Gestor de Patis assigns playground duty rotas according to each teacher&#x27;s constraints</title>
+    <link>https://diarioiaeducativa.github.io/en/2026-11-30/gestor-de-patis-herramienta-de-organizac.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-11-30/gestor-de-patis-herramienta-de-organizac.html</guid>
+    <pubDate>Tue, 01 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>According to its website, this web app by Marc Gúdel Téllez assigns teachers to supervision shifts, handles public holidays and prints timetables, and runs in the browser without sending data to any server.</description>
+    <media:content url="https://diarioiaeducativa.github.io/capturas/2026-11-30-gestor-de-patis-herramienta-de-organizac.jpg" medium="image" type="image/png"><media:description>Main page of Gestor de Patis, with an aerial photo of a school playground full of students and the text “Què és el Gestor de Patis?” in Catalan.</media:description></media:content>
+  </item>
+  <item>
+    <title>Gems accepted ten files; a year later, Google replaces them with skills</title>
+    <link>https://diarioiaeducativa.github.io/en/2026-11-30/gems-diez-archivos-habilidades.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-11-30/gems-diez-archivos-habilidades.html</guid>
+    <pubDate>Tue, 01 Dec 2026 06:00:00 +0000</pubDate>
+    <category>A year ago</category>
+    <description>In December 2025, people were looking for tricks to give a Gemini assistant more documents than it would accept. Skills, which replace it, count the limit in megabytes and accept files from Drive, Gemini Notebook and Google Photos.</description>
+    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-11-30-gems-diez-archivos-habilidades.svg" medium="image" type="image/svg+xml"><media:description>Diptych split by a vertical line. On the left, “Nov. 2025”: ten loose sheets in two rows of five, with the label “10 files”. On the right, “Today”: a blue box with a folder, a document and an image, with the label “100 MB”.</media:description></media:content>
+  </item>
+  <item>
+    <title>Felip Sarroca, author of the Traces extension, has announced that version 2.1 will be available in…</title>
+    <link>https://diarioiaeducativa.github.io/en/2026-11-30/breve-1.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-11-30/breve-1.html</guid>
+    <pubDate>Tue, 01 Dec 2026 06:00:00 +0000</pubDate>
+    <category>In brief</category>
+    <description>Felip Sarroca, author of the Traces extension, has announced that version 2.1 will be available in English, Spanish, Italian, French, Basque and Portuguese once its review is approved.</description>
+  </item>
+  <item>
+    <title>On a podcast with Lenny Rachitsky, Simon Willison argues that what disappears with coding agents is…</title>
+    <link>https://diarioiaeducativa.github.io/en/2026-11-30/breve-2.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-11-30/breve-2.html</guid>
+    <pubDate>Tue, 01 Dec 2026 06:00:00 +0000</pubDate>
+    <category>In brief</category>
+    <description>On a podcast with Lenny Rachitsky, Simon Willison argues that what disappears with coding agents is writing code by hand, not the engineering judgement needed to decide what to build.</description>
+  </item>
+  <item>
     <title>Traces shows how a Google document was written, so it can be discussed with students</title>
     <link>https://diarioiaeducativa.github.io/en/2026-11-29/traces-proceso-escritura.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-11-29/traces-proceso-escritura.html</guid>
@@ -402,51 +445,6 @@
     <category>Vibe coding</category>
     <description>A new interactive geography app in Galician has been shared in Vibe Coding Educativo. A full description of its game modes could not be checked.</description>
     <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-11-13-atlas-en-xogo.svg" medium="image" type="image/svg+xml"><media:description>A browser window with a map and the label “Atlas en xogo”; to its left, a magnifying glass with a plus sign, labelled “Zoom”; to its right, a globe labelled “3D view”.</media:description></media:content>
-  </item>
-  <item>
-    <title>Relleu Obert turns a piece of real map into a 3D model that can be printed for the classroom</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-11-12/relleu-obert.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-11-12/relleu-obert.html</guid>
-    <pubDate>Fri, 13 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>A free, open-source project lets you pick a place, generate its relief in the browser and export it for 3D printing.</description>
-    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-11-12-relleu-obert.svg" medium="image" type="image/svg+xml"><media:description>Three steps joined by arrows: a map labelled “Map”, a mountain labelled “Relief” and a printer labelled “Model”.</media:description></media:content>
-  </item>
-  <item>
-    <title>Reloj EDUmind brings together timers for the classroom, group work and independent study</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-11-12/reloj-edumind.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-11-12/reloj-edumind.html</guid>
-    <pubDate>Fri, 13 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>Luis has created an installable web app with three timer modes, designed for managing time in class from nursery to vocational training.</description>
-    <media:content url="https://diarioiaeducativa.github.io/capturas/2026-11-12-reloj-edumind.jpg" medium="image" type="image/png"><media:description>Reloj EDUmind home page with the title “Tiempos claros para aprender”, buttons to choose the stage (Infantil, Primaria, ESO, Bachillerato, FP) and three cards: Classroom, Groups and Self-management.</media:description></media:content>
-  </item>
-  <item>
-    <title>A tool helps apply the order of priority in admissions to Valencian conservatoires</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-11-12/prelacion-admision-conservatorios-cv.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-11-12/prelacion-admision-conservatorios-cv.html</guid>
-    <pubDate>Fri, 13 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>José Luis Miralles Bono has created a website with diagrams, an age calculator and Excel templates for applying Order 8/2026 in music and dance schools in the Valencian Community.</description>
-    <media:content url="https://diarioiaeducativa.github.io/capturas/2026-11-12-prelacion-admision-conservatorios-cv.jpg" medium="image" type="image/png"><media:description>Page titled “Prelación de acceso a conservatorio”, with a tab bar (Outline, Timeline, Step-by-step guide, Age, Reorientation, Definitions, Templates) and four collapsible blocks of allocations.</media:description></media:content>
-  </item>
-  <item>
-    <title>A Catalan-language website tells the story of the spice trade from Marco Polo onwards with maps, games and questions</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-11-12/comerc-especies.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-11-12/comerc-especies.html</guid>
-    <pubDate>Fri, 13 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>“El comerç de les espècies” offers nine interactive chapters, designed, according to its author, for secondary school and sixth-form students.</description>
-    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-11-12-comerc-especies.svg" medium="image" type="image/svg+xml"><media:description>A route with nine points running from a ship, labelled “Marco Polo”, to a globe, labelled “Today”; above, the label “Nine chapters”.</media:description></media:content>
-  </item>
-  <item>
-    <title>Terminal or app: teachers compare ways of working with a coding agent</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-11-12/cli-app-claude-debate.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-11-12/cli-app-claude-debate.html</guid>
-    <pubDate>Fri, 13 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Debates</category>
-    <description>The group discussed whether the terminal offers more freedom than the graphical app, and concluded that it depends on the person and the task.</description>
-    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-11-12-cli-app-claude-debate.svg" medium="image" type="image/svg+xml"><media:description>Three icons labelled “Web”, “App” and “Terminal” whose lines converge on a single box labelled “Result”.</media:description></media:content>
   </item>
 </channel>
 </rss>

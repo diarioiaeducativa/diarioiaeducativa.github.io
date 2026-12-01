@@ -9,6 +9,49 @@
   <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Hezkuntzako AA Egunkaria · Vibe Coding Educativo</title><link>https://diarioiaeducativa.github.io/eu/</link></image>
   <item>
+    <title>Garatzaile batek etxean software-fabrika bat muntatu du agenteekin, makina birtualetan</title>
+    <link>https://diarioiaeducativa.github.io/eu/2026-11-30/fabrica-software-agentes.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/eu/2026-11-30/fabrica-software-agentes.html</guid>
+    <pubDate>Tue, 01 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>Dmitry Kudryavtsevek bere blogean azaltzen du nola jartzen dituen lanean Claude Code agenteak, Anthropic-en programazio-tresna, mini-ordenagailu batean, proiektu bakoitzeko makina birtual bat eta gakoak haien eskuetatik kanpo dituela.</description>
+    <media:content url="https://diarioiaeducativa.github.io/eu/ilustraciones/2026-11-30-fabrica-software-agentes.svg" medium="image" type="image/svg+xml"><media:description>Hiru ordenagailuk, proiektu bakoitzeko batek, «Makina bat proiektuko» etiketarekin, gakorik ez dutenak («Gakorik gabe»), «Gakoak eta kodea» etiketa duen kutxa gotor batekin hizketan dute horma bateko zulo baten bidez soilik, «Leihatila» delakoaren bidez.</media:description></media:content>
+  </item>
+  <item>
+    <title>Gestor de Patisek patioko txandak esleitzen ditu irakasle bakoitzaren murrizketen arabera</title>
+    <link>https://diarioiaeducativa.github.io/eu/2026-11-30/gestor-de-patis-herramienta-de-organizac.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/eu/2026-11-30/gestor-de-patis-herramienta-de-organizac.html</guid>
+    <pubDate>Tue, 01 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>Bere orriaren arabera, Marc Gúdel Téllezen web-aplikazio honek irakasleak zaintza-txandetan esleitzen ditu, jaiegunak kudeatzen ditu eta ordutegiak inprimatzen ditu, eta nabigatzailean dabil, daturik inongo zerbitzaritara bidali gabe.</description>
+    <media:content url="https://diarioiaeducativa.github.io/capturas/2026-11-30-gestor-de-patis-herramienta-de-organizac.jpg" medium="image" type="image/png"><media:description>Gestor de Patis-en orri nagusia, ikasleez betetako eskola-patio baten aireko argazkiarekin eta katalanezko «Què és el Gestor de Patis?» testuarekin.</media:description></media:content>
+  </item>
+  <item>
+    <title>Gem-ek hamar fitxategi onartzen zituzten; urtebete geroago, Googlek trebetasunekin ordezkatu ditu</title>
+    <link>https://diarioiaeducativa.github.io/eu/2026-11-30/gems-diez-archivos-habilidades.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/eu/2026-11-30/gems-diez-archivos-habilidades.html</guid>
+    <pubDate>Tue, 01 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Duela urtebete</category>
+    <description>2025eko abenduan, Geminiren laguntzaile bati onartzen zuena baino dokumentu gehiago emateko trikimailuak bilatzen ziren. Ordezkatu dituzten trebetasunek muga megabytetan neurtzen dute, eta Drive, Gemini Notebook eta Google Photoseko fitxategiak onartzen dituzte.</description>
+    <media:content url="https://diarioiaeducativa.github.io/eu/ilustraciones/2026-11-30-gems-diez-archivos-habilidades.svg" medium="image" type="image/svg+xml"><media:description>Marra bertikal batek zatitutako diptikoa. Ezkerrean, «2025 aza.»: bi lerrotan, bost-bost, hamar orri solte, «10 fitxategi» errotuluarekin. Eskuinean, «Gaur»: kutxa urdin bat, karpeta bat, dokumentu bat eta irudi bat dituena, «100 MB» errotuluarekin.</media:description></media:content>
+  </item>
+  <item>
+    <title>Felip Sarrocak, Traces luzapenaren egileak, jakinarazi du 2.1 bertsioa ingelesez, gaztelaniaz, italieraz,…</title>
+    <link>https://diarioiaeducativa.github.io/eu/2026-11-30/breve-1.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/eu/2026-11-30/breve-1.html</guid>
+    <pubDate>Tue, 01 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Laburrak</category>
+    <description>Felip Sarrocak, Traces luzapenaren egileak, jakinarazi du 2.1 bertsioa ingelesez, gaztelaniaz, italieraz, frantsesez, euskaraz eta portugesez egongo dela berrikuspena onartzen denean.</description>
+  </item>
+  <item>
+    <title>Lenny Rachitskyrekin izandako podcast batean, Simon Willisonek dio programazio-agenteekin desagertzen dena…</title>
+    <link>https://diarioiaeducativa.github.io/eu/2026-11-30/breve-2.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/eu/2026-11-30/breve-2.html</guid>
+    <pubDate>Tue, 01 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Laburrak</category>
+    <description>Lenny Rachitskyrekin izandako podcast batean, Simon Willisonek dio programazio-agenteekin desagertzen dena kodea eskuz idaztea dela, ez zer eraiki erabakitzeko ingeniaritza-irizpidea.</description>
+  </item>
+  <item>
     <title>Traces-ek Google dokumentu bat nola idatzi den erakusten du, ikasleekin komentatzeko</title>
     <link>https://diarioiaeducativa.github.io/eu/2026-11-29/traces-proceso-escritura.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/eu/2026-11-29/traces-proceso-escritura.html</guid>
@@ -402,51 +445,6 @@
     <category>Vibe coding</category>
     <description>Galegoz egindako geografia interaktiboko aplikazio berri bat partekatu da Vibe Coding Educativo taldean. Jolas-moduen deskribapen osoa ezin izan da egiaztatu.</description>
     <media:content url="https://diarioiaeducativa.github.io/eu/ilustraciones/2026-11-13-atlas-en-xogo.svg" medium="image" type="image/svg+xml"><media:description>Nabigatzaile-leiho bat mapa batekin eta «Atlas en xogo» errotuluarekin; haren ezkerrean, gehiago ikurra duen lupa bat, «Zooma» errotulukoa; eskuinean, «3D ikuspegia» errotuluko lurra-bola bat.</media:description></media:content>
-  </item>
-  <item>
-    <title>Relleu Obertek benetako mapa-zati bat ikasgelarako maketa 3D inprimagarri bihurtzen du</title>
-    <link>https://diarioiaeducativa.github.io/eu/2026-11-12/relleu-obert.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/eu/2026-11-12/relleu-obert.html</guid>
-    <pubDate>Fri, 13 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>Doako kode irekiko proiektu batek leku bat aukeratzeko, haren erliebea nabigatzailean sortzeko eta 3Dn inprimatzeko esportatzeko aukera ematen du.</description>
-    <media:content url="https://diarioiaeducativa.github.io/eu/ilustraciones/2026-11-12-relleu-obert.svg" medium="image" type="image/svg+xml"><media:description>Gezien bidez lotutako hiru urrats: «Mapa» errotuluko mapa bat, «Erliebea» errotuluko mendi bat eta «Maketa» errotuluko inprimagailu bat.</media:description></media:content>
-  </item>
-  <item>
-    <title>Reloj EDUmind-ek gelarako, taldeetarako eta ikasketa autonomorako tenporizadoreak biltzen ditu</title>
-    <link>https://diarioiaeducativa.github.io/eu/2026-11-12/reloj-edumind.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/eu/2026-11-12/reloj-edumind.html</guid>
-    <pubDate>Fri, 13 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>Luisek instalatzeko modukoa den web-aplikazio bat sortu du, hiru tenporizadore-moduduna, Haur Hezkuntzatik Lanbide Heziketara bitarteko ikasgelan denbora kudeatzeko pentsatua.</description>
-    <media:content url="https://diarioiaeducativa.github.io/capturas/2026-11-12-reloj-edumind.jpg" medium="image" type="image/png"><media:description>Reloj EDUmind-en hasierako orria, «Tiempos claros para aprender» izenburuarekin, etapa aukeratzeko botoiekin (Infantil, Primaria, ESO, Bachillerato, FP) eta hiru txartelekin: Aula, Grupos eta Autogestión.</media:description></media:content>
-  </item>
-  <item>
-    <title>Tresna batek Valentziako kontserbatorioetako onarpenean lehentasun-hurrenkera aplikatzen laguntzen du</title>
-    <link>https://diarioiaeducativa.github.io/eu/2026-11-12/prelacion-admision-conservatorios-cv.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/eu/2026-11-12/prelacion-admision-conservatorios-cv.html</guid>
-    <pubDate>Fri, 13 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>José Luis Miralles Bonok eskemak, adin-kalkulagailua eta Excel ereduak dituen web-orri bat sortu du, Valentziako Erkidegoko musika- eta dantza-ikastetxeetan 8/2026 Agindua aplikatzeko.</description>
-    <media:content url="https://diarioiaeducativa.github.io/capturas/2026-11-12-prelacion-admision-conservatorios-cv.jpg" medium="image" type="image/png"><media:description>«Prelación de acceso a conservatorio» izenburua duen orria, fitxa-barra batekin (Esquema, Timeline, Guía paso a paso, Edad, Reorientación, Definiciones, Modelos) eta esleipenen lau bloke zabalgarrirekin.</media:description></media:content>
-  </item>
-  <item>
-    <title>Katalanezko webgune batek espezien merkataritza kontatzen du Marco Polotik hasita, mapekin, jokoekin eta galderekin</title>
-    <link>https://diarioiaeducativa.github.io/eu/2026-11-12/comerc-especies.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/eu/2026-11-12/comerc-especies.html</guid>
-    <pubDate>Fri, 13 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>«El comerç de les espècies» webguneak bederatzi kapitulu interaktibo proposatzen ditu, bere egilearen arabera bigarren hezkuntzarako eta batxilergorako pentsatuak.</description>
-    <media:content url="https://diarioiaeducativa.github.io/eu/ilustraciones/2026-11-12-comerc-especies.svg" medium="image" type="image/svg+xml"><media:description>Bederatzi punturekin egindako ibilbide bat, «Marco Polo» errotuluko ontzi batetik «Gaur» errotuluko globo lurrekora doana; gainean, «Bederatzi kapitulu» errotulua.</media:description></media:content>
-  </item>
-  <item>
-    <title>Kontsola ala aplikazioa: irakasleek konparatzen dute programazio-agente batekin nola lan egin</title>
-    <link>https://diarioiaeducativa.github.io/eu/2026-11-12/cli-app-claude-debate.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/eu/2026-11-12/cli-app-claude-debate.html</guid>
-    <pubDate>Fri, 13 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Eztabaidak</category>
-    <description>Taldeak eztabaidatu zuen kontsolak aplikazio grafikoak baino askatasun handiagoa ematen duen, eta ondorioztatu zuen pertsona bakoitzaren eta zereginaren araberakoa dela.</description>
-    <media:content url="https://diarioiaeducativa.github.io/eu/ilustraciones/2026-11-12-cli-app-claude-debate.svg" medium="image" type="image/svg+xml"><media:description>«Weba», «Aplikazioa» eta «Kontsola» errotuluak dituzten hiru ikono, haien lerroak «Emaitza» errotuluko laukizuzen berean bat egiten dutenak.</media:description></media:content>
   </item>
 </channel>
 </rss>

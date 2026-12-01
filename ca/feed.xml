@@ -9,6 +9,67 @@
   <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Diari d&#x27;IA Educativa</title><link>https://diarioiaeducativa.github.io/ca/</link></image>
   <item>
+    <title>L&#x27;AEPD deixa clar que amb les dades de l&#x27;alumnat el docent no decideix sol</title>
+    <link>https://diarioiaeducativa.github.io/ca/2026-11-30/guia-aepd-datos-ambito-educativo.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-11-30/guia-aepd-datos-ambito-educativo.html</guid>
+    <pubDate>Tue, 01 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Reportatge especial</category>
+    <description>L&#x27;Agencia Española de Protección de Datos va publicar el 30 de novembre de 2026 una guia de 104 pàgines amb més d&#x27;un centenar de preguntes i respostes sobre les dades personals als centres educatius. No crea obligacions noves, però respon per escrit als dubtes de cada dia (posar un treball en un xatbot, gravar una classe, obrir un grup de missatgeria) i separa el que decideix l&#x27;administració del que pot fer el docent. Aquest reportatge la recorre pàgina a pàgina, amb la intel·ligència artificial en primer pla.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-11-30-guia-aepd-datos-ambito-educativo.svg" medium="image" type="image/svg+xml"><media:description>Infografia en dues bandes. A dalt, tres columnes amb una fletxa de l&#x27;una a l&#x27;altra: un edifici de columnes amb el rètol «Decideix el responsable», una figura amb el rètol «Assessora el delegat» i un birret amb el rètol «Proposa el docent». A baix, sota el rètol en vermell «Desaconsellat o prohibit», quatre icones: un núvol amb «Dades en IA oberta», un mòbil amb «Gravar amb el teu mòbil», una bombolla de missatge amb «Grups amb alumnat» i una cara amb «Emocions: prohibit».</media:description></media:content>
+  </item>
+  <item>
+    <title>Un desenvolupador munta a casa una fàbrica de programari amb agents en màquines virtuals</title>
+    <link>https://diarioiaeducativa.github.io/ca/2026-11-30/fabrica-software-agentes.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-11-30/fabrica-software-agentes.html</guid>
+    <pubDate>Tue, 01 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>Dmitry Kudryavtsev descriu al seu blog com posa a treballar agents de Claude Code, l&#x27;eina de programació d&#x27;Anthropic, en un miniordinador, amb una màquina virtual per projecte i les claus fora del seu abast.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-11-30-fabrica-software-agentes.svg" medium="image" type="image/svg+xml"><media:description>Tres ordinadors, un per projecte, rotulats «Una màquina per projecte», que no porten claus («Sense claus»), es comuniquen amb una caixa forta rotulada «Claus i codi» només a través d&#x27;un forat en un mur, la «Finestreta».</media:description></media:content>
+  </item>
+  <item>
+    <title>Gestor de Patis assigna els torns de pati segons les restriccions de cada docent</title>
+    <link>https://diarioiaeducativa.github.io/ca/2026-11-30/gestor-de-patis-herramienta-de-organizac.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-11-30/gestor-de-patis-herramienta-de-organizac.html</guid>
+    <pubDate>Tue, 01 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>Segons la seva pàgina, aquesta aplicació web de Marc Gúdel Téllez assigna els mestres als torns de vigilància, gestiona els festius i imprimeix els horaris, i s&#x27;executa al navegador sense enviar dades a cap servidor.</description>
+    <media:content url="https://diarioiaeducativa.github.io/capturas/2026-11-30-gestor-de-patis-herramienta-de-organizac.jpg" medium="image" type="image/png"><media:description>Pàgina principal de Gestor de Patis, amb una foto aèria d&#x27;un pati escolar ple d&#x27;alumnat i el text «Què és el Gestor de Patis?» en català.</media:description></media:content>
+  </item>
+  <item>
+    <title>Gemini Notebook crea resums en vídeo dels materials de l&#x27;aula en més de 80 llengües</title>
+    <link>https://diarioiaeducativa.github.io/ca/2026-11-30/gemini-notebook-resumenes-video.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-11-30/gemini-notebook-resumenes-video.html</guid>
+    <pubDate>Tue, 01 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Multimèdia</category>
+    <description>L&#x27;eina de Google que abans es deia NotebookLM converteix els documents que se li donen en un vídeo explicatiu. El professorat pot fer-la servir per preparar material de repàs.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-11-30-gemini-notebook-resumenes-video.svg" medium="image" type="image/svg+xml"><media:description>Un llibre i uns apunts («Fonts») entren en un quadern («Quadern») del qual surt una pantalla amb un vídeo («Vídeo»); a la dreta, un rellotge de sorra («Espera») i una lupa («Revisar») indiquen l&#x27;espera i la revisió del resultat.</media:description></media:content>
+  </item>
+  <item>
+    <title>Els Gems admetien deu fitxers; un any després, Google els substitueix per habilitats</title>
+    <link>https://diarioiaeducativa.github.io/ca/2026-11-30/gems-diez-archivos-habilidades.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-11-30/gems-diez-archivos-habilidades.html</guid>
+    <pubDate>Tue, 01 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Fa un any</category>
+    <description>Al desembre de 2025 es buscaven trucs per donar a un assistent de Gemini més documents dels que admetia. Les habilitats, que el substitueixen, compten el límit en megabytes i admeten fitxers de Drive, Gemini Notebook i Google Fotos.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-11-30-gems-diez-archivos-habilidades.svg" medium="image" type="image/svg+xml"><media:description>Díptic partit per una línia vertical. A l&#x27;esquerra, rotulat «Nov. 2025», deu fulls solts en dues files de cinc, amb el rètol «10 fitxers». A la dreta, rotulat «Avui», una caixa blava amb una carpeta, un document i una imatge, amb el rètol «100 MB».</media:description></media:content>
+  </item>
+  <item>
+    <title>Felip Sarroca, autor de l&#x27;extensió Traces, ha anunciat que la seva versió 2.1 serà en anglès, castellà,…</title>
+    <link>https://diarioiaeducativa.github.io/ca/2026-11-30/breve-1.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-11-30/breve-1.html</guid>
+    <pubDate>Tue, 01 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Breus</category>
+    <description>Felip Sarroca, autor de l&#x27;extensió Traces, ha anunciat que la seva versió 2.1 serà en anglès, castellà, italià, francès, basc i portuguès quan s&#x27;aprovi la seva revisió.</description>
+  </item>
+  <item>
+    <title>En un pòdcast amb Lenny Rachitsky, Simon Willison sosté que el que desapareix amb els agents de…</title>
+    <link>https://diarioiaeducativa.github.io/ca/2026-11-30/breve-2.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-11-30/breve-2.html</guid>
+    <pubDate>Tue, 01 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Breus</category>
+    <description>En un pòdcast amb Lenny Rachitsky, Simon Willison sosté que el que desapareix amb els agents de programació és escriure el codi a mà, no el criteri d&#x27;enginyeria per decidir què construir.</description>
+  </item>
+  <item>
     <title>Traces mostra com s&#x27;ha escrit un document de Google per comentar-lo amb l&#x27;alumnat</title>
     <link>https://diarioiaeducativa.github.io/ca/2026-11-29/traces-proceso-escritura.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-11-29/traces-proceso-escritura.html</guid>
@@ -825,67 +886,6 @@
     <category>Multimèdia</category>
     <description>L&#x27;ajuda de Flow recomana passar a Omni Flash 1.2 o a Veo 3.1 Lite per als projectes futurs.</description>
     <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-11-17-flow-retirada-veo-omni.svg" medium="image" type="image/svg+xml"><media:description>Un calendari ratllat en vermell amb el rètol «5 des.» encapçala dos grups de claquetes: a l&#x27;esquerra, tres amb el rètol «Es retiren»; a la dreta, dues amb els rètols «Omni Flash 1.2» i «Veo 3.1 Lite», sota el rètol «Es mantenen».</media:description></media:content>
-  </item>
-  <item>
-    <title>Per qualificar un text preparat amb IA cal una mostra d&#x27;escriptura pròpia</title>
-    <link>https://diarioiaeducativa.github.io/ca/2026-11-17/calificar-con-ia-muestra-propia.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-11-17/calificar-con-ia-muestra-propia.html</guid>
-    <pubDate>Wed, 18 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Opinió</category>
-    <description>Demanar a l&#x27;alumnat que expliqui com ha fet servir la intel·ligència artificial té sentit si coneix les regles abans de començar. Per posar una nota cal alguna cosa més, fins i tot quan la declaració és del tot sincera.</description>
-  </item>
-  <item>
-    <title>Scholar Labs, de la llista d&#x27;espera i l&#x27;anglès a obrir-se a tots els idiomes</title>
-    <link>https://diarioiaeducativa.github.io/ca/2026-11-17/scholar-labs-lista-espera.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-11-17/scholar-labs-lista-espera.html</guid>
-    <pubDate>Wed, 18 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Fa un any</category>
-    <description>Al novembre de 2025, Scholar Labs només admetia preguntes en anglès i moltes persones s&#x27;havien d&#x27;apuntar a una llista d&#x27;espera. Des del juny de 2026 està obert a tot usuari amb la sessió iniciada i admet preguntes en tots els idiomes.</description>
-    <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-11-17-scholar-labs-lista-espera.svg" medium="image" type="image/svg+xml"><media:description>Díptic partit per una línia vertical. A l&#x27;esquerra, «Nov. 2025»: un cadenat tancat amb els rètols «Llista d&#x27;espera» i «Només anglès». A la dreta, «Avui»: un cadenat obert, en blau, amb el rètol «Tots els idiomes» i la icona de traducció.</media:description></media:content>
-  </item>
-  <item>
-    <title>Corea del Sud revisarà totes les ulleres a l&#x27;examen d&#x27;accés a la universitat (Suneung) després que el…</title>
-    <link>https://diarioiaeducativa.github.io/ca/2026-11-17/breve-1.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-11-17/breve-1.html</guid>
-    <pubDate>Wed, 18 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Breus</category>
-    <description>Corea del Sud revisarà totes les ulleres a l&#x27;examen d&#x27;accés a la universitat (Suneung) després que el número u de l&#x27;examen de comptador tributari confessés que havia fet servir una microcàmera i una IA generativa per copiar. Segons The Next Web, l&#x27;examen el fan més de 500.000 estudiants en 1.300 centres.</description>
-  </item>
-  <item>
-    <title>Una cel·la robotitzada de paletització se simula al navegador i exporta l&#x27;escena en .glb</title>
-    <link>https://diarioiaeducativa.github.io/ca/2026-11-16/celda-paletizado-3d.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-11-16/celda-paletizado-3d.html</guid>
-    <pubDate>Tue, 17 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>Segons el missatge de la persona que la comparteix, l&#x27;aplicació es va fer amb models d&#x27;IA; permet aturar, reprendre i vigilar una cel·la industrial virtual i exportar l&#x27;escena per a Blender.</description>
-    <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-11-16-celda-paletizado-3d.svg" medium="image" type="image/svg+xml"><media:description>Esquema d&#x27;esquerra a dreta: una finestra de navegador amb una cel·la robotitzada (cinta amb caixes, braç robòtic i palet) i una línia vermella vertical que marca la cortina de seguretat; una fletxa blava cap a un cub en 3D. Rètols: «Cel·la al navegador», «Cortina òptica», «.glb» i «Blender».</media:description></media:content>
-  </item>
-  <item>
-    <title>L&#x27;INTEF actualitza la seva guia d&#x27;IA en educació amb deu principis ètics i un pla per fases perquè els centres la incorporin</title>
-    <link>https://diarioiaeducativa.github.io/ca/2026-11-16/intef-guia-ia-v2.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-11-16/intef-guia-ia-v2.html</guid>
-    <pubDate>Tue, 17 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Biblioteca</category>
-    <description>La versió 2.0 de la guia del Ministeri d&#x27;Educació, publicada el setembre del 2026, ordena l&#x27;ús de la IA en tres perfils (alumnat, professorat i centre) i hi afegeix annexos llestos per a l&#x27;aula.</description>
-    <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-11-16-intef-guia-ia-v2.svg" medium="image" type="image/svg+xml"><media:description>Tres targetes amb una figura humana, rotulades «Alumnat», «Professorat» i «Centre», recolzades en una base rotulada «Tres perfils»; sobre la targeta del centre puja una escala de set graons rotulada «Set fases» que acaba en un cercle amb una fletxa de revisió.</media:description></media:content>
-  </item>
-  <item>
-    <title>Trama ofereix 206 lectures amb preguntes per preparar fitxes de comprensió lectora</title>
-    <link>https://diarioiaeducativa.github.io/ca/2026-11-16/trama-comprensio-lectora.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-11-16/trama-comprensio-lectora.html</guid>
-    <pubDate>Tue, 17 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>El catàleg, en català i en castellà, està pensat sobretot per a 4t a 6è de primària i permet triar les preguntes abans d&#x27;imprimir la fitxa o descarregar-la en PDF.</description>
-    <media:content url="https://diarioiaeducativa.github.io/capturas/2026-11-16-trama-comprensio-lectora.jpg" medium="image" type="image/png"><media:description>Catàleg de lectures de Trama amb filtres a l&#x27;esquerra i targetes amb il·lustració, títol, curs, dificultat i botó «Prepara la fitxa».</media:description></media:content>
-  </item>
-  <item>
-    <title>EyeJack Creator: donar moviment a una imatge al mòbil amb realitat augmentada</title>
-    <link>https://diarioiaeducativa.github.io/ca/2026-11-16/eyejack-creator-realidad-aumentada.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-11-16/eyejack-creator-realidad-aumentada.html</guid>
-    <pubDate>Tue, 17 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Multimèdia</category>
-    <description>Una web permet associar un vídeo o una animació a una imatge i veure&#x27;ls amb el mòbil en apuntar-hi. La versió gratuïta limita les visualitzacions, la durada i la mida.</description>
-    <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-11-16-eyejack-creator-realidad-aumentada.svg" medium="image" type="image/svg+xml"><media:description>Esquema en dues meitats. A l&#x27;esquerra, «Abans»: un cartell amb un sol i una muntanya dibuixats, un codi QR i un mòbil que l&#x27;apunta, amb el rètol «Cartell». A la dreta, «Després»: el mateix cartell amb línies de moviment i un mòbil que mostra el dibuix animat, amb el rètol «En moviment».</media:description></media:content>
   </item>
 </channel>
 </rss>

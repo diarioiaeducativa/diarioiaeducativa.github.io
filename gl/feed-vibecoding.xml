@@ -9,6 +9,24 @@
   <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Diario de IA Educativa · Vibe coding</title><link>https://diarioiaeducativa.github.io/gl/</link></image>
   <item>
+    <title>Un desenvolvedor monta na casa unha fábrica de software con axentes en máquinas virtuais</title>
+    <link>https://diarioiaeducativa.github.io/gl/2026-11-30/fabrica-software-agentes.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/gl/2026-11-30/fabrica-software-agentes.html</guid>
+    <pubDate>Tue, 01 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>Dmitry Kudryavtsev describe no seu blog como pon a traballar axentes de Claude Code, a ferramenta de programación de Anthropic, nun miniordenador, cunha máquina virtual por proxecto e as chaves fóra do seu alcance.</description>
+    <media:content url="https://diarioiaeducativa.github.io/gl/ilustraciones/2026-11-30-fabrica-software-agentes.svg" medium="image" type="image/svg+xml"><media:description>Tres ordenadores, un por proxecto, rotulados «Unha máquina por proxecto», que non levan chaves («Sen chaves»), comunícanse cunha caixa forte rotulada «Chaves e código» só a través dun oco nun muro, a «Ventaniña».</media:description></media:content>
+  </item>
+  <item>
+    <title>Gestor de Patis asigna os quendas de recreo segundo as restricións de cada docente</title>
+    <link>https://diarioiaeducativa.github.io/gl/2026-11-30/gestor-de-patis-herramienta-de-organizac.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/gl/2026-11-30/gestor-de-patis-herramienta-de-organizac.html</guid>
+    <pubDate>Tue, 01 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>Segundo a súa páxina, esta aplicación web de Marc Gúdel Téllez asigna o profesorado aos quendas de vixilancia, xestiona os festivos e imprime os horarios, e execútase no navegador sen enviar datos a ningún servidor.</description>
+    <media:content url="https://diarioiaeducativa.github.io/capturas/2026-11-30-gestor-de-patis-herramienta-de-organizac.jpg" medium="image" type="image/png"><media:description>Páxina principal de Gestor de Patis, cunha foto aérea dun patio escolar cheo de alumnado e o texto «Què és el Gestor de Patis?» en catalán.</media:description></media:content>
+  </item>
+  <item>
     <title>Traces amosa como se escribiu un documento de Google para comentalo co alumnado</title>
     <link>https://diarioiaeducativa.github.io/gl/2026-11-29/traces-proceso-escritura.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/gl/2026-11-29/traces-proceso-escritura.html</guid>
@@ -438,24 +456,6 @@
     <category>Vibe coding</category>
     <description>David Cordones conta que, coa axuda de IA xerativa, montou cunha Raspberry Pi un timbre escolar que o claustro cambia desde Google Sheets.</description>
     <media:content url="https://diarioiaeducativa.github.io/gl/ilustraciones/2026-11-06-timbre-musical-escolar.svg" medium="image" type="image/svg+xml"><media:description>Esquema de esquerda a dereita: unha folla de cálculo co rótulo «Folla de cálculo», unha frecha cara a un chip co rótulo «Raspberry Pi» e outra frecha cara a un altofalante co rótulo «Megafonía». Debaixo do chip, un arquivo de música co rótulo «Cartafol MP3» e unha frecha que sobe cara á Raspberry Pi.</media:description></media:content>
-  </item>
-  <item>
-    <title>Unha poxa de frases, unha guía de vibe coding responsable, química, música e libros ilustrados, novos no repositorio</title>
-    <link>https://diarioiaeducativa.github.io/gl/2026-11-06/semana-del-repositorio.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/gl/2026-11-06/semana-del-repositorio.html</guid>
-    <pubDate>Sat, 07 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>Desde o 27 de outubro, o Repositorio de recursos de Vibe Coding Educativo suma dezaseis recursos: dez xa tiveron o seu artigo no diario e seis preséntanse aquí, dous de Juan José de Haro, un de Felip Sarroca, un de FiQuiPedia e dous de Samuel Soriano.</description>
-    <media:content url="https://diarioiaeducativa.github.io/capturas/2026-11-06-subasta-de-frases.jpg" medium="image" type="image/png"><media:description>Páxina de inicio de Subasta de frases, cos botóns «Crear una actividad» e «Unirse a una sesión» e tres tarxetas: Conocimiento, Valores y prioridades, Roles y conceptos.</media:description></media:content>
-  </item>
-  <item>
-    <title>EDUmind MiClase, un caderno do profesorado de código aberto, garda os datos no dispositivo e sincroniza sen servidor propio</title>
-    <link>https://diarioiaeducativa.github.io/gl/2026-11-06/edumind-miclase-sincronizacion.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/gl/2026-11-06/edumind-miclase-sincronizacion.html</guid>
-    <pubDate>Sat, 07 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>O seu autor detallou no grupo como sincroniza dous dispositivos e que funcións di ter engadido para avaliar segundo a LOMLOE.</description>
-    <media:content url="https://diarioiaeducativa.github.io/gl/ilustraciones/2026-11-06-edumind-miclase-sincronizacion.svg" medium="image" type="image/svg+xml"><media:description>Un portátil co rótulo «Portátil» e un móbil co rótulo «Móbil», unidos por unha frecha de dobre sentido cun símbolo wifi e o rótulo «A mesma wifi». Debaixo, un servidor debuxado con trazo descontinuo e riscado cunha cruz vermella, co rótulo «Sen servidor».</media:description></media:content>
   </item>
 </channel>
 </rss>

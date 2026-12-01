@@ -9,6 +9,15 @@
   <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Diari d&#x27;IA Educativa · ChatGPT-IA-edu</title><link>https://diarioiaeducativa.github.io/ca/</link></image>
   <item>
+    <title>L&#x27;AEPD deixa clar que amb les dades de l&#x27;alumnat el docent no decideix sol</title>
+    <link>https://diarioiaeducativa.github.io/ca/2026-11-30/guia-aepd-datos-ambito-educativo.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-11-30/guia-aepd-datos-ambito-educativo.html</guid>
+    <pubDate>Tue, 01 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Reportatge especial</category>
+    <description>L&#x27;Agencia Española de Protección de Datos va publicar el 30 de novembre de 2026 una guia de 104 pàgines amb més d&#x27;un centenar de preguntes i respostes sobre les dades personals als centres educatius. No crea obligacions noves, però respon per escrit als dubtes de cada dia (posar un treball en un xatbot, gravar una classe, obrir un grup de missatgeria) i separa el que decideix l&#x27;administració del que pot fer el docent. Aquest reportatge la recorre pàgina a pàgina, amb la intel·ligència artificial en primer pla.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-11-30-guia-aepd-datos-ambito-educativo.svg" medium="image" type="image/svg+xml"><media:description>Infografia en dues bandes. A dalt, tres columnes amb una fletxa de l&#x27;una a l&#x27;altra: un edifici de columnes amb el rètol «Decideix el responsable», una figura amb el rètol «Assessora el delegat» i un birret amb el rètol «Proposa el docent». A baix, sota el rètol en vermell «Desaconsellat o prohibit», quatre icones: un núvol amb «Dades en IA oberta», un mòbil amb «Gravar amb el teu mòbil», una bombolla de missatge amb «Grups amb alumnat» i una cara amb «Emocions: prohibit».</media:description></media:content>
+  </item>
+  <item>
     <title>Un cas per a tutoria mostra que reenviar un bulo també és participar en la seva difusió</title>
     <link>https://diarioiaeducativa.github.io/ca/2026-11-29/familias-me-lo-paso-una-amiga.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-11-29/familias-me-lo-paso-una-amiga.html</guid>
@@ -441,15 +450,6 @@
     <category>El reportatge del diumenge</category>
     <description>Els programes que prometen descobrir si un treball l&#x27;ha escrit una intel·ligència artificial s&#x27;equivoquen, també amb l&#x27;alumnat que no l&#x27;ha feta servir, i ni els seus propis fabricants aconsellen sancionar-hi. Aquest reportatge explica què diuen els estudis, el Reglament europeu, la protecció de dades i les guies educatives, i proposa un pla sense cost per avaluar amb garanties en qualsevol matèria: declarar quins usos s&#x27;admeten, demanar evidències del procés i escoltar l&#x27;alumnat.</description>
     <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-11-14-detectores-ia-evaluar-proceso.svg" medium="image" type="image/svg+xml"><media:description>Infografia en dues columnes. A l&#x27;esquerra, sota el rètol «Detector», un document amb una barra de percentatge i un signe d&#x27;interrogació, i tres avisos (un triangle d&#x27;alerta, dos bafarades i un requadre meitat i meitat) que representen falsos positius, pitjor resultat en segona llengua i errors amb textos mixtos; a sota, el rètol «Indici, no prova». Una fletxa porta a la dreta, sota el rètol «Procés», on quatre passos en escala amb els rètols «Usos declarats», «Esborranys», «Per etapes» i «Explicació oral» condueixen a una persona amb una balança i el rètol «Decideix una persona».</media:description></media:content>
-  </item>
-  <item>
-    <title>Gemini anava i venia als comptes educatius; avui l&#x27;encén o l&#x27;apaga el centre</title>
-    <link>https://diarioiaeducativa.github.io/ca/2026-11-14/gemini-cuentas-educativas-control-centro.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-11-14/gemini-cuentas-educativas-control-centro.html</guid>
-    <pubDate>Sun, 15 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Fa un any</category>
-    <description>Al novembre de 2025, les persones que feien servir Gemini amb un compte educatiu no sabien quines funcions trobarien cada dia. Un any després, Google els ha obert funcions que aleshores se&#x27;ls negaven, però en les de l&#x27;alumnat decidirà cada centre.</description>
-    <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-11-14-gemini-cuentas-educativas-control-centro.svg" medium="image" type="image/svg+xml"><media:description>Díptic partit per una línia vertical. A l&#x27;esquerra, «Nov. 2025»: dues files, «Gmail» amb un vídeo i una marca de vistiplau, i «XTEC» amb un vídeo i una creu vermella. A la dreta, «Avui»: dos edificis de centre, un amb un interruptor encès i un altre amb un d&#x27;apagat, al costat del rètol «Centre».</media:description></media:content>
   </item>
 </channel>
 </rss>
