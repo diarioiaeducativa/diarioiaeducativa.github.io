@@ -9,6 +9,49 @@
   <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Diari d&#x27;IA Educativa · Vibe Coding Educativo</title><link>https://diarioiaeducativa.github.io/ca/</link></image>
   <item>
+    <title>Una indicació demana un web 3D que explica com un motor converteix combustible en moviment</title>
+    <link>https://diarioiaeducativa.github.io/ca/2026-12-01/prompt-motor-3d.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-01/prompt-motor-3d.html</guid>
+    <pubDate>Wed, 02 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>Un membre del grup va compartir el text complet de l&#x27;encàrrec que va donar a una IA per generar la pàgina, que fa servir three.js i funciona sense instal·lar res.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-12-01-prompt-motor-3d.svg" medium="image" type="image/svg+xml"><media:description>Quatre cilindres d&#x27;un motor amb el seu pistó a diferent altura, rotulats «Admissió», «Compressió», «Explosió» (en blau, el tercer) i «Escapament», units per bieles a un cigonyal amb el rètol «Cigonyal».</media:description></media:content>
+  </item>
+  <item>
+    <title>Una aplicació resol sistemes d&#x27;equacions de 2x2 i 3x3 i genera exercicis a l&#x27;atzar</title>
+    <link>https://diarioiaeducativa.github.io/ca/2026-12-01/resolucion-de-sistemas-de-ecuaciones.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-01/resolucion-de-sistemas-de-ecuaciones.html</guid>
+    <pubDate>Wed, 02 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>«Resolución de Sistemas de Ecuaciones» permet escriure els coeficients a mà o demanar un sistema aleatori determinat, indeterminat o incompatible. S&#x27;obre al navegador, sense compte, en castellà, català i anglès.</description>
+    <media:content url="https://diarioiaeducativa.github.io/capturas/2026-12-01-resolucion-de-sistemas-de-ecuaciones.jpg" medium="image" type="image/png"><media:description>Pantalla amb el títol «Resolución de Sistemas de Ecuaciones», desplegables de mida i tipus, botons de generar aleatori i restaurar, dues files de caselles buides per a x i y i el botó Resolver.</media:description></media:content>
+  </item>
+  <item>
+    <title>Codex arreglava el wifi des de la consola; un any després, ChatGPT maneja l&#x27;escriptori</title>
+    <link>https://diarioiaeducativa.github.io/ca/2026-12-01/codex-consola-wifi-uso-del-ordenador.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-01/codex-consola-wifi-uso-del-ordenador.html</guid>
+    <pubDate>Wed, 02 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Fa un any</category>
+    <description>Al desembre de 2025 se celebrava que un agent d&#x27;IA resolgués una avaria des de la consola. Un any després, aquesta eina és a l&#x27;aplicació d&#x27;escriptori de ChatGPT, que fa clic i escriu en altres programes.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-12-01-codex-consola-wifi-uso-del-ordenador.svg" medium="image" type="image/svg+xml"><media:description>Díptic partit en dues meitats. A l&#x27;esquerra, «Des. 2025»: un monitor amb la icona d&#x27;una finestra d&#x27;ordres de text, amb el rètol «Consola». A la dreta, «Avui»: un monitor amb dues finestres d&#x27;aplicació i un punter que hi fa clic, amb el rètol «Escriptori».</media:description></media:content>
+  </item>
+  <item>
+    <title>Felip Sarroca, autor de Traces, ha anunciat que l&#x27;extensió ja està disponible en diverses llengües, entre…</title>
+    <link>https://diarioiaeducativa.github.io/ca/2026-12-01/breve-1.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-01/breve-1.html</guid>
+    <pubDate>Wed, 02 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Breus</category>
+    <description>Felip Sarroca, autor de Traces, ha anunciat que l&#x27;extensió ja està disponible en diverses llengües, entre elles castellà, anglès, francès, basc i portuguès, després d&#x27;una petició del grup.</description>
+  </item>
+  <item>
+    <title>Un membre comparteix un llibre interactiu d&#x27;electricitat en 3D a Eduvers, la plataforma de simulacions que…</title>
+    <link>https://diarioiaeducativa.github.io/ca/2026-12-01/breve-2.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-01/breve-2.html</guid>
+    <pubDate>Wed, 02 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Breus</category>
+    <description>Un membre comparteix un llibre interactiu d&#x27;electricitat en 3D a Eduvers, la plataforma de simulacions que el diari va presentar l&#x27;11 de novembre; la pàgina no indica el seu autor.</description>
+  </item>
+  <item>
     <title>Un desenvolupador munta a casa una fàbrica de programari amb agents en màquines virtuals</title>
     <link>https://diarioiaeducativa.github.io/ca/2026-11-30/fabrica-software-agentes.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-11-30/fabrica-software-agentes.html</guid>
@@ -401,50 +444,6 @@
     <category>Vibe coding</category>
     <description>Felip Sarroca i Gil explica que el seu ordinador no obre Blender, però que Codex sí que el maneja i li ha generat models 3D per a la seva web de 4t d&#x27;ESO.</description>
     <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-11-14-revolucion-industrial-blender-codex.svg" medium="image" type="image/svg+xml"><media:description>Esquema d&#x27;esquerra a dreta: un globus de diàleg rotulat «Petició» porta a un engranatge rotulat «Codex + Blender», que porta a un cub amb tres punts rotulat «Model 3D»; una fletxa vermella corba, rotulada «Més realisme», torna del model a la petició.</media:description></media:content>
-  </item>
-  <item>
-    <title>GeoBreath guia exercicis de respiració amb figures geomètriques i ritme ajustable</title>
-    <link>https://diarioiaeducativa.github.io/ca/2026-11-14/breath-ejercicio-de-respiracion-guiada-p.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-11-14/breath-ejercicio-de-respiracion-guiada-p.html</guid>
-    <pubDate>Sun, 15 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>L&#x27;aplicació de Luis Vilela Acuña marca amb una figura animada quan inspirar, aguantar i exhalar. S&#x27;obre al navegador, sense instal·lar res, i està en sis llengües.</description>
-    <media:content url="https://diarioiaeducativa.github.io/capturas/2026-11-14-breath-ejercicio-de-respiracion-guiada-p.jpg" medium="image" type="image/png"><media:description>Pantalla de GeoBreath amb un quadrat en què un punt en recorre els costats, la indicació «Inspira» al centre, els comptadors de sessió i cicles i el selector de figura i segons per costat.</media:description></media:content>
-  </item>
-  <item>
-    <title>Un editor web permet dissenyar cromos col·leccionables de fauna i flora per a l&#x27;aula</title>
-    <link>https://diarioiaeducativa.github.io/ca/2026-11-14/generador-de-cromos-para-gamificacion-ed.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-11-14/generador-de-cromos-para-gamificacion-ed.html</guid>
-    <pubDate>Sun, 15 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>El Generador de Cromos Eco-Duel, creat per David Cordones, ofereix un formulari per compondre targetes amb dades d&#x27;animals i plantes, amb una col·lecció per curs, des d&#x27;1r de Primària fins a 2n de Batxillerat.</description>
-    <media:content url="https://diarioiaeducativa.github.io/capturas/2026-11-14-generador-de-cromos-para-gamificacion-ed.jpg" medium="image" type="image/png"><media:description>Editor de cromos amb el formulari a l&#x27;esquerra i, a la dreta, un cromo de fauna anomenat Senglar amb mida 7, nivell 3 i velocitat 5, i els botons Descarregar i Copiar a sobre.</media:description></media:content>
-  </item>
-  <item>
-    <title>Eduvers, la plataforma de simulacions que el diari va presentar el 12 de novembre, té una simulació 3D per…</title>
-    <link>https://diarioiaeducativa.github.io/ca/2026-11-14/breve-1.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-11-14/breve-1.html</guid>
-    <pubDate>Sun, 15 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Breus</category>
-    <description>Eduvers, la plataforma de simulacions que el diari va presentar el 12 de novembre, té una simulació 3D per preparar una dissolució de NaOH i valorar l&#x27;acidesa del vinagre, segons la seva descripció.</description>
-  </item>
-  <item>
-    <title>Normativa de conservatoris, indicadors i jocs d&#x27;aula, nous al repositori</title>
-    <link>https://diarioiaeducativa.github.io/ca/2026-11-13/semana-del-repositorio.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-11-13/semana-del-repositorio.html</guid>
-    <pubDate>Sat, 14 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>El Repositori de recursos de Vibe Coding Educativo suma aquesta setmana 25 recursos: 13 es presenten aquí i 12 ja van tenir el seu article.</description>
-    <media:content url="https://diarioiaeducativa.github.io/capturas/2026-11-13-legis-cpmdem.jpg" medium="image" type="image/png"><media:description>Portada del catàleg Legis CPMDEM amb un cercador, filtres de vigència i categories de normativa, i les primeres fitxes de decrets i ordres.</media:description></media:content>
-  </item>
-  <item>
-    <title>Atlas en xogo, un joc de mapes en gallec, se suma a les aplicacions d&#x27;EDUmind</title>
-    <link>https://diarioiaeducativa.github.io/ca/2026-11-13/atlas-en-xogo.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-11-13/atlas-en-xogo.html</guid>
-    <pubDate>Sat, 14 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>Una nova aplicació de geografia interactiva en gallec s&#x27;ha compartit a Vibe Coding Educativo. La descripció completa dels seus modes de joc no s&#x27;ha pogut comprovar.</description>
-    <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-11-13-atlas-en-xogo.svg" medium="image" type="image/svg+xml"><media:description>Una finestra de navegador amb un mapa i el rètol «Atlas en xogo»; a l&#x27;esquerra, una lupa amb un més, rotulada «Zoom»; a la dreta, un globus terraqüi amb el rètol «Vista 3D».</media:description></media:content>
   </item>
 </channel>
 </rss>

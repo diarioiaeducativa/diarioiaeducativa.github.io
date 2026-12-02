@@ -9,6 +9,49 @@
   <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Educational AI Daily · Vibe Coding Educativo</title><link>https://diarioiaeducativa.github.io/en/</link></image>
   <item>
+    <title>A prompt asks for a 3D web page explaining how an engine turns fuel into motion</title>
+    <link>https://diarioiaeducativa.github.io/en/2026-12-01/prompt-motor-3d.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-01/prompt-motor-3d.html</guid>
+    <pubDate>Wed, 02 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>A group member shared the full text of the brief they gave an AI to generate the page, which uses three.js and works without installing anything.</description>
+    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-12-01-prompt-motor-3d.svg" medium="image" type="image/svg+xml"><media:description>Four engine cylinders with their pistons at different heights, labelled “Intake”, “Compression”, “Combustion” (the third, in blue) and “Exhaust”, joined by connecting rods to a crankshaft labelled “Crankshaft”.</media:description></media:content>
+  </item>
+  <item>
+    <title>An app solves 2x2 and 3x3 systems of equations and generates random exercises</title>
+    <link>https://diarioiaeducativa.github.io/en/2026-12-01/resolucion-de-sistemas-de-ecuaciones.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-01/resolucion-de-sistemas-de-ecuaciones.html</guid>
+    <pubDate>Wed, 02 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>“Resolución de Sistemas de Ecuaciones” lets users type in the coefficients by hand or ask for a random system that is determinate, indeterminate or inconsistent. It opens in the browser, with no account, in Spanish, Catalan and English.</description>
+    <media:content url="https://diarioiaeducativa.github.io/capturas/2026-12-01-resolucion-de-sistemas-de-ecuaciones.jpg" medium="image" type="image/png"><media:description>Screen with the title “Resolución de Sistemas de Ecuaciones”, drop-down menus for size and type, buttons to generate a random system and to reset, two rows of empty boxes for x and y, and the Resolver (Solve) button.</media:description></media:content>
+  </item>
+  <item>
+    <title>Codex fixed the wifi from the command line; a year on, ChatGPT operates the desktop</title>
+    <link>https://diarioiaeducativa.github.io/en/2026-12-01/codex-consola-wifi-uso-del-ordenador.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-01/codex-consola-wifi-uso-del-ordenador.html</guid>
+    <pubDate>Wed, 02 Dec 2026 06:00:00 +0000</pubDate>
+    <category>A year ago</category>
+    <description>In December 2025, people were celebrating an AI agent that solved a fault from the command line. A year on, that tool is in ChatGPT’s desktop app, which clicks and types in other programs.</description>
+    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-12-01-codex-consola-wifi-uso-del-ordenador.svg" medium="image" type="image/svg+xml"><media:description>Diptych in two halves. On the left, “Dec. 2025”: a monitor with the icon of a text-command window, labelled “Command line”. On the right, “Today”: a monitor with two app windows and a pointer clicking on them, labelled “Desktop”.</media:description></media:content>
+  </item>
+  <item>
+    <title>Felip Sarroca, author of Traces, has announced that the extension is now available in several languages,…</title>
+    <link>https://diarioiaeducativa.github.io/en/2026-12-01/breve-1.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-01/breve-1.html</guid>
+    <pubDate>Wed, 02 Dec 2026 06:00:00 +0000</pubDate>
+    <category>In brief</category>
+    <description>Felip Sarroca, author of Traces, has announced that the extension is now available in several languages, including Spanish, English, French, Basque and Portuguese, following a request from the group.</description>
+  </item>
+  <item>
+    <title>A member shares an interactive 3D electricity book on Eduvers, the simulations platform that the paper…</title>
+    <link>https://diarioiaeducativa.github.io/en/2026-12-01/breve-2.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-01/breve-2.html</guid>
+    <pubDate>Wed, 02 Dec 2026 06:00:00 +0000</pubDate>
+    <category>In brief</category>
+    <description>A member shares an interactive 3D electricity book on Eduvers, the simulations platform that the paper presented on 11 November; the page does not name its author.</description>
+  </item>
+  <item>
     <title>A developer builds a home software factory with agents in virtual machines</title>
     <link>https://diarioiaeducativa.github.io/en/2026-11-30/fabrica-software-agentes.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-11-30/fabrica-software-agentes.html</guid>
@@ -401,50 +444,6 @@
     <category>Vibe coding</category>
     <description>Felip Sarroca i Gil says his computer cannot open Blender, but Codex can operate it, and it has generated 3D models for his website for fourth-year ESO students.</description>
     <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-11-14-revolucion-industrial-blender-codex.svg" medium="image" type="image/svg+xml"><media:description>A diagram from left to right: a speech bubble labelled “Request” leads to a cog labelled “Codex + Blender”, which leads to a cube with three dots labelled “3D model”; a curved red arrow, labelled “More realism”, returns from the model to the request.</media:description></media:content>
-  </item>
-  <item>
-    <title>GeoBreath guides breathing exercises with geometric shapes and an adjustable rhythm</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-11-14/breath-ejercicio-de-respiracion-guiada-p.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-11-14/breath-ejercicio-de-respiracion-guiada-p.html</guid>
-    <pubDate>Sun, 15 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>Luis Vilela Acuña&#x27;s app uses an animated shape to show when to breathe in, hold and breathe out. It opens in the browser, with nothing to install, and is available in six languages.</description>
-    <media:content url="https://diarioiaeducativa.github.io/capturas/2026-11-14-breath-ejercicio-de-respiracion-guiada-p.jpg" medium="image" type="image/png"><media:description>GeoBreath screen with a square along whose sides a dot travels, the prompt “Inspira” in the centre, the session and cycle counters and the selector for shape and seconds per side.</media:description></media:content>
-  </item>
-  <item>
-    <title>A web editor lets teachers design collectable fauna and flora cards for the classroom</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-11-14/generador-de-cromos-para-gamificacion-ed.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-11-14/generador-de-cromos-para-gamificacion-ed.html</guid>
-    <pubDate>Sun, 15 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>The Eco-Duel Card Generator, created by David Cordones, offers a form for composing cards with data on animals and plants, with one collection per school year, from the first year of primary to the second year of Bachillerato.</description>
-    <media:content url="https://diarioiaeducativa.github.io/capturas/2026-11-14-generador-de-cromos-para-gamificacion-ed.jpg" medium="image" type="image/png"><media:description>Card editor with the form on the left and, on the right, a fauna card called Senglar with size 7, level 3 and speed 5, and the buttons Descarregar and Copiar above it.</media:description></media:content>
-  </item>
-  <item>
-    <title>Eduvers, the simulation platform that the paper presented on 12 November, has a 3D simulation for…</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-11-14/breve-1.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-11-14/breve-1.html</guid>
-    <pubDate>Sun, 15 Nov 2026 06:00:00 +0000</pubDate>
-    <category>In brief</category>
-    <description>Eduvers, the simulation platform that the paper presented on 12 November, has a 3D simulation for preparing a NaOH solution and measuring the acidity of vinegar, according to its description.</description>
-  </item>
-  <item>
-    <title>Conservatoire regulations, indicators and classroom games, new in the repository</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-11-13/semana-del-repositorio.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-11-13/semana-del-repositorio.html</guid>
-    <pubDate>Sat, 14 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>The Vibe Coding Educativo resource repository adds 25 resources this week: 13 are presented here and 12 have already had their own article.</description>
-    <media:content url="https://diarioiaeducativa.github.io/capturas/2026-11-13-legis-cpmdem.jpg" medium="image" type="image/png"><media:description>Home page of the Legis CPMDEM catalogue with a search box, filters for validity and categories of regulation, and the first entries for decrees and orders.</media:description></media:content>
-  </item>
-  <item>
-    <title>Atlas en xogo, a map game in Galician, joins EDUmind’s apps</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-11-13/atlas-en-xogo.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-11-13/atlas-en-xogo.html</guid>
-    <pubDate>Sat, 14 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>A new interactive geography app in Galician has been shared in Vibe Coding Educativo. A full description of its game modes could not be checked.</description>
-    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-11-13-atlas-en-xogo.svg" medium="image" type="image/svg+xml"><media:description>A browser window with a map and the label “Atlas en xogo”; to its left, a magnifying glass with a plus sign, labelled “Zoom”; to its right, a globe labelled “3D view”.</media:description></media:content>
   </item>
 </channel>
 </rss>

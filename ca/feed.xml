@@ -9,6 +9,75 @@
   <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Diari d&#x27;IA Educativa</title><link>https://diarioiaeducativa.github.io/ca/</link></image>
   <item>
+    <title>L&#x27;INE publica una eina perquè els assistents d&#x27;IA consultin les seves estadístiques</title>
+    <link>https://diarioiaeducativa.github.io/ca/2026-12-01/ine-mcp-agentes.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-01/ine-mcp-agentes.html</guid>
+    <pubDate>Wed, 02 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Institucions i empreses</category>
+    <description>L&#x27;Instituto Nacional de Estadística ha anunciat una eina que connecta assistents d&#x27;IA amb les seves taules oficials. De moment cal instal·lar-la a l&#x27;ordinador propi.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-12-01-ine-mcp-agentes.svg" medium="image" type="image/svg+xml"><media:description>Esquema d&#x27;esquerra a dreta: un globus de xat amb el rètol «Pregunta», una taula amb el rètol «Taula de l&#x27;INE», un document amb una marca de verificació i el rètol «Cita la taula», i una lupa vermella amb el rètol «Comprovar».</media:description></media:content>
+  </item>
+  <item>
+    <title>Una indicació demana un web 3D que explica com un motor converteix combustible en moviment</title>
+    <link>https://diarioiaeducativa.github.io/ca/2026-12-01/prompt-motor-3d.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-01/prompt-motor-3d.html</guid>
+    <pubDate>Wed, 02 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>Un membre del grup va compartir el text complet de l&#x27;encàrrec que va donar a una IA per generar la pàgina, que fa servir three.js i funciona sense instal·lar res.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-12-01-prompt-motor-3d.svg" medium="image" type="image/svg+xml"><media:description>Quatre cilindres d&#x27;un motor amb el seu pistó a diferent altura, rotulats «Admissió», «Compressió», «Explosió» (en blau, el tercer) i «Escapament», units per bieles a un cigonyal amb el rètol «Cigonyal».</media:description></media:content>
+  </item>
+  <item>
+    <title>Una aplicació resol sistemes d&#x27;equacions de 2x2 i 3x3 i genera exercicis a l&#x27;atzar</title>
+    <link>https://diarioiaeducativa.github.io/ca/2026-12-01/resolucion-de-sistemas-de-ecuaciones.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-01/resolucion-de-sistemas-de-ecuaciones.html</guid>
+    <pubDate>Wed, 02 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>«Resolución de Sistemas de Ecuaciones» permet escriure els coeficients a mà o demanar un sistema aleatori determinat, indeterminat o incompatible. S&#x27;obre al navegador, sense compte, en castellà, català i anglès.</description>
+    <media:content url="https://diarioiaeducativa.github.io/capturas/2026-12-01-resolucion-de-sistemas-de-ecuaciones.jpg" medium="image" type="image/png"><media:description>Pantalla amb el títol «Resolución de Sistemas de Ecuaciones», desplegables de mida i tipus, botons de generar aleatori i restaurar, dues files de caselles buides per a x i y i el botó Resolver.</media:description></media:content>
+  </item>
+  <item>
+    <title>Mistral publica Clipstral, un model obert per cercar en vídeos i imatges amb text</title>
+    <link>https://diarioiaeducativa.github.io/ca/2026-12-01/clipstral-mistral.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-01/clipstral-mistral.html</guid>
+    <pubDate>Wed, 02 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Multimèdia</category>
+    <description>El model representa imatges, vídeos i text en diverses llengües d&#x27;una mateixa manera que permet comparar-los entre ells, de manera que es pot cercar un clip descrivint el que es veu.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-12-01-clipstral-mistral.svg" medium="image" type="image/svg+xml"><media:description>Tres icones, una cinta de vídeo amb el rètol «Vídeo», una imatge amb el rètol «Imatge» i un globus amb el rètol «Text», porten a un cercle blau amb punts i el rètol «Mateix espai», i d&#x27;allà a una lupa vermella amb el rètol «Clip trobat».</media:description></media:content>
+  </item>
+  <item>
+    <title>La formació docent en IA hauria d&#x27;ensenyar també quan cal deixar d&#x27;automatitzar</title>
+    <link>https://diarioiaeducativa.github.io/ca/2026-12-01/formacion-docente-ia-autonomia.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-01/formacion-docente-ia-autonomia.html</guid>
+    <pubDate>Wed, 02 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Opinió</category>
+    <description>Preparar una activitat per a demà i deixar-la a punt perquè s&#x27;actualitzi cada divendres són encàrrecs diferents. Saber justificar quin dels dos convé a una classe mereix tant d&#x27;espai en un curs com aprendre a posar-lo en marxa.</description>
+  </item>
+  <item>
+    <title>Codex arreglava el wifi des de la consola; un any després, ChatGPT maneja l&#x27;escriptori</title>
+    <link>https://diarioiaeducativa.github.io/ca/2026-12-01/codex-consola-wifi-uso-del-ordenador.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-01/codex-consola-wifi-uso-del-ordenador.html</guid>
+    <pubDate>Wed, 02 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Fa un any</category>
+    <description>Al desembre de 2025 se celebrava que un agent d&#x27;IA resolgués una avaria des de la consola. Un any després, aquesta eina és a l&#x27;aplicació d&#x27;escriptori de ChatGPT, que fa clic i escriu en altres programes.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-12-01-codex-consola-wifi-uso-del-ordenador.svg" medium="image" type="image/svg+xml"><media:description>Díptic partit en dues meitats. A l&#x27;esquerra, «Des. 2025»: un monitor amb la icona d&#x27;una finestra d&#x27;ordres de text, amb el rètol «Consola». A la dreta, «Avui»: un monitor amb dues finestres d&#x27;aplicació i un punter que hi fa clic, amb el rètol «Escriptori».</media:description></media:content>
+  </item>
+  <item>
+    <title>Felip Sarroca, autor de Traces, ha anunciat que l&#x27;extensió ja està disponible en diverses llengües, entre…</title>
+    <link>https://diarioiaeducativa.github.io/ca/2026-12-01/breve-1.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-01/breve-1.html</guid>
+    <pubDate>Wed, 02 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Breus</category>
+    <description>Felip Sarroca, autor de Traces, ha anunciat que l&#x27;extensió ja està disponible en diverses llengües, entre elles castellà, anglès, francès, basc i portuguès, després d&#x27;una petició del grup.</description>
+  </item>
+  <item>
+    <title>Un membre comparteix un llibre interactiu d&#x27;electricitat en 3D a Eduvers, la plataforma de simulacions que…</title>
+    <link>https://diarioiaeducativa.github.io/ca/2026-12-01/breve-2.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-01/breve-2.html</guid>
+    <pubDate>Wed, 02 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Breus</category>
+    <description>Un membre comparteix un llibre interactiu d&#x27;electricitat en 3D a Eduvers, la plataforma de simulacions que el diari va presentar l&#x27;11 de novembre; la pàgina no indica el seu autor.</description>
+  </item>
+  <item>
     <title>L&#x27;AEPD deixa clar que amb les dades de l&#x27;alumnat el docent no decideix sol</title>
     <link>https://diarioiaeducativa.github.io/ca/2026-11-30/guia-aepd-datos-ambito-educativo.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-11-30/guia-aepd-datos-ambito-educativo.html</guid>
@@ -818,74 +887,6 @@
     <category>Fa un any</category>
     <description>Al novembre de 2025, l&#x27;entorn de programació amb agents de Google s&#x27;estrenava, gratuït i desbordat. Un any després va per la versió 2.32 i ampliar-ne l&#x27;ús exigeix subscripció.</description>
     <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-11-18-antigravity-saturado-estreno-un-ano-despues.svg" medium="image" type="image/svg+xml"><media:description>Díptic amb dues finestres iguals. A l&#x27;esquerra, «Nov. 2025»: una finestra amb un triangle d&#x27;avís i el rètol «Saturat». A la dreta, «Avui»: la mateixa finestra amb un cadenat blau i els rètols «Límits setmanals» i «Pro i Ultra».</media:description></media:content>
-  </item>
-  <item>
-    <title>Google desplega fils temporals al Mode IA del seu cercador: les preguntes d&#x27;aquestes converses no es…</title>
-    <link>https://diarioiaeducativa.github.io/ca/2026-11-18/breve-1.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-11-18/breve-1.html</guid>
-    <pubDate>Thu, 19 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Breus</category>
-    <description>Google desplega fils temporals al Mode IA del seu cercador: les preguntes d&#x27;aquestes converses no es guarden a l&#x27;historial ni influeixen en la personalització, segons el seu anunci del 17 de novembre.</description>
-  </item>
-  <item>
-    <title>Trama ja té 245 lectures en català i castellà, de 3r de primària a 1r d&#x27;ESO, segons el seu web.</title>
-    <link>https://diarioiaeducativa.github.io/ca/2026-11-18/breve-2.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-11-18/breve-2.html</guid>
-    <pubDate>Thu, 19 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Breus</category>
-    <description>Trama ja té 245 lectures en català i castellà, de 3r de primària a 1r d&#x27;ESO, segons el seu web.</description>
-  </item>
-  <item>
-    <title>ChatGPT Learn publica una guia per demanar tasques a GPT-6.2 Astra i Sol a Codex, l&#x27;assistent de…</title>
-    <link>https://diarioiaeducativa.github.io/ca/2026-11-18/breve-3.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-11-18/breve-3.html</guid>
-    <pubDate>Thu, 19 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Breus</category>
-    <description>ChatGPT Learn publica una guia per demanar tasques a GPT-6.2 Astra i Sol a Codex, l&#x27;assistent de programació d&#x27;OpenAI; la pàgina no indica data de llançament ni plans.</description>
-  </item>
-  <item>
-    <title>Kling AI anuncia Kling Image 4.0, amb imatges generades directament en resolució 8K, text en diversos…</title>
-    <link>https://diarioiaeducativa.github.io/ca/2026-11-18/breve-4.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-11-18/breve-4.html</guid>
-    <pubDate>Thu, 19 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Breus</category>
-    <description>Kling AI anuncia Kling Image 4.0, amb imatges generades directament en resolució 8K, text en diversos idiomes i fins a 10 imatges coherents entre elles a cada petició, segons el seu comunicat del 17 de novembre; no indica disponibilitat ni preus.</description>
-  </item>
-  <item>
-    <title>Gemini Notebook converteix les fonts d&#x27;un quadern en un lloc web interactiu</title>
-    <link>https://diarioiaeducativa.github.io/ca/2026-11-17/gemini-notebook-sitios.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-11-17/gemini-notebook-sitios.html</guid>
-    <pubDate>Wed, 18 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Eines</category>
-    <description>N&#x27;hi ha prou d&#x27;escriure «make me a site» al xat del quadern. Membres dels grups ja l&#x27;han provat i un ha pujat el resultat a Moodle.</description>
-    <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-11-17-gemini-notebook-sitios.svg" medium="image" type="image/svg+xml"><media:description>Esquema d&#x27;esquerra a dreta: tres documents amb el rètol «Fonts» entren en un quadern amb un globus de xat amb el rètol «make me a site»; en surt una pàgina web amb un tauler i línies de text, amb el rètol «Lloc web», que es descarrega com a arxiu «.html» i es puja a «Moodle».</media:description></media:content>
-  </item>
-  <item>
-    <title>Tres aplicacions en català: una subhasta a l&#x27;aula i dos laboratoris de densitat</title>
-    <link>https://diarioiaeducativa.github.io/ca/2026-11-17/sarroca-subhasta-densitat.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-11-17/sarroca-subhasta-densitat.html</guid>
-    <pubDate>Wed, 18 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>Felip Sarroca i Gil comparteix Subhasta, per treballar escassetat i pressupost, i Densitats i Densitat, per estudiar la flotació amb el principi d&#x27;Arquimedes.</description>
-    <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-11-17-sarroca-subhasta-densitat.svg" medium="image" type="image/svg+xml"><media:description>A l&#x27;esquerra, un martell de subhastador sobre la seva base, amb monedes, amb el rètol «Subhasta». A la dreta, un tanc amb aigua en què sura un bloc, amb una fletxa cap amunt amb el rètol «Empenta» i el rètol «Flotació».</media:description></media:content>
-  </item>
-  <item>
-    <title>Agente Clima IES analitza al navegador la temperatura i la humitat de les aules</title>
-    <link>https://diarioiaeducativa.github.io/ca/2026-11-17/agente-clima-ies.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-11-17/agente-clima-ies.html</guid>
-    <pubDate>Wed, 18 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>L&#x27;aplicació llegeix els registres de sensors i els compara amb els límits de la norma sobre llocs de treball.</description>
-    <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-11-17-agente-clima-ies.svg" medium="image" type="image/svg+xml"><media:description>Un document amb el rètol «CSV» passa a una finestra de navegador, amb el rètol «Al navegador», que conté un termòmetre amb el rètol «17–27 °C» i gotes d&#x27;aigua amb el rètol «30–70 %».</media:description></media:content>
-  </item>
-  <item>
-    <title>Google Flow retirarà el 5 de desembre Veo 3.1 Fast, Veo 3.1 Quality i Omni Flash 1.1</title>
-    <link>https://diarioiaeducativa.github.io/ca/2026-11-17/flow-retirada-veo-omni.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-11-17/flow-retirada-veo-omni.html</guid>
-    <pubDate>Wed, 18 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Multimèdia</category>
-    <description>L&#x27;ajuda de Flow recomana passar a Omni Flash 1.2 o a Veo 3.1 Lite per als projectes futurs.</description>
-    <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-11-17-flow-retirada-veo-omni.svg" medium="image" type="image/svg+xml"><media:description>Un calendari ratllat en vermell amb el rètol «5 des.» encapçala dos grups de claquetes: a l&#x27;esquerra, tres amb el rètol «Es retiren»; a la dreta, dues amb els rètols «Omni Flash 1.2» i «Veo 3.1 Lite», sota el rètol «Es mantenen».</media:description></media:content>
   </item>
 </channel>
 </rss>

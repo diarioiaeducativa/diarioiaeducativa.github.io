@@ -9,6 +9,24 @@
   <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Diari d&#x27;IA Educativa · Vibe coding</title><link>https://diarioiaeducativa.github.io/ca/</link></image>
   <item>
+    <title>Una indicació demana un web 3D que explica com un motor converteix combustible en moviment</title>
+    <link>https://diarioiaeducativa.github.io/ca/2026-12-01/prompt-motor-3d.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-01/prompt-motor-3d.html</guid>
+    <pubDate>Wed, 02 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>Un membre del grup va compartir el text complet de l&#x27;encàrrec que va donar a una IA per generar la pàgina, que fa servir three.js i funciona sense instal·lar res.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-12-01-prompt-motor-3d.svg" medium="image" type="image/svg+xml"><media:description>Quatre cilindres d&#x27;un motor amb el seu pistó a diferent altura, rotulats «Admissió», «Compressió», «Explosió» (en blau, el tercer) i «Escapament», units per bieles a un cigonyal amb el rètol «Cigonyal».</media:description></media:content>
+  </item>
+  <item>
+    <title>Una aplicació resol sistemes d&#x27;equacions de 2x2 i 3x3 i genera exercicis a l&#x27;atzar</title>
+    <link>https://diarioiaeducativa.github.io/ca/2026-12-01/resolucion-de-sistemas-de-ecuaciones.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-01/resolucion-de-sistemas-de-ecuaciones.html</guid>
+    <pubDate>Wed, 02 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>«Resolución de Sistemas de Ecuaciones» permet escriure els coeficients a mà o demanar un sistema aleatori determinat, indeterminat o incompatible. S&#x27;obre al navegador, sense compte, en castellà, català i anglès.</description>
+    <media:content url="https://diarioiaeducativa.github.io/capturas/2026-12-01-resolucion-de-sistemas-de-ecuaciones.jpg" medium="image" type="image/png"><media:description>Pantalla amb el títol «Resolución de Sistemas de Ecuaciones», desplegables de mida i tipus, botons de generar aleatori i restaurar, dues files de caselles buides per a x i y i el botó Resolver.</media:description></media:content>
+  </item>
+  <item>
     <title>Un desenvolupador munta a casa una fàbrica de programari amb agents en màquines virtuals</title>
     <link>https://diarioiaeducativa.github.io/ca/2026-11-30/fabrica-software-agentes.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-11-30/fabrica-software-agentes.html</guid>
@@ -438,24 +456,6 @@
     <category>Vibe coding</category>
     <description>Itinerancias, creada per José Luis Miralles Bono, calcula com es reparteixen les hores complementàries entre els centres d&#x27;un docent que comparteix destinació, segons les hores lectives que fa en cadascun. S&#x27;obre al navegador, en castellà i en valencià, i ofereix també un full d&#x27;Excel amb el mateix càlcul.</description>
     <media:content url="https://diarioiaeducativa.github.io/capturas/2026-11-07-itinerancias.jpg" medium="image" type="image/png"><media:description>Pestanya «Tablas» d&#x27;Itinerancias, amb selector d&#x27;hores complementàries i apartats desplegables sobre el repartiment proporcional i per blocs.</media:description></media:content>
-  </item>
-  <item>
-    <title>Incluxat trasllada al conservatori les orientacions dels informes psicopedagògics</title>
-    <link>https://diarioiaeducativa.github.io/ca/2026-11-07/incluxat-conservatorio.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-11-07/incluxat-conservatorio.html</guid>
-    <pubDate>Sun, 08 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>Un assistent d&#x27;IA adapta a l&#x27;ensenyament musical unes orientacions pensades per a centres ordinaris, amb la seva base documental publicada per poder revisar-lo.</description>
-    <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-11-07-incluxat-conservatorio.svg" medium="image" type="image/svg+xml"><media:description>Un document amb el rètol «Informe», una fletxa cap a una bombolla de xat amb el rètol «Assistent» i una altra fletxa cap a un piano amb el rètol «Conservatori».</media:description></media:content>
-  </item>
-  <item>
-    <title>Un docent substitueix la sirena del centre per un timbre musical que es gestiona des d&#x27;un full de càlcul</title>
-    <link>https://diarioiaeducativa.github.io/ca/2026-11-06/timbre-musical-escolar.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-11-06/timbre-musical-escolar.html</guid>
-    <pubDate>Sat, 07 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>David Cordones explica que, amb ajuda d&#x27;IA generativa, va muntar amb una Raspberry Pi un timbre escolar que el claustre canvia des de Google Sheets.</description>
-    <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-11-06-timbre-musical-escolar.svg" medium="image" type="image/svg+xml"><media:description>Esquema d&#x27;esquerra a dreta: un full de càlcul amb el rètol «Full de càlcul», una fletxa cap a un xip amb el rètol «Raspberry Pi» i una altra fletxa cap a un altaveu amb el rètol «Megafonia». Sota el xip, un fitxer de música amb el rètol «Carpeta MP3» i una fletxa que puja cap a la Raspberry Pi.</media:description></media:content>
   </item>
 </channel>
 </rss>

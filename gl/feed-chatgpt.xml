@@ -9,6 +9,15 @@
   <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Diario de IA Educativa · ChatGPT-IA-edu</title><link>https://diarioiaeducativa.github.io/gl/</link></image>
   <item>
+    <title>O INE publica unha ferramenta para que os asistentes de IA consulten as súas estatísticas</title>
+    <link>https://diarioiaeducativa.github.io/gl/2026-12-01/ine-mcp-agentes.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/gl/2026-12-01/ine-mcp-agentes.html</guid>
+    <pubDate>Wed, 02 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Institucións e empresas</category>
+    <description>O Instituto Nacional de Estatística anunciou unha ferramenta que conecta asistentes de IA coas súas táboas oficiais. Polo momento hai que instalala no propio ordenador.</description>
+    <media:content url="https://diarioiaeducativa.github.io/gl/ilustraciones/2026-12-01-ine-mcp-agentes.svg" medium="image" type="image/svg+xml"><media:description>Esquema de esquerda a dereita: un bocadillo de chat co rótulo «Pregunta», unha táboa co rótulo «Táboa do INE», un documento cunha marca de verificación e o rótulo «Cita a súa táboa», e unha lupa vermella co rótulo «Comprobar».</media:description></media:content>
+  </item>
+  <item>
     <title>A AEPD deixa claro que cos datos do alumnado o docente non decide só</title>
     <link>https://diarioiaeducativa.github.io/gl/2026-11-30/guia-aepd-datos-ambito-educativo.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/gl/2026-11-30/guia-aepd-datos-ambito-educativo.html</guid>
@@ -441,15 +450,6 @@
     <pubDate>Mon, 16 Nov 2026 06:00:00 +0000</pubDate>
     <category>Breves</category>
     <description>Intelética, revista de acceso aberto de IBERAMIA sobre intelixencia artificial, ética e sociedade, admite artigos en castelán, portugués e inglés.</description>
-  </item>
-  <item>
-    <title>Os detectores de IA non serven como proba e as institucións propoñen avaliar o proceso</title>
-    <link>https://diarioiaeducativa.github.io/gl/2026-11-14/detectores-ia-evaluar-proceso.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/gl/2026-11-14/detectores-ia-evaluar-proceso.html</guid>
-    <pubDate>Sun, 15 Nov 2026 06:00:00 +0000</pubDate>
-    <category>A reportaxe do domingo</category>
-    <description>Os programas que prometen descubrir se un traballo o escribiu unha intelixencia artificial equivócanse, tamén co alumnado que non a usou, e nin os seus propios fabricantes aconsellan sancionar con eles. Este reportaxe explica que din os estudos, o Regulamento europeo, a protección de datos e as guías educativas, e propón un plan sen custo para avaliar con garantías en calquera materia: declarar que usos se admiten, pedir evidencias do proceso e escoitar o alumnado.</description>
-    <media:content url="https://diarioiaeducativa.github.io/gl/ilustraciones/2026-11-14-detectores-ia-evaluar-proceso.svg" medium="image" type="image/svg+xml"><media:description>Infografía en dúas columnas. Á esquerda, baixo o rótulo «Detector», un documento cunha barra de porcentaxe e un signo de interrogación, e tres avisos (un triángulo de alerta, dous bocadillos e un recadro metade e metade) que representan falsos positivos, peor resultado nunha segunda lingua e fallos con textos mixtos; debaixo, o rótulo «Indicio, non proba». Unha frecha leva á dereita, baixo o rótulo «Proceso», onde catro pasos en escaleira cos rótulos «Usos declarados», «Borradores», «Por etapas» e «Explicación oral» conducen a unha persoa cunha balanza e o rótulo «Decide unha persoa».</media:description></media:content>
   </item>
 </channel>
 </rss>

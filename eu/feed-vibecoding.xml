@@ -9,6 +9,24 @@
   <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Hezkuntzako AA Egunkaria · Vibe coding</title><link>https://diarioiaeducativa.github.io/eu/</link></image>
   <item>
+    <title>Prompt batek motor batek erregaia mugimendu bihurtzen duen modua azaltzen duen 3D webgune bat eskatzen du</title>
+    <link>https://diarioiaeducativa.github.io/eu/2026-12-01/prompt-motor-3d.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/eu/2026-12-01/prompt-motor-3d.html</guid>
+    <pubDate>Wed, 02 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>Taldeko kide batek AA bati orria sortzeko eman zion eskaeraren testu osoa partekatu zuen; three.js erabiltzen du eta ezer instalatu gabe funtzionatzen du.</description>
+    <media:content url="https://diarioiaeducativa.github.io/eu/ilustraciones/2026-12-01-prompt-motor-3d.svg" medium="image" type="image/svg+xml"><media:description>Motor baten lau zilindro, pistoia altuera desberdinean dutenak, «Sarrera», «Konpresioa», «Eztanda» (hirugarrena, urdinez) eta «Ihesa» etiketekin, bielen bidez «Bihurkina» etiketa duen bihurkin batera lotuta.</media:description></media:content>
+  </item>
+  <item>
+    <title>Aplikazio batek 2x2 eta 3x3 ekuazio-sistemak ebazten ditu eta ariketak ausaz sortzen ditu</title>
+    <link>https://diarioiaeducativa.github.io/eu/2026-12-01/resolucion-de-sistemas-de-ecuaciones.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/eu/2026-12-01/resolucion-de-sistemas-de-ecuaciones.html</guid>
+    <pubDate>Wed, 02 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>«Resolución de Sistemas de Ecuaciones» aplikazioan koefizienteak eskuz idatz daitezke, edo sistema zehaztua, zehaztugabea edo bateraezina ausaz eskatu. Nabigatzailean irekitzen da, konturik gabe, gaztelaniaz, katalanez eta ingelesez.</description>
+    <media:content url="https://diarioiaeducativa.github.io/capturas/2026-12-01-resolucion-de-sistemas-de-ecuaciones.jpg" medium="image" type="image/png"><media:description>«Resolución de Sistemas de Ecuaciones» izenburua duen pantaila, tamainaren eta motaren menu zabalgarriak, ausaz sortzeko eta leheneratzeko botoiak, x eta y-rako kutxa hutsen bi errenkada eta Resolver botoia.</media:description></media:content>
+  </item>
+  <item>
     <title>Garatzaile batek etxean software-fabrika bat muntatu du agenteekin, makina birtualetan</title>
     <link>https://diarioiaeducativa.github.io/eu/2026-11-30/fabrica-software-agentes.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/eu/2026-11-30/fabrica-software-agentes.html</guid>
@@ -438,24 +456,6 @@
     <category>Vibe coding</category>
     <description>José Luis Miralles Bonok sortutako Itinerancias-ek kalkulatzen du nola banatzen diren osagarri-orduak destino bat partekatzen duen irakasle baten ikastetxeen artean, ikastetxe bakoitzean ematen dituen lectivo-orduen arabera. Nabigatzailean irekitzen da, gaztelaniaz eta valentziaz, eta kalkulu bera duen Excel orri bat ere eskaintzen du.</description>
     <media:content url="https://diarioiaeducativa.github.io/capturas/2026-11-07-itinerancias.jpg" medium="image" type="image/png"><media:description>Itinerancias-en «Tablas» fitxa, osagarri-orduen hautatzailearekin eta banaketa proportzionalari eta blokekakoari buruzko atal zabalgarriekin.</media:description></media:content>
-  </item>
-  <item>
-    <title>Incluxat-ek txosten psikopedagogikoen orientabideak kontserbatoriora eramaten ditu</title>
-    <link>https://diarioiaeducativa.github.io/eu/2026-11-07/incluxat-conservatorio.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/eu/2026-11-07/incluxat-conservatorio.html</guid>
-    <pubDate>Sun, 08 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>AA laguntzaile batek ikastetxe arruntetarako pentsatutako orientabide batzuk musika-irakaskuntzara egokitzen ditu, bere oinarri dokumentala argitaratuta, berrikusi ahal izateko.</description>
-    <media:content url="https://diarioiaeducativa.github.io/eu/ilustraciones/2026-11-07-incluxat-conservatorio.svg" medium="image" type="image/svg+xml"><media:description>«Txostena» errotulua duen dokumentu bat, gezi bat «Laguntzailea» errotulua duen txat-burbuila batera eta beste gezi bat «Kontserbatorioa» errotulua duen piano batera.</media:description></media:content>
-  </item>
-  <item>
-    <title>Irakasle batek ikastetxeko sirena kalkulu-orri batetik kudeatzen den txirrin musikal batekin ordezkatu du</title>
-    <link>https://diarioiaeducativa.github.io/eu/2026-11-06/timbre-musical-escolar.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/eu/2026-11-06/timbre-musical-escolar.html</guid>
-    <pubDate>Sat, 07 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>David Cordonesek kontatu du, AA sortzailearen laguntzarekin, Raspberry Pi batekin eskola-txirrina muntatu zuela eta klaustroak Google Sheets-etik aldatzen duela.</description>
-    <media:content url="https://diarioiaeducativa.github.io/eu/ilustraciones/2026-11-06-timbre-musical-escolar.svg" medium="image" type="image/svg+xml"><media:description>Ezkerretik eskuinera doan eskema: «Kalkulu-orria» errotuluko kalkulu-orri bat, «Raspberry Pi» errotuluko txip baterako gezi bat eta «Megafonia» errotuluko bozgorailu baterako beste gezi bat. Txiparen azpian, «MP3 karpeta» errotuluko musika-fitxategi bat eta Raspberry Pirantz gora doan gezi bat.</media:description></media:content>
   </item>
 </channel>
 </rss>

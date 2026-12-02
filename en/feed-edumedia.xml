@@ -9,6 +9,15 @@
   <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Educational AI Daily · EduMedia-IAG</title><link>https://diarioiaeducativa.github.io/en/</link></image>
   <item>
+    <title>Mistral releases Clipstral, an open model for searching videos and images with text</title>
+    <link>https://diarioiaeducativa.github.io/en/2026-12-01/clipstral-mistral.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-01/clipstral-mistral.html</guid>
+    <pubDate>Wed, 02 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Multimedia</category>
+    <description>The model represents images, videos and text in several languages in a single shared form that lets them be compared with one another, so a clip can be found by describing what it shows.</description>
+    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-12-01-clipstral-mistral.svg" medium="image" type="image/svg+xml"><media:description>Three icons, a film strip labelled “Video”, an image labelled “Image” and a speech bubble labelled “Text”, lead to a blue circle with dots labelled “Same space”, and from there to a red magnifying glass labelled “Clip found”.</media:description></media:content>
+  </item>
+  <item>
     <title>Gemini Notebook creates video overviews of classroom materials in more than 80 languages</title>
     <link>https://diarioiaeducativa.github.io/en/2026-11-30/gemini-notebook-resumenes-video.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-11-30/gemini-notebook-resumenes-video.html</guid>
