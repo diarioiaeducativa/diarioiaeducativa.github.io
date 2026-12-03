@@ -9,6 +9,49 @@
   <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Diario de IA Educativa · ChatGPT-IA-edu</title><link>https://diarioiaeducativa.github.io/</link></image>
   <item>
+    <title>Desde el 2 de diciembre está prohibido en la UE generar con IA deepfakes sexuales</title>
+    <link>https://diarioiaeducativa.github.io/2026-12-02/prohibicion-deepfakes-sexuales.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-02/prohibicion-deepfakes-sexuales.html</guid>
+    <pubDate>Thu, 03 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Instituciones y empresas</category>
+    <description>La prohibición alcanza a los sistemas que crean imágenes íntimas de una persona identificable sin su consentimiento y a los que generan material de abuso sexual infantil.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-12-02-prohibicion-deepfakes-sexuales.svg" medium="image" type="image/svg+xml"><media:description>Dibujo con un calendario rotulado «2 de diciembre» y, a su lado, un rostro dentro de un círculo tachado en rojo, rotulado «Imagen íntima falsa». Debajo, «Crear o alterar» con una flecha hacia «Infracción», y la nota «No hace falta compartirlo».</media:description></media:content>
+  </item>
+  <item>
+    <title>Los Dots de ChatGPT, agentes que trabajan en la nube, llegan a España con Plus y Pro</title>
+    <link>https://diarioiaeducativa.github.io/2026-12-02/dots-chatgpt-espana.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-02/dots-chatgpt-espana.html</guid>
+    <pubDate>Thu, 03 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Herramientas</category>
+    <description>OpenAI los presentó el 29 de septiembre, y en Europa no se podían usar durante unos dos meses.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-12-02-dots-chatgpt-espana.svg" medium="image" type="image/svg+xml"><media:description>Dibujo de una persona rotulada «Plus y Pro» con una flecha hacia una nube con una pantalla dentro, rotulada «Agente en la nube», y otra flecha hacia un documento con una marca de verificación, rotulado «Tarea hecha».</media:description></media:content>
+  </item>
+  <item>
+    <title>Vilamussol muestra en directo a agentes de IA como vecinos de un pueblo dibujado</title>
+    <link>https://diarioiaeducativa.github.io/2026-12-02/vilamussol-pueblo-agentes.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-02/vilamussol-pueblo-agentes.html</guid>
+    <pubDate>Thu, 03 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>Juan José de Haro, que firma este diario, ha publicado una web que representa a sus agentes como habitantes de un pueblo, con sus casas, una crónica de lo que hacen y reuniones semanales.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-12-02-vilamussol-pueblo-agentes.svg" medium="image" type="image/svg+xml"><media:description>Dibujo de un pueblo con cuatro casas en una calle y, en el centro, un grupo de personas; arriba, «Vecinos: agentes de IA», debajo del grupo «Reunión del lunes» y, junto a un ojo rojo, «En directo».</media:description></media:content>
+  </item>
+  <item>
+    <title>Amazon publica Ergo, un modelo de pesos abiertos (que se puede ejecutar en los propios equipos y adaptar…</title>
+    <link>https://diarioiaeducativa.github.io/2026-12-02/breve-1.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-02/breve-1.html</guid>
+    <pubDate>Thu, 03 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Breves</category>
+    <description>Amazon publica Ergo, un modelo de pesos abiertos (que se puede ejecutar en los propios equipos y adaptar con datos propios) para programar con agentes. Las cifras de rendimiento que da son de la propia empresa.</description>
+  </item>
+  <item>
+    <title>El Govern de Cataluña y las universidades estudian un plan de formación en IA para toda la comunidad…</title>
+    <link>https://diarioiaeducativa.github.io/2026-12-02/breve-2.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-02/breve-2.html</guid>
+    <pubDate>Thu, 03 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Breves</category>
+    <description>El Govern de Cataluña y las universidades estudian un plan de formación en IA para toda la comunidad universitaria, que podría empezar en septiembre de 2027.</description>
+  </item>
+  <item>
     <title>El INE publica una herramienta para que los asistentes de IA consulten sus estadísticas</title>
     <link>https://diarioiaeducativa.github.io/2026-12-01/ine-mcp-agentes.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-01/ine-mcp-agentes.html</guid>
@@ -406,50 +449,6 @@
     <pubDate>Wed, 18 Nov 2026 06:00:00 +0000</pubDate>
     <category>Breves</category>
     <description>Corea del Sur revisará todas las gafas en el examen de acceso a la universidad (Suneung) tras confesar el número uno del examen de contador tributario que usó una microcámara y una IA generativa para copiar. Según The Next Web, el examen lo hacen más de 500.000 estudiantes en 1.300 centros.</description>
-  </item>
-  <item>
-    <title>El INTEF actualiza su guía de IA en educación con diez principios éticos y un plan por fases para que los centros la incorporen</title>
-    <link>https://diarioiaeducativa.github.io/2026-11-16/intef-guia-ia-v2.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-11-16/intef-guia-ia-v2.html</guid>
-    <pubDate>Tue, 17 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Biblioteca</category>
-    <description>La versión 2.0 de la guía del Ministerio de Educación, publicada en septiembre de 2026, ordena el uso de la IA en tres perfiles (alumnado, profesorado y centro) y añade anexos listos para el aula.</description>
-    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-11-16-intef-guia-ia-v2.svg" medium="image" type="image/svg+xml"><media:description>Tres tarjetas con una figura humana, rotuladas «Alumnado», «Profesorado» y «Centro», apoyadas en una base rotulada «Tres perfiles»; sobre la tarjeta del centro sube una escalera de siete peldaños rotulada «Siete fases» que acaba en un círculo con una flecha de revisión.</media:description></media:content>
-  </item>
-  <item>
-    <title>Suspensos por estudiar con apuntes de ChatGPT; hoy Cataluña tiene 45 orientaciones de uso</title>
-    <link>https://diarioiaeducativa.github.io/2026-11-16/apuntes-erroneos-chatgpt-orientaciones-cataluna.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-11-16/apuntes-erroneos-chatgpt-orientaciones-cataluna.html</guid>
-    <pubDate>Tue, 17 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Hace un año</category>
-    <description>En noviembre de 2025, un profesor catalán contaba que había suspendido a alumnos que estudiaron con apuntes erróneos hechos con ChatGPT, y el grupo reclamaba alfabetización y normas. Un año después, el Departament d’Educació ha fijado cómo debe entrar la IA en los centros.</description>
-    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-11-16-apuntes-erroneos-chatgpt-orientaciones-cataluna.svg" medium="image" type="image/svg+xml"><media:description>Díptico partido por una línea vertical. A la izquierda, «Nov. 2025»: un documento tachado con una equis, con el rótulo «Apuntes erróneos». A la derecha, «Hoy»: el mismo documento marcado con una señal de verificación en azul, con el rótulo «45 orientaciones».</media:description></media:content>
-  </item>
-  <item>
-    <title>Declarar el uso de IA: un docente pide a los centros aclarar qué usos son aceptables</title>
-    <link>https://diarioiaeducativa.github.io/2026-11-15/declarar-uso-ia-transparencia.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-11-15/declarar-uso-ia-transparencia.html</guid>
-    <pubDate>Mon, 16 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Debates</category>
-    <description>Un docente plantea si los centros, muy centrados en detectar trabajos generados con IA, explican con suficiente claridad qué usos son aceptables y cómo declararlos.</description>
-    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-11-15-declarar-uso-ia-transparencia.svg" medium="image" type="image/svg+xml"><media:description>Esquema con la pregunta «¿Qué usos valen?» en lo alto. A la izquierda, un documento con una flecha azul que lleva a una balanza, bajo el rótulo «Proceso declarado». A la derecha, un documento con una flecha que lleva a una interrogación roja, bajo el rótulo «Proceso oculto».</media:description></media:content>
-  </item>
-  <item>
-    <title>Contrastar varias IA era un truco casero; hoy Perplexity lo hace en una sola consulta</title>
-    <link>https://diarioiaeducativa.github.io/2026-11-15/contrastar-varias-ia-model-council.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-11-15/contrastar-varias-ia-model-council.html</guid>
-    <pubDate>Mon, 16 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Hace un año</category>
-    <description>En noviembre de 2025, para fiarse de una respuesta se recomendaba preguntar a dos o tres inteligencias artificiales y usar otra para buscar las discrepancias. En febrero de 2026, Perplexity convirtió ese método en una función.</description>
-    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-11-15-contrastar-varias-ia-model-council.svg" medium="image" type="image/svg+xml"><media:description>Díptico partido por una línea vertical. A la izquierda, «Nov. 2025»: tres respuestas de tres IA que una persona, dibujada con cabeza y hombros y rotulada «A mano», compara. A la derecha, «Hoy»: las mismas tres respuestas entran en un único recuadro azul con dos zonas, «Coinciden», con una marca de verificación, y «Difieren».</media:description></media:content>
-  </item>
-  <item>
-    <title>Intelética, revista de acceso abierto de IBERAMIA sobre inteligencia artificial, ética y sociedad, admite…</title>
-    <link>https://diarioiaeducativa.github.io/2026-11-15/breve-2.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-11-15/breve-2.html</guid>
-    <pubDate>Mon, 16 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Breves</category>
-    <description>Intelética, revista de acceso abierto de IBERAMIA sobre inteligencia artificial, ética y sociedad, admite artículos en castellano, portugués e inglés.</description>
   </item>
 </channel>
 </rss>

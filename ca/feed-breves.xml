@@ -9,6 +9,38 @@
   <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Diari d&#x27;IA Educativa · Breus</title><link>https://diarioiaeducativa.github.io/ca/</link></image>
   <item>
+    <title>Amazon publica Ergo, un model de pesos oberts (que es pot executar als propis equips i adaptar amb dades…</title>
+    <link>https://diarioiaeducativa.github.io/ca/2026-12-02/breve-1.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-02/breve-1.html</guid>
+    <pubDate>Thu, 03 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Breus</category>
+    <description>Amazon publica Ergo, un model de pesos oberts (que es pot executar als propis equips i adaptar amb dades pròpies) per programar amb agents. Les xifres de rendiment que dona són de la mateixa empresa.</description>
+  </item>
+  <item>
+    <title>El Govern de Catalunya i les universitats estudien un pla de formació en IA per a tota la comunitat…</title>
+    <link>https://diarioiaeducativa.github.io/ca/2026-12-02/breve-2.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-02/breve-2.html</guid>
+    <pubDate>Thu, 03 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Breus</category>
+    <description>El Govern de Catalunya i les universitats estudien un pla de formació en IA per a tota la comunitat universitària, que podria començar el setembre de 2027.</description>
+  </item>
+  <item>
+    <title>Un membre del grup va afegir a la indicació del motor 3D la narrativa de les escenes i un botó…</title>
+    <link>https://diarioiaeducativa.github.io/ca/2026-12-02/breve-3.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-02/breve-3.html</guid>
+    <pubDate>Thu, 03 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Breus</category>
+    <description>Un membre del grup va afegir a la indicació del motor 3D la narrativa de les escenes i un botó d&#x27;auditoria, i va obtenir, amb vídeo, un bessó digital: una simulació d&#x27;un equip real. El botó comprova pas a pas que la simulació es comporta com aquest equip.</description>
+  </item>
+  <item>
+    <title>El Generador de Mitjos Grups ja té versió multilingüe a la mateixa adreça.</title>
+    <link>https://diarioiaeducativa.github.io/ca/2026-12-02/breve-4.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-02/breve-4.html</guid>
+    <pubDate>Thu, 03 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Breus</category>
+    <description>El Generador de Mitjos Grups ja té versió multilingüe a la mateixa adreça. El seu autor, David Cordones, demana que l&#x27;avisin d&#x27;errors.</description>
+  </item>
+  <item>
     <title>Felip Sarroca, autor de Traces, ha anunciat que l&#x27;extensió ja està disponible en diverses llengües, entre…</title>
     <link>https://diarioiaeducativa.github.io/ca/2026-12-01/breve-1.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-01/breve-1.html</guid>
@@ -375,38 +407,6 @@
     <pubDate>Mon, 02 Nov 2026 06:00:00 +0000</pubDate>
     <category>Breus</category>
     <description>El client d&#x27;accés compartit de rclone a Google Drive deixarà de funcionar el 2026, segons la seva documentació (en anglès). Crear-ne un de propi, que a més evita el límit de consultes compartit, es considera ja obligatori.</description>
-  </item>
-  <item>
-    <title>La UVic-UCC va coorganitzar a Lleida una jornada sobre integritat en l&#x27;activitat docent i la IA.</title>
-    <link>https://diarioiaeducativa.github.io/ca/2026-11-01/breve-2.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-11-01/breve-2.html</guid>
-    <pubDate>Mon, 02 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Breus</category>
-    <description>La UVic-UCC va coorganitzar a Lleida una jornada sobre integritat en l&#x27;activitat docent i la IA. La notícia de la universitat no recull conclusions concretes.</description>
-  </item>
-  <item>
-    <title>Sincronitzar carpetes no és fer còpia de seguretat, va recordar un fil sobre Syncthing.</title>
-    <link>https://diarioiaeducativa.github.io/ca/2026-10-31/breve-1.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-10-31/breve-1.html</guid>
-    <pubDate>Sun, 01 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Breus</category>
-    <description>Sincronitzar carpetes no és fer còpia de seguretat, va recordar un fil sobre Syncthing. L&#x27;INCIBE recomana la regla 3-2-1: tres còpies, en dos suports diferents i una d&#x27;elles fora de casa.</description>
-  </item>
-  <item>
-    <title>Al grup es va distingir el vibe coding, crear recursos digitals amb IA i llenguatge natural, de la IA…</title>
-    <link>https://diarioiaeducativa.github.io/ca/2026-10-30/breve-1.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-10-30/breve-1.html</guid>
-    <pubDate>Sat, 31 Oct 2026 06:00:00 +0000</pubDate>
-    <category>Breus</category>
-    <description>Al grup es va distingir el vibe coding, crear recursos digitals amb IA i llenguatge natural, de la IA agèntica, que persegueix objectius de manera autònoma. És una explicació d&#x27;ús corrent, no una definició oficial.</description>
-  </item>
-  <item>
-    <title>L&#x27;AEPD va publicar el 27 d&#x27;octubre un decàleg per a qui fa servir assistents i agents d&#x27;IA.</title>
-    <link>https://diarioiaeducativa.github.io/ca/2026-10-28/breve-1.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-10-28/breve-1.html</guid>
-    <pubDate>Thu, 29 Oct 2026 06:00:00 +0000</pubDate>
-    <category>Breus</category>
-    <description>L&#x27;AEPD va publicar el 27 d&#x27;octubre un decàleg per a qui fa servir assistents i agents d&#x27;IA. Recomana que l&#x27;agent prepari i la persona aprovi, amb els permisos justos i confirmació abans d&#x27;enviar, compartir o pagar.</description>
   </item>
 </channel>
 </rss>

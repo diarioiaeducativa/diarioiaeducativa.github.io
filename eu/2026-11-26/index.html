@@ -28,6 +28,7 @@ if(c&&ahora-c>34128000000){var v=JSON.parse(s.getItem('diario.visita')||'null');
 if(v&&ahora-v.t<18e5)s.setItem('diario.visita',JSON.stringify(v));}
 if(!c&&s.getItem('diario.visita')!==null)s.setItem('diario.desde',ahora);
 var t=s.getItem('sala.tema');if(t)document.documentElement.dataset.theme=t;
+var a=s.getItem('diario.letra');if(/^[234]$/.test(a))document.documentElement.dataset.letra=a;
 if(/^android-app:\/\/io\.github\.diarioiaeducativa/.test(document.referrer))sessionStorage.setItem('diario.app','1');})();}catch(_){}</script>
 <script>try{if(localStorage.getItem('diario.columnas')==='una')document.documentElement.classList.add('una-columna');}catch(_){}</script>
 
@@ -49,8 +50,8 @@ if(nueva||cuenta)navigator.sendBeacon('https://bilateria.org/app/diario-ia-educa
 <meta name="apple-mobile-web-app-title" content="AA Egunkaria">
 <meta name="theme-color" content="#16181d">
 <link rel="stylesheet" href="../../fuentes.css?v=e8b00d22">
-<link rel="stylesheet" href="../../comun.css?v=ef1b4876">
-<link rel="stylesheet" href="../../diario.css?v=86c6c213">
+<link rel="stylesheet" href="../../comun.css?v=041cd2c3">
+<link rel="stylesheet" href="../../diario.css?v=eb395a6f">
 </head>
 <body class="pag-portada">
 <a class="saltar" href="#contenido">Joan edukira</a>
@@ -58,7 +59,7 @@ if(nueva||cuenta)navigator.sendBeacon('https://bilateria.org/app/diario-ia-educa
   <div class="cabecera-fila">
     <span class="cuando"><time datetime="2026-11-27">2026ko azaroaren 27a, ostirala</time></span>
     <span class="edicion-num"><span class="anyo">I. urtea</span><span class="numero"><span class="solo-lector">Zenbakia </span><span aria-hidden="true">Zk.&nbsp;</span><b>26</b></span></span>
-    <div class="controles"><a class="ico-papel" href="../2026-11-26/papel.html?imprimir=1" title="Paperezko edizioa" aria-label="Paperezko edizioa"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><path d="M6 9V3a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v6"/><rect x="6" y="14" width="12" height="8" rx="1"/></svg></a><a class="ico-video" href="../videos.html" title="Bideoak" aria-label="Bideoak"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 9.003a1 1 0 0 1 1.517-.859l4.997 2.997a1 1 0 0 1 0 1.718l-4.997 2.997A1 1 0 0 1 9 14.996z"/><circle cx="12" cy="12" r="10"/></svg></a><a class="lupa" href="../buscar.html" title="Bilatu egunkarian" aria-label="Bilatu egunkarian"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg><span class="lupa-rotulo">Bilatu</span></a><div class="idiomas"><button type="button" class="idioma-boton" aria-expanded="false" aria-controls="menu-idiomas" title="Hizkuntza: Euskara" aria-label="Hizkuntza: Euskara"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 8 6 6"/><path d="m4 14 6-6 2-3"/><path d="M2 5h12"/><path d="M7 2h1"/><path d="m22 22-5-10-5 10"/><path d="M14 18h6"/></svg><span class="idioma-cod" aria-hidden="true">EU</span></button><ul class="idioma-menu" id="menu-idiomas" hidden><li><a href="../../2026-11-26/" lang="es" hreflang="es" data-idioma="es">Castellano</a></li><li><a href="../../ca/2026-11-26/" lang="ca" hreflang="ca" data-idioma="ca">Català</a></li><li><a href="../../gl/2026-11-26/" lang="gl" hreflang="gl" data-idioma="gl">Galego</a></li><li><a href="../../eu/2026-11-26/" lang="eu" hreflang="eu" data-idioma="eu" aria-current="true">Euskara</a></li><li><a href="../../en/2026-11-26/" lang="en" hreflang="en" data-idioma="en">English</a></li></ul></div><button type="button" class="tema" id="tema" title="Aldatu gai argiaren eta ilunaren artean" aria-label="Aldatu gai argiaren eta ilunaren artean"><svg class="luna" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg><svg class="sol" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg></button></div>
+    <div class="controles"><a class="ico-papel" href="../2026-11-26/papel.html?imprimir=1" title="Paperezko edizioa" aria-label="Paperezko edizioa"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><path d="M6 9V3a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v6"/><rect x="6" y="14" width="12" height="8" rx="1"/></svg></a><a class="ico-video" href="../videos.html" title="Bideoak" aria-label="Bideoak"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 9.003a1 1 0 0 1 1.517-.859l4.997 2.997a1 1 0 0 1 0 1.718l-4.997 2.997A1 1 0 0 1 9 14.996z"/><circle cx="12" cy="12" r="10"/></svg></a><a class="lupa" href="../buscar.html" title="Bilatu egunkarian" aria-label="Bilatu egunkarian"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg><span class="lupa-rotulo">Bilatu</span></a><div class="idiomas"><button type="button" class="idioma-boton" aria-expanded="false" aria-controls="menu-idiomas" title="Hizkuntza: Euskara" aria-label="Hizkuntza: Euskara"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 8 6 6"/><path d="m4 14 6-6 2-3"/><path d="M2 5h12"/><path d="M7 2h1"/><path d="m22 22-5-10-5 10"/><path d="M14 18h6"/></svg><span class="idioma-cod" aria-hidden="true">EU</span></button><ul class="idioma-menu" id="menu-idiomas" hidden><li><a href="../../2026-11-26/" lang="es" hreflang="es" data-idioma="es">Castellano</a></li><li><a href="../../ca/2026-11-26/" lang="ca" hreflang="ca" data-idioma="ca">Català</a></li><li><a href="../../gl/2026-11-26/" lang="gl" hreflang="gl" data-idioma="gl">Galego</a></li><li><a href="../../eu/2026-11-26/" lang="eu" hreflang="eu" data-idioma="eu" aria-current="true">Euskara</a></li><li><a href="../../en/2026-11-26/" lang="en" hreflang="en" data-idioma="en">English</a></li></ul></div><div class="letras"><button type="button" class="letra" id="letra" aria-expanded="false" aria-controls="menu-letra" data-rotulo="Letra-tamaina" data-niveles="normala|handia|handiagoa|oso handia" title="Letra-tamaina: normala" aria-label="Letra-tamaina: normala"><span class="aa" aria-hidden="true">A<b>A</b></span></button><ul class="idioma-menu letra-menu" id="menu-letra" hidden><li><button type="button" data-letra="1" style="font-size:0.95rem" aria-current="true">Normala</button></li><li><button type="button" data-letra="2" style="font-size:1.09rem">Handia</button></li><li><button type="button" data-letra="3" style="font-size:1.24rem">Handiagoa</button></li><li><button type="button" data-letra="4" style="font-size:1.43rem">Oso handia</button></li></ul></div><button type="button" class="tema" id="tema" title="Aldatu gai argiaren eta ilunaren artean" aria-label="Aldatu gai argiaren eta ilunaren artean"><svg class="luna" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg><svg class="sol" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg></button></div>
   </div>
   <h1 class="mancheta"><a href="../">Hezkuntzako AA Egunkaria</a><span class="solo-lector">, 2026ko azaroaren 27a, ostirala</span></h1>
   <p class="lema">Adimen artifiziala, hiru irakasle-komunitatetatik azaldua</p>
@@ -71,7 +72,8 @@ if(nueva||cuenta)navigator.sendBeacon('https://bilateria.org/app/diario-ia-educa
 
 
 
-<article class="pieza principal sec-herramientas">
+<div class="apertura con-opinion">
+<article class="pieza principal junto-opinion sec-herramientas">
   <figure class="ilu"><svg role="img" aria-label="Eskema bat: ezkerrean, «Koordinatzailea» izeneko elkarrizketa batek lana hiru harien artean banatzen du, bakoitza bere adarrarekin, «Hodeian» laukian; hariek beren emaitzak «Memoria» komun batera bidaltzen dituzte. Errotuluak: Koordinatzailea, Hodeian, Hariak, Memoria." xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 340">
 <rect class="t fa" x="200" y="56" width="380" height="244" rx="24"/>
 <g class="a li3" transform="translate(40 134) scale(3)"><!-- Lucide: message-square (ISC) --><path d="M22 17a2 2 0 0 1-2 2H6.828a2 2 0 0 0-1.414.586l-2.202 2.202A.71.71 0 0 1 2 21.286V5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2z"/></g>
@@ -97,7 +99,31 @@ if(nueva||cuenta)navigator.sendBeacon('https://bilateria.org/app/diario-ia-educa
   <h2 class="titular"><a href="../2026-11-26/claude-proyectos-hilos.html">Claude-ren proiektuak karpeta izatetik lana hariotan banatzen duen elkarrizketa izatera igaro dira</a></h2>
   <p class="entradilla">Irailean Anthropic-ek Claude-ren proiektuen birdiseinua iragarri zuen, proba-fasean (beta) eta Claude Coderako: erabiltzaileak behar duena azaltzen du, eta Claude-k hodeian exekutatzen diren zereginetan banatzen du.</p>
   </div>
-</article><div class="fila fila-destacadas" style="--n:2"><article class="pieza destacada sec-vibecoding">
+</article>
+<section class="opinion-anuncio pieza-anuncio sec-multimedia" aria-labelledby="pa-heygen-clonar-voz-avatar">
+  <p class="seccion"><span><a href="../multimedia.html"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.2 6 3 11l-.9-2.4c-.3-1.1.3-2.2 1.3-2.5l13.5-4c1.1-.3 2.2.3 2.5 1.3Z"/><path d="m6.2 5.3 3.1 3.9"/><path d="m12.4 3.4 3.1 4"/><path d="M3 11h18v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2Z"/></svg> Multimedia</a></span></p>
+  <p class="antetitulo">EduMediaren funtsetik</p>
+  <h2 id="pa-heygen-clonar-voz-avatar" class="titular"><a href="../2026-11-26/heygen-clonar-voz-avatar.html">HeyGenek ahotsa klonatzen du avatarra duten bideoetarako, eta doako planak hiru onartzen ditu hilean</a></h2>
+  <p class="entradilla">Tresnak testu bat audio bihurtzen du, edo aurkezle bat duen bideo bihurtzen, grabazio labur batetik klonatutako ahots batekin. Heldu batek bakarrik erabil dezake, eta ahotsaren baimenarekin.</p>
+  <figure class="ilu"><svg role="img" aria-label="Mikrofono bat, soinu-uhin batekin eta «Ahots propioa» errotuluarekin, gezi batez marrazki sinple bateko aurkezle batengana doa, ahotik soinu-uhinak ateratzen dituela eta «Avatarra» errotuluarekin; eskuinean, paperezko gidoi bat, «Gidoia» errotuluarekin, aurkezlerantz gezi batekin; behean, gorriz, «Baimenarekin»." xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 340">
+<g class="t li4" transform="translate(40 80) scale(4)"><!-- Lucide: mic (ISC) --><path d="M12 19v3"/><path d="M19 10v2a7 7 0 0 1-14 0v-2"/><rect x="9" y="2" width="6" height="13" rx="3"/></g>
+<text class="lbl" x="88" y="204" text-anchor="middle">Ahots propioa</text>
+<path class="t" d="M50 250 C60 232 70 268 80 250 C90 232 100 268 110 250 C120 232 126 262 134 250"/>
+<line class="a" x1="152" y1="140" x2="232" y2="140"/>
+<path class="a" d="M220 129 L232 140 L220 151"/>
+<circle class="fa t" cx="310" cy="100" r="30"/>
+<circle class="ft" cx="300" cy="94" r="2.5"/><circle class="ft" cx="320" cy="94" r="2.5"/>
+<path class="t" d="M302 112 Q310 120 318 112"/>
+<rect class="fz t" x="268" y="140" width="84" height="100" rx="22"/>
+<path class="a" d="M366 90 Q376 102 366 114 M378 80 Q394 102 378 124 M390 70 Q412 102 390 134"/>
+<text class="a lbl" x="310" y="278" text-anchor="middle">Avatarra</text>
+<g class="t li4" transform="translate(462 80) scale(4)"><!-- Lucide: file-text (ISC) --><path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z"/><path d="M14 2v5a1 1 0 0 0 1 1h5"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></g>
+<text class="lbl" x="510" y="204" text-anchor="middle">Gidoia</text>
+<path class="t" d="M458 170 H424 M434 160 L424 170 L434 180"/>
+<text class="r lbl" x="300" y="320" text-anchor="middle">Baimenarekin</text>
+</svg></figure>
+</section>
+</div><div class="fila fila-destacadas" style="--n:3"><article class="pieza destacada sec-vibecoding">
   <figure class="ilu"><svg role="img" aria-label="Tren bat trenbide bati jarraitzen dio; billete batek «Ordutegiak eta prezioak» adierazten ditu. Trenbidea moztuta dago («Trenbide mozketa», gurutze gorriz markatuta), eta ibilbide urdin batek, «Beste ibilbidea», «Helmugara» eramaten du. Errotuluak: Ordutegiak eta prezioak, Beste ibilbidea, Trenbide mozketa, Helmuga." xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 340">
 <g class="t li4" transform="translate(30 122) scale(4)"><!-- Lucide: train-front (ISC) --><path d="M8 3.1V7a4 4 0 0 0 8 0V3.1"/><path d="m9 15-1-1"/><path d="m15 15 1-1"/><path d="M9 19c-2.8 0-5-2.2-5-5v-4a8 8 0 0 1 16 0v4c0 2.8-2.2 5-5 5Z"/><path d="m8 19-2 3"/><path d="m16 19 2 3"/></g>
 <path class="t" d="M140 170 H300 M410 170 H570"/>
@@ -125,7 +151,7 @@ if(nueva||cuenta)navigator.sendBeacon('https://bilateria.org/app/diario-ia-educa
   <h2 class="titular"><a href="../2026-11-26/comic-elements-v-2-aprendiendo-la-estruc.html">Elemental Cómics-ek taula periodikoa aurkezten du, elementu bakoitzeko komiki batekin, egilearen arabera</a></h2>
   <p class="entradilla">Taula periodiko interaktiboa, egilearen arabera, elementu bakoitza komiki gisa irekitzen duena, ulermen-jarduerekin jarraituta. Ernest Boixaderrek sortu du, eta lizentzia irekiarekin partekatzen da.</p>
   </div>
-</article></div><div class="fila fila-destacadas fila-sigue" style="--n:2"><article class="pieza destacada sec-novedades">
+</article><article class="pieza destacada sec-novedades">
   <figure class="ilu"><svg role="img" aria-label="Bi zirkulu gainjarri, «AA ikastaroak» eta «Giza trebetasunak»; zona komuna «Indize berria» da. Lur-globo batek «98 herrialde» errotuluarekin laguntzen du. Errotuluak: AA ikastaroak, Giza trebetasunak, Indize berria, 98 herrialde." xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 340">
 <circle class="t fa" cx="230" cy="170" r="100"/>
 <circle class="t fa" cx="370" cy="170" r="100"/>
@@ -142,30 +168,6 @@ if(nueva||cuenta)navigator.sendBeacon('https://bilateria.org/app/diario-ia-educa
   <p class="antetitulo">Enpresa baten txostena</p>
   <h2 class="titular"><a href="../2026-11-26/coursera-udemy-habilidades-2026.html">Coursera-ren txosten batek AA ikastaroen eta giza trebetasunen eskaria neurtzen du</a></h2>
   <p class="entradilla">Irailean argitaratutako Global Skills Report 2026-k Coursera eta Udemy plataformen datuak erabiltzen ditu, eta ikaskuntza-jarduera eta herrialde bakoitzaren AArako prestakuntza uztartzen dituen indize bat aurkezten du.</p>
-  </div>
-</article><article class="pieza destacada sec-multimedia">
-  <figure class="ilu"><svg role="img" aria-label="Mikrofono bat, soinu-uhin batekin eta «Ahots propioa» errotuluarekin, gezi batez marrazki sinple bateko aurkezle batengana doa, ahotik soinu-uhinak ateratzen dituela eta «Avatarra» errotuluarekin; eskuinean, paperezko gidoi bat, «Gidoia» errotuluarekin, aurkezlerantz gezi batekin; behean, gorriz, «Baimenarekin»." xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 340">
-<g class="t li4" transform="translate(40 80) scale(4)"><!-- Lucide: mic (ISC) --><path d="M12 19v3"/><path d="M19 10v2a7 7 0 0 1-14 0v-2"/><rect x="9" y="2" width="6" height="13" rx="3"/></g>
-<text class="lbl" x="88" y="204" text-anchor="middle">Ahots propioa</text>
-<path class="t" d="M50 250 C60 232 70 268 80 250 C90 232 100 268 110 250 C120 232 126 262 134 250"/>
-<line class="a" x1="152" y1="140" x2="232" y2="140"/>
-<path class="a" d="M220 129 L232 140 L220 151"/>
-<circle class="fa t" cx="310" cy="100" r="30"/>
-<circle class="ft" cx="300" cy="94" r="2.5"/><circle class="ft" cx="320" cy="94" r="2.5"/>
-<path class="t" d="M302 112 Q310 120 318 112"/>
-<rect class="fz t" x="268" y="140" width="84" height="100" rx="22"/>
-<path class="a" d="M366 90 Q376 102 366 114 M378 80 Q394 102 378 124 M390 70 Q412 102 390 134"/>
-<text class="a lbl" x="310" y="278" text-anchor="middle">Avatarra</text>
-<g class="t li4" transform="translate(462 80) scale(4)"><!-- Lucide: file-text (ISC) --><path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z"/><path d="M14 2v5a1 1 0 0 0 1 1h5"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></g>
-<text class="lbl" x="510" y="204" text-anchor="middle">Gidoia</text>
-<path class="t" d="M458 170 H424 M434 160 L424 170 L434 180"/>
-<text class="r lbl" x="300" y="320" text-anchor="middle">Baimenarekin</text>
-</svg></figure>
-  <div class="texto">
-  <p class="seccion"><span><a href="../multimedia.html"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.2 6 3 11l-.9-2.4c-.3-1.1.3-2.2 1.3-2.5l13.5-4c1.1-.3 2.2.3 2.5 1.3Z"/><path d="m6.2 5.3 3.1 3.9"/><path d="m12.4 3.4 3.1 4"/><path d="M3 11h18v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2Z"/></svg> Multimedia</a></span></p>
-  <p class="antetitulo">EduMediaren funtsetik</p>
-  <h2 class="titular"><a href="../2026-11-26/heygen-clonar-voz-avatar.html">HeyGenek ahotsa klonatzen du avatarra duten bideoetarako, eta doako planak hiru onartzen ditu hilean</a></h2>
-  <p class="entradilla">Tresnak testu bat audio bihurtzen du, edo aurkezle bat duen bideo bihurtzen, grabazio labur batetik klonatutako ahots batekin. Heldu batek bakarrik erabil dezake, eta ahotsaren baimenarekin.</p>
   </div>
 </article></div><section class="vineta sec-vineta" aria-labelledby="t-vineta-2026-11-26">
   <h2 id="t-vineta-2026-11-26" class="vineta-titulo"><span><a href="../vineta.html"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M15.707 21.293a1 1 0 0 1-1.414 0l-1.586-1.586a1 1 0 0 1 0-1.414l5.586-5.586a1 1 0 0 1 1.414 0l1.586 1.586a1 1 0 0 1 0 1.414z"/><path d="m18 13-1.375-6.874a1 1 0 0 0-.746-.776L3.235 2.028a1 1 0 0 0-1.207 1.207L5.35 15.879a1 1 0 0 0 .776.746L13 18"/><path d="m2.3 2.3 7.286 7.286"/><circle cx="11" cy="11" r="2"/></svg> Klarion eta Algoritmoren bineta</a></span> <span class="fecha-pieza">azaroaren 27a, ostirala</span></h2>
@@ -193,7 +195,7 @@ if(nueva||cuenta)navigator.sendBeacon('https://bilateria.org/app/diario-ia-educa
   </div>
   <nav class="pie-archivo" aria-label="Artxiboa egunka">
     <h2>Artxiboa</h2>
-    <ul class="pie-lista"><li><a href="../2026-12-01/">2026ko abenduaren 2a, asteazkena</a></li><li><a href="../2026-11-30/">2026ko abenduaren 1a, asteartea</a></li><li><a href="../2026-11-29/">2026ko azaroaren 30a, astelehena</a></li><li><a href="../2026-11-28/">2026ko azaroaren 29a, igandea</a></li><li><a href="../2026-11-27/">2026ko azaroaren 28a, larunbata</a></li><li class="pie-actual"><a href="../2026-11-26/" aria-current="page">2026ko azaroaren 27a, ostirala</a> <span class="pie-este">(zenbaki hau)</span></li><li><a href="../2026-11-25/">2026ko azaroaren 26a, osteguna</a></li></ul>
+    <ul class="pie-lista"><li><a href="../2026-12-02/">2026ko abenduaren 3a, osteguna</a></li><li><a href="../2026-12-01/">2026ko abenduaren 2a, asteazkena</a></li><li><a href="../2026-11-30/">2026ko abenduaren 1a, asteartea</a></li><li><a href="../2026-11-29/">2026ko azaroaren 30a, astelehena</a></li><li><a href="../2026-11-28/">2026ko azaroaren 29a, igandea</a></li><li><a href="../2026-11-27/">2026ko azaroaren 28a, larunbata</a></li><li class="pie-actual"><a href="../2026-11-26/" aria-current="page">2026ko azaroaren 27a, ostirala</a> <span class="pie-este">(zenbaki hau)</span></li></ul>
     <ul class="pie-lista pie-mirar"><li><a href="../semana/2026-49/">Asteko laburpena</a></li><li><a href="../archivo.html">Hemeroteka: zenbaki guztiak</a></li><li><a href="../hace-un-ano.html">Duela urtebete</a></li><li><a href="../opinion.html">Iritzia</a></li></ul>
   </nav>
   <nav class="pie-diario" aria-label="Egunkaria">
@@ -231,6 +233,26 @@ if(nueva||cuenta)navigator.sendBeacon('https://bilateria.org/app/diario-ia-educa
     var nuevo = oscuro()?'light':'dark'; raiz.dataset.theme=nuevo;
     try{ if((nuevo==='dark')===sistema.matches) localStorage.removeItem('sala.tema'); else localStorage.setItem('sala.tema',nuevo);}catch(_){}
   });
+  // Tamaño de la letra (ADR 0113): un menú con los cuatro tamaños, como el de idiomas; 1 es el normal y no se guarda.
+  // Al cambiarlo, la portada rehace sus filas (resize)
+  (function(){
+    var b=document.getElementById('letra'), m=document.getElementById('menu-letra'); if(!b||!m) return;
+    var niveles=b.dataset.niveles.split('|');
+    function marca(){var n=+(raiz.dataset.letra||1),r=b.dataset.rotulo+': '+niveles[n-1];b.title=r;b.setAttribute('aria-label',r);
+      m.querySelectorAll('[data-letra]').forEach(function(o){if(+o.dataset.letra===n)o.setAttribute('aria-current','true');else o.removeAttribute('aria-current');});}
+    function abre(si){m.hidden=!si; b.setAttribute('aria-expanded',si?'true':'false'); if(si){var o=m.querySelector('[aria-current]'); o&&o.focus();}}
+    marca();
+    b.addEventListener('click',function(){abre(m.hidden);});
+    m.addEventListener('click',function(ev){
+      var o=ev.target.closest('[data-letra]'); if(!o) return; ev.stopPropagation();
+      var n=+o.dataset.letra;
+      if(n>1) raiz.dataset.letra=n; else delete raiz.dataset.letra;
+      try{ if(n>1) localStorage.setItem('diario.letra',n); else localStorage.removeItem('diario.letra');}catch(_){}
+      marca(); abre(false); b.focus(); window.dispatchEvent(new Event('resize'));
+    });
+    document.addEventListener('click',function(ev){if(!m.hidden&&!m.contains(ev.target)&&!b.contains(ev.target))abre(false);});
+    document.addEventListener('keydown',function(ev){if(ev.key==='Escape'&&!m.hidden){abre(false);b.focus();}});
+  })();
   // Columnas o una columna (ADR 0044): se recuerda en el dispositivo para todas las noticias
   var bc=document.querySelector('.columnas-boton');
   if(bc) bc.addEventListener('click',function(){
@@ -244,8 +266,8 @@ if(nueva||cuenta)navigator.sendBeacon('https://bilateria.org/app/diario-ia-educa
   var bi=document.querySelector('.idioma-boton'), mi=document.getElementById('menu-idiomas');
   if(bi&&mi){
     function idiomas(abre){mi.hidden=!abre; bi.setAttribute('aria-expanded',abre?'true':'false'); if(abre){var a=mi.querySelector('[aria-current]')||mi.querySelector('a'); a&&a.focus();}}
-    bi.addEventListener('click',function(ev){ev.stopPropagation(); idiomas(mi.hidden);});
-    document.addEventListener('click',function(ev){if(!mi.hidden&&!mi.contains(ev.target))idiomas(false);});
+    bi.addEventListener('click',function(){idiomas(mi.hidden);});   // sin parar el clic: así se cierra el menú de la letra
+    document.addEventListener('click',function(ev){if(!mi.hidden&&!mi.contains(ev.target)&&!bi.contains(ev.target))idiomas(false);});
     document.addEventListener('keydown',function(ev){if(ev.key==='Escape'&&!mi.hidden){idiomas(false);bi.focus();}});
   }
   // En el móvil las secciones se deslizan: la sección abierta, a la vista

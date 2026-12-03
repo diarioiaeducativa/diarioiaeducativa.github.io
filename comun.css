@@ -53,6 +53,17 @@
 
 *, *::before, *::after { box-sizing: border-box; }
 html { -webkit-text-size-adjust: 100%; }
+/* Tamaño de la letra (ADR 0113): lo elige quien lee en el menú del botón «AA» de la cabecera y se guarda en su dispositivo
+   («diario.letra»). Cada tamaño de letra del contenido se multiplica por --letra, y los de 1,4 rem o más (titulares
+   y títulos, ya grandes), por --letra-t, que crece un tercio de lo que crece el texto: en el móvil, un titular
+   multiplicado entero parte las palabras. La cabecera, el menú y el pie se
+   quedan como están, para que no se descuadren en el móvil. En papel, siempre el normal. */
+:root { --letra: 1; --letra-t: calc(1 + (var(--letra) - 1) / 3); }
+@media screen {
+  :root[data-letra="2"] { --letra: 1.15; --letra-t: 1.05; }
+  :root[data-letra="3"] { --letra: 1.3; --letra-t: 1.1; }
+  :root[data-letra="4"] { --letra: 1.5; --letra-t: 1.167; }
+}
 body {
   margin: 0;
   background: var(--papel);
@@ -109,7 +120,7 @@ main:focus { outline: none; }
 .ilu .nom-vce { fill: var(--c-comunidad); }
 .ilu .nom-edumedia { fill: var(--c-multimedia); }
 .ilu .total { fill: var(--ilu-tinta); font-family: 'Newsreader', Georgia, serif; font-size: 60px; font-weight: 700; }
-.ilu.comunidades figcaption { font-size: .8rem; line-height: 1.45; text-align: center; margin-top: .5em; opacity: .85; }
+.ilu.comunidades figcaption { font-size: calc(.8rem * var(--letra)); line-height: 1.45; text-align: center; margin-top: .5em; opacity: .85; }
 /* Iconos de Lucide dentro de un dibujo (ADR 0014): ampliados ×2, ×3 o ×4, con el trazo del resto (2,5) */
 .ilu g.li2 { stroke-width: 1.25; }
 .ilu g.li3 { stroke-width: 0.8333; }
@@ -121,7 +132,7 @@ main:focus { outline: none; }
   padding: 1rem 1.1rem 1.1rem 3.2rem;
   border-top: 1px solid var(--filete);
   position: relative;
-  font-size: 0.95rem;
+  font-size: calc(0.95rem * var(--letra));
   color: var(--tinta-2);
 }
 .comprobado::before {
@@ -132,18 +143,24 @@ main:focus { outline: none; }
   -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 38 32'%3E%3Cpath d='M3 17c4 2 7 6 9 11C17 17 25 8 35 3' fill='none' stroke='black' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") no-repeat center / contain;
           mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 38 32'%3E%3Cpath d='M3 17c4 2 7 6 9 11C17 17 25 8 35 3' fill='none' stroke='black' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") no-repeat center / contain;
 }
-.comprobado h2 { font-size: 1rem; margin: 0 0 0.35rem; color: var(--tinta); font-weight: 600; }
+.comprobado h2 { font-size: calc(1rem * var(--letra)); margin: 0 0 0.35rem; color: var(--tinta); font-weight: 600; }
 .comprobado ul { margin: 0; padding-left: 1.1rem; }
 .comprobado li { margin: 0.2rem 0; }
 
 /* Conmutador de tema, como el de Sirena */
 /* Sin borde visible, en el gris de la fecha: la cabecera es de periódico (04-11-2026). La zona que se
    pulsa sigue siendo de 2,5 rem y al pasar por encima se marca. */
-.tema, .lupa, .ico-video, .ico-papel {
+.tema, .lupa, .ico-video, .ico-papel, .letra {
   appearance: none; border: 1px solid transparent; background: transparent; color: var(--tinta-2);
   width: 2.5rem; height: 2.5rem; border-radius: 50%; display: inline-grid; place-items: center; cursor: pointer;
 }
 .tema svg, .lupa svg, .ico-video svg, .ico-papel svg { width: 1.2rem; height: 1.2rem; }
+/* «Aa»: la A pequeña y la grande, en la letra del diario; con un tamaño mayor que el normal, se marca */
+.letra { font: inherit; color: var(--tinta-2); }
+.letra .aa { font-family: 'Newsreader', Georgia, serif; font-weight: 600; font-size: 0.85rem; line-height: 1; transform: translateY(0.08rem); }
+.letra .aa b { font-size: 1.25rem; font-weight: 600; }
+.letra:hover { color: var(--tinta); background: var(--papel-2); }
+:root[data-letra] .letra { color: var(--azul); }
 .lupa:hover, .tema:hover, .ico-video:hover, .ico-papel:hover { color: var(--tinta); background: var(--papel-2); }
 .ico-video, .ico-papel { text-decoration: none; }
 /* La lupa con su rótulo, para que se vea que hay buscador (04-11-2026); en el móvil, solo la lupa */
@@ -165,7 +182,7 @@ main:focus { outline: none; }
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; animation: none !important; } }
 @media print {
   :root, :root[data-theme="dark"] { --papel: #fff; --papel-2: #fff; --tinta: #000; --tinta-2: #333; --filete: #999; --azul: #000; --rojo: #000; --verde: #000; }
-  .tema, .lupa, .ico-video, .ico-papel, .idiomas, .dia-ant, .dia-sig, .pie-unete { display: none !important; }
+  .tema, .letras, .lupa, .ico-video, .ico-papel, .idiomas, .dia-ant, .dia-sig, .pie-unete { display: none !important; }
 }
 
 /* Viñeta: Tiza y Algoritmo. La tiza es blanca en los dos temas; el cursor, azul. */
@@ -221,6 +238,14 @@ main:focus { outline: none; }
 .idioma-menu[hidden] { display: none; }
 .idioma-menu a { display: flex; align-items: center; justify-content: space-between; gap: 1rem; min-height: 2.5rem; padding: 0 0.9rem; color: var(--tinta); text-decoration: none; }
 .idioma-menu a:hover, .idioma-menu a:focus-visible { background: var(--papel-2); }
+/* El menú del tamaño de la letra (ADR 0113) usa el del idioma; sus opciones son botones, cada una a su tamaño */
+.letras { position: relative; display: inline-flex; }
+.letra[aria-expanded="true"] { color: var(--tinta); background: var(--papel-2); }
+.letra-menu button { appearance: none; border: 0; background: transparent; font: inherit; cursor: pointer; width: 100%;
+  display: flex; align-items: center; justify-content: space-between; gap: 1rem; min-height: 2.5rem; padding: 0 0.9rem; color: var(--tinta); text-align: left; }
+.letra-menu button:hover, .letra-menu button:focus-visible { background: var(--papel-2); }
+.letra-menu button[aria-current] { color: var(--azul); }
+.letra-menu button[aria-current]::after { content: ""; flex: none; width: 0.8rem; height: 0.4rem; border-left: 2px solid currentColor; border-bottom: 2px solid currentColor; transform: translateY(-0.15rem) rotate(-45deg); }
 .idioma-menu a[aria-current] { color: var(--azul); }
 .idioma-menu a[aria-current]::after { content: ""; width: 0.8rem; height: 0.4rem; border-left: 2px solid currentColor; border-bottom: 2px solid currentColor; transform: translateY(-0.15rem) rotate(-45deg); }
 
@@ -302,10 +327,12 @@ main:focus { outline: none; }
 .vineta .rubor { fill: none; stroke: var(--rojo); stroke-width: 1.8; stroke-linecap: round; opacity: 0.75; }
 /* Con la lupa, los tres controles de la cabecera no caben en 360 px con la separación normal */
 @media (max-width: 26rem) {
-  .controles { gap: 0.25rem; } .tema, .lupa, .ico-video, .ico-papel { width: 2.2rem; height: 2.3rem; } .idioma-boton { height: 2.3rem; padding: 0 0.3rem; gap: 0.2rem; }
+  .controles { gap: 0.25rem; } .tema, .letra, .lupa, .ico-video, .ico-papel { width: 2.2rem; height: 2.3rem; } .idioma-boton { height: 2.3rem; padding: 0 0.3rem; gap: 0.2rem; }
 }
-/* Con el icono de vídeos, en los móviles más estrechos (320 px) el «Año I» deja sitio a los controles */
-@media (max-width: 21.5rem) { .edicion-num .anyo { display: none; } }
+/* Con el botón del tamaño de la letra (ADR 0113), en el móvil el «Año I» deja sitio a los controles (antes, solo en
+   los de 320 px), y en los de 320 px tampoco cabe la impresora del número entero, que en esa pantalla no se usa */
+@media (max-width: 26rem) { .edicion-num .anyo { display: none; } }
+@media (max-width: 21.5rem) { .ico-papel { display: none; } }
 
 /* En papel, los dibujos y las secciones con los colores del tema claro aunque el diario se esté leyendo en
    oscuro: el papel es blanco y los colores oscuros no se ven (ADR 0054). Va al final para ganar a los del tema. */

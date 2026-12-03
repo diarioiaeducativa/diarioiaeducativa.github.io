@@ -29,6 +29,7 @@ if(c&&ahora-c>34128000000){var v=JSON.parse(s.getItem('diario.visita')||'null');
 if(v&&ahora-v.t<18e5)s.setItem('diario.visita',JSON.stringify(v));}
 if(!c&&s.getItem('diario.visita')!==null)s.setItem('diario.desde',ahora);
 var t=s.getItem('sala.tema');if(t)document.documentElement.dataset.theme=t;
+var a=s.getItem('diario.letra');if(/^[234]$/.test(a))document.documentElement.dataset.letra=a;
 if(/^android-app:\/\/io\.github\.diarioiaeducativa/.test(document.referrer))sessionStorage.setItem('diario.app','1');})();}catch(_){}</script>
 <script>try{if(localStorage.getItem('diario.columnas')==='una')document.documentElement.classList.add('una-columna');}catch(_){}</script>
 
@@ -40,8 +41,8 @@ if(/^android-app:\/\/io\.github\.diarioiaeducativa/.test(document.referrer))sess
 <meta name="apple-mobile-web-app-title" content="Diario IA">
 <meta name="theme-color" content="#16181d">
 <link rel="stylesheet" href="/gl/../fuentes.css?v=e8b00d22">
-<link rel="stylesheet" href="/gl/../comun.css?v=ef1b4876">
-<link rel="stylesheet" href="/gl/../diario.css?v=86c6c213">
+<link rel="stylesheet" href="/gl/../comun.css?v=041cd2c3">
+<link rel="stylesheet" href="/gl/../diario.css?v=eb395a6f">
 </head>
 <body class="pag-que-es">
 <header class="cabecera">
@@ -65,6 +66,26 @@ if(/^android-app:\/\/io\.github\.diarioiaeducativa/.test(document.referrer))sess
     var nuevo = oscuro()?'light':'dark'; raiz.dataset.theme=nuevo;
     try{ if((nuevo==='dark')===sistema.matches) localStorage.removeItem('sala.tema'); else localStorage.setItem('sala.tema',nuevo);}catch(_){}
   });
+  // Tamaño de la letra (ADR 0113): un menú con los cuatro tamaños, como el de idiomas; 1 es el normal y no se guarda.
+  // Al cambiarlo, la portada rehace sus filas (resize)
+  (function(){
+    var b=document.getElementById('letra'), m=document.getElementById('menu-letra'); if(!b||!m) return;
+    var niveles=b.dataset.niveles.split('|');
+    function marca(){var n=+(raiz.dataset.letra||1),r=b.dataset.rotulo+': '+niveles[n-1];b.title=r;b.setAttribute('aria-label',r);
+      m.querySelectorAll('[data-letra]').forEach(function(o){if(+o.dataset.letra===n)o.setAttribute('aria-current','true');else o.removeAttribute('aria-current');});}
+    function abre(si){m.hidden=!si; b.setAttribute('aria-expanded',si?'true':'false'); if(si){var o=m.querySelector('[aria-current]'); o&&o.focus();}}
+    marca();
+    b.addEventListener('click',function(){abre(m.hidden);});
+    m.addEventListener('click',function(ev){
+      var o=ev.target.closest('[data-letra]'); if(!o) return; ev.stopPropagation();
+      var n=+o.dataset.letra;
+      if(n>1) raiz.dataset.letra=n; else delete raiz.dataset.letra;
+      try{ if(n>1) localStorage.setItem('diario.letra',n); else localStorage.removeItem('diario.letra');}catch(_){}
+      marca(); abre(false); b.focus(); window.dispatchEvent(new Event('resize'));
+    });
+    document.addEventListener('click',function(ev){if(!m.hidden&&!m.contains(ev.target)&&!b.contains(ev.target))abre(false);});
+    document.addEventListener('keydown',function(ev){if(ev.key==='Escape'&&!m.hidden){abre(false);b.focus();}});
+  })();
   // Columnas o una columna (ADR 0044): se recuerda en el dispositivo para todas las noticias
   var bc=document.querySelector('.columnas-boton');
   if(bc) bc.addEventListener('click',function(){
@@ -78,8 +99,8 @@ if(/^android-app:\/\/io\.github\.diarioiaeducativa/.test(document.referrer))sess
   var bi=document.querySelector('.idioma-boton'), mi=document.getElementById('menu-idiomas');
   if(bi&&mi){
     function idiomas(abre){mi.hidden=!abre; bi.setAttribute('aria-expanded',abre?'true':'false'); if(abre){var a=mi.querySelector('[aria-current]')||mi.querySelector('a'); a&&a.focus();}}
-    bi.addEventListener('click',function(ev){ev.stopPropagation(); idiomas(mi.hidden);});
-    document.addEventListener('click',function(ev){if(!mi.hidden&&!mi.contains(ev.target))idiomas(false);});
+    bi.addEventListener('click',function(){idiomas(mi.hidden);});   // sin parar el clic: así se cierra el menú de la letra
+    document.addEventListener('click',function(ev){if(!mi.hidden&&!mi.contains(ev.target)&&!bi.contains(ev.target))idiomas(false);});
     document.addEventListener('keydown',function(ev){if(ev.key==='Escape'&&!mi.hidden){idiomas(false);bi.focus();}});
   }
   // En el móvil las secciones se deslizan: la sección abierta, a la vista

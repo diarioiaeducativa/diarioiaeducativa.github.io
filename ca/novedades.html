@@ -28,6 +28,7 @@ if(c&&ahora-c>34128000000){var v=JSON.parse(s.getItem('diario.visita')||'null');
 if(v&&ahora-v.t<18e5)s.setItem('diario.visita',JSON.stringify(v));}
 if(!c&&s.getItem('diario.visita')!==null)s.setItem('diario.desde',ahora);
 var t=s.getItem('sala.tema');if(t)document.documentElement.dataset.theme=t;
+var a=s.getItem('diario.letra');if(/^[234]$/.test(a))document.documentElement.dataset.letra=a;
 if(/^android-app:\/\/io\.github\.diarioiaeducativa/.test(document.referrer))sessionStorage.setItem('diario.app','1');})();}catch(_){}</script>
 <script>try{if(localStorage.getItem('diario.columnas')==='una')document.documentElement.classList.add('una-columna');}catch(_){}</script>
 
@@ -49,16 +50,16 @@ if(nueva||cuenta)navigator.sendBeacon('https://bilateria.org/app/diario-ia-educa
 <meta name="apple-mobile-web-app-title" content="Diari IA">
 <meta name="theme-color" content="#16181d">
 <link rel="stylesheet" href="../fuentes.css?v=e8b00d22">
-<link rel="stylesheet" href="../comun.css?v=ef1b4876">
-<link rel="stylesheet" href="../diario.css?v=86c6c213">
+<link rel="stylesheet" href="../comun.css?v=041cd2c3">
+<link rel="stylesheet" href="../diario.css?v=eb395a6f">
 </head>
 <body class="pag-seccion">
 <a class="saltar" href="#contenido">Salta al contingut</a>
 <header class="cabecera">
   <div class="cabecera-fila">
-    <span class="cuando"><time datetime="2026-12-02">Dimecres, 2 de desembre de 2026</time></span>
-    <span class="edicion-num"><span class="anyo">Any I</span><span class="numero"><span class="solo-lector">Número </span><span aria-hidden="true">Núm.&nbsp;</span><b>31</b></span></span>
-    <div class="controles"><a class="ico-video" href="videos.html" title="Vídeos" aria-label="Vídeos"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 9.003a1 1 0 0 1 1.517-.859l4.997 2.997a1 1 0 0 1 0 1.718l-4.997 2.997A1 1 0 0 1 9 14.996z"/><circle cx="12" cy="12" r="10"/></svg></a><a class="lupa" href="buscar.html" title="Cerca al diari" aria-label="Cerca al diari"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg><span class="lupa-rotulo">Cerca</span></a><div class="idiomas"><button type="button" class="idioma-boton" aria-expanded="false" aria-controls="menu-idiomas" title="Idioma: Català" aria-label="Idioma: Català"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 8 6 6"/><path d="m4 14 6-6 2-3"/><path d="M2 5h12"/><path d="M7 2h1"/><path d="m22 22-5-10-5 10"/><path d="M14 18h6"/></svg><span class="idioma-cod" aria-hidden="true">CA</span></button><ul class="idioma-menu" id="menu-idiomas" hidden><li><a href="../novedades.html" lang="es" hreflang="es" data-idioma="es">Castellano</a></li><li><a href="../ca/novedades.html" lang="ca" hreflang="ca" data-idioma="ca" aria-current="true">Català</a></li><li><a href="../gl/novedades.html" lang="gl" hreflang="gl" data-idioma="gl">Galego</a></li><li><a href="../eu/novedades.html" lang="eu" hreflang="eu" data-idioma="eu">Euskara</a></li><li><a href="../en/novedades.html" lang="en" hreflang="en" data-idioma="en">English</a></li></ul></div><button type="button" class="tema" id="tema" title="Canviar entre tema clar i fosc" aria-label="Canviar entre tema clar i fosc"><svg class="luna" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg><svg class="sol" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg></button></div>
+    <span class="cuando"><time datetime="2026-12-03">Dijous, 3 de desembre de 2026</time></span>
+    <span class="edicion-num"><span class="anyo">Any I</span><span class="numero"><span class="solo-lector">Número </span><span aria-hidden="true">Núm.&nbsp;</span><b>32</b></span></span>
+    <div class="controles"><a class="ico-video" href="videos.html" title="Vídeos" aria-label="Vídeos"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 9.003a1 1 0 0 1 1.517-.859l4.997 2.997a1 1 0 0 1 0 1.718l-4.997 2.997A1 1 0 0 1 9 14.996z"/><circle cx="12" cy="12" r="10"/></svg></a><a class="lupa" href="buscar.html" title="Cerca al diari" aria-label="Cerca al diari"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg><span class="lupa-rotulo">Cerca</span></a><div class="idiomas"><button type="button" class="idioma-boton" aria-expanded="false" aria-controls="menu-idiomas" title="Idioma: Català" aria-label="Idioma: Català"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 8 6 6"/><path d="m4 14 6-6 2-3"/><path d="M2 5h12"/><path d="M7 2h1"/><path d="m22 22-5-10-5 10"/><path d="M14 18h6"/></svg><span class="idioma-cod" aria-hidden="true">CA</span></button><ul class="idioma-menu" id="menu-idiomas" hidden><li><a href="../novedades.html" lang="es" hreflang="es" data-idioma="es">Castellano</a></li><li><a href="../ca/novedades.html" lang="ca" hreflang="ca" data-idioma="ca" aria-current="true">Català</a></li><li><a href="../gl/novedades.html" lang="gl" hreflang="gl" data-idioma="gl">Galego</a></li><li><a href="../eu/novedades.html" lang="eu" hreflang="eu" data-idioma="eu">Euskara</a></li><li><a href="../en/novedades.html" lang="en" hreflang="en" data-idioma="en">English</a></li></ul></div><div class="letras"><button type="button" class="letra" id="letra" aria-expanded="false" aria-controls="menu-letra" data-rotulo="Mida de la lletra" data-niveles="normal|gran|més gran|molt gran" title="Mida de la lletra: normal" aria-label="Mida de la lletra: normal"><span class="aa" aria-hidden="true">A<b>A</b></span></button><ul class="idioma-menu letra-menu" id="menu-letra" hidden><li><button type="button" data-letra="1" style="font-size:0.95rem" aria-current="true">Normal</button></li><li><button type="button" data-letra="2" style="font-size:1.09rem">Gran</button></li><li><button type="button" data-letra="3" style="font-size:1.24rem">Més gran</button></li><li><button type="button" data-letra="4" style="font-size:1.43rem">Molt gran</button></li></ul></div><button type="button" class="tema" id="tema" title="Canviar entre tema clar i fosc" aria-label="Canviar entre tema clar i fosc"><svg class="luna" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg><svg class="sol" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg></button></div>
   </div>
   <p class="mancheta"><a href="./">Diari d'IA Educativa</a></p>
   <p class="lema">La intel·ligència artificial, explicada des de tres comunitats docents</p>
@@ -70,6 +71,24 @@ if(nueva||cuenta)navigator.sendBeacon('https://bilateria.org/app/diario-ia-educa
 <p class="descripcion-seccion">El que publiquen les administracions, els organismes i les empreses sobre la intel·ligència artificial en educació, com normes, guies, marcs i anuncis, quan es comenta als grups. Cada article enllaça al document original.</p>
 <form class="buscador lista-buscar" role="search" action="buscar.html"><label class="solo-lector" for="q">Cerca a Institucions i empreses</label><span class="campo"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg><input id="q" name="q" type="search" autocomplete="off" placeholder="Cerca a Institucions i empreses"></span><input type="hidden" name="seccion" value="Institucions i empreses"></form>
 <div class="fila fila-seccion" style="--n:3"><article class="pieza destacada sec-novedades">
+  <figure class="ilu"><svg role="img" aria-label="Dibuix amb un calendari amb el rètol «2 de desembre» i, al costat, un rostre dins d&#x27;un cercle ratllat en vermell, amb el rètol «Imatge íntima falsa». A sota, «Crear o alterar» amb una fletxa cap a «Infracció», i la nota «No cal compartir-ho»." xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 340">
+<g class="t li4" transform="translate(70 30) scale(4)"><!-- Lucide: calendar (ISC) --><path d="M8 2v3"/><path d="M16 2v3"/><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18"/></g>
+<text class="a lbl" x="130" y="170" text-anchor="middle">2 de desembre</text>
+<g class="t li4" transform="translate(360 30) scale(4)"><!-- Lucide: scan-face (ISC) --><path d="M3 7V5a2 2 0 0 1 2-2h2"/><path d="M17 3h2a2 2 0 0 1 2 2v2"/><path d="M21 17v2a2 2 0 0 1-2 2h-2"/><path d="M7 21H5a2 2 0 0 1-2-2v-2"/><path d="M8 14s1.5 2 4 2 4-2 4-2"/><path d="M9 9h.01"/><path d="M15 9h.01"/></g>
+<g class="r li4" transform="translate(360 30) scale(4)"><!-- Lucide: ban (ISC) --><circle cx="12" cy="12" r="10"/><path d="M4.929 4.929 19.07 19.071"/></g>
+<text class="lbl" x="408" y="170" text-anchor="middle">Imatge íntima falsa</text>
+<text class="lbl" x="120" y="258" text-anchor="middle">Crear o alterar</text>
+<line class="t" x1="210" y1="252" x2="380" y2="252"/>
+<path class="t" d="M370 242 L380 252 L370 262"/>
+<text class="r lbl" x="470" y="258" text-anchor="middle">Infracció</text>
+<text class="a lbl" x="295" y="305" text-anchor="middle">No cal compartir-ho</text>
+</svg></figure>
+  <div class="texto">
+  <p class="antetitulo con-fecha"> <span class="fecha-pieza" data-pagefind-ignore>dijous, 3 de desembre</span>Normativa europea</p>
+  <h2 class="titular"><a href="2026-12-02/prohibicion-deepfakes-sexuales.html">Des del 2 de desembre està prohibit a la UE generar amb IA deepfakes sexuals</a></h2>
+  <p class="entradilla">La prohibició arriba als sistemes que creen imatges íntimes d&#x27;una persona identificable sense el seu consentiment i als que generen material d&#x27;abús sexual infantil.</p>
+  </div>
+</article><article class="pieza destacada sec-novedades">
   <figure class="ilu"><svg role="img" aria-label="Esquema d&#x27;esquerra a dreta: un globus de xat amb el rètol «Pregunta», una taula amb el rètol «Taula de l&#x27;INE», un document amb una marca de verificació i el rètol «Cita la taula», i una lupa vermella amb el rètol «Comprovar»." xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 340">
 <g class="t li4" transform="translate(30 100) scale(4)"><!-- Lucide: message-square (ISC) --><path d="M22 17a2 2 0 0 1-2 2H6.828a2 2 0 0 0-1.414.586l-2.202 2.202A.71.71 0 0 1 2 21.286V5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2z"/></g>
 <text class="lbl" x="78" y="250" text-anchor="middle">Pregunta</text>
@@ -115,7 +134,7 @@ if(nueva||cuenta)navigator.sendBeacon('https://bilateria.org/app/diario-ia-educa
   <h2 class="titular"><a href="2026-11-27/google-workspace-agentes-mcp.html">Google exigirà a partir del febrer del 2027 que els agents d&#x27;IA facin servir les seves eines pròpies</a></h2>
   <p class="entradilla">Els agents que llegeixin o escriguin a Gmail, Drive o Docs hauran de passar per eines pròpies de Google, que demanen confirmació abans d&#x27;enviar correus o canviar permisos.</p>
   </div>
-</article><article class="pieza destacada sec-novedades">
+</article></div><div class="fila fila-seccion fila-sigue" style="--n:3"><article class="pieza destacada sec-novedades">
   <figure class="ilu"><svg role="img" aria-label="Una escala de tres trams: puja amb força entre «2023» i «2025», amb el rètol «Gairebé es duplica», i entre «2025» i «2026» queda gairebé plana, amb el rètol «Un punt més», sobre un grup de persones que representa el professorat." xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 340">
 <path class="fa t" d="M40 296 V240 H200 V150 H370 V140 H540 V296 Z"/>
 <g class="t li3" transform="translate(419 62) scale(3)"><!-- Lucide: users (ISC) --><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><path d="M16 3.128a4 4 0 0 1 0 7.744"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><circle cx="9" cy="7" r="4"/></g>
@@ -131,7 +150,7 @@ if(nueva||cuenta)navigator.sendBeacon('https://bilateria.org/app/diario-ia-educa
   <h2 class="titular"><a href="2026-11-27/edweek-uso-ia-docentes-62.html">L&#x27;ús d&#x27;IA entre els docents dels EUA s&#x27;estanca en el 62 %, un punt més que el 2025</a></h2>
   <p class="entradilla">Una enquesta d&#x27;EdWeek a 590 docents, feta d&#x27;agost a octubre del 2026, mostra que l&#x27;ús, que gairebé es va duplicar entre el 2023 i el 2025, amb prou feines ha crescut aquest curs.</p>
   </div>
-</article></div><div class="fila fila-seccion fila-sigue" style="--n:3"><article class="pieza destacada sec-novedades">
+</article><article class="pieza destacada sec-novedades">
   <figure class="ilu"><svg role="img" aria-label="Dos cercles que se superposen, «Cursos d&#x27;IA» i «Habilitats humanes»; la zona comuna és l&#x27;«Índex nou». Un globus terraqüi acompanya el rètol «98 països». Rètols: Cursos d&#x27;IA, Habilitats humanes, Índex nou, 98 països." xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 340">
 <circle class="t fa" cx="230" cy="170" r="100"/>
 <circle class="t fa" cx="370" cy="170" r="100"/>
@@ -164,7 +183,7 @@ if(nueva||cuenta)navigator.sendBeacon('https://bilateria.org/app/diario-ia-educa
   <h2 class="titular"><a href="2026-11-24/microsoft-elevate-educators.html">Microsoft porta a Espanya Elevate for Educators, formació en IA per a docents</a></h2>
   <p class="entradilla">La plataforma reuneix cursos, seminaris en directe i una comunitat de docents, amb tres nivells de reconeixement per al professorat i tres més per als centres.</p>
   </div>
-</article><article class="pieza destacada sec-novedades">
+</article></div><div class="fila fila-seccion fila-sigue" style="--n:3"><article class="pieza destacada sec-novedades">
   <figure class="ilu"><svg role="img" aria-label="Un document amb una lupa amb el rètol «Inspecció» apunta a una caixa tancada amb un interrogant, amb els rètols «IA com a suport» i «Sense precisar», i d&#x27;aquesta surt una fletxa cap a una lupa amb una marca de verificació, amb el rètol «Revisió humana»." xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 340">
 <g class="t li4" transform="translate(50 100) scale(4)"><!-- Lucide: file-search (ISC) --><path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z"/><path d="M14 2v5a1 1 0 0 0 1 1h5"/><circle cx="11.5" cy="14.5" r="2.5"/><path d="M13.3 16.3 15 18"/></g>
 <text class="lbl" x="98" y="240" text-anchor="middle">Inspecció</text>
@@ -182,7 +201,7 @@ if(nueva||cuenta)navigator.sendBeacon('https://bilateria.org/app/diario-ia-educa
   <h2 class="titular"><a href="2026-11-24/navarra-inspeccion-ia.html">Navarra preveu fer servir IA a la inspecció educativa sense precisar quins programes ni quines dades</a></h2>
   <p class="entradilla">El pla d&#x27;actuació de la inspecció per al curs 2026-2027 inclou la IA com a suport, però no concreta eines ni garanties sobre les dades, segons OKDIARIO.</p>
   </div>
-</article></div><div class="fila fila-seccion fila-sigue" style="--n:3"><article class="pieza destacada sec-novedades">
+</article><article class="pieza destacada sec-novedades">
   <figure class="ilu"><svg role="img" aria-label="Tres passos d&#x27;esquerra a dreta: un llapis amb el rètol «Només llapis», un mòbil ratllat amb una ratlla vermella i el rètol «Sense mòbils», i una persona amb el rètol «Dimissió»." xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 340">
 <g class="a li4" transform="translate(50 90) scale(4)"><!-- Lucide: pencil (ISC) --><path d="M21.174 6.812a1 1 0 0 0-3.986-3.987L3.842 16.174a2 2 0 0 0-.5.83l-1.321 4.352a.5.5 0 0 0 .623.622l4.353-1.32a2 2 0 0 0 .83-.497z"/><path d="m15 5 4 4"/></g>
 <text class="lbl" x="98" y="224" text-anchor="middle">Només llapis</text>
@@ -220,7 +239,7 @@ if(nueva||cuenta)navigator.sendBeacon('https://bilateria.org/app/diario-ia-educa
   <h2 class="titular"><a href="2026-11-20/consejo-ue-competencias-ia.html">El Consell de la UE aprova unes conclusions sobre les competències de la ciutadania en IA</a></h2>
   <p class="entradilla">Els estats membres donen suport que les persones de qualsevol edat aprenguin a fer servir la intel·ligència artificial amb criteri i de manera responsable. Són orientacions polítiques, no una norma que obligui els centres.</p>
   </div>
-</article><article class="pieza destacada sec-novedades">
+</article></div><div class="fila fila-seccion fila-sigue" style="--n:3"><article class="pieza destacada sec-novedades">
   <figure class="ilu"><svg role="img" aria-label="Un edifici, «Districte», amb una fletxa rotulada «Rebutja la IA» que apunta a una lupa travessada per un cercle vermell, «Cercador», i a sota la pregunta «Sense accés?»." xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 340">
 <g class="t li4" transform="translate(60 90) scale(4)"><!-- Lucide: building (ISC) --><path d="M12 10h.01"/><path d="M12 14h.01"/><path d="M12 6h.01"/><path d="M16 10h.01"/><path d="M16 14h.01"/><path d="M16 6h.01"/><path d="M8 10h.01"/><path d="M8 14h.01"/><path d="M8 6h.01"/><path d="M9 22v-3a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v3"/><rect x="4" y="2" width="16" height="20" rx="2"/></g>
 <text class="lbl" x="108" y="224" text-anchor="middle">Districte</text>
@@ -237,7 +256,7 @@ if(nueva||cuenta)navigator.sendBeacon('https://bilateria.org/app/diario-ia-educa
   <h2 class="titular"><a href="2026-11-20/google-distritos-ia-buscador.html">Chicago estudia què fer si Google retira el seu cercador als districtes que rebutgen la seva IA</a></h2>
   <p class="entradilla">Segons el Chicago Sun-Times, Google avisa que els districtes escolars que no permetin les seves eines d&#x27;IA perdran l&#x27;accés al cercador l&#x27;any vinent.</p>
   </div>
-</article></div><div class="fila fila-seccion fila-sigue" style="--n:3"><article class="pieza destacada sec-novedades">
+</article><article class="pieza destacada sec-novedades">
   <figure class="ilu"><svg role="img" aria-label="Un interruptor rotulat «Desa l&#x27;activitat» es divideix, amb dues fletxes, en dos ajustos independents: «Historial», amb un calendari i un interruptor, i «Entrenament», amb un engranatge i un altre interruptor." xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 340"><rect class="fa" x="30" y="110" width="160" height="120" rx="10"/><rect class="t" x="30" y="110" width="160" height="120" rx="10"/><g class="t li3" transform="translate(74 125) scale(3)"><!-- Lucide: toggle-right (ISC) --><circle cx="15" cy="12" r="3"/><rect width="20" height="14" x="2" y="5" rx="7"/></g><text class="lbl" x="110" y="214" text-anchor="middle">Desa l'activitat</text><path class="a" d="M202 170 C260 170 270 85 330 85 M320 76 L330 85 L320 94"/><path class="a" d="M202 170 C260 170 270 255 330 255 M320 246 L330 255 L320 264"/><rect class="fa" x="344" y="20" width="226" height="130" rx="10"/><rect class="t" x="344" y="20" width="226" height="130" rx="10"/><g class="t li3" transform="translate(362 36) scale(3)"><!-- Lucide: calendar (ISC) --><path d="M8 2v3"/><path d="M16 2v3"/><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18"/></g><g class="a li3" transform="translate(488 36) scale(3)"><!-- Lucide: toggle-right (ISC) --><circle cx="15" cy="12" r="3"/><rect width="20" height="14" x="2" y="5" rx="7"/></g><text class="lbl" x="457" y="136" text-anchor="middle">Historial</text><rect class="fa" x="344" y="190" width="226" height="130" rx="10"/><rect class="t" x="344" y="190" width="226" height="130" rx="10"/><g class="t li3" transform="translate(362 206) scale(3)"><!-- Lucide: settings (ISC) --><path d="M9.671 4.136a2.34 2.34 0 0 1 4.659 0 2.34 2.34 0 0 0 3.319 1.915 2.34 2.34 0 0 1 2.33 4.033 2.34 2.34 0 0 0 0 3.831 2.34 2.34 0 0 1-2.33 4.033 2.34 2.34 0 0 0-3.319 1.915 2.34 2.34 0 0 1-4.659 0 2.34 2.34 0 0 0-3.32-1.915 2.34 2.34 0 0 1-2.33-4.033 2.34 2.34 0 0 0 0-3.831A2.34 2.34 0 0 1 6.35 6.051a2.34 2.34 0 0 0 3.319-1.915"/><circle cx="12" cy="12" r="3"/></g><g class="a li3" transform="translate(488 206) scale(3)"><!-- Lucide: toggle-left (ISC) --><circle cx="9" cy="12" r="3"/><rect width="20" height="14" x="2" y="5" rx="7"/></g><text class="lbl" x="457" y="306" text-anchor="middle">Entrenament</text></svg></figure>
   <div class="texto">
   <p class="antetitulo con-fecha"> <span class="fecha-pieza" data-pagefind-ignore>divendres, 20 de novembre</span>Privadesa de Gemini</p>
@@ -251,13 +270,6 @@ if(nueva||cuenta)navigator.sendBeacon('https://bilateria.org/app/diario-ia-educa
   <h2 class="titular"><a href="2026-11-18/galicia-ley-educacion-digital.html">El Parlament de Galícia aprova la llei que regula mòbils, pantalles i IA a les aules</a></h2>
   <p class="entradilla">La Llei d&#x27;educació digital limita l&#x27;ús individual de dispositius fins a 5è de primària i es va aprovar amb els vots del PPdeG i el rebuig del BNG i el PSdeG.</p>
   </div>
-</article><article class="pieza destacada sec-novedades">
-  <figure class="ilu"><svg role="img" aria-label="Esquema: una persona docent fa servir un agent, del qual surten tres resultats: un document, una marca de verificació i un sobre. Rètols: Docent, Agent, Apunts, Qüestionaris, Correus." xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 340"><g class="t li3" transform="translate(30 134) scale(3)"><!-- Lucide: user (ISC) --><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></g><text class="lbl" x="66" y="250" text-anchor="middle">Docent</text><path class="a" d="M110 170 H146 M138 161 L146 170 L138 179"/><rect class="fa" x="156" y="110" width="130" height="120" rx="10"/><rect class="t" x="156" y="110" width="130" height="120" rx="10"/><g class="a li4" transform="translate(173 122) scale(4)"><!-- Lucide: bot (ISC) --><path d="M12 8V4H8"/><rect width="16" height="12" x="4" y="8" rx="2"/><path d="M2 14h2"/><path d="M20 14h2"/><path d="M15 13v2"/><path d="M9 13v2"/></g><text class="lbl" x="221" y="274" text-anchor="middle">Agent</text><path class="t" d="M286 170 H316 M316 70 V270 M316 70 H336 M316 170 H336 M316 270 H336"/><g class="t li2" transform="translate(346 46) scale(2)"><!-- Lucide: file-text (ISC) --><path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z"/><path d="M14 2v5a1 1 0 0 0 1 1h5"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></g><text class="lbl" x="410" y="78" text-anchor="start">Apunts</text><g class="t li2" transform="translate(346 146) scale(2)"><!-- Lucide: check (ISC) --><path d="M20 6 9 17l-5-5"/></g><text class="lbl" x="410" y="178" text-anchor="start">Qüestionaris</text><g class="t li2" transform="translate(346 246) scale(2)"><!-- Lucide: mail (ISC) --><path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7"/><rect x="2" y="4" width="20" height="16" rx="2"/></g><text class="lbl" x="410" y="278" text-anchor="start">Correus</text></svg></figure>
-  <div class="texto">
-  <p class="antetitulo con-fecha"> <span class="fecha-pieza" data-pagefind-ignore>dijous, 19 de novembre</span>Administració educativa</p>
-  <h2 class="titular"><a href="2026-11-18/educamadrid-agente-ia.html">Madrid incorpora a EducaMadrid un agent d&#x27;IA que prepara materials personalitzats</a></h2>
-  <p class="entradilla">Segons la Comunitat de Madrid, l&#x27;agent l&#x27;han desenvolupat funcionaris de la seva Conselleria de Digitalització i el pot fer servir el professorat dels centres sostinguts amb fons públics.</p>
-  </div>
 </article></div><nav class="archivo-meses" aria-labelledby="t-meses"><h2 id="t-meses">Per mesos</h2><div class="selector-meses"><div class="meses-anyo" data-anyo="2026"><div class="cal-nav"><button type="button" class="cal-ant" title="Any anterior" aria-label="Any anterior" hidden><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg></button><p class="meses-titulo">2026</p><button type="button" class="cal-sig" title="Any següent" aria-label="Any següent" hidden><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg></button></div><ol class="meses-rejilla"><li data-mes="2026-01"><span><abbr title="Gener de 2026">gen.</abbr></span></li><li data-mes="2026-02"><span><abbr title="Febrer de 2026">febr.</abbr></span></li><li data-mes="2026-03"><span><abbr title="Març de 2026">març</abbr></span></li><li data-mes="2026-04"><span><abbr title="Abril de 2026">abr.</abbr></span></li><li data-mes="2026-05"><span><abbr title="Maig de 2026">maig</abbr></span></li><li data-mes="2026-06"><span><abbr title="Juny de 2026">juny</abbr></span></li><li data-mes="2026-07"><span><abbr title="Juliol de 2026">jul.</abbr></span></li><li data-mes="2026-08"><span><abbr title="Agost de 2026">ag.</abbr></span></li><li data-mes="2026-09"><span><abbr title="Setembre de 2026">set.</abbr></span></li><li data-mes="2026-10"><a href="novedades/2026-10.html" title="Octubre de 2026" aria-label="Octubre de 2026">oct.</a></li><li data-mes="2026-11"><a href="novedades/2026-11.html" title="Novembre de 2026" aria-label="Novembre de 2026">nov.</a></li><li data-mes="2026-12"><a href="novedades/2026-12.html" title="Desembre de 2026" aria-label="Desembre de 2026">des.</a></li></ol></div></div><noscript><style>.meses-anyo[hidden]{display:block}</style></noscript></nav>
 </main>
 <footer class="pie">
@@ -269,7 +281,7 @@ if(nueva||cuenta)navigator.sendBeacon('https://bilateria.org/app/diario-ia-educa
   </div>
   <nav class="pie-archivo" aria-label="Arxiu per dies">
     <h2>Arxiu</h2>
-    <ul class="pie-lista"><li><a href="2026-12-01/">Dimecres, 2 de desembre de 2026</a></li><li><a href="2026-11-30/">Dimarts, 1 de desembre de 2026</a></li><li><a href="2026-11-29/">Dilluns, 30 de novembre de 2026</a></li><li><a href="2026-11-28/">Diumenge, 29 de novembre de 2026</a></li><li><a href="2026-11-27/">Dissabte, 28 de novembre de 2026</a></li><li><a href="2026-11-26/">Divendres, 27 de novembre de 2026</a></li><li><a href="2026-11-25/">Dijous, 26 de novembre de 2026</a></li></ul>
+    <ul class="pie-lista"><li><a href="2026-12-02/">Dijous, 3 de desembre de 2026</a></li><li><a href="2026-12-01/">Dimecres, 2 de desembre de 2026</a></li><li><a href="2026-11-30/">Dimarts, 1 de desembre de 2026</a></li><li><a href="2026-11-29/">Dilluns, 30 de novembre de 2026</a></li><li><a href="2026-11-28/">Diumenge, 29 de novembre de 2026</a></li><li><a href="2026-11-27/">Dissabte, 28 de novembre de 2026</a></li><li><a href="2026-11-26/">Divendres, 27 de novembre de 2026</a></li></ul>
     <ul class="pie-lista pie-mirar"><li><a href="semana/2026-49/">Resum setmanal</a></li><li><a href="archivo.html">Hemeroteca: tots els números</a></li><li><a href="hace-un-ano.html">Fa un any</a></li><li><a href="opinion.html">Opinió</a></li></ul>
   </nav>
   <nav class="pie-diario" aria-label="El diari">
@@ -307,6 +319,26 @@ if(nueva||cuenta)navigator.sendBeacon('https://bilateria.org/app/diario-ia-educa
     var nuevo = oscuro()?'light':'dark'; raiz.dataset.theme=nuevo;
     try{ if((nuevo==='dark')===sistema.matches) localStorage.removeItem('sala.tema'); else localStorage.setItem('sala.tema',nuevo);}catch(_){}
   });
+  // Tamaño de la letra (ADR 0113): un menú con los cuatro tamaños, como el de idiomas; 1 es el normal y no se guarda.
+  // Al cambiarlo, la portada rehace sus filas (resize)
+  (function(){
+    var b=document.getElementById('letra'), m=document.getElementById('menu-letra'); if(!b||!m) return;
+    var niveles=b.dataset.niveles.split('|');
+    function marca(){var n=+(raiz.dataset.letra||1),r=b.dataset.rotulo+': '+niveles[n-1];b.title=r;b.setAttribute('aria-label',r);
+      m.querySelectorAll('[data-letra]').forEach(function(o){if(+o.dataset.letra===n)o.setAttribute('aria-current','true');else o.removeAttribute('aria-current');});}
+    function abre(si){m.hidden=!si; b.setAttribute('aria-expanded',si?'true':'false'); if(si){var o=m.querySelector('[aria-current]'); o&&o.focus();}}
+    marca();
+    b.addEventListener('click',function(){abre(m.hidden);});
+    m.addEventListener('click',function(ev){
+      var o=ev.target.closest('[data-letra]'); if(!o) return; ev.stopPropagation();
+      var n=+o.dataset.letra;
+      if(n>1) raiz.dataset.letra=n; else delete raiz.dataset.letra;
+      try{ if(n>1) localStorage.setItem('diario.letra',n); else localStorage.removeItem('diario.letra');}catch(_){}
+      marca(); abre(false); b.focus(); window.dispatchEvent(new Event('resize'));
+    });
+    document.addEventListener('click',function(ev){if(!m.hidden&&!m.contains(ev.target)&&!b.contains(ev.target))abre(false);});
+    document.addEventListener('keydown',function(ev){if(ev.key==='Escape'&&!m.hidden){abre(false);b.focus();}});
+  })();
   // Columnas o una columna (ADR 0044): se recuerda en el dispositivo para todas las noticias
   var bc=document.querySelector('.columnas-boton');
   if(bc) bc.addEventListener('click',function(){
@@ -320,8 +352,8 @@ if(nueva||cuenta)navigator.sendBeacon('https://bilateria.org/app/diario-ia-educa
   var bi=document.querySelector('.idioma-boton'), mi=document.getElementById('menu-idiomas');
   if(bi&&mi){
     function idiomas(abre){mi.hidden=!abre; bi.setAttribute('aria-expanded',abre?'true':'false'); if(abre){var a=mi.querySelector('[aria-current]')||mi.querySelector('a'); a&&a.focus();}}
-    bi.addEventListener('click',function(ev){ev.stopPropagation(); idiomas(mi.hidden);});
-    document.addEventListener('click',function(ev){if(!mi.hidden&&!mi.contains(ev.target))idiomas(false);});
+    bi.addEventListener('click',function(){idiomas(mi.hidden);});   // sin parar el clic: así se cierra el menú de la letra
+    document.addEventListener('click',function(ev){if(!mi.hidden&&!mi.contains(ev.target)&&!bi.contains(ev.target))idiomas(false);});
     document.addEventListener('keydown',function(ev){if(ev.key==='Escape'&&!mi.hidden){idiomas(false);bi.focus();}});
   }
   // En el móvil las secciones se deslizan: la sección abierta, a la vista

@@ -29,6 +29,7 @@ if(c&&ahora-c>34128000000){var v=JSON.parse(s.getItem('diario.visita')||'null');
 if(v&&ahora-v.t<18e5)s.setItem('diario.visita',JSON.stringify(v));}
 if(!c&&s.getItem('diario.visita')!==null)s.setItem('diario.desde',ahora);
 var t=s.getItem('sala.tema');if(t)document.documentElement.dataset.theme=t;
+var a=s.getItem('diario.letra');if(/^[234]$/.test(a))document.documentElement.dataset.letra=a;
 if(/^android-app:\/\/io\.github\.diarioiaeducativa/.test(document.referrer))sessionStorage.setItem('diario.app','1');})();}catch(_){}</script>
 <script>try{if(localStorage.getItem('diario.columnas')==='una')document.documentElement.classList.add('una-columna');}catch(_){}</script>
 
@@ -50,8 +51,8 @@ if(nueva||cuenta)navigator.sendBeacon('https://bilateria.org/app/diario-ia-educa
 <meta name="apple-mobile-web-app-title" content="Diario IA">
 <meta name="theme-color" content="#16181d">
 <link rel="stylesheet" href="../fuentes.css?v=e8b00d22">
-<link rel="stylesheet" href="../comun.css?v=ef1b4876">
-<link rel="stylesheet" href="../diario.css?v=86c6c213">
+<link rel="stylesheet" href="../comun.css?v=041cd2c3">
+<link rel="stylesheet" href="../diario.css?v=eb395a6f">
 </head>
 <body class="pag-articulo">
 <a class="saltar" href="#contenido">Saltar al contenido</a>
@@ -59,7 +60,7 @@ if(nueva||cuenta)navigator.sendBeacon('https://bilateria.org/app/diario-ia-educa
   <div class="cabecera-fila">
     <span class="cuando"><time datetime="2026-11-22">Domingo, 22 de noviembre de 2026</time></span>
     <span class="edicion-num"><span class="anyo">Año I</span><span class="numero"><span class="solo-lector">Número </span><span aria-hidden="true">Núm.&nbsp;</span><b>21</b></span></span>
-    <div class="controles"><a class="ico-video" href="../videos.html" title="Vídeos" aria-label="Vídeos"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 9.003a1 1 0 0 1 1.517-.859l4.997 2.997a1 1 0 0 1 0 1.718l-4.997 2.997A1 1 0 0 1 9 14.996z"/><circle cx="12" cy="12" r="10"/></svg></a><a class="lupa" href="../buscar.html" title="Buscar en el diario" aria-label="Buscar en el diario"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg><span class="lupa-rotulo">Buscar</span></a><div class="idiomas"><button type="button" class="idioma-boton" aria-expanded="false" aria-controls="menu-idiomas" title="Idioma: Castellano" aria-label="Idioma: Castellano"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 8 6 6"/><path d="m4 14 6-6 2-3"/><path d="M2 5h12"/><path d="M7 2h1"/><path d="m22 22-5-10-5 10"/><path d="M14 18h6"/></svg><span class="idioma-cod" aria-hidden="true">ES</span></button><ul class="idioma-menu" id="menu-idiomas" hidden><li><a href="../2026-11-21/maquina-rube-goldberg-simple.html" lang="es" hreflang="es" data-idioma="es" aria-current="true">Castellano</a></li><li><a href="../ca/2026-11-21/maquina-rube-goldberg-simple.html" lang="ca" hreflang="ca" data-idioma="ca">Català</a></li><li><a href="../gl/2026-11-21/maquina-rube-goldberg-simple.html" lang="gl" hreflang="gl" data-idioma="gl">Galego</a></li><li><a href="../eu/2026-11-21/maquina-rube-goldberg-simple.html" lang="eu" hreflang="eu" data-idioma="eu">Euskara</a></li><li><a href="../en/2026-11-21/maquina-rube-goldberg-simple.html" lang="en" hreflang="en" data-idioma="en">English</a></li></ul></div><button type="button" class="tema" id="tema" title="Cambiar entre tema claro y oscuro" aria-label="Cambiar entre tema claro y oscuro"><svg class="luna" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg><svg class="sol" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg></button></div>
+    <div class="controles"><a class="ico-video" href="../videos.html" title="Vídeos" aria-label="Vídeos"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 9.003a1 1 0 0 1 1.517-.859l4.997 2.997a1 1 0 0 1 0 1.718l-4.997 2.997A1 1 0 0 1 9 14.996z"/><circle cx="12" cy="12" r="10"/></svg></a><a class="lupa" href="../buscar.html" title="Buscar en el diario" aria-label="Buscar en el diario"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg><span class="lupa-rotulo">Buscar</span></a><div class="idiomas"><button type="button" class="idioma-boton" aria-expanded="false" aria-controls="menu-idiomas" title="Idioma: Castellano" aria-label="Idioma: Castellano"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 8 6 6"/><path d="m4 14 6-6 2-3"/><path d="M2 5h12"/><path d="M7 2h1"/><path d="m22 22-5-10-5 10"/><path d="M14 18h6"/></svg><span class="idioma-cod" aria-hidden="true">ES</span></button><ul class="idioma-menu" id="menu-idiomas" hidden><li><a href="../2026-11-21/maquina-rube-goldberg-simple.html" lang="es" hreflang="es" data-idioma="es" aria-current="true">Castellano</a></li><li><a href="../ca/2026-11-21/maquina-rube-goldberg-simple.html" lang="ca" hreflang="ca" data-idioma="ca">Català</a></li><li><a href="../gl/2026-11-21/maquina-rube-goldberg-simple.html" lang="gl" hreflang="gl" data-idioma="gl">Galego</a></li><li><a href="../eu/2026-11-21/maquina-rube-goldberg-simple.html" lang="eu" hreflang="eu" data-idioma="eu">Euskara</a></li><li><a href="../en/2026-11-21/maquina-rube-goldberg-simple.html" lang="en" hreflang="en" data-idioma="en">English</a></li></ul></div><div class="letras"><button type="button" class="letra" id="letra" aria-expanded="false" aria-controls="menu-letra" data-rotulo="Tamaño de la letra" data-niveles="normal|grande|más grande|muy grande" title="Tamaño de la letra: normal" aria-label="Tamaño de la letra: normal"><span class="aa" aria-hidden="true">A<b>A</b></span></button><ul class="idioma-menu letra-menu" id="menu-letra" hidden><li><button type="button" data-letra="1" style="font-size:0.95rem" aria-current="true">Normal</button></li><li><button type="button" data-letra="2" style="font-size:1.09rem">Grande</button></li><li><button type="button" data-letra="3" style="font-size:1.24rem">Más grande</button></li><li><button type="button" data-letra="4" style="font-size:1.43rem">Muy grande</button></li></ul></div><button type="button" class="tema" id="tema" title="Cambiar entre tema claro y oscuro" aria-label="Cambiar entre tema claro y oscuro"><svg class="luna" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg><svg class="sol" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg></button></div>
   </div>
   <p class="mancheta"><a href="../">Diario de IA Educativa</a></p>
   <p class="lema">La inteligencia artificial, contada desde tres comunidades docentes</p>
@@ -104,7 +105,7 @@ if(nueva||cuenta)navigator.sendBeacon('https://bilateria.org/app/diario-ia-educa
 <p><small>Publicado originalmente en el <a href="https://diarioiaeducativa.github.io/2026-11-21/maquina-rube-goldberg-simple.html" target="_blank" rel="noopener">Diario de IA Educativa</a> el domingo, 22 de noviembre de 2026. © 2026 Juan José de Haro y Raül Torres. Licencia <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.es" target="_blank" rel="noopener">CC BY-SA 4.0</a>. Redactado con IA a partir de lo que se habla en tres grupos de docentes en Telegram (ChatGPT-IA-edu, Vibe Coding Educativo y EduMedia-IAG); cada dato se comprueba en su fuente original.</small></p></template>
   
   
-  <aside class="mas sec-vibecoding" aria-labelledby="t-mas"><h2 id="t-mas">Más en Vibe coding</h2><ul><li><span class="fecha-pieza">miércoles, 2 de diciembre</span><a href="../2026-12-01/prompt-motor-3d.html">Un prompt pide una web 3D que explica cómo un motor convierte combustible en movimiento</a></li><li><span class="fecha-pieza">miércoles, 2 de diciembre</span><a href="../2026-12-01/resolucion-de-sistemas-de-ecuaciones.html">Una aplicación resuelve sistemas de ecuaciones de 2x2 y 3x3 y genera ejercicios al azar</a></li><li><span class="fecha-pieza">martes, 1 de diciembre</span><a href="../2026-11-30/fabrica-software-agentes.html">Un desarrollador monta en casa una fábrica de software con agentes en máquinas virtuales</a></li></ul></aside>
+  <aside class="mas sec-vibecoding" aria-labelledby="t-mas"><h2 id="t-mas">Más en Vibe coding</h2><ul><li><span class="fecha-pieza">jueves, 3 de diciembre</span><a href="../2026-12-02/cache-claude-coste-agentes.html">Un análisis atribuye a las pausas el 23 % del gasto en Claude al programar con agentes</a></li><li><span class="fecha-pieza">jueves, 3 de diciembre</span><a href="../2026-12-02/vilamussol-pueblo-agentes.html">Vilamussol muestra en directo a agentes de IA como vecinos de un pueblo dibujado</a></li><li><span class="fecha-pieza">miércoles, 2 de diciembre</span><a href="../2026-12-01/prompt-motor-3d.html">Un prompt pide una web 3D que explica cómo un motor convierte combustible en movimiento</a></li></ul></aside>
   <section class="comentarios" data-pagefind-ignore aria-labelledby="t-comentarios">
     <h2 id="t-comentarios">Comentarios</h2>
     <ol class="comentarios-lista" hidden></ol>
@@ -160,7 +161,7 @@ if(nueva||cuenta)navigator.sendBeacon('https://bilateria.org/app/diario-ia-educa
   </div>
   <nav class="pie-archivo" aria-label="Archivo por días">
     <h2>Archivo</h2>
-    <ul class="pie-lista"><li><a href="../2026-12-01/">Miércoles, 2 de diciembre de 2026</a></li><li><a href="../2026-11-30/">Martes, 1 de diciembre de 2026</a></li><li><a href="../2026-11-29/">Lunes, 30 de noviembre de 2026</a></li><li><a href="../2026-11-28/">Domingo, 29 de noviembre de 2026</a></li><li><a href="../2026-11-27/">Sábado, 28 de noviembre de 2026</a></li><li><a href="../2026-11-26/">Viernes, 27 de noviembre de 2026</a></li><li><a href="../2026-11-25/">Jueves, 26 de noviembre de 2026</a></li></ul>
+    <ul class="pie-lista"><li><a href="../2026-12-02/">Jueves, 3 de diciembre de 2026</a></li><li><a href="../2026-12-01/">Miércoles, 2 de diciembre de 2026</a></li><li><a href="../2026-11-30/">Martes, 1 de diciembre de 2026</a></li><li><a href="../2026-11-29/">Lunes, 30 de noviembre de 2026</a></li><li><a href="../2026-11-28/">Domingo, 29 de noviembre de 2026</a></li><li><a href="../2026-11-27/">Sábado, 28 de noviembre de 2026</a></li><li><a href="../2026-11-26/">Viernes, 27 de noviembre de 2026</a></li></ul>
     <ul class="pie-lista pie-mirar"><li><a href="../semana/2026-49/">Resumen semanal</a></li><li><a href="../archivo.html">Hemeroteca: todos los números</a></li><li><a href="../hace-un-ano.html">Hace un año</a></li><li><a href="../opinion.html">Opinión</a></li></ul>
   </nav>
   <nav class="pie-diario" aria-label="El diario">
@@ -198,6 +199,26 @@ if(nueva||cuenta)navigator.sendBeacon('https://bilateria.org/app/diario-ia-educa
     var nuevo = oscuro()?'light':'dark'; raiz.dataset.theme=nuevo;
     try{ if((nuevo==='dark')===sistema.matches) localStorage.removeItem('sala.tema'); else localStorage.setItem('sala.tema',nuevo);}catch(_){}
   });
+  // Tamaño de la letra (ADR 0113): un menú con los cuatro tamaños, como el de idiomas; 1 es el normal y no se guarda.
+  // Al cambiarlo, la portada rehace sus filas (resize)
+  (function(){
+    var b=document.getElementById('letra'), m=document.getElementById('menu-letra'); if(!b||!m) return;
+    var niveles=b.dataset.niveles.split('|');
+    function marca(){var n=+(raiz.dataset.letra||1),r=b.dataset.rotulo+': '+niveles[n-1];b.title=r;b.setAttribute('aria-label',r);
+      m.querySelectorAll('[data-letra]').forEach(function(o){if(+o.dataset.letra===n)o.setAttribute('aria-current','true');else o.removeAttribute('aria-current');});}
+    function abre(si){m.hidden=!si; b.setAttribute('aria-expanded',si?'true':'false'); if(si){var o=m.querySelector('[aria-current]'); o&&o.focus();}}
+    marca();
+    b.addEventListener('click',function(){abre(m.hidden);});
+    m.addEventListener('click',function(ev){
+      var o=ev.target.closest('[data-letra]'); if(!o) return; ev.stopPropagation();
+      var n=+o.dataset.letra;
+      if(n>1) raiz.dataset.letra=n; else delete raiz.dataset.letra;
+      try{ if(n>1) localStorage.setItem('diario.letra',n); else localStorage.removeItem('diario.letra');}catch(_){}
+      marca(); abre(false); b.focus(); window.dispatchEvent(new Event('resize'));
+    });
+    document.addEventListener('click',function(ev){if(!m.hidden&&!m.contains(ev.target)&&!b.contains(ev.target))abre(false);});
+    document.addEventListener('keydown',function(ev){if(ev.key==='Escape'&&!m.hidden){abre(false);b.focus();}});
+  })();
   // Columnas o una columna (ADR 0044): se recuerda en el dispositivo para todas las noticias
   var bc=document.querySelector('.columnas-boton');
   if(bc) bc.addEventListener('click',function(){
@@ -211,8 +232,8 @@ if(nueva||cuenta)navigator.sendBeacon('https://bilateria.org/app/diario-ia-educa
   var bi=document.querySelector('.idioma-boton'), mi=document.getElementById('menu-idiomas');
   if(bi&&mi){
     function idiomas(abre){mi.hidden=!abre; bi.setAttribute('aria-expanded',abre?'true':'false'); if(abre){var a=mi.querySelector('[aria-current]')||mi.querySelector('a'); a&&a.focus();}}
-    bi.addEventListener('click',function(ev){ev.stopPropagation(); idiomas(mi.hidden);});
-    document.addEventListener('click',function(ev){if(!mi.hidden&&!mi.contains(ev.target))idiomas(false);});
+    bi.addEventListener('click',function(){idiomas(mi.hidden);});   // sin parar el clic: así se cierra el menú de la letra
+    document.addEventListener('click',function(ev){if(!mi.hidden&&!mi.contains(ev.target)&&!bi.contains(ev.target))idiomas(false);});
     document.addEventListener('keydown',function(ev){if(ev.key==='Escape'&&!mi.hidden){idiomas(false);bi.focus();}});
   }
   // En el móvil las secciones se deslizan: la sección abierta, a la vista

@@ -85,7 +85,7 @@
 /* Rótulos de las piezas */
 .seccion a { color: inherit; text-decoration: none; }
 .seccion a:hover { text-decoration: underline; }
-.seccion { display: flex; justify-content: space-between; gap: 1rem; margin: 0 0 0.2rem; color: var(--azul); font-size: 0.9rem; font-weight: 600; letter-spacing: 0.01em; }
+.seccion { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0 1rem; margin: 0 0 0.2rem; color: var(--azul); font-size: calc(0.9rem * var(--letra)); font-weight: 600; letter-spacing: 0.01em; }
 /* El nombre de la sección no se parte nunca: si la fecha (con su día de la semana) no cabe al lado, baja entera a la
    línea de abajo (23-11-2026; antes salía «Hace / un año» en el móvil) */
 .seccion { flex-wrap: wrap; row-gap: 0.1rem; }
@@ -94,9 +94,9 @@
 /* Sin el nombre de la sección (ya está en el título del bloque o de la página), la fecha va a la derecha en la
    línea del antetítulo, con el mismo tamaño que en los rótulos: sola en su línea dejaba un hueco encima del titular */
 .antetitulo.con-fecha { display: flow-root; }
-.antetitulo.con-fecha .fecha-pieza { float: right; margin: 0.05rem 0 0 1rem; font-size: 0.9rem; }
-.leer .fecha-pieza { font-size: 0.9rem; font-weight: 400; }
-.lectura.fecha-pieza { display: block; font-size: 0.9rem; margin: 0.4rem 0 0; }
+.antetitulo.con-fecha .fecha-pieza { float: right; margin: 0.05rem 0 0 1rem; font-size: calc(0.9rem * var(--letra)); }
+.leer .fecha-pieza { font-size: calc(0.9rem * var(--letra)); font-weight: 400; }
+.lectura.fecha-pieza { display: block; font-size: calc(0.9rem * var(--letra)); margin: 0.4rem 0 0; }
 .antetitulo { margin: 0; font-style: italic; color: var(--tinta-2); }
 .antetitulo a { color: inherit; text-decoration: underline; text-decoration-color: var(--sec, var(--filete)); text-underline-offset: 0.15em; }
 .titular { margin: 0.15rem 0 0.5rem; font-weight: 700; line-height: 1.1; letter-spacing: -0.01em; text-wrap: balance; hyphens: manual; overflow-wrap: break-word; }
@@ -111,8 +111,8 @@
 .principal .texto { grid-column: 1; grid-row: 1; }
 .principal .ilu { grid-column: 2; grid-row: 1; margin: 0; background: var(--papel-2); padding: 1rem; }
 .principal:not(:has(.ilu)) .texto { grid-column: 1 / -1; max-width: 48rem; }
-.principal .titular { font-size: clamp(1.9rem, 3.4vw, 2.8rem); font-variation-settings: "opsz" 60; }
-.principal .entradilla { font-size: 1.22rem; line-height: 1.5; }
+.principal .titular { font-size: calc(clamp(1.9rem, 3.4vw, 2.8rem) * var(--letra-t)); font-variation-settings: "opsz" 60; }
+.principal .entradilla { font-size: calc(1.22rem * var(--letra)); line-height: 1.5; }
 
 .fila {
   display: grid; grid-template-columns: repeat(var(--n, 3), minmax(0, 1fr));
@@ -134,21 +134,21 @@ main.portada :is(.pieza, .editorial) .ilu { cursor: pointer; }
 /* Una destacada sola (un día de archivo con dos piezas) se compone como la apertura, no a todo el ancho */
 .fila.sola .destacada { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 1.5rem 2.6rem; align-items: center; }
 .fila.sola .destacada .ilu { order: 2; margin: 0; }
-.destacada .titular { font-size: 1.45rem; }
-.menor .titular { font-size: 1.2rem; }
-.menor .entradilla { font-size: 1rem; color: var(--tinta-2); }
-.breves h2 { margin: 0 0 0.4rem; font-size: 1.1rem; }
-.breves ul { margin: 0; padding: 0; list-style: none; font-size: 0.98rem; }
+.destacada .titular { font-size: calc(1.45rem * var(--letra-t)); }
+.menor .titular { font-size: calc(1.2rem * var(--letra)); }
+.menor .entradilla { font-size: calc(1rem * var(--letra)); color: var(--tinta-2); }
+.breves h2 { margin: 0 0 0.4rem; font-size: calc(1.1rem * var(--letra)); }
+.breves ul { margin: 0; padding: 0; list-style: none; font-size: calc(0.98rem * var(--letra)); }
 .breves li { padding: 0.5rem 0; border-top: 1px solid var(--filete); }
 .breves li:first-child { border-top: 0; padding-top: 0; }
-.breves .fecha-pieza { display: block; font-size: 0.88rem; }
+.breves .fecha-pieza { display: block; font-size: calc(0.88rem * var(--letra)); }
 
 /* Artículo */
 .articulo { max-width: 44rem; padding-top: 2rem; }
-.articulo .titular { font-size: clamp(2rem, 5vw, 2.9rem); font-variation-settings: "opsz" 60; margin-top: 0.3rem; }
-.articulo .entradilla { font-size: 1.3rem; line-height: 1.45; margin-bottom: 1.4rem; color: var(--tinta-2); }
+.articulo .titular { font-size: calc(clamp(2rem, 5vw, 2.9rem) * var(--letra-t)); font-variation-settings: "opsz" 60; margin-top: 0.3rem; }
+.articulo .entradilla { font-size: calc(1.3rem * var(--letra)); line-height: 1.45; margin-bottom: 1.4rem; color: var(--tinta-2); }
 /* La línea fija de una serie (La semana del repositorio): qué es, con la franja de la sección */
-.articulo .serie { margin: -0.4rem 0 1.4rem; padding: 0.2rem 0 0.2rem 0.8rem; border-left: 3px solid var(--sec, var(--tinta)); font-size: 0.98rem; line-height: 1.5; color: var(--tinta-2); }
+.articulo .serie { margin: -0.4rem 0 1.4rem; padding: 0.2rem 0 0.2rem 0.8rem; border-left: 3px solid var(--sec, var(--tinta)); font-size: calc(0.98rem * var(--letra)); line-height: 1.5; color: var(--tinta-2); }
 .articulo .serie a { color: var(--tinta); }
 .articulo .ilu { margin: 0 0 1.6rem; background: var(--papel-2); padding: 1rem; }
 .cuerpo p { margin: 0 0 1rem; line-height: 1.7; }
@@ -163,14 +163,14 @@ main.portada :is(.pieza, .editorial) .ilu { cursor: pointer; }
 .compartir {
   appearance: none; display: inline-flex; align-items: center; gap: 0.45rem;
   border: 1px solid var(--tinta); border-radius: 999px; background: transparent; color: var(--tinta);
-  padding: 0.4rem 1rem; font: inherit; font-size: 0.95rem; font-weight: 600; cursor: pointer;
+  padding: 0.4rem 1rem; font: inherit; font-size: calc(0.95rem * var(--letra)); font-weight: 600; cursor: pointer;
 }
 .compartir:hover { background: var(--papel-2); }
 .compartir .ico { width: 1.1em; height: 1.1em; }
 /* En un breve, solo el icono, al final de sus enlaces; al copiar, el aviso aparece a su lado */
 .compartir.solo-icono {
   border: 0; padding: 0.15rem 0.25rem; margin-left: 0.15rem; border-radius: 4px;
-  color: var(--tinta-2); font-weight: 400; font-size: 0.88rem; vertical-align: -0.1em; gap: 0.3rem;
+  color: var(--tinta-2); font-weight: 400; font-size: calc(0.88rem * var(--letra)); vertical-align: -0.1em; gap: 0.3rem;
 }
 .compartir.solo-icono:hover { color: var(--tinta); background: var(--papel-2); }
 .compartir.solo-icono .ico { width: 1em; height: 1em; }
@@ -178,32 +178,32 @@ main.portada :is(.pieza, .editorial) .ilu { cursor: pointer; }
 .compartir.solo-icono.hecho { color: var(--tinta); }
 @media (pointer: coarse) { .compartir.solo-icono { padding: 0.4rem 0.5rem; margin: -0.25rem 0 -0.25rem 0; } }  /* que el dedo lo acierte */
 /* La página de un breve */
-.breve-pagina .breve-texto { font-size: 1.35rem; line-height: 1.5; margin: 0.4rem 0 0.8rem; }
+.breve-pagina .breve-texto { font-size: calc(1.35rem * var(--letra)); line-height: 1.5; margin: 0.4rem 0 0.8rem; }
 .breve-pagina .breve-enlaces { margin: 0; }
 /* «Más en esta sección», al pie del artículo */
 .mas { margin-top: 2.4rem; padding-top: 1rem; border-top: 3px solid var(--sec, var(--tinta)); }
-.mas h2 { margin: 0 0 0.6rem; font-size: 1.2rem; color: var(--sec, var(--tinta)); }
+.mas h2 { margin: 0 0 0.6rem; font-size: calc(1.2rem * var(--letra)); color: var(--sec, var(--tinta)); }
 .mas ul { margin: 0; padding: 0; list-style: none; }
 .mas li { padding: 0.45rem 0; border-top: 1px solid var(--filete); }
 .mas li:first-child { border-top: 0; padding-top: 0; }
-.mas .fecha-pieza { display: block; font-size: 0.88rem; }
+.mas .fecha-pieza { display: block; font-size: calc(0.88rem * var(--letra)); }
 .mas a { color: var(--tinta); font-weight: 600; text-decoration: none; }
 .mas a:hover { text-decoration: underline; }
 
 /* Hemeroteca: todos los números, por meses */
 .hemeroteca { max-width: 44rem; }
-.hemeroteca h2 { margin: 1.8rem 0 0.4rem; font-size: 1.3rem; }
+.hemeroteca h2 { margin: 1.8rem 0 0.4rem; font-size: calc(1.3rem * var(--letra)); }
 .hemeroteca ul { margin: 0; padding: 0; list-style: none; }
 .hemeroteca li { padding: 0.55rem 0; border-top: 1px solid var(--filete); }
 .hemeroteca li a { font-weight: 600; color: var(--tinta); text-decoration: none; }
 .hemeroteca li a:hover { text-decoration: underline; }
 .hemeroteca .num { color: var(--tinta-2); font-style: italic; }
-.hemeroteca .abre { display: block; color: var(--tinta-2); font-size: 0.98rem; }
+.hemeroteca .abre { display: block; color: var(--tinta-2); font-size: calc(0.98rem * var(--letra)); }
 .pie-hemeroteca { margin-top: 0.5rem; }
 
 /* Página no encontrada */
 .no-existe { max-width: 40rem; padding: 3rem 0; text-align: center; }
-.no-existe .titular { font-size: clamp(2rem, 5vw, 2.9rem); }
+.no-existe .titular { font-size: calc(clamp(2rem, 5vw, 2.9rem) * var(--letra-t)); }
 .no-existe p { line-height: 1.6; }
 .no-existe .ca { font-style: italic; color: var(--tinta-2); }
 
@@ -263,11 +263,12 @@ main.portada :is(.pieza, .editorial) .ilu { cursor: pointer; }
   .cabecera-fila { grid-template-columns: 1fr auto; }
   .cabecera-fila .cuando { grid-column: 1 / -1; grid-row: 2; text-align: center; justify-self: center; }
   .cabecera-fila .edicion-num { justify-self: start; }
+  .cabecera-fila { column-gap: 0.5rem; }   /* sitio para los controles (ADR 0113) */
   .principal .ilu, .articulo .ilu { padding: 0.5rem; }
 }
 
 /* Página «Qué es» */
-.que-es h2 { font-size: 1.5rem; margin: 2rem 0 0.5rem; }
+.que-es h2 { font-size: calc(1.5rem * var(--letra-t)); margin: 2rem 0 0.5rem; }
 .que-es > h2:first-child { margin-top: 0; }
 .que-es p { line-height: 1.7; }
 /* «Las comunidades»: el diagrama, como figura de periódico a la derecha del texto; en el móvil, debajo del título */
@@ -278,14 +279,14 @@ main.portada :is(.pieza, .editorial) .ilu { cursor: pointer; }
 /* La viñeta, a todo el ancho entre las destacadas y el resto */
 .vineta { margin-top: 1.8rem; padding-top: 1.1rem; border-top: 3px solid var(--tinta); }
 .portada > * + .editorial, .portada > .vineta + *, .portada > .semana-franja + * { margin-top: 1.8rem; }
-.vineta-titulo { display: flex; justify-content: space-between; margin: 0 0 0.8rem; font-size: 1.25rem; font-style: italic; font-weight: 600; }
-.vineta-origen { margin: 0.6rem 0 0; font-size: 0.95rem; color: var(--tinta-2); font-style: italic; }
+.vineta-titulo { display: flex; justify-content: space-between; gap: 0.8rem; margin: 0 0 0.8rem; font-size: calc(1.25rem * var(--letra)); font-style: italic; font-weight: 600; }
+.vineta-origen { margin: 0.6rem 0 0; font-size: calc(0.95rem * var(--letra)); color: var(--tinta-2); font-style: italic; }
 /* Bajo su noticia (ADR 0035), la tira en vertical en todas las pantallas, como en el móvil: en fila, en la
    columna de 44rem, los bocadillos se leían mal */
 .articulo > .vineta .tira { grid-template-columns: 1fr; max-width: 26rem; margin-inline: auto; }
 
 /* Páginas de sección */
-.titulo-seccion { margin: 0 0 0.4rem; font-size: clamp(2rem, 5vw, 3rem); font-weight: 800; font-variation-settings: "opsz" 72; letter-spacing: -0.02em; }
+.titulo-seccion { margin: 0 0 0.4rem; font-size: calc(clamp(2rem, 5vw, 3rem) * var(--letra-t)); font-weight: 800; font-variation-settings: "opsz" 72; letter-spacing: -0.02em; }
 .titulo-seccion .ico { width: 0.8em; height: 0.8em; color: var(--sec, var(--azul)); }
 .fila-seccion { margin-top: 0.8rem; }
 .vacio { color: var(--tinta-2); font-style: italic; }
@@ -318,22 +319,22 @@ main.portada :is(.pieza, .editorial) .ilu { cursor: pointer; }
   display: block;
   margin-top: 1.8rem; padding-top: 1rem; border-top: 3px solid var(--sec, var(--tinta));
 }
-.bloque-titulo { margin: 0 0 0.9rem; font-size: 1.35rem; line-height: 1.2; }
+.bloque-titulo { margin: 0 0 0.9rem; font-size: calc(1.35rem * var(--letra)); line-height: 1.2; }
 .bloque-titulo a { color: var(--sec, var(--tinta)); text-decoration: none; }
 .bloque-titulo a:hover { text-decoration: underline; }
 .bloque-titulo .ico { width: 0.9em; height: 0.9em; }
 .bloque-piezas { display: grid; grid-template-columns: repeat(var(--n, 3), minmax(0, 1fr)); gap: 1.6rem 2.2rem; }
 /* Una pieza sola no se estira a todo el ancho: líneas de lectura como las de una columna */
 .bloque-piezas > * { max-width: 38rem; }
-.bloque .breve { font-size: 0.98rem; }
-.bloque .breve .fecha-pieza { display: block; font-size: 0.88rem; }
+.bloque .breve { font-size: calc(0.98rem * var(--letra)); }
+.bloque .breve .fecha-pieza { display: block; font-size: calc(0.88rem * var(--letra)); }
 /* La viñeta, con el amarillo del subrayador */
 .vineta { border-top-color: var(--sec, var(--tinta)); }
 .vineta-titulo { color: var(--sec, var(--tinta)); }
 .vineta-titulo a { color: inherit; text-decoration: none; }
 .vineta-titulo a:hover { text-decoration: underline; }
 /* La fecha, del mismo tamaño que en los rótulos de las piezas: dentro del título tomaba su 1,25 rem */
-.vineta-titulo .fecha-pieza { font-size: 0.9rem; align-self: baseline; }
+.vineta-titulo .fecha-pieza { font-size: calc(0.9rem * var(--letra)); align-self: baseline; }
 /* El rótulo de sección, en su color; la apertura y las destacadas, con un filete fino de su color */
 .principal .texto { border-top: 4px solid var(--sec, transparent); padding-top: 0.8rem; }
 @media (max-width: 52rem) {
@@ -350,8 +351,8 @@ main.portada :is(.pieza, .editorial) .ilu { cursor: pointer; }
 .bloque-piezas.alt-a { grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); column-gap: 0; }
 .alt-a > *, .alt-b > * { max-width: none; }
 .alt-grande { padding-right: 2.2rem; }
-.alt-grande .titular { font-size: 1.45rem; }
-.alt-grande .entradilla { font-size: 1.05rem; }
+.alt-grande .titular { font-size: calc(1.45rem * var(--letra-t)); }
+.alt-grande .entradilla { font-size: calc(1.05rem * var(--letra)); }
 .alt-lista { border-left: 1px solid var(--filete); padding-left: 2.2rem; display: grid; align-content: start; gap: 1rem; }
 .alt-lista > * + * { padding-top: 1rem; border-top: 1px solid var(--filete); }
 /* La miniatura flota y el texto la rodea: debajo de ella no queda blanco y la entradilla va entera */
@@ -361,7 +362,7 @@ main.portada :is(.pieza, .editorial) .ilu { cursor: pointer; }
 .alt-compacta .entradilla { margin-top: 0.3rem; }
 .alt-grande .ilu { margin: 0 0 0.8rem; aspect-ratio: 3 / 1; display: grid; place-items: center; overflow: hidden; padding: 0.4rem; }
 .alt-grande .ilu svg { width: 100%; height: 100%; }
-.alt-compacta .titular { font-size: 1.08rem; }
+.alt-compacta .titular { font-size: calc(1.08rem * var(--letra)); }
 .alt-compacta .ilu, .alt-fila .ilu { margin: 0; padding: 0.3rem; aspect-ratio: 600 / 340; display: grid; place-items: center; overflow: hidden; }
 .alt-compacta .ilu svg, .alt-fila .ilu svg, .alt-compacta .ilu img, .alt-fila .ilu img { width: 100%; height: 100%; object-fit: contain; }
 .alt-fila .ilu { margin-bottom: 0.7rem; }
@@ -383,7 +384,7 @@ main.portada :is(.pieza, .editorial) .ilu { cursor: pointer; }
   .alt-compacta .ilu, .alt-fila .ilu { display: none; }
   .alt-compacta .entradilla { display: block; }
   .alt-fila .entradilla { display: block; -webkit-line-clamp: unset; line-clamp: none; overflow: visible; }
-  .alt-compacta .titular, .alt-grande .titular { font-size: 1.2rem; }
+  .alt-compacta .titular, .alt-grande .titular { font-size: calc(1.2rem * var(--letra)); }
 }
 
 /* Los breves, como en el papel (ADR 0041): el título encima y debajo columnas que se reparten solas hasta
@@ -412,10 +413,10 @@ main.portada :is(.pieza, .editorial) .ilu { cursor: pointer; }
 .hace-un-ano-recuadro .seccion { clear: none; }
 .hace-un-ano-recuadro .seccion { display: flex; justify-content: space-between; gap: 0.5rem; flex-wrap: wrap; margin: 0 0 0.5rem; }
 .hace-un-ano-recuadro .antetitulo { color: var(--c-hace-un-ano); font-style: italic; margin: 0; }
-.hace-un-ano-recuadro .titular { font-size: 1.2rem; margin: 0.2rem 0 0.4rem; }
-.hace-un-ano-recuadro .entradilla { font-size: 0.98rem; color: var(--tinta-2); margin: 0; }
+.hace-un-ano-recuadro .titular { font-size: calc(1.2rem * var(--letra)); margin: 0.2rem 0 0.4rem; }
+.hace-un-ano-recuadro .entradilla { font-size: calc(0.98rem * var(--letra)); color: var(--tinta-2); margin: 0; }
 .hace-un-ano-recuadro .leer { margin: 0.6rem 0 0; font-weight: 600; }
-@media (max-width: 60rem) { .fila-breves-hu, .fila-breves-hu.breves-pocos { grid-template-columns: 1fr; } }
+@media (max-width: 60rem) { .fila-breves-hu, .fila-breves-hu.breves-pocos { grid-template-columns: minmax(0, 1fr); } }
 
 /* En la tableta, las columnas de las filas de tres y de las destacadas son tan estrechas que los titulares
    cambian mucho de largo y dejaban blancos: una columna, con la miniatura a la izquierda y el texto rodeándola */
@@ -428,8 +429,8 @@ main.portada :is(.pieza, .editorial) .ilu { cursor: pointer; }
 }
 
 /* Subtítulo de la viñeta */
-.vineta-sub { display: block; margin-top: 0.15rem; font-size: 0.95rem; font-weight: 400; color: var(--tinta-2); }
-.vineta-sub-pagina { margin: 0 0 0.6rem; font-style: italic; color: var(--tinta-2); font-size: 1.1rem; }
+.vineta-sub { display: block; margin-top: 0.15rem; font-size: calc(0.95rem * var(--letra)); font-weight: 400; color: var(--tinta-2); }
+.vineta-sub-pagina { margin: 0 0 0.6rem; font-style: italic; color: var(--tinta-2); font-size: calc(1.1rem * var(--letra)); }
 
 /* «Desde la redacción»: la presentación del número 1, en una franja a todo el ancho */
 /* El anuncio de la app de Android (ADR 0071): una franja bajo las secciones, a todo el ancho */
@@ -443,7 +444,7 @@ main.portada :is(.pieza, .editorial) .ilu { cursor: pointer; }
 .promo-app .pa-ojo { fill: var(--ojo); }
 .promo-app .pa-pupila { fill: var(--cara); }
 .promo-app .pa-boca { fill: none; stroke: var(--papel); stroke-width: 3.4; stroke-linecap: round; }
-.promo-app-txt { flex: 1; margin: 0; font-size: 1.08rem; line-height: 1.4; }
+.promo-app-txt { flex: 1; margin: 0; font-size: calc(1.08rem * var(--letra)); line-height: 1.4; }
 .promo-app-txt strong { color: var(--azul); }
 .promo-app-boton { flex: none; padding: 0.5rem 1.05rem; border-radius: 999px; background: var(--azul); color: var(--papel);
   font-weight: 600; text-decoration: none; white-space: nowrap; }
@@ -455,7 +456,7 @@ main.portada :is(.pieza, .editorial) .ilu { cursor: pointer; }
 @media (max-width: 40rem) {
   .promo-app { flex-wrap: wrap; gap: 0.6rem 0.8rem; padding: 0.7rem 0.8rem; }
   .promo-app-ilu { height: 2.9rem; }
-  .promo-app-txt { flex: 1 1 0; min-width: 0; font-size: 1rem; }
+  .promo-app-txt { flex: 1 1 0; min-width: 0; font-size: calc(1rem * var(--letra)); }
   .promo-app-boton { order: 4; flex: 1 1 100%; text-align: center; }
 }
 /* La oferta de los avisos del número dentro de la app (ADR 0095): la misma franja, con la campana y «Ahora no» */
@@ -475,15 +476,15 @@ main.portada :is(.pieza, .editorial) .ilu { cursor: pointer; }
   margin-bottom: 1.8rem; padding: 1.4rem 1.6rem; background: var(--papel-2); border-left: 5px solid var(--rojo);
 }
 .editorial .antetitulo { color: var(--rojo); font-style: italic; }
-.editorial .titular { font-size: clamp(1.6rem, 3vw, 2.2rem); margin: 0.2rem 0 0.5rem; }
-.editorial .entradilla { font-size: 1.1rem; line-height: 1.5; }
+.editorial .titular { font-size: calc(clamp(1.6rem, 3vw, 2.2rem) * var(--letra-t)); margin: 0.2rem 0 0.5rem; }
+.editorial .entradilla { font-size: calc(1.1rem * var(--letra)); line-height: 1.5; }
 .editorial .leer { margin: 0.8rem 0 0; font-weight: 600; }
 .editorial .ilu { margin: 0; }
 .presentacion { margin-top: 2rem; font-weight: 600; }
 @media (max-width: 52rem) { .editorial { grid-template-columns: 1fr; padding: 1.1rem; } }
 
 /* «La redacción» */
-.redaccion .cabeza-pieza .titular { font-size: clamp(2.2rem, 5vw, 3rem); font-variation-settings: "opsz" 72; margin: 0 0 0.5rem; }
+.redaccion .cabeza-pieza .titular { font-size: calc(clamp(2.2rem, 5vw, 3rem) * var(--letra-t)); font-variation-settings: "opsz" 72; margin: 0 0 0.5rem; }
 .redaccion .red-proceso > .ilu { margin: 1.2rem 0 1.6rem; background: var(--papel-2); padding: 1rem; }
 /* «La redacción», la versión breve (ADR 0082): cuatro ideas en recuadros y los enlaces para saber más */
 :is(.redaccion, .documento) .red-mas, .redaccion .red-ideas { margin-top: 1.6rem; padding-top: 1.2rem; border-top: 1px solid var(--filete); }
@@ -491,17 +492,17 @@ main.portada :is(.pieza, .editorial) .ilu { cursor: pointer; }
   grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr)); }
 .redaccion .red-ideas li { background: var(--papel-2); padding: 1.1rem 1.2rem; }
 .redaccion .red-ideas .ico { width: 1.9rem; height: 1.9rem; color: var(--azul); fill: none; stroke: currentColor; stroke-width: 1.75; }
-.redaccion .red-ideas h3 { margin: 0.5rem 0 0.4rem; font-size: 1.1rem; line-height: 1.25; }
+.redaccion .red-ideas h3 { margin: 0.5rem 0 0.4rem; font-size: calc(1.1rem * var(--letra)); line-height: 1.25; }
 .redaccion .red-ideas p { margin: 0; line-height: 1.5; text-align: left; hyphens: manual; }
 :is(.redaccion, .documento) .red-mas a { display: block; height: 100%; box-sizing: border-box; padding: 0.9rem 1.1rem; border: 1px solid var(--filete);
   border-top: 3px solid var(--azul); text-decoration: none; color: inherit; }
 :is(.redaccion, .documento) .red-mas a:is(:hover, :focus-visible) { background: var(--papel-2); }
 :is(.redaccion, .documento) .red-mas strong { display: block; color: var(--azul); margin-bottom: 0.25rem; }
-:is(.redaccion, .documento) .red-mas span { font-size: 0.95rem; line-height: 1.45; color: var(--tinta-2); }
+:is(.redaccion, .documento) .red-mas span { font-size: calc(0.95rem * var(--letra)); line-height: 1.45; color: var(--tinta-2); }
 .redaccion .red-guias { columns: 2 12rem; column-gap: 2rem; }
 .documento .red-guias { columns: 2 8rem; column-gap: 1.5rem; margin-top: 0; }
 .documento .red-guias li { break-inside: avoid; }
-.redaccion .red-proceso > .ilu figcaption { margin-top: 0.7rem; font-size: 0.9rem; line-height: 1.45; color: var(--tinta-2); text-align: left; }
+.redaccion .red-proceso > .ilu figcaption { margin-top: 0.7rem; font-size: calc(0.9rem * var(--letra)); line-height: 1.45; color: var(--tinta-2); text-align: left; }
 .redaccion .red-comunidades { margin-top: 1.6rem; padding-top: 1.2rem; border-top: 1px solid var(--filete); text-align: center; }
 .redaccion .red-comunidades .ilu.comunidades { float: none; width: 100%; max-width: 380px; margin: 0.6rem auto 0; }
 /* Junto al organigrama, las cuatro ideas, una debajo de otra y sin partirse entre columnas */
@@ -523,7 +524,7 @@ main.portada :is(.pieza, .editorial) .ilu { cursor: pointer; }
 /* La página de contacto (ADR 0051): el correo, a la vista, en una franja como la del editorial */
 .contacto-correo {
   display: flex; flex-wrap: wrap; align-items: center; gap: 0.2rem 0.7rem; margin: 1.8rem 0;
-  padding: 1rem 1.2rem; background: var(--papel-2); border-left: 4px solid var(--tinta); font-size: 1.3rem; line-height: 1.4;
+  padding: 1rem 1.2rem; background: var(--papel-2); border-left: 4px solid var(--tinta); font-size: calc(1.3rem * var(--letra)); line-height: 1.4;
 }
 .contacto-correo .ico { width: 1.25em; height: 1.25em; flex: none; }
 .contacto-rotulo { color: var(--tinta-2); }
@@ -538,26 +539,31 @@ main.portada :is(.pieza, .editorial) .ilu { cursor: pointer; }
 .hace-un-ano-franja { background: var(--t-hace-un-ano); border-left-color: var(--c-hace-un-ano); margin-top: 1.8rem; }
 .hace-un-ano-franja .seccion { margin-bottom: 0.3rem; }
 .hace-un-ano-franja .antetitulo { color: var(--c-hace-un-ano); }
-.hace-un-ano-franja .titular { font-size: clamp(1.35rem, 2.4vw, 1.8rem); }
+.hace-un-ano-franja .titular { font-size: calc(clamp(1.35rem, 2.4vw, 1.8rem) * var(--letra-t)); }
 .hace-un-ano-franja.sin-ilu { grid-template-columns: minmax(0, 1fr); }
 .hace-un-ano-franja .ilu { background: var(--papel) !important; }
 /* La columna de opinión los días siguientes (ADR 0092): franja sin dibujo tras la viñeta, con el filete de su color */
 .opinion-franja { background: var(--t-opinion); border-left-color: var(--c-opinion); margin-top: 1.8rem; grid-template-columns: minmax(0, 1fr); }
 .opinion-franja .seccion { margin-bottom: 0.3rem; }
-.opinion-franja .titular { font-size: clamp(1.35rem, 2.4vw, 1.8rem); }
+.opinion-franja .titular { font-size: calc(clamp(1.35rem, 2.4vw, 1.8rem) * var(--letra-t)); }
 /* El día que sale (ADR 0092): un anuncio sin dibujo a la derecha de la apertura, con el filete de
    su color y la firma del modelo a la vista. La apertura, a su lado, con el titular a lo ancho y, debajo, la entradilla
    y el dibujo. Por debajo de 64 rem, el anuncio pasa debajo de la apertura, que vuelve a su forma de siempre. */
 .opinion-anuncio { display: flex; flex-direction: column; justify-content: center; padding: 1.3rem 1.5rem 1.4rem;
   background: var(--t-opinion); border-left: 5px solid var(--c-opinion); }
 .opinion-anuncio .seccion { margin-bottom: 0.5rem; }
-.opinion-anuncio .titular { font-size: clamp(1.3rem, 2vw, 1.65rem); line-height: 1.2; margin: 0 0 0.5rem; }
-.opinion-anuncio .entradilla { font-size: 1.05rem; line-height: 1.5; margin: 0;
+.opinion-anuncio .titular { font-size: calc(clamp(1.3rem, 2vw, 1.65rem) * var(--letra-t)); line-height: 1.2; margin: 0 0 0.5rem; }
+.opinion-anuncio .entradilla { font-size: calc(1.05rem * var(--letra)); line-height: 1.5; margin: 0;
   display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 8; line-clamp: 8; overflow: hidden; }
 .opinion-anuncio .leer { margin: 0.9rem 0 0; font-weight: 600; }
 /* Los lunes, el mismo hueco anuncia el resumen de la semana (ADR 0100), con los colores del comentario de la semana */
 .semana-anuncio { background: var(--papel-2); border-left-color: var(--azul); }
 .semana-anuncio .seccion a { color: var(--azul); }
+/* Una noticia en el recuadro de junto a la apertura (ADR 0115): el filete de su sección, el dibujo debajo */
+.pieza-anuncio { background: var(--papel-2); border-left-color: var(--sec, var(--azul)); justify-content: flex-start; }
+.pieza-anuncio .antetitulo { margin: 0 0 0.2rem; }
+.pieza-anuncio .ilu { margin: 1rem 0 0; background: var(--sec-tinte, var(--papel)); padding: 0.5rem; }
+.pieza-anuncio .ilu svg { display: block; width: 100%; height: auto; }
 /* Su texto es corto y fijo: junto a una apertura alta, el rótulo, el titular y la línea arriba y «Leer el resumen» al
    pie del recuadro, para que su texto acabe a la altura de la apertura (ADR 0041) */
 @media (min-width: 64rem) {
@@ -589,16 +595,16 @@ main.portada :is(.pieza, .editorial) .ilu { cursor: pointer; }
 }
 .lista-opinion { max-width: 46rem; }
 .opinion-item { background: var(--t-opinion); border-left: 4px solid var(--c-opinion); padding: 1rem 1.3rem 1.1rem; margin: 0 0 1.4rem; }
-.opinion-item .titular { font-size: clamp(1.3rem, 2.2vw, 1.65rem); margin: 0.3rem 0 0.2rem; }
+.opinion-item .titular { font-size: calc(clamp(1.3rem, 2.2vw, 1.65rem) * var(--letra-t)); margin: 0.3rem 0 0.2rem; }
 .opinion-item .entradilla { margin: 0; }
 .opinion-item .leer { margin: 0.6rem 0 0; font-weight: 600; }
 .firma { margin: 0.2rem 0 0.5rem; font-weight: 600; color: var(--c-opinion); letter-spacing: 0.01em; }
-.nota-opinion { margin-top: 1.4rem; padding-top: 0.6rem; border-top: 1px solid var(--c-opinion); font-size: 0.92rem; font-style: italic; color: var(--tinta-2); column-span: all; }
-.reportaje .ladillo { font-size: 1.35rem; margin: 2rem 0 0.6rem; font-variation-settings: "opsz" 36; }
+.nota-opinion { margin-top: 1.4rem; padding-top: 0.6rem; border-top: 1px solid var(--c-opinion); font-size: calc(0.92rem * var(--letra)); font-style: italic; color: var(--tinta-2); column-span: all; }
+.reportaje .ladillo { font-size: calc(1.35rem * var(--letra)); margin: 2rem 0 0.6rem; font-variation-settings: "opsz" 36; }
 /* Nota de corrección de una pieza ya publicada */
-.correccion { margin: 1.4rem 0 0; padding: 0.7rem 1rem; border-left: 4px solid var(--rojo); background: var(--papel-2); font-size: 0.95rem; font-style: italic; color: var(--tinta-2); }
+.correccion { margin: 1.4rem 0 0; padding: 0.7rem 1rem; border-left: 4px solid var(--rojo); background: var(--papel-2); font-size: calc(0.95rem * var(--letra)); font-style: italic; color: var(--tinta-2); }
 .reportaje .claves { margin: 1.6rem 0; padding: 1rem 1.2rem; background: var(--papel-2); border-top: 3px solid var(--azul); }
-.reportaje .claves h2 { margin: 0 0 0.5rem; font-size: 1.05rem; color: var(--azul); }
+.reportaje .claves h2 { margin: 0 0 0.5rem; font-size: calc(1.05rem * var(--letra)); color: var(--azul); }
 .reportaje .claves ul { margin: 0; padding-left: 1.1rem; line-height: 1.55; }
 .reportaje .claves li + li { margin-top: 0.35rem; }
 .hemeroteca .rep { display: inline-block; margin-right: 0.5rem; color: var(--azul); font-weight: 600; }
@@ -609,26 +615,26 @@ main.portada :is(.pieza, .editorial) .ilu { cursor: pointer; }
 
 /* La Biblioteca digital (ADR 0006): la ficha del documento en cada artículo */
 .ficha-doc { margin: 0 0 1.6rem; padding: 0.9rem 1.1rem; background: var(--sec-tinte, var(--papel-2)); border-left: 4px solid var(--sec, var(--azul)); }
-.ficha-doc h2 { margin: 0 0 0.5rem; font-size: 1rem; color: var(--sec, var(--azul)); }
-.ficha-doc dl { display: grid; grid-template-columns: max-content minmax(0, 1fr); gap: 0.25rem 1rem; margin: 0; font-size: 0.95rem; }
+.ficha-doc h2 { margin: 0 0 0.5rem; font-size: calc(1rem * var(--letra)); color: var(--sec, var(--azul)); }
+.ficha-doc dl { display: grid; grid-template-columns: max-content minmax(0, 1fr); gap: 0.25rem 1rem; margin: 0; font-size: calc(0.95rem * var(--letra)); }
 .ficha-doc dt { color: var(--tinta-2); }
 .ficha-doc dd { margin: 0; overflow-wrap: anywhere; }
 .ficha-doc .doc-leer { margin: 0.7rem 0 0; font-weight: 600; }
 @media (max-width: 30rem) { .ficha-doc dl { grid-template-columns: 1fr; } .ficha-doc dd + dt { margin-top: 0.35rem; } }
 /* Qué es cada sección, bajo su título */
-.descripcion-seccion { max-width: 46rem; margin: 0 0 1.6rem; font-size: 1.08rem; line-height: 1.55; color: var(--tinta-2); }
+.descripcion-seccion { max-width: 46rem; margin: 0 0 1.6rem; font-size: calc(1.08rem * var(--letra)); line-height: 1.55; color: var(--tinta-2); }
 /* Al pie de una página que acumula, todo lo publicado por meses (ADR 0050); cada mes, en su página */
 .archivo-meses { margin-top: 2rem; padding-top: 0.9rem; border-top: 3px solid var(--tinta); }
-.portada .archivo-meses h2, .pagina-breves .archivo-meses h2 { margin: 0 0 0.4rem; font-size: 1.15rem; font-style: italic; font-weight: 600; }
+.portada .archivo-meses h2, .pagina-breves .archivo-meses h2 { margin: 0 0 0.4rem; font-size: calc(1.15rem * var(--letra)); font-style: italic; font-weight: 600; }
 /* «Por meses», como el calendario de la hemeroteca (ADR 0062): un año cada vez, con flechas, y sus doce meses en
    rejilla; con algo, enlazados; sin nada, en gris; el que se ve, en azul; el mes en curso, con el bolígrafo rojo */
 .selector-meses { max-width: 22rem; padding: 0.7rem 0.8rem 0.8rem; border: 1px solid var(--filete); border-radius: 8px; background: var(--papel-2); }
 .meses-anyo + .meses-anyo { margin-top: 0.8rem; }
 .selector-meses .cal-nav { min-height: 2.2rem; }
-.meses-titulo { flex: 1; margin: 0; font-weight: 700; font-size: 1.1rem; text-align: center; font-variant-numeric: tabular-nums; }
+.meses-titulo { flex: 1; margin: 0; font-weight: 700; font-size: calc(1.1rem * var(--letra)); text-align: center; font-variant-numeric: tabular-nums; }
 .meses-rejilla { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 0.25rem; margin: 0; padding: 0; list-style: none; }
 .meses-rejilla li { position: relative; height: 2.2rem; margin: 0; padding: 0; border: 0; }
-.meses-rejilla a, .meses-rejilla span { display: grid; place-items: center; height: 100%; border-radius: 6px; font-size: 0.95rem; }
+.meses-rejilla a, .meses-rejilla span { display: grid; place-items: center; height: 100%; border-radius: 6px; font-size: calc(0.95rem * var(--letra)); }
 .meses-rejilla span { color: var(--tinta-2); opacity: 0.5; }
 .meses-rejilla abbr { text-decoration: none; }
 .meses-rejilla a { border: 1px solid var(--filete); background: var(--papel); color: var(--azul); font-weight: 700; text-decoration: none; }
@@ -637,7 +643,7 @@ main.portada :is(.pieza, .editorial) .ilu { cursor: pointer; }
 /* Busca solo en la sección: lleva al buscador del diario con la sección elegida (ADR 0062) */
 .lista-buscar { margin: -0.6rem 0 1.4rem; }
 .lista-buscar .campo { max-width: 30rem; padding: 0.35rem 0.85rem; }
-.lista-buscar input { font-size: 1rem; }
+.lista-buscar input { font-size: calc(1rem * var(--letra)); }
 /* El mes de una sección, como índice: los titulares por días, sin dibujos (ADR 0062). En pantalla ancha, como la
    hemeroteca: a la izquierda el título, el buscador y los meses, que acompañan al bajar; a la derecha, el mes. */
 .portada.mes-ancha { padding-top: 0.8rem; }
@@ -647,14 +653,14 @@ main.portada :is(.pieza, .editorial) .ilu { cursor: pointer; }
 .mes-meses { margin-bottom: 1.4rem; }
 .mes-indice { max-width: 46rem; }
 .indice-dia + .indice-dia { margin-top: 1.4rem; }
-.indice-dia h2 { margin: 0 0 0.2rem; padding-bottom: 0.3rem; border-bottom: 2px solid var(--tinta); font-size: 1.1rem; font-style: italic; font-weight: 600; }
+.indice-dia h2 { margin: 0 0 0.2rem; padding-bottom: 0.3rem; border-bottom: 2px solid var(--tinta); font-size: calc(1.1rem * var(--letra)); font-style: italic; font-weight: 600; }
 .indice-dia h2 a { color: var(--tinta); text-decoration: none; }
 .indice-dia h2 a:hover { text-decoration: underline; }
 .indice-mes { margin: 0; padding: 0; list-style: none; }
 .indice-mes li { padding: 0.65rem 0; border-top: 1px solid var(--filete); }
 .indice-mes li:first-child { border-top: 0; }
-.indice-mes .titular { margin: 0 0 0.25rem; font-size: 1.18rem; line-height: 1.2; }
-.indice-mes .entradilla { color: var(--tinta-2); font-size: 0.98rem; line-height: 1.45; }
+.indice-mes .titular { margin: 0 0 0.25rem; font-size: calc(1.18rem * var(--letra)); line-height: 1.2; }
+.indice-mes .entradilla { color: var(--tinta-2); font-size: calc(0.98rem * var(--letra)); line-height: 1.45; }
 @media (min-width: 64rem) {
   .mes-lista { display: grid; grid-template-columns: 22rem minmax(0, 1fr); gap: 0 2.4rem; align-items: start; }
   .mes-izq { position: sticky; top: 1rem; }
@@ -663,7 +669,7 @@ main.portada :is(.pieza, .editorial) .ilu { cursor: pointer; }
 .semana-rotulo a { color: var(--sec, inherit); text-decoration: none; }
 
 /* La página de todos los breves, agrupados por día */
-.pagina-breves h2 { margin: 1.6rem 0 0.5rem; font-size: 1.15rem; }
+.pagina-breves h2 { margin: 1.6rem 0 0.5rem; font-size: calc(1.15rem * var(--letra)); }
 .pagina-breves h2 a { color: var(--tinta); text-decoration: none; }
 .pagina-breves h2 a:hover { text-decoration: underline; }
 .lista-breves { max-width: 46rem; }
@@ -674,15 +680,15 @@ main.portada :is(.pieza, .editorial) .ilu { cursor: pointer; }
 .buscador .campo { display: flex; align-items: center; gap: 0.6rem; max-width: 40rem; padding: 0.55rem 0.9rem; border: 1px solid var(--tinta-2); border-radius: 999px; background: var(--papel); }
 .buscador .campo:focus-within { outline: 3px solid var(--azul); outline-offset: 2px; }
 .buscador .ico { width: 1.2rem; height: 1.2rem; color: var(--tinta-2); flex: none; }
-.buscador input { flex: 1; min-width: 0; border: 0; background: transparent; color: var(--tinta); font: inherit; font-size: 1.1rem; outline: none; }
+.buscador input { flex: 1; min-width: 0; border: 0; background: transparent; color: var(--tinta); font: inherit; font-size: calc(1.1rem * var(--letra)); outline: none; }
 .filtros { display: flex; flex-wrap: wrap; gap: 0.4rem; margin: 1rem 0 0; }
-.filtro { appearance: none; border: 1px solid var(--filete); background: transparent; color: var(--tinta); font: inherit; font-size: 0.92rem; padding: 0.25rem 0.75rem; border-radius: 999px; cursor: pointer; }
+.filtro { appearance: none; border: 1px solid var(--filete); background: transparent; color: var(--tinta); font: inherit; font-size: calc(0.92rem * var(--letra)); padding: 0.25rem 0.75rem; border-radius: 999px; cursor: pointer; }
 .filtro[aria-pressed="true"] { background: var(--tinta); color: var(--papel); border-color: var(--tinta); }
 .estado { margin: 1rem 0 0.4rem; color: var(--tinta-2); font-style: italic; }
 .resultados { list-style: none; margin: 0; padding: 0; max-width: 46rem; }
 .resultado { padding: 1rem 0; border-top: 1px solid var(--filete); }
 .resultado .seccion span:first-child { color: var(--sec, var(--azul)); }
-.resultado .titular { font-size: 1.3rem; margin: 0.15rem 0 0.3rem; }
+.resultado .titular { font-size: calc(1.3rem * var(--letra)); margin: 0.15rem 0 0.3rem; }
 .resultado .titular a { color: var(--tinta); text-decoration: none; }
 .resultado .titular a:hover { text-decoration: underline; }
 .resultado .extracto { margin: 0; color: var(--tinta-2); line-height: 1.55; }
@@ -707,8 +713,8 @@ main.portada :is(.pieza, .editorial) .ilu { cursor: pointer; }
 .ilu .ampliar { display: block; width: 100%; padding: 0; border: 0; background: none; color: inherit; cursor: zoom-in; }
 .ilu .ampliar:focus-visible { outline: 3px solid var(--sec, var(--azul)); outline-offset: 3px; }
 .recurso { margin-top: 2rem; }
-.recurso .ladillo { font-size: 1.3rem; margin: 0 0 0.3rem; font-variation-settings: "opsz" 36; }
-.recurso .recurso-datos { margin: 0 0 0.8rem; color: var(--tinta-2); font-size: 0.95rem; }
+.recurso .ladillo { font-size: calc(1.3rem * var(--letra)); margin: 0 0 0.3rem; font-variation-settings: "opsz" 36; }
+.recurso .recurso-datos { margin: 0 0 0.8rem; color: var(--tinta-2); font-size: calc(0.95rem * var(--letra)); }
 .recurso .ilu.captura { margin: 0 0 1rem; }
 .recurso-texto > p:first-child { margin-top: 0; }
 /* En la semana del repositorio, cada captura a la derecha de su texto en pantallas anchas, y el texto sigue
@@ -718,7 +724,7 @@ main.portada :is(.pieza, .editorial) .ilu { cursor: pointer; }
   .recurso-cuerpo { display: flow-root; }
   .recurso-cuerpo .ilu.captura { float: right; width: 40%; margin: 0.3rem 0 0.8rem 1.4rem; }
 }
-.recurso .recurso-enlaces { font-weight: 600; font-size: 0.95rem; }
+.recurso .recurso-enlaces { font-weight: 600; font-size: calc(0.95rem * var(--letra)); }
 .visor { position: fixed; inset: 0; z-index: 50; display: flex; align-items: center; justify-content: center;
          padding: 3.2rem 1rem 1rem; background: rgb(10 12 16 / 0.88); cursor: zoom-out; }
 .visor .ilu { box-sizing: border-box; max-height: 100%; margin: 0; padding: 1rem; background: var(--papel-2); cursor: default; box-shadow: 0 4px 24px rgb(0 0 0 / 0.5); }
@@ -739,14 +745,14 @@ body.con-visor { overflow: hidden; }
 /* Vídeos (ADR 0016): verticales, sin reproducción automática, con lo que dicen en pantalla */
 .video { margin: 1.6rem auto; max-width: 22rem; }
 .video video { display: block; width: 100%; height: auto; aspect-ratio: 9 / 16; background: var(--papel-2); border-radius: 6px; }
-.video-titulo { font-size: 1.15rem; line-height: 1.25; margin: 0 0 0.6rem; }
-.video figcaption { margin-top: 0.6rem; font-size: 0.95rem; color: var(--tinta-2); }
+.video-titulo { font-size: calc(1.15rem * var(--letra)); line-height: 1.25; margin: 0 0 0.6rem; }
+.video figcaption { margin-top: 0.6rem; font-size: calc(0.95rem * var(--letra)); color: var(--tinta-2); }
 .video figcaption p { margin: 0 0 0.4rem; }
-.video-meta { font-size: 0.85rem; }
-.video-pantalla summary { cursor: pointer; font-size: 0.9rem; }
-.video-pantalla ol { margin: 0.4rem 0 0; padding-left: 1.3rem; font-size: 0.9rem; }
+.video-meta { font-size: calc(0.85rem * var(--letra)); }
+.video-pantalla summary { cursor: pointer; font-size: calc(0.9rem * var(--letra)); }
+.video-pantalla ol { margin: 0.4rem 0 0; padding-left: 1.3rem; font-size: calc(0.9rem * var(--letra)); }
 .lista-videos { display: grid; grid-template-columns: repeat(auto-fill, minmax(15rem, 1fr)); gap: 2.4rem 2rem; align-items: start; }
-.lista-videos .video-titulo { order: 2; font-size: 1.1rem; margin: 0.8rem 0 0.3rem; }
+.lista-videos .video-titulo { order: 2; font-size: calc(1.1rem * var(--letra)); margin: 0.8rem 0 0.3rem; }
 .lista-videos .video { display: flex; flex-direction: column; }
 .lista-videos .video > video { order: 1; }
 .lista-videos .video figcaption { order: 3; margin-top: 0; }
@@ -755,7 +761,7 @@ body.con-visor { overflow: hidden; }
   .video { display: grid; grid-template-columns: 18rem minmax(0, 1fr); grid-template-areas: "v t" "v c"; grid-template-rows: auto 1fr;
     column-gap: 1.6rem; max-width: none; margin-left: 0; align-items: start; }
   .video > video { grid-area: v; }
-  .video-titulo { grid-area: t; font-size: 1.35rem; }
+  .video-titulo { grid-area: t; font-size: calc(1.35rem * var(--letra)); }
   .video figcaption { grid-area: c; margin-top: 0; }
   .lista-videos .video { display: flex; }
 }
@@ -769,7 +775,7 @@ body.con-visor { overflow: hidden; }
 .semana-piezas { list-style: none; margin: 1rem 0 0; padding: 0; display: grid; gap: 0.7rem; }
 .semana-piezas.dos-col { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); column-gap: 1.4rem; }
 .semana-piezas li { border-left: 4px solid var(--sec, var(--azul)); padding-left: 0.8rem; line-height: 1.3; }
-.semana-piezas .s { display: block; font-size: 0.75rem; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: var(--sec, var(--azul)); }
+.semana-piezas .s { display: block; font-size: calc(0.75rem * var(--letra)); font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: var(--sec, var(--azul)); }
 .semana-piezas a { font-weight: 600; color: var(--tinta); text-decoration: none; }
 .semana-piezas a:hover { text-decoration: underline; }
 .semana-franja .video-pantalla { margin-top: 0.8rem; color: var(--tinta-2); }
@@ -780,24 +786,24 @@ body.con-visor { overflow: hidden; }
 .aviso-reserva {
   margin: 1rem 0 0.4rem; padding: 0.6rem 0.9rem;
   border-left: 4px solid var(--rojo); background: var(--papel-2);
-  font-size: 1.02rem; line-height: 1.45;
+  font-size: calc(1.02rem * var(--letra)); line-height: 1.45;
 }
 
 /* Aviso de traducción automática de las normas (generar.pagina_documento, ADR 0085) */
-.documento .doc-aviso { margin: 0.2rem 0 0; font-size: 0.9rem; font-style: italic; color: var(--tinta-2); }
-.documento .doc-codigo pre { margin: 0; padding: 0.9rem 1.1rem; overflow-wrap: anywhere; background: var(--papel-2); border-left: 3px solid var(--filete); font-size: 0.85rem; line-height: 1.45; white-space: pre-wrap; }
+.documento .doc-aviso { margin: 0.2rem 0 0; font-size: calc(0.9rem * var(--letra)); font-style: italic; color: var(--tinta-2); }
+.documento .doc-codigo pre { margin: 0; padding: 0.9rem 1.1rem; overflow-wrap: anywhere; background: var(--papel-2); border-left: 3px solid var(--filete); font-size: calc(0.85rem * var(--letra)); line-height: 1.45; white-space: pre-wrap; }
 .documento .cuerpo li > ul { margin: 0.3rem 0 0; }
 .documento .cuerpo :not(pre) > code { overflow-wrap: anywhere; }
 /* Gráfico con datos (generar.grafico, ADR 0084): título, el dibujo y la fuente al pie */
 .articulo .grafico { margin: 1.6rem 0; padding: 1rem 1.1rem 0.9rem; background: var(--papel-2); break-inside: avoid; }
 .articulo .grafico .grafico-titulo { margin: 0 0 0.8rem; font-weight: 700; line-height: 1.35; text-align: left; }
 .articulo .grafico svg { display: block; }
-.articulo .grafico figcaption { margin-top: 0.7rem; font-size: 0.85rem; line-height: 1.45; color: var(--tinta-2); text-align: left; }
+.articulo .grafico figcaption { margin-top: 0.7rem; font-size: calc(0.85rem * var(--letra)); line-height: 1.45; color: var(--tinta-2); text-align: left; }
 /* Tabla de consulta dentro de un reportaje (generar.tabla); en el móvil, una ficha por fila */
 .articulo .tabla { margin: 1.6rem 0; }
-.articulo .tabla table { width: 100%; border-collapse: collapse; font-size: 0.95rem; line-height: 1.45; }
+.articulo .tabla table { width: 100%; border-collapse: collapse; font-size: calc(0.95rem * var(--letra)); line-height: 1.45; }
 .articulo .tabla caption { text-align: left; font-weight: 700; padding-bottom: 0.5rem; }
-.articulo .tabla thead th { text-align: left; font-size: 0.85rem; text-transform: uppercase; letter-spacing: 0.04em; color: var(--tinta-2); border-bottom: 2px solid var(--tinta); padding: 0.35rem 0.5rem; }
+.articulo .tabla thead th { text-align: left; font-size: calc(0.85rem * var(--letra)); text-transform: uppercase; letter-spacing: 0.04em; color: var(--tinta-2); border-bottom: 2px solid var(--tinta); padding: 0.35rem 0.5rem; }
 .articulo .tabla tbody th, .articulo .tabla td { text-align: left; vertical-align: top; border-bottom: 1px solid var(--filete); padding: 0.5rem; }
 .articulo .tabla tbody th { font-weight: 700; width: 9.5rem; }
 .articulo .tabla th { hyphens: manual; -webkit-hyphens: manual; }
@@ -812,8 +818,8 @@ body.con-visor { overflow: hidden; }
 
 /* Comentarios (ADR 0030): al pie de la pieza, con giscus */
 .comentarios { margin-top: 2.4rem; padding-top: 1rem; border-top: 3px solid var(--tinta); }
-.comentarios h2 { margin: 0 0 0.4rem; font-size: 1.2rem; }
-.comentarios-aviso { margin: 0 0 1rem; color: var(--tinta-2); font-size: 0.95rem; }
+.comentarios h2 { margin: 0 0 0.4rem; font-size: calc(1.2rem * var(--letra)); }
+.comentarios-aviso { margin: 0 0 1rem; color: var(--tinta-2); font-size: calc(0.95rem * var(--letra)); }
 .comentarios-abrir { margin: 0; }
 .comentarios-caja { min-height: 8rem; }
 .comentarios-caja[hidden] { display: none; }
@@ -824,7 +830,7 @@ body.con-visor { overflow: hidden; }
 .comentario { margin: 0 0 0.9rem; padding: 0.1rem 0 0.1rem 0.9rem; border-left: 3px solid var(--filete); overflow-wrap: anywhere; }
 .comentario-respuestas { margin-top: 0.7rem; }
 .comentario-respuestas .comentario { margin-bottom: 0.6rem; }
-.comentario-quien { margin: 0 0 0.2rem; font-size: 0.9rem; color: var(--tinta-2); }
+.comentario-quien { margin: 0 0 0.2rem; font-size: calc(0.9rem * var(--letra)); color: var(--tinta-2); }
 .comentario-autor, .comentario-autor a { color: var(--tinta); }
 .comentario-texto > :first-child { margin-top: 0; }
 .comentario-texto > :last-child { margin-bottom: 0; }
@@ -849,22 +855,22 @@ body.con-visor { overflow: hidden; }
   appearance: none; display: block; width: 100%; text-align: left; border: 0; background: none; font: inherit;
   color: var(--tinta); padding: 0.55rem 0.9rem; cursor: pointer; text-decoration: none;
 }
-.llevar-op b { display: block; font-weight: 600; font-size: 0.98rem; }
-.llevar-op span { display: block; font-size: 0.88rem; line-height: 1.35; color: var(--tinta-2); }
+.llevar-op b { display: block; font-weight: 600; font-size: calc(0.98rem * var(--letra)); }
+.llevar-op span { display: block; font-size: calc(0.88rem * var(--letra)); line-height: 1.35; color: var(--tinta-2); }
 .llevar-op:hover, .llevar-op:focus-visible { background: var(--papel-2); }
 .llevar-op.hecho span { color: var(--azul); font-weight: 600; }
-a.llevar-op.llevar-mas { border-top: 1px solid var(--filete); margin-top: 0.2rem; font-size: 0.92rem; text-decoration: underline; }
+a.llevar-op.llevar-mas { border-top: 1px solid var(--filete); margin-top: 0.2rem; font-size: calc(0.92rem * var(--letra)); text-decoration: underline; }
 .compartir.hecho { border-color: var(--azul); color: var(--azul); }
 /* La página «Para tu web»: el configurador al lado de su vista previa; debajo, el código y lo plegado */
-.pagina-ptw h2 { font-size: 1.35rem; margin: 1.6rem 0 0.4rem; }
-.pagina-ptw h3 { font-size: 1.05rem; margin: 1rem 0 0.4rem; }
+.pagina-ptw h2 { font-size: calc(1.35rem * var(--letra)); margin: 1.6rem 0 0.4rem; }
+.pagina-ptw h3 { font-size: calc(1.05rem * var(--letra)); margin: 1rem 0 0.4rem; }
 .ptw-rejilla { display: grid; gap: 1.2rem; align-items: start; }
 @media (min-width: 52rem) { .ptw-rejilla { grid-template-columns: minmax(16rem, 2fr) 3fr; } }
 .ptw-form { display: grid; grid-template-columns: repeat(auto-fit, minmax(10.5rem, 1fr)); gap: 0.8rem 1rem; }
 .ptw-campo { margin: 0; padding: 0; border: 0; min-width: 0; }
-.ptw-campo label, .ptw-campo legend { display: block; font-weight: 600; font-size: 0.95rem; margin-bottom: 0.25rem; padding: 0; }
+.ptw-campo label, .ptw-campo legend { display: block; font-weight: 600; font-size: calc(0.95rem * var(--letra)); margin-bottom: 0.25rem; padding: 0; }
 .ptw-campo select, .ptw-campo input[type="number"] {
-  width: 100%; font: inherit; font-size: 1rem; padding: 0.35rem 0.5rem; min-height: 2.4rem;
+  width: 100%; font: inherit; font-size: calc(1rem * var(--letra)); padding: 0.35rem 0.5rem; min-height: 2.4rem;
   border: 1px solid var(--filete); border-radius: 0.4rem; background: var(--papel); color: var(--tinta);
 }
 .ptw-opciones { display: flex; flex-direction: column; gap: 0.15rem; }
@@ -875,47 +881,47 @@ a.llevar-op.llevar-mas { border-top: 1px solid var(--filete); margin-top: 0.2rem
 .ptw-codigo { margin-top: 1.2rem; }
 .ptw-codigo textarea {
   display: block; width: 100%; margin: 0.3rem 0 0.6rem; padding: 0.6rem; resize: vertical;
-  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 0.85rem; line-height: 1.45;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: calc(0.85rem * var(--letra)); line-height: 1.45;
   border: 1px solid var(--filete); border-radius: 0.4rem; background: var(--papel); color: var(--tinta);
 }
 .ptw-codigo p { margin: 0 0 0.6rem; }
-.ptw-nota { color: var(--tinta-2); font-size: 0.98rem; }
+.ptw-nota { color: var(--tinta-2); font-size: calc(0.98rem * var(--letra)); }
 .ptw-mas { margin: 1rem 0; border-top: 1px solid var(--filete); padding-top: 0.6rem; }
-.ptw-mas summary { cursor: pointer; font-weight: 600; font-size: 1.15rem; padding: 0.3rem 0; }
+.ptw-mas summary { cursor: pointer; font-weight: 600; font-size: calc(1.15rem * var(--letra)); padding: 0.3rem 0; }
 .ptw-canales { list-style: none; margin: 0 0 0.6rem; padding: 0; }
 .ptw-canales li { display: flex; flex-wrap: wrap; align-items: center; gap: 0.3rem 0.8rem; padding: 0.45rem 0; border-bottom: 1px solid var(--filete); }
 .ptw-canales .nombre { font-weight: 600; min-width: 13rem; }
-.ptw-canales code { flex: 1 1 14rem; font-size: 0.85rem; overflow-wrap: anywhere; color: var(--tinta-2); }
-.ptw-canales .compartir { padding: 0.25rem 0.8rem; font-size: 0.88rem; }
+.ptw-canales code { flex: 1 1 14rem; font-size: calc(0.85rem * var(--letra)); overflow-wrap: anywhere; color: var(--tinta-2); }
+.ptw-canales .compartir { padding: 0.25rem 0.8rem; font-size: calc(0.88rem * var(--letra)); }
 @media print { .acciones { display: none !important; } }
 
 /* La semana y el mes (ADR 0034) */
 .semana-pag { max-width: 56rem; }
 .semana-rotulo { justify-content: flex-start; gap: 0.8rem; }
 .semana-rotulo .ico, .notebook h2 .ico, .semana-seccion h2 .ico, .con-nb .ico, .nb-pendiente .ico { width: 1.05em; height: 1.05em; vertical-align: -0.15em; }
-.semana-nav { margin: 0.2rem 0 1rem; font-size: 0.98rem; }
+.semana-nav { margin: 0.2rem 0 1rem; font-size: calc(0.98rem * var(--letra)); }
 .semana-nav a { color: var(--tinta); font-weight: 600; }
 .filtro-grupo { display: flex; flex-wrap: wrap; gap: 0.5rem; margin: 0 0 1.4rem; }
 .filtro-grupo button {
   appearance: none; border: 1px solid var(--tinta); border-radius: 999px; background: transparent; color: var(--tinta);
-  padding: 0.4rem 1rem; font: inherit; font-size: 0.95rem; font-weight: 600; cursor: pointer;
+  padding: 0.4rem 1rem; font: inherit; font-size: calc(0.95rem * var(--letra)); font-weight: 600; cursor: pointer;
 }
 .filtro-grupo button:hover { background: var(--papel-2); }
 .filtro-grupo button[aria-pressed="true"] { background: var(--tinta); color: var(--papel); }
 .notebook { margin: 0 0 1.8rem; padding: 1.1rem 1.2rem 1.2rem; background: var(--papel-2); border-top: 3px solid var(--azul); }
-.notebook h2 { margin: 0 0 0.3rem; font-size: 1.3rem; color: var(--azul); }
-.nb-txt { margin: 0 0 1rem; color: var(--tinta-2); font-size: 0.98rem; line-height: 1.5; }
+.notebook h2 { margin: 0 0 0.3rem; font-size: calc(1.3rem * var(--letra)); color: var(--azul); }
+.nb-txt { margin: 0 0 1rem; color: var(--tinta-2); font-size: calc(0.98rem * var(--letra)); line-height: 1.5; }
 /* El comentario de la semana (ADR 0038): debajo del pódcast y el vídeo, con el mismo filete */
 .comentario-semana { margin: 0 0 1.8rem; padding: 1.1rem 1.2rem 1.2rem; background: var(--papel-2); border-top: 3px solid var(--azul); }
-.comentario-semana h2 { margin: 0 0 0.6rem; font-size: 1.3rem; color: var(--azul); }
+.comentario-semana h2 { margin: 0 0 0.6rem; font-size: calc(1.3rem * var(--letra)); color: var(--azul); }
 .comentario-semana h2 .ico { width: 1.05em; height: 1.05em; vertical-align: -0.15em; }
 .comentario-semana article[hidden] { display: none; }
-.comentario-semana h3 { margin: 0 0 0.6rem; font-size: 1.15rem; line-height: 1.3; }
+.comentario-semana h3 { margin: 0 0 0.6rem; font-size: calc(1.15rem * var(--letra)); line-height: 1.3; }
 .comentario-semana p { margin: 0 0 0.8rem; line-height: 1.6; }
-.comentario-semana .cs-nota { margin: 0.4rem 0 0; color: var(--tinta-2); font-size: 0.9rem; }
+.comentario-semana .cs-nota { margin: 0.4rem 0 0; color: var(--tinta-2); font-size: calc(0.9rem * var(--letra)); }
 .nb-grupos { display: grid; grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr)); gap: 1.2rem 1.6rem; }
 .nb-grupo { max-width: 40rem; }
-.nb-grupo h3 { margin: 0 0 0.5rem; font-size: 1.1rem; }
+.nb-grupo h3 { margin: 0 0 0.5rem; font-size: calc(1.1rem * var(--letra)); }
 .nb-video { aspect-ratio: 16 / 9; background: #16181d; margin: 0 0 0.6rem; }
 .nb-video iframe { width: 100%; height: 100%; border: 0; display: block; }
 .nb-play {
@@ -929,39 +935,39 @@ a.llevar-op.llevar-mas { border-top: 1px solid var(--filete); margin-top: 0.2rem
 .nb-plegable summary { list-style: none; cursor: pointer; display: flex; align-items: flex-end; gap: 0.35rem; }
 .nb-plegable summary::-webkit-details-marker { display: none; }
 .nb-plegable summary:focus-visible { outline: 2px solid var(--azul); outline-offset: 3px; }
-.nb-resumen { display: block; flex: 1; min-width: 0; font-size: 0.98rem; line-height: 1.5; }
+.nb-resumen { display: block; flex: 1; min-width: 0; font-size: calc(0.98rem * var(--letra)); line-height: 1.5; }
 .nb-plegable:not([open]) .nb-resumen { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; line-clamp: 2; overflow: hidden; }
 .nb-flecha { flex: none; width: 1.1em; height: 1.1em; margin-bottom: 0.2em; fill: none; stroke: var(--azul); stroke-width: 2.5;
   stroke-linecap: round; stroke-linejoin: round; transition: transform 0.15s; }
 .nb-plegable[open] .nb-flecha { transform: rotate(180deg); }
 @media (hover: hover) { .nb-plegable summary:hover .nb-flecha { stroke: var(--rojo, #c8202c); } }
-.nb-idioma { margin: -0.3rem 0 0.6rem; font-size: 0.85rem; color: var(--tinta-2); }
-.nb-rotulo { margin: 0.4rem 0 0.2rem; font-size: 0.9rem; font-weight: 600; color: var(--azul); }
+.nb-idioma { margin: -0.3rem 0 0.6rem; font-size: calc(0.85rem * var(--letra)); color: var(--tinta-2); }
+.nb-rotulo { margin: 0.4rem 0 0.2rem; font-size: calc(0.9rem * var(--letra)); font-weight: 600; color: var(--azul); }
 .nb-grupo audio { width: 100%; }
-.nb-enlaces { margin: 0.4rem 0 0; font-size: 0.92rem; }
-.nb-anteriores { margin: 0.9rem 0 0; font-size: 0.92rem; }
+.nb-enlaces { margin: 0.4rem 0 0; font-size: calc(0.92rem * var(--letra)); }
+.nb-anteriores { margin: 0.9rem 0 0; font-size: calc(0.92rem * var(--letra)); }
 .nb-anteriores.suelta { margin: 0 0 2rem; }
 .nb-anteriores span:not([hidden]) ~ span:not([hidden])::before { content: " · "; }
 .nb-pendiente { margin: 0 0 1.6rem; padding: 0.7rem 1rem; background: var(--papel-2); border-left: 3px solid var(--azul); color: var(--tinta-2); }
 .semana-pag > .editorial, .semana-pag > .reportaje-franja { margin-bottom: 1.6rem; }
 .semana-seccion { margin: 0 0 1.6rem; padding-top: 0.8rem; border-top: 3px solid var(--sec, var(--tinta)); }
-.semana-seccion h2 { margin: 0 0 0.4rem; font-size: 1.25rem; }
+.semana-seccion h2 { margin: 0 0 0.4rem; font-size: calc(1.25rem * var(--letra)); }
 .semana-seccion h2 a { color: var(--sec, var(--tinta)); text-decoration: none; }
 .semana-seccion h2 a:hover { text-decoration: underline; }
 .semana-lista { margin: 0; padding: 0; list-style: none; }
 .semana-lista li { padding: 0.55rem 0; border-top: 1px solid var(--filete); }
 .semana-lista li:first-child { border-top: 0; padding-top: 0.2rem; }
-.semana-lista li > a { font-weight: 700; color: var(--tinta); text-decoration: none; font-size: 1.08rem; }
+.semana-lista li > a { font-weight: 700; color: var(--tinta); text-decoration: none; font-size: calc(1.08rem * var(--letra)); }
 .semana-lista li > a:hover { text-decoration: underline; }
-.semana-lista .fecha-pieza { display: block; font-size: 0.88rem; }
-.semana-lista .entradilla { display: block; color: var(--tinta-2); font-size: 0.98rem; line-height: 1.45; margin-top: 0.15rem; }
+.semana-lista .fecha-pieza { display: block; font-size: calc(0.88rem * var(--letra)); }
+.semana-lista .entradilla { display: block; color: var(--tinta-2); font-size: calc(0.98rem * var(--letra)); line-height: 1.45; margin-top: 0.15rem; }
 .semana-dias { margin-top: 2rem; }
-.semana-dias h2 { font-size: 1.2rem; margin: 0 0 0.4rem; }
+.semana-dias h2 { font-size: calc(1.2rem * var(--letra)); margin: 0 0 0.4rem; }
 .semana-dias ul, .mes-semana ul.dias { margin: 0; padding: 0; list-style: none; }
 .semana-dias li, .hem-semana li, .mes-semana li { padding: 0.55rem 0; border-top: 1px solid var(--filete); }
 .semana-dias li > a, .hem-semana li > a, .mes-semana li > a { font-weight: 600; color: var(--tinta); text-decoration: none; }
 .dias .num { color: var(--tinta-2); font-style: italic; }
-.dias .abre { display: block; color: var(--tinta-2); font-size: 0.98rem; }
+.dias .abre { display: block; color: var(--tinta-2); font-size: calc(0.98rem * var(--letra)); }
 .dias .abre a { color: var(--tinta-2); text-decoration: none; font-weight: 400; }
 .dias .abre a:hover, .dias li > a:hover { text-decoration: underline; }
 .dias .rep { display: inline-block; margin-right: 0.5rem; color: var(--azul); font-weight: 600; }
@@ -969,7 +975,7 @@ a.llevar-op.llevar-mas { border-top: 1px solid var(--filete); margin-top: 0.2rem
 .hemeroteca h2 a { color: var(--tinta); text-decoration: none; }
 .hemeroteca h2 a:hover { text-decoration: underline; }
 .hem-semana { border-top: 1px solid var(--filete); }
-.hem-semana summary { cursor: pointer; padding: 0.6rem 0; font-weight: 700; font-size: 1.08rem; }
+.hem-semana summary { cursor: pointer; padding: 0.6rem 0; font-weight: 700; font-size: calc(1.08rem * var(--letra)); }
 .hem-semana summary .num { font-weight: 400; }
 .hem-semana[open] summary { padding-bottom: 0.2rem; }
 .hem-semana .leer, .mes-semana .leer { margin: 0 0 0.4rem; }
@@ -984,7 +990,7 @@ a.llevar-op.llevar-mas { border-top: 1px solid var(--filete); margin-top: 0.2rem
 .hem-col .hem-buscar { margin: 0 0 0.8rem; }
 .hem-buscar { margin: 0; }
 .hem-buscar .campo { max-width: none; padding: 0.3rem 0.85rem; }
-.hem-buscar input { font-size: 1rem; }
+.hem-buscar input { font-size: calc(1rem * var(--letra)); }
 /* El gris, solo en el calendario; el día elegido va sobre el papel, como el resto del diario (Juanjo, 13-11-2026) */
 .calendario { margin: 0 0 1.4rem; }
 .cal-izq { padding: 0.7rem 0.8rem 0.8rem; border: 1px solid var(--filete); border-radius: 8px; background: var(--papel-2); }
@@ -993,9 +999,9 @@ a.llevar-op.llevar-mas { border-top: 1px solid var(--filete); margin-top: 0.2rem
 .cal-nav button:hover:not(:disabled) { border-color: var(--azul); color: var(--azul); }
 .cal-nav button:disabled { opacity: 0.35; cursor: default; }
 .cal-nav .ico { width: 1.25rem; height: 1.25rem; }
-.cal-elegir { min-width: 0; padding: 0.25rem 0.9rem; border: 1px solid var(--filete); border-radius: 999px; background: var(--papel); color: var(--tinta); font: inherit; font-weight: 700; font-size: 1.05rem; text-align: center; cursor: pointer; }
+.cal-elegir { min-width: 0; padding: 0.25rem 0.9rem; border: 1px solid var(--filete); border-radius: 999px; background: var(--papel); color: var(--tinta); font: inherit; font-weight: 700; font-size: calc(1.05rem * var(--letra)); text-align: center; cursor: pointer; }
 .cal-mes { width: 100%; table-layout: fixed; border-collapse: separate; border-spacing: 0.25rem 0.2rem; }
-.cal-mes th { padding: 0.1rem 0; color: var(--tinta-2); font-size: 0.85rem; font-weight: 600; }
+.cal-mes th { padding: 0.1rem 0; color: var(--tinta-2); font-size: calc(0.85rem * var(--letra)); font-weight: 600; }
 .cal-mes abbr { text-decoration: none; }
 .cal-mes td { height: 2.2rem; padding: 0; text-align: center; }
 .cal-mes td > a, .cal-mes td > span { display: grid; place-items: center; height: 100%; border-radius: 6px; font-variant-numeric: tabular-nums; }
@@ -1005,7 +1011,7 @@ a.llevar-op.llevar-mas { border-top: 1px solid var(--filete); margin-top: 0.2rem
 .cal-mes td > a.elegido { border-color: var(--azul); background: var(--azul); color: var(--papel); }
 /* La columna del resumen de cada semana, más estrecha y separada de los días */
 .cal-mes th.cal-sem-h { width: 2.3rem; color: var(--azul); }
-.cal-mes td.cal-sem a { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 0.1rem; height: 100%; color: var(--azul); font-size: 0.9rem; font-style: italic; font-weight: 600; text-decoration: none; }
+.cal-mes td.cal-sem a { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 0.1rem; height: 100%; color: var(--azul); font-size: calc(0.9rem * var(--letra)); font-style: italic; font-weight: 600; text-decoration: none; }
 .cal-mes td.cal-sem a:hover { text-decoration: underline; }
 .cal-mes td.hoy { position: relative; }
 .cal-mes td.hoy::after, .meses-rejilla li.hoy::after {
@@ -1032,9 +1038,9 @@ a.llevar-op.llevar-mas { border-top: 1px solid var(--filete); margin-top: 0.2rem
 .cal-fecha a { color: var(--tinta); text-decoration: none; }
 .cal-fecha a:hover { color: var(--azul); text-decoration: underline; }
 .cal-fecha .num { color: var(--tinta-2); font-weight: 400; font-style: italic; }
-.cal-sec { margin-top: 0.5rem !important; color: var(--sec, var(--azul)); font-size: 0.88rem; font-weight: 600; }
+.cal-sec { margin-top: 0.5rem !important; color: var(--sec, var(--azul)); font-size: calc(0.88rem * var(--letra)); font-weight: 600; }
 .hemeroteca .cal-texto ul { margin: 0.15rem 0 0; }
-.hemeroteca .cal-texto li { padding: 0.15rem 0; border-top: 0; font-size: 0.95rem; line-height: 1.28; }
+.hemeroteca .cal-texto li { padding: 0.15rem 0; border-top: 0; font-size: calc(0.95rem * var(--letra)); line-height: 1.28; }
 .hemeroteca .cal-texto li a { font-weight: 500; }
 @media (max-width: 36rem) {
   .cal-detalle { grid-template-columns: 1fr; padding: 0.8rem 0.7rem 0.9rem; }
@@ -1055,11 +1061,11 @@ a.llevar-op.llevar-mas { border-top: 1px solid var(--filete); margin-top: 0.2rem
   .cal-mes { border-spacing: 0.2rem; }
   .cal-mes td { height: 2.2rem; }
 }
-.con-nb { color: var(--azul); font-weight: 400; font-size: 0.95rem; }
+.con-nb { color: var(--azul); font-weight: 400; font-size: calc(0.95rem * var(--letra)); }
 p.con-nb { margin: 0 0 0.3rem; }
 .mes-semana { margin-top: 1.6rem; }
 .mes-semana h2 { margin: 0 0 0.3rem; }
-.mes-semana h2 .num { font-size: 1rem; font-weight: 400; }
+.mes-semana h2 .num { font-size: calc(1rem * var(--letra)); font-weight: 400; }
 
 /* Noticias en columnas (ADR 0044). En el ordenador (desde 60rem, el corte de la portada), la noticia ocupa
    todo el ancho: titular y entradilla junto al dibujo, como la principal de la portada, y el texto en
@@ -1072,7 +1078,7 @@ p.con-nb { margin: 0 0 0.3rem; }
 .antetitulo.con-fecha .seccion-dcha .fecha-pieza { float: none; margin: 0; }
 .columnas-boton {
   appearance: none; display: none; align-items: center; border: 1px solid var(--filete); border-radius: 999px;
-  background: transparent; color: var(--tinta-2); padding: 0.1rem 0.7rem; font: inherit; font-size: 0.85rem;
+  background: transparent; color: var(--tinta-2); padding: 0.1rem 0.7rem; font: inherit; font-size: calc(0.85rem * var(--letra));
   font-weight: 600; font-style: normal; letter-spacing: 0; cursor: pointer;
 }
 .columnas-boton:hover { color: var(--tinta); border-color: var(--tinta); }
@@ -1086,7 +1092,7 @@ p.con-nb { margin: 0 0 0.3rem; }
 .escuchar-boton, .lector-barra button {
   appearance: none; display: inline-flex; align-items: center; gap: 0.4rem; border: 1px solid var(--filete);
   border-radius: 999px; background: transparent; color: var(--tinta-2); padding: 0.1rem 0.7rem; font: inherit;
-  font-size: 0.85rem; font-weight: 600; font-style: normal; letter-spacing: 0; cursor: pointer; white-space: nowrap;
+  font-size: calc(0.85rem * var(--letra)); font-weight: 600; font-style: normal; letter-spacing: 0; cursor: pointer; white-space: nowrap;
 }
 .escuchar-boton:hover, .lector-barra button:hover { color: var(--tinta); border-color: var(--tinta); }
 .escuchar-boton .ico, .lector-barra .ico { width: 1.1em; height: 1.1em; vertical-align: 0; }
@@ -1107,7 +1113,7 @@ p.con-nb { margin: 0 0 0.3rem; }
   display: flex; gap: 0.5rem; padding: 0.45rem; background: var(--papel); border: 1px solid var(--filete);
   border-radius: 999px; box-shadow: 0 4px 18px rgb(0 0 0 / 0.18);
 }
-.lector-barra button { font-size: 0.95rem; padding: 0.35rem 0.9rem; }
+.lector-barra button { font-size: calc(0.95rem * var(--letra)); padding: 0.35rem 0.9rem; }
 .lector-barra .lector-pausa { color: var(--azul); border-color: var(--azul); }
 html.con-lector body { padding-bottom: 4.5rem; }
 .lector-vel-caja { position: relative; display: inline-flex; }
@@ -1202,10 +1208,10 @@ html.con-lector body { padding-bottom: 4.5rem; }
    tema oscuro (comun.css), sin navegación ni botones, sin piezas partidas y con la dirección de cada enlace. */
 .solo-papel { display: none !important; }   /* lo que solo va en papel no sale nunca en pantalla */
 .papel-barra { display: flex; flex-wrap: wrap; align-items: center; gap: 0.6rem 1.2rem; margin: 0 0 1.4rem; padding: 0.8rem 1rem; border: 1px solid var(--filete); border-radius: 8px; background: var(--papel-2); }
-.papel-barra p { flex: 1 1 100%; margin: 0; color: var(--tinta-2); font-size: 0.92rem; }
+.papel-barra p { flex: 1 1 100%; margin: 0; color: var(--tinta-2); font-size: calc(0.92rem * var(--letra)); }
 .papel-barra .imprimir { margin-left: auto; }
 .papel-sumario { margin: 0 0 2rem; padding: 0.9rem 1.1rem; border: 1px solid var(--filete); border-radius: 8px; }
-.papel-sumario h2 { margin: 0 0 0.4rem; font-size: 1.15rem; }
+.papel-sumario h2 { margin: 0 0 0.4rem; font-size: calc(1.15rem * var(--letra)); }
 .papel-sumario > ul { margin: 0; padding: 0; list-style: none; columns: 2 18rem; column-gap: 2rem; }
 .papel-sumario > ul > li { break-inside: avoid; margin-bottom: 0.5rem; }
 .papel-sumario .seccion { display: block; margin: 0; }
@@ -1215,11 +1221,11 @@ html.con-lector body { padding-bottom: 4.5rem; }
 .papel > .breves { margin-top: 2rem; }
 /* En la edición en papel, la tira en fila también en pantalla, como saldrá impresa; en el móvil, en vertical */
 @media (min-width: 40.01rem) { .papel > .vineta .tira { grid-template-columns: repeat(3, minmax(0, 1fr)); max-width: none; } }
-.papel-qr { align-items: center; gap: 4mm; font-size: 0.85rem; color: var(--tinta-2); }
+.papel-qr { align-items: center; gap: 4mm; font-size: calc(0.85rem * var(--letra)); color: var(--tinta-2); }
 .papel-qr .qr { flex: none; width: 22mm; height: 22mm; }
 .papel-qr p { margin: 0; word-break: break-all; }
 .cal-fecha { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0.2rem 0.9rem; }
-.cal-fecha .cal-papel { margin-left: auto; font-size: 0.85rem; font-weight: 600; color: var(--azul); text-decoration: none; white-space: nowrap; }
+.cal-fecha .cal-papel { margin-left: auto; font-size: calc(0.85rem * var(--letra)); font-weight: 600; color: var(--azul); text-decoration: none; white-space: nowrap; }
 .cal-papel:hover { text-decoration: underline; }
 .cal-papel .ico { margin-right: 0.25rem; }
 @media print {
@@ -1295,15 +1301,24 @@ html.con-lector body { padding-bottom: 4.5rem; }
   padding: 0 0 1.4rem; border-bottom: 1px solid var(--filete); }
 .columnista .avatar { width: 6.5rem; height: auto; flex: none; border-radius: 50%; background: var(--t-opinion); }
 .columnista-texto p { margin: 0; }
-.columnista-nombre { font-size: 1.5rem; font-weight: 700; color: var(--c-opinion); line-height: 1.2; }
-.columnista .firma-quien { font-size: 0.92rem; color: var(--tinta-2); }
+.columnista-nombre { font-size: calc(1.5rem * var(--letra-t)); font-weight: 700; color: var(--c-opinion); line-height: 1.2; }
+.columnista .firma-quien { font-size: calc(0.92rem * var(--letra)); color: var(--tinta-2); }
 .columnista-bio { margin-top: 0.6rem !important; line-height: 1.55; }
 @media (max-width: 34rem) { .columnista { gap: 0.9rem; } .columnista .avatar { width: 4.6rem; } }
 .firma-columnista p { margin: 0; display: flex; flex-direction: column; line-height: 1.25; }
-.firma-columnista .firma-nombre { font-size: 1.15rem; font-weight: 700; color: var(--c-opinion); }
-.firma-columnista .firma-quien { font-size: 0.86rem; font-weight: 400; color: var(--tinta-2); letter-spacing: 0; }
+.firma-columnista .firma-nombre { font-size: calc(1.15rem * var(--letra)); font-weight: 700; color: var(--c-opinion); }
+.firma-columnista .firma-quien { font-size: calc(0.86rem * var(--letra)); font-weight: 400; color: var(--tinta-2); letter-spacing: 0; }
 .firma-columnista .sin-corte { white-space: nowrap; }
+/* Con la letra más grande (ADR 0113), en el móvil la firma no cabe sin cortar */
+.firma-columnista p { min-width: 0; }
+:root[data-letra] .firma-columnista .sin-corte { white-space: normal; }
 .avatar .as-fuste { fill: var(--m-opinion); stroke: var(--c-opinion); stroke-width: 4.5px; stroke-linejoin: round; }
 .avatar .as-estria { fill: none; stroke: var(--c-opinion); stroke-width: 3.5px; stroke-linecap: round; }
 .avatar .as-piedra, .avatar .as-ojo { fill: var(--c-opinion); }
 .avatar .as-rasgo { fill: none; stroke: var(--c-opinion); stroke-width: 3.8px; stroke-linecap: round; }
+
+/* Tamaño de la letra (ADR 0113): el texto que hereda la letra del cuerpo, en el contenido; el resto de tamaños del
+   contenido ya va multiplicado por --letra (comun.css). Solo en pantalla: en papel manda la regla de @media print. */
+@media screen { main { font-size: calc(1.125rem * var(--letra)); } }
+/* En el móvil, con la letra agrandada, una fecha larga ya no cabe entera en su línea: se deja partir */
+@media (max-width: 26rem) { :root[data-letra] :is(.seccion, .vineta-titulo) .fecha-pieza { white-space: normal; } }

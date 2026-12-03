@@ -9,6 +9,31 @@
   <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Diario de IA Educativa · Vibe Coding Educativo</title><link>https://diarioiaeducativa.github.io/</link></image>
   <item>
+    <title>Un análisis atribuye a las pausas el 23 % del gasto en Claude al programar con agentes</title>
+    <link>https://diarioiaeducativa.github.io/2026-12-02/cache-claude-coste-agentes.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-02/cache-claude-coste-agentes.html</guid>
+    <pubDate>Thu, 03 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>Requesty, una empresa que vende acceso a modelos de IA, midió 30 días de uso real: Claude guarda lo ya leído solo 5 minutos y, si la pausa es más larga, hay que volver a pagarlo.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-12-02-cache-claude-coste-agentes.svg" medium="image" type="image/svg+xml"><media:description>Dibujo de un documento rotulado «Contexto guardado», una flecha hacia un cronómetro rotulado «Pausa de 5 minutos» y otra hacia un documento tachado en rojo rotulado «Caché caducada»; debajo, en rojo, «Se paga de nuevo».</media:description></media:content>
+  </item>
+  <item>
+    <title>Un miembro del grupo añadió al prompt del motor 3D la narrativa de las escenas y un botón de auditoría, y…</title>
+    <link>https://diarioiaeducativa.github.io/2026-12-02/breve-3.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-02/breve-3.html</guid>
+    <pubDate>Thu, 03 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Breves</category>
+    <description>Un miembro del grupo añadió al prompt del motor 3D la narrativa de las escenas y un botón de auditoría, y obtuvo, con vídeo, un gemelo digital: una simulación de un equipo real. El botón comprueba paso a paso que la simulación se comporta como ese equipo.</description>
+  </item>
+  <item>
+    <title>El Generador de Mitjos Grups ya tiene versión multilingüe en la misma dirección.</title>
+    <link>https://diarioiaeducativa.github.io/2026-12-02/breve-4.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-02/breve-4.html</guid>
+    <pubDate>Thu, 03 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Breves</category>
+    <description>El Generador de Mitjos Grups ya tiene versión multilingüe en la misma dirección. Su autor, David Cordones, pide que le avisen de errores.</description>
+  </item>
+  <item>
     <title>Un prompt pide una web 3D que explica cómo un motor convierte combustible en movimiento</title>
     <link>https://diarioiaeducativa.github.io/2026-12-01/prompt-motor-3d.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-01/prompt-motor-3d.html</guid>
@@ -417,33 +442,6 @@
     <category>Vibe coding</category>
     <description>La guía reúne soluciones verificadas por expertos y datos de compatibilidad para corregir el conocimiento desfasado de los modelos.</description>
     <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-11-15-modern-web-guidance.svg" medium="image" type="image/svg+xml"><media:description>Tres cuadros unidos por flechas: un archivo con reloj, rotulado «Datos viejos», una guía de libro abierto, rotulada «Guía web actual», y un archivo de código con una marca roja de visto, rotulado «Código actual».</media:description></media:content>
-  </item>
-  <item>
-    <title>Hundir la flota en catalán, contra la máquina o en línea con un código de sala</title>
-    <link>https://diarioiaeducativa.github.io/2026-11-15/enfonsar-la-flota.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-11-15/enfonsar-la-flota.html</guid>
-    <pubDate>Mon, 16 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>«Enfonsar la flota» es una versión web del clásico juego de los barcos, con tablero de 10×10, que trabaja las coordenadas y la estrategia en Primaria y Secundaria.</description>
-    <media:content url="https://diarioiaeducativa.github.io/capturas/2026-11-15-enfonsar-la-flota.jpg" medium="image" type="image/png"><media:description>Pantalla de inicio del juego con dos tarjetas: «Partida en línia», con botón para crear una sala y campo de código, y «Contra la màquina», con tres niveles de dificultad.</media:description></media:content>
-  </item>
-  <item>
-    <title>Antigravity incorpora Gemini 4 Hydrogen y un modo Orchestrator que reparte el trabajo</title>
-    <link>https://diarioiaeducativa.github.io/2026-11-15/gemini4-hydrogen-orchestrator.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-11-15/gemini4-hydrogen-orchestrator.html</guid>
-    <pubDate>Mon, 16 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Instituciones y empresas</category>
-    <description>Orchestrator combina Hydrogen con modelos más potentes; el acceso depende del plan de pago de Google.</description>
-    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-11-15-gemini4-hydrogen-orchestrator.svg" medium="image" type="image/svg+xml"><media:description>Bajo el título «Orchestrator», dos cuadros: a la izquierda uno con un esquema de ramas, rotulado «Carbon planifica», y a la derecha uno con un archivo de código, rotulado «Hydrogen edita». Una flecha lleva el trabajo del primero al segundo y una flecha roja vuelve atrás, con el rótulo «Si se atasca».</media:description></media:content>
-  </item>
-  <item>
-    <title>Un docente pide a Codex que modele en Blender las máquinas de la Revolución Industrial</title>
-    <link>https://diarioiaeducativa.github.io/2026-11-14/revolucion-industrial-blender-codex.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-11-14/revolucion-industrial-blender-codex.html</guid>
-    <pubDate>Sun, 15 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>Felip Sarroca i Gil cuenta que su ordenador no abre Blender, pero que Codex sí lo maneja y le ha generado modelos 3D para su web de 4.º de ESO.</description>
-    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-11-14-revolucion-industrial-blender-codex.svg" medium="image" type="image/svg+xml"><media:description>Esquema de izquierda a derecha: un globo de diálogo rotulado «Petición» lleva a un engranaje rotulado «Codex + Blender», que lleva a un cubo con tres puntos rotulado «Modelo 3D»; una flecha roja curva, rotulada «Más realismo», vuelve del modelo a la petición.</media:description></media:content>
   </item>
 </channel>
 </rss>

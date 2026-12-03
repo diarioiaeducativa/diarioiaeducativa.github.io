@@ -9,6 +9,24 @@
   <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Diari d&#x27;IA Educativa · Vibe coding</title><link>https://diarioiaeducativa.github.io/ca/</link></image>
   <item>
+    <title>Una anàlisi atribueix a les pauses el 23 % de la despesa en Claude en programar amb agents</title>
+    <link>https://diarioiaeducativa.github.io/ca/2026-12-02/cache-claude-coste-agentes.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-02/cache-claude-coste-agentes.html</guid>
+    <pubDate>Thu, 03 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>Requesty, una empresa que ven accés a models d&#x27;IA, va mesurar 30 dies d&#x27;ús real: Claude guarda el que ja ha llegit només 5 minuts i, si la pausa és més llarga, cal tornar-ho a pagar.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-12-02-cache-claude-coste-agentes.svg" medium="image" type="image/svg+xml"><media:description>Dibuix d&#x27;un document amb el rètol «Context desat», una fletxa cap a un cronòmetre amb el rètol «Pausa de 5 minuts» i una altra cap a un document ratllat en vermell amb el rètol «Memòria cau caducada»; a sota, en vermell, «Es paga de nou».</media:description></media:content>
+  </item>
+  <item>
+    <title>Vilamussol mostra en directe agents d&#x27;IA com a veïns d&#x27;un poble dibuixat</title>
+    <link>https://diarioiaeducativa.github.io/ca/2026-12-02/vilamussol-pueblo-agentes.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-02/vilamussol-pueblo-agentes.html</guid>
+    <pubDate>Thu, 03 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>Juan José de Haro, que signa aquest diari, ha publicat un web que representa els seus agents com a habitants d&#x27;un poble, amb les seves cases, una crònica del que fan i reunions setmanals.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-12-02-vilamussol-pueblo-agentes.svg" medium="image" type="image/svg+xml"><media:description>Dibuix d&#x27;un poble amb quatre cases en un carrer i, al centre, un grup de persones; a dalt, «Veïns: agents d&#x27;IA», sota el grup «Reunió de dilluns» i, al costat d&#x27;un ull vermell, «En directe».</media:description></media:content>
+  </item>
+  <item>
     <title>Una indicació demana un web 3D que explica com un motor converteix combustible en moviment</title>
     <link>https://diarioiaeducativa.github.io/ca/2026-12-01/prompt-motor-3d.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-01/prompt-motor-3d.html</guid>
@@ -438,24 +456,6 @@
     <category>Vibe coding</category>
     <description>Calendari, creat per José Luis Miralles Bono amb ajuda de Claude, permet muntar el calendari escolar d&#x27;un centre des del navegador, partint de l&#x27;oficial valencià o des de zero.</description>
     <media:content url="https://diarioiaeducativa.github.io/capturas/2026-11-08-calendari-planificador-de-curso.jpg" medium="image" type="image/png"><media:description>Pantalla d&#x27;inici de Calendari amb quatre targetes: calendari oficial de la Comunitat Valenciana, crear calendari nou, importar des d&#x27;arxiu i veure calendaris publicats.</media:description></media:content>
-  </item>
-  <item>
-    <title>Holmio converteix la taula periòdica en un joc diari de detectius</title>
-    <link>https://diarioiaeducativa.github.io/ca/2026-11-07/holmio-juego-quimica.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-11-07/holmio-juego-quimica.html</guid>
-    <pubDate>Sun, 08 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>Cada dia hi ha un cas nou amb 118 sospitosos, els elements químics, i sis acusacions per trobar el culpable; segons el seu autor, no requereix registre.</description>
-    <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-11-07-holmio-juego-quimica.svg" medium="image" type="image/svg+xml"><media:description>Una quadrícula de caselles que imita la taula periòdica, amb el rètol «Cas del dia» a sobre i «Un cas per element» a sota; una lupa blava assenyala una casella. A la dreta, sis cercles, un amb una creu vermella, amb el rètol «6 acusacions».</media:description></media:content>
-  </item>
-  <item>
-    <title>Una calculadora reparteix la jornada del professorat itinerant entre diversos centres de la Generalitat Valenciana</title>
-    <link>https://diarioiaeducativa.github.io/ca/2026-11-07/itinerancias.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-11-07/itinerancias.html</guid>
-    <pubDate>Sun, 08 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>Itinerancias, creada per José Luis Miralles Bono, calcula com es reparteixen les hores complementàries entre els centres d&#x27;un docent que comparteix destinació, segons les hores lectives que fa en cadascun. S&#x27;obre al navegador, en castellà i en valencià, i ofereix també un full d&#x27;Excel amb el mateix càlcul.</description>
-    <media:content url="https://diarioiaeducativa.github.io/capturas/2026-11-07-itinerancias.jpg" medium="image" type="image/png"><media:description>Pestanya «Tablas» d&#x27;Itinerancias, amb selector d&#x27;hores complementàries i apartats desplegables sobre el repartiment proporcional i per blocs.</media:description></media:content>
   </item>
 </channel>
 </rss>

@@ -28,6 +28,7 @@ if(c&&ahora-c>34128000000){var v=JSON.parse(s.getItem('diario.visita')||'null');
 if(v&&ahora-v.t<18e5)s.setItem('diario.visita',JSON.stringify(v));}
 if(!c&&s.getItem('diario.visita')!==null)s.setItem('diario.desde',ahora);
 var t=s.getItem('sala.tema');if(t)document.documentElement.dataset.theme=t;
+var a=s.getItem('diario.letra');if(/^[234]$/.test(a))document.documentElement.dataset.letra=a;
 if(/^android-app:\/\/io\.github\.diarioiaeducativa/.test(document.referrer))sessionStorage.setItem('diario.app','1');})();}catch(_){}</script>
 <script>try{if(localStorage.getItem('diario.columnas')==='una')document.documentElement.classList.add('una-columna');}catch(_){}</script>
 
@@ -49,16 +50,16 @@ if(nueva||cuenta)navigator.sendBeacon('https://bilateria.org/app/diario-ia-educa
 <meta name="apple-mobile-web-app-title" content="AI Daily">
 <meta name="theme-color" content="#16181d">
 <link rel="stylesheet" href="../../fuentes.css?v=e8b00d22">
-<link rel="stylesheet" href="../../comun.css?v=ef1b4876">
-<link rel="stylesheet" href="../../diario.css?v=86c6c213">
+<link rel="stylesheet" href="../../comun.css?v=041cd2c3">
+<link rel="stylesheet" href="../../diario.css?v=eb395a6f">
 </head>
 <body class="pag-seccion">
 <a class="saltar" href="#contenido">Skip to content</a>
 <header class="cabecera">
   <div class="cabecera-fila">
-    <span class="cuando"><time datetime="2026-12-02">Wednesday, 2 December 2026</time></span>
-    <span class="edicion-num"><span class="anyo">Vol. I</span><span class="numero"><span class="solo-lector">Issue </span><span aria-hidden="true">No.&nbsp;</span><b>31</b></span></span>
-    <div class="controles"><a class="ico-video" href="../videos.html" title="Videos" aria-label="Videos"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 9.003a1 1 0 0 1 1.517-.859l4.997 2.997a1 1 0 0 1 0 1.718l-4.997 2.997A1 1 0 0 1 9 14.996z"/><circle cx="12" cy="12" r="10"/></svg></a><a class="lupa" href="../buscar.html" title="Search the paper" aria-label="Search the paper"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg><span class="lupa-rotulo">Search</span></a><div class="idiomas"><button type="button" class="idioma-boton" aria-expanded="false" aria-controls="menu-idiomas" title="Language: English" aria-label="Language: English"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 8 6 6"/><path d="m4 14 6-6 2-3"/><path d="M2 5h12"/><path d="M7 2h1"/><path d="m22 22-5-10-5 10"/><path d="M14 18h6"/></svg><span class="idioma-cod" aria-hidden="true">EN</span></button><ul class="idioma-menu" id="menu-idiomas" hidden><li><a href="../../vibecoding/2026-10.html" lang="es" hreflang="es" data-idioma="es">Castellano</a></li><li><a href="../../ca/vibecoding/2026-10.html" lang="ca" hreflang="ca" data-idioma="ca">Català</a></li><li><a href="../../gl/vibecoding/2026-10.html" lang="gl" hreflang="gl" data-idioma="gl">Galego</a></li><li><a href="../../eu/vibecoding/2026-10.html" lang="eu" hreflang="eu" data-idioma="eu">Euskara</a></li><li><a href="../../en/vibecoding/2026-10.html" lang="en" hreflang="en" data-idioma="en" aria-current="true">English</a></li></ul></div><button type="button" class="tema" id="tema" title="Switch between light and dark theme" aria-label="Switch between light and dark theme"><svg class="luna" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg><svg class="sol" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg></button></div>
+    <span class="cuando"><time datetime="2026-12-03">Thursday, 3 December 2026</time></span>
+    <span class="edicion-num"><span class="anyo">Vol. I</span><span class="numero"><span class="solo-lector">Issue </span><span aria-hidden="true">No.&nbsp;</span><b>32</b></span></span>
+    <div class="controles"><a class="ico-video" href="../videos.html" title="Videos" aria-label="Videos"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 9.003a1 1 0 0 1 1.517-.859l4.997 2.997a1 1 0 0 1 0 1.718l-4.997 2.997A1 1 0 0 1 9 14.996z"/><circle cx="12" cy="12" r="10"/></svg></a><a class="lupa" href="../buscar.html" title="Search the paper" aria-label="Search the paper"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg><span class="lupa-rotulo">Search</span></a><div class="idiomas"><button type="button" class="idioma-boton" aria-expanded="false" aria-controls="menu-idiomas" title="Language: English" aria-label="Language: English"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 8 6 6"/><path d="m4 14 6-6 2-3"/><path d="M2 5h12"/><path d="M7 2h1"/><path d="m22 22-5-10-5 10"/><path d="M14 18h6"/></svg><span class="idioma-cod" aria-hidden="true">EN</span></button><ul class="idioma-menu" id="menu-idiomas" hidden><li><a href="../../vibecoding/2026-10.html" lang="es" hreflang="es" data-idioma="es">Castellano</a></li><li><a href="../../ca/vibecoding/2026-10.html" lang="ca" hreflang="ca" data-idioma="ca">Català</a></li><li><a href="../../gl/vibecoding/2026-10.html" lang="gl" hreflang="gl" data-idioma="gl">Galego</a></li><li><a href="../../eu/vibecoding/2026-10.html" lang="eu" hreflang="eu" data-idioma="eu">Euskara</a></li><li><a href="../../en/vibecoding/2026-10.html" lang="en" hreflang="en" data-idioma="en" aria-current="true">English</a></li></ul></div><div class="letras"><button type="button" class="letra" id="letra" aria-expanded="false" aria-controls="menu-letra" data-rotulo="Text size" data-niveles="normal|large|larger|very large" title="Text size: normal" aria-label="Text size: normal"><span class="aa" aria-hidden="true">A<b>A</b></span></button><ul class="idioma-menu letra-menu" id="menu-letra" hidden><li><button type="button" data-letra="1" style="font-size:0.95rem" aria-current="true">Normal</button></li><li><button type="button" data-letra="2" style="font-size:1.09rem">Large</button></li><li><button type="button" data-letra="3" style="font-size:1.24rem">Larger</button></li><li><button type="button" data-letra="4" style="font-size:1.43rem">Very large</button></li></ul></div><button type="button" class="tema" id="tema" title="Switch between light and dark theme" aria-label="Switch between light and dark theme"><svg class="luna" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg><svg class="sol" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg></button></div>
   </div>
   <p class="mancheta"><a href="../">Educational AI Daily</a></p>
   <p class="lema">Artificial intelligence, as told by three teaching communities</p>
@@ -80,7 +81,7 @@ if(nueva||cuenta)navigator.sendBeacon('https://bilateria.org/app/diario-ia-educa
   </div>
   <nav class="pie-archivo" aria-label="Archive by day">
     <h2>Archive</h2>
-    <ul class="pie-lista"><li><a href="../2026-12-01/">Wednesday, 2 December 2026</a></li><li><a href="../2026-11-30/">Tuesday, 1 December 2026</a></li><li><a href="../2026-11-29/">Monday, 30 November 2026</a></li><li><a href="../2026-11-28/">Sunday, 29 November 2026</a></li><li><a href="../2026-11-27/">Saturday, 28 November 2026</a></li><li><a href="../2026-11-26/">Friday, 27 November 2026</a></li><li><a href="../2026-11-25/">Thursday, 26 November 2026</a></li></ul>
+    <ul class="pie-lista"><li><a href="../2026-12-02/">Thursday, 3 December 2026</a></li><li><a href="../2026-12-01/">Wednesday, 2 December 2026</a></li><li><a href="../2026-11-30/">Tuesday, 1 December 2026</a></li><li><a href="../2026-11-29/">Monday, 30 November 2026</a></li><li><a href="../2026-11-28/">Sunday, 29 November 2026</a></li><li><a href="../2026-11-27/">Saturday, 28 November 2026</a></li><li><a href="../2026-11-26/">Friday, 27 November 2026</a></li></ul>
     <ul class="pie-lista pie-mirar"><li><a href="../semana/2026-49/">Weekly summary</a></li><li><a href="../archivo.html">Archive: every issue</a></li><li><a href="../hace-un-ano.html">A year ago</a></li><li><a href="../opinion.html">Opinion</a></li></ul>
   </nav>
   <nav class="pie-diario" aria-label="The paper">
@@ -118,6 +119,26 @@ if(nueva||cuenta)navigator.sendBeacon('https://bilateria.org/app/diario-ia-educa
     var nuevo = oscuro()?'light':'dark'; raiz.dataset.theme=nuevo;
     try{ if((nuevo==='dark')===sistema.matches) localStorage.removeItem('sala.tema'); else localStorage.setItem('sala.tema',nuevo);}catch(_){}
   });
+  // Tamaño de la letra (ADR 0113): un menú con los cuatro tamaños, como el de idiomas; 1 es el normal y no se guarda.
+  // Al cambiarlo, la portada rehace sus filas (resize)
+  (function(){
+    var b=document.getElementById('letra'), m=document.getElementById('menu-letra'); if(!b||!m) return;
+    var niveles=b.dataset.niveles.split('|');
+    function marca(){var n=+(raiz.dataset.letra||1),r=b.dataset.rotulo+': '+niveles[n-1];b.title=r;b.setAttribute('aria-label',r);
+      m.querySelectorAll('[data-letra]').forEach(function(o){if(+o.dataset.letra===n)o.setAttribute('aria-current','true');else o.removeAttribute('aria-current');});}
+    function abre(si){m.hidden=!si; b.setAttribute('aria-expanded',si?'true':'false'); if(si){var o=m.querySelector('[aria-current]'); o&&o.focus();}}
+    marca();
+    b.addEventListener('click',function(){abre(m.hidden);});
+    m.addEventListener('click',function(ev){
+      var o=ev.target.closest('[data-letra]'); if(!o) return; ev.stopPropagation();
+      var n=+o.dataset.letra;
+      if(n>1) raiz.dataset.letra=n; else delete raiz.dataset.letra;
+      try{ if(n>1) localStorage.setItem('diario.letra',n); else localStorage.removeItem('diario.letra');}catch(_){}
+      marca(); abre(false); b.focus(); window.dispatchEvent(new Event('resize'));
+    });
+    document.addEventListener('click',function(ev){if(!m.hidden&&!m.contains(ev.target)&&!b.contains(ev.target))abre(false);});
+    document.addEventListener('keydown',function(ev){if(ev.key==='Escape'&&!m.hidden){abre(false);b.focus();}});
+  })();
   // Columnas o una columna (ADR 0044): se recuerda en el dispositivo para todas las noticias
   var bc=document.querySelector('.columnas-boton');
   if(bc) bc.addEventListener('click',function(){
@@ -131,8 +152,8 @@ if(nueva||cuenta)navigator.sendBeacon('https://bilateria.org/app/diario-ia-educa
   var bi=document.querySelector('.idioma-boton'), mi=document.getElementById('menu-idiomas');
   if(bi&&mi){
     function idiomas(abre){mi.hidden=!abre; bi.setAttribute('aria-expanded',abre?'true':'false'); if(abre){var a=mi.querySelector('[aria-current]')||mi.querySelector('a'); a&&a.focus();}}
-    bi.addEventListener('click',function(ev){ev.stopPropagation(); idiomas(mi.hidden);});
-    document.addEventListener('click',function(ev){if(!mi.hidden&&!mi.contains(ev.target))idiomas(false);});
+    bi.addEventListener('click',function(){idiomas(mi.hidden);});   // sin parar el clic: así se cierra el menú de la letra
+    document.addEventListener('click',function(ev){if(!mi.hidden&&!mi.contains(ev.target)&&!bi.contains(ev.target))idiomas(false);});
     document.addEventListener('keydown',function(ev){if(ev.key==='Escape'&&!mi.hidden){idiomas(false);bi.focus();}});
   }
   // En el móvil las secciones se deslizan: la sección abierta, a la vista
