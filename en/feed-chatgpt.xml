@@ -9,6 +9,24 @@
   <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Educational AI Daily · ChatGPT-IA-edu</title><link>https://diarioiaeducativa.github.io/en/</link></image>
   <item>
+    <title>The World Bank proposes replacing screen-time limits with concrete family habits in early childhood</title>
+    <link>https://diarioiaeducativa.github.io/en/2026-12-03/bm-pantalla-infantil.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-03/bm-pantalla-infantil.html</guid>
+    <pubDate>Fri, 04 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Library</category>
+    <description>A 2025 World Bank report gathers the evidence on screens and development in children under five and turns it into strategies for families, schools, paediatricians and product designers.</description>
+    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-12-03-bm-pantalla-infantil.svg" medium="image" type="image/svg+xml"><media:description>An adult and a child read an open book together inside a circle; around them, with arrows pointing towards them, five habit levers: a bell labelled “Cue”, a route labelled “‘If… then’ plan”, a house labelled “Environment”, a sprout labelled “Minimal change” and a group of people labelled “Other families”; below, a crossed-out, switched-off screen.</media:description></media:content>
+  </item>
+  <item>
+    <title>Workspace Studio reached schools, but without AI for under-18s</title>
+    <link>https://diarioiaeducativa.github.io/en/2026-12-03/workspace-studio-centros-menores.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-03/workspace-studio-centros-menores.html</guid>
+    <pubDate>Fri, 04 Dec 2026 06:00:00 +0000</pubDate>
+    <category>A year ago</category>
+    <description>In December 2025, Google opened its tool for building agents without coding to businesses and promised it would soon come to schools. It arrived in 2026 in all education editions, but in accounts for minors its AI features do not work.</description>
+    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-12-03-workspace-studio-centros-menores.svg" medium="image" type="image/svg+xml"><media:description>Diptych. On the left, “Dec. 2025”: an email, an AI step and a spreadsheet linked by arrows, with an hourglass and the label “Soon”. On the right, “Today”: the same workflow, with the AI step in blue and a padlock with the label “Over-18s only”.</media:description></media:content>
+  </item>
+  <item>
     <title>Generating sexual deepfakes with AI has been banned in the EU since 2 December</title>
     <link>https://diarioiaeducativa.github.io/en/2026-12-02/prohibicion-deepfakes-sexuales.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-02/prohibicion-deepfakes-sexuales.html</guid>
@@ -432,23 +450,6 @@
     <category>Tools</category>
     <description>All it takes is typing “make me a site” in the notebook’s chat. Members of the groups have already tried it, and one has uploaded the result to Moodle.</description>
     <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-11-17-gemini-notebook-sitios.svg" medium="image" type="image/svg+xml"><media:description>Diagram from left to right: three documents labelled “Sources” go into a notebook with a chat bubble labelled “make me a site”; out of it comes a web page with a panel and lines of text, labelled “Website”, which is downloaded as a “.html” file and uploaded to “Moodle”.</media:description></media:content>
-  </item>
-  <item>
-    <title>Scholar Labs goes from a waiting list and English only to opening up in every language</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-11-17/scholar-labs-lista-espera.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-11-17/scholar-labs-lista-espera.html</guid>
-    <pubDate>Wed, 18 Nov 2026 06:00:00 +0000</pubDate>
-    <category>A year ago</category>
-    <description>In November 2025, Scholar Labs accepted questions only in English and many people had to join a waiting list. Since June 2026 it has been open to every signed-in user and accepts questions in all languages.</description>
-    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-11-17-scholar-labs-lista-espera.svg" medium="image" type="image/svg+xml"><media:description>Diptych split by a vertical line. On the left, “Nov. 2025”: a closed padlock with the labels “Waiting list” and “English only”. On the right, “Today”: an open padlock, in blue, with the label “All languages” and the translation icon.</media:description></media:content>
-  </item>
-  <item>
-    <title>South Korea will check all glasses at the university entrance exam (Suneung) after the top scorer in the…</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-11-17/breve-1.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-11-17/breve-1.html</guid>
-    <pubDate>Wed, 18 Nov 2026 06:00:00 +0000</pubDate>
-    <category>In brief</category>
-    <description>South Korea will check all glasses at the university entrance exam (Suneung) after the top scorer in the tax accountant exam confessed to using a micro-camera and generative AI to cheat. According to The Next Web, more than 500,000 students sit the exam at 1,300 centres.</description>
   </item>
 </channel>
 </rss>

@@ -9,6 +9,24 @@
   <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Diario de IA Educativa · ChatGPT-IA-edu</title><link>https://diarioiaeducativa.github.io/</link></image>
   <item>
+    <title>El Banco Mundial propone sustituir el límite de horas de pantalla por hábitos familiares concretos en la primera infancia</title>
+    <link>https://diarioiaeducativa.github.io/2026-12-03/bm-pantalla-infantil.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-03/bm-pantalla-infantil.html</guid>
+    <pubDate>Fri, 04 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Biblioteca</category>
+    <description>Un informe de 2025 del Banco Mundial reúne la evidencia sobre pantallas y desarrollo en menores de cinco años y la traduce en estrategias para familias, escuelas, pediatras y diseñadores de productos.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-12-03-bm-pantalla-infantil.svg" medium="image" type="image/svg+xml"><media:description>Un adulto y un niño leen juntos un libro abierto dentro de un círculo; a su alrededor, con flechas hacia ellos, cinco palancas del hábito: una campana con el rótulo «Señal», un recorrido con «Plan «si… entonces»», una casa con «Entorno», un brote con «Cambio mínimo» y un grupo de personas con «Otras familias»; debajo, una pantalla tachada apagada.</media:description></media:content>
+  </item>
+  <item>
+    <title>Workspace Studio llegó a los centros educativos, pero sin IA para los menores de 18</title>
+    <link>https://diarioiaeducativa.github.io/2026-12-03/workspace-studio-centros-menores.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-03/workspace-studio-centros-menores.html</guid>
+    <pubDate>Fri, 04 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Hace un año</category>
+    <description>En diciembre de 2025, Google abría a las empresas su herramienta para crear agentes sin programar y la prometía pronto para los centros. Llegó en 2026 a todas las ediciones educativas, pero en las cuentas de menores de edad su parte de IA no funciona.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-12-03-workspace-studio-centros-menores.svg" medium="image" type="image/svg+xml"><media:description>Díptico. A la izquierda, «Dic. 2025»: un correo, un paso de IA y una hoja de cálculo enlazados por flechas, con un reloj de arena y el rótulo «En nada». A la derecha, «Hoy»: el mismo flujo, con el paso de IA en azul y un candado con el rótulo «Solo mayores de 18».</media:description></media:content>
+  </item>
+  <item>
     <title>Desde el 2 de diciembre está prohibido en la UE generar con IA deepfakes sexuales</title>
     <link>https://diarioiaeducativa.github.io/2026-12-02/prohibicion-deepfakes-sexuales.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-02/prohibicion-deepfakes-sexuales.html</guid>
@@ -432,23 +450,6 @@
     <category>Herramientas</category>
     <description>Basta escribir «make me a site» en el chat del cuaderno. Miembros de los grupos ya lo han probado y uno ha subido el resultado a Moodle.</description>
     <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-11-17-gemini-notebook-sitios.svg" medium="image" type="image/svg+xml"><media:description>Esquema de izquierda a derecha: tres documentos rotulados «Fuentes» entran en un cuaderno con un globo de chat rotulado «make me a site»; de él sale una página web con un panel y líneas de texto, rotulada «Sitio web», que se descarga como archivo «.html» y se sube a «Moodle».</media:description></media:content>
-  </item>
-  <item>
-    <title>Scholar Labs, de la lista de espera y el inglés a abrirse a todos los idiomas</title>
-    <link>https://diarioiaeducativa.github.io/2026-11-17/scholar-labs-lista-espera.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-11-17/scholar-labs-lista-espera.html</guid>
-    <pubDate>Wed, 18 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Hace un año</category>
-    <description>En noviembre de 2025, Scholar Labs solo admitía preguntas en inglés y muchas personas tenían que apuntarse a una lista de espera. Desde junio de 2026 está abierto a todo usuario con sesión iniciada y admite preguntas en todos los idiomas.</description>
-    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-11-17-scholar-labs-lista-espera.svg" medium="image" type="image/svg+xml"><media:description>Díptico partido por una línea vertical. A la izquierda, «Nov. 2025»: un candado cerrado con los rótulos «Lista de espera» y «Solo inglés». A la derecha, «Hoy»: un candado abierto, en azul, con el rótulo «Todos los idiomas» y el icono de traducción.</media:description></media:content>
-  </item>
-  <item>
-    <title>Corea del Sur revisará todas las gafas en el examen de acceso a la universidad (Suneung) tras confesar el…</title>
-    <link>https://diarioiaeducativa.github.io/2026-11-17/breve-1.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-11-17/breve-1.html</guid>
-    <pubDate>Wed, 18 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Breves</category>
-    <description>Corea del Sur revisará todas las gafas en el examen de acceso a la universidad (Suneung) tras confesar el número uno del examen de contador tributario que usó una microcámara y una IA generativa para copiar. Según The Next Web, el examen lo hacen más de 500.000 estudiantes en 1.300 centros.</description>
   </item>
 </channel>
 </rss>

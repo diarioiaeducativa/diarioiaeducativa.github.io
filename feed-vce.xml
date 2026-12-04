@@ -9,6 +9,14 @@
   <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Diario de IA Educativa · Vibe Coding Educativo</title><link>https://diarioiaeducativa.github.io/</link></image>
   <item>
+    <title>Un gestor de proyectos y tareas guarda los datos en archivos del propio dispositivo</title>
+    <link>https://diarioiaeducativa.github.io/2026-12-03/gestor-de-proyectos.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-03/gestor-de-proyectos.html</guid>
+    <pubDate>Fri, 04 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>«Gestor de Proyectos», creado por Pablo G. Guízar con ayuda de Gemini, reúne proyectos, tareas y notas en una web que se abre en el navegador y está disponible en cinco lenguas.</description>
+  </item>
+  <item>
     <title>Un análisis atribuye a las pausas el 23 % del gasto en Claude al programar con agentes</title>
     <link>https://diarioiaeducativa.github.io/2026-12-02/cache-claude-coste-agentes.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-02/cache-claude-coste-agentes.html</guid>
@@ -433,15 +441,6 @@
     <category>Vibe coding</category>
     <description>El catálogo, en catalán y en castellano, está pensado sobre todo para 4.º a 6.º de primaria y permite elegir las preguntas antes de imprimir la ficha o descargarla en PDF.</description>
     <media:content url="https://diarioiaeducativa.github.io/capturas/2026-11-16-trama-comprensio-lectora.jpg" medium="image" type="image/png"><media:description>Catálogo de lecturas de Trama con filtros a la izquierda y tarjetas con ilustración, título, curso, dificultad y botón «Prepara la fitxa».</media:description></media:content>
-  </item>
-  <item>
-    <title>Chrome publica Modern Web Guidance 1.0, una guía de la web actual para agentes de código</title>
-    <link>https://diarioiaeducativa.github.io/2026-11-15/modern-web-guidance.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-11-15/modern-web-guidance.html</guid>
-    <pubDate>Mon, 16 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>La guía reúne soluciones verificadas por expertos y datos de compatibilidad para corregir el conocimiento desfasado de los modelos.</description>
-    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-11-15-modern-web-guidance.svg" medium="image" type="image/svg+xml"><media:description>Tres cuadros unidos por flechas: un archivo con reloj, rotulado «Datos viejos», una guía de libro abierto, rotulada «Guía web actual», y un archivo de código con una marca roja de visto, rotulado «Código actual».</media:description></media:content>
   </item>
 </channel>
 </rss>
