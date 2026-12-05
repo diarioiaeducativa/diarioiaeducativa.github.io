@@ -52,7 +52,7 @@ if(nueva||cuenta)navigator.sendBeacon('https://bilateria.org/app/diario-ia-educa
 <meta name="theme-color" content="#16181d">
 <link rel="stylesheet" href="../../fuentes.css?v=e8b00d22">
 <link rel="stylesheet" href="../../comun.css?v=041cd2c3">
-<link rel="stylesheet" href="../../diario.css?v=c50e2108">
+<link rel="stylesheet" href="../../diario.css?v=522188cd">
 </head>
 <body class="pag-papel">
 <a class="saltar" href="#contenido">Skip to content</a>
@@ -113,6 +113,52 @@ if(nueva||cuenta)navigator.sendBeacon('https://bilateria.org/app/diario-ia-educa
     
     <p class="origen"><a href="https://t.me/ChatGPTedu/54498" target="_blank" rel="noopener">Read the original conversation in ChatGPT-IA-edu</a></p>
     <script src="../../compartir.js?v=7e10cc95" defer></script>
+    <section class="comentarios" id="comentarios" aria-labelledby="t-comentarios" hidden>
+    <h2 id="t-comentarios">Comments</h2>
+    <ol class="comentarios-lista" hidden></ol>
+    <p class="comentarios-aviso" hidden>Commenting requires a <a href="https://github.com/signup" target="_blank" rel="noopener">free GitHub account</a>. Comments are public and stored on GitHub.</p>
+    <div class="comentarios-caja" hidden></div>
+    <script>
+    (function(){
+      var raiz=document.documentElement, sec=document.currentScript.parentNode, caja=sec.querySelector('.comentarios-caja'),
+          aviso=sec.querySelector('.comentarios-aviso'), lista=sec.querySelector('.comentarios-lista'),
+          boton=document.querySelector('.comentarios-ver'), T={"borrado": "Comment deleted", "mes": ["{s}, {d} January", "{s}, {d} February", "{s}, {d} March", "{s}, {d} April", "{s}, {d} May", "{s}, {d} June", "{s}, {d} July", "{s}, {d} August", "{s}, {d} September", "{s}, {d} October", "{s}, {d} November", "{s}, {d} December"], "mes_anyo": ["{s}, {d} January {a}", "{s}, {d} February {a}", "{s}, {d} March {a}", "{s}, {d} April {a}", "{s}, {d} May {a}", "{s}, {d} June {a}", "{s}, {d} July {a}", "{s}, {d} August {a}", "{s}, {d} September {a}", "{s}, {d} October {a}", "{s}, {d} November {a}", "{s}, {d} December {a}"], "dias": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"]};
+      function tema(){var t=raiz.dataset.theme; return (t? t==='dark' : matchMedia('(prefers-color-scheme: dark)').matches)?'transparent_dark':'light';}
+      function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
+      function fecha(iso){
+        var d=new Date(iso), a=d.getFullYear(), p=(a===new Date().getFullYear()? T.mes : T.mes_anyo)[d.getMonth()];
+        return p.replace('{d}',d.getDate()).replace('{a}',a).replace('{s}',T.dias[(d.getDay()+6)%7])+', '+('0'+d.getHours()).slice(-2)+':'+('0'+d.getMinutes()).slice(-2);
+      }
+      function uno(c){
+        var autor=c.perfil? '<a href="'+esc(c.perfil)+'" target="_blank" rel="noopener nofollow">'+esc(c.autor)+'</a>' : esc(c.autor);
+        var h='<li class="comentario'+(c.borrado?' borrado':'')+'"><p class="comentario-quien"><span class="comentario-autor">'+autor+'</span> · <time datetime="'+esc(c.fecha)+'">'+esc(fecha(c.fecha))+'</time></p>'+
+              '<div class="comentario-texto">'+(c.borrado? '<p>'+esc(T.borrado)+'</p>' : c.html)+'</div>';
+        if(c.respuestas&&c.respuestas.length) h+='<ol class="comentario-respuestas">'+c.respuestas.map(uno).join('')+'</ol>';
+        return h+'</li>';
+      }
+      // Primero el índice de las piezas con comentarios: sin ellos, no se pide el archivo de la pieza (daría un 404) y
+      // solo queda el botón. Si falta el índice, se pide el archivo directamente, como antes
+      var clave='2026-11-21/ia-aprender-entender-o-entregar';
+      function json(u){return fetch(u,{cache:'no-cache'}).then(function(r){return r.ok? r.json() : null;});}
+      json('/comentarios/indice.json').then(function(ind){
+        return ind&&ind.piezas&&ind.piezas.indexOf(clave)<0? null : json('/comentarios/'+clave+'.json');
+      }).then(function(d){
+        if(!d||!d.comentarios||!d.comentarios.length||!caja.hidden) return;
+        lista.innerHTML=d.comentarios.map(uno).join(''); lista.hidden=false; sec.hidden=false;
+        if(boton) boton.querySelector('.comentarios-n').textContent=' ('+d.comentarios.length+')';
+      }).catch(function(){});
+      if(boton) boton.addEventListener('click',function(){
+        if(!caja.hidden) return;
+        boton.setAttribute('aria-expanded','true'); sec.hidden=false; lista.hidden=true; aviso.hidden=false; caja.hidden=false;
+        var s=document.createElement('script'); s.src='https://giscus.app/client.js'; s.async=true; s.crossOrigin='anonymous';
+        s.setAttribute("data-repo","diarioiaeducativa/diarioiaeducativa.github.io");s.setAttribute("data-repo-id","R_kgDOVfWo0w");s.setAttribute("data-category","Comentarios");s.setAttribute("data-category-id","DIC_kwDOVfWo084DKlp3");s.setAttribute("data-mapping","specific");s.setAttribute("data-term","2026-11-21/ia-aprender-entender-o-entregar");s.setAttribute("data-strict","1");s.setAttribute("data-reactions-enabled","0");s.setAttribute("data-emit-metadata","0");s.setAttribute("data-input-position","top");s.setAttribute("data-lang","en");s.setAttribute("data-loading","lazy");s.setAttribute('data-theme',tema()); caja.appendChild(s);
+        // Al cambiar el tema del diario, también el de los comentarios
+        new MutationObserver(function(){var f=document.querySelector('iframe.giscus-frame');
+          if(f) f.contentWindow.postMessage({giscus:{setConfig:{theme:tema()}}},'https://giscus.app');}).observe(raiz,{attributes:true,attributeFilter:['data-theme']});
+      });
+    })();
+    </script>
+  </section>
     <section class="comprobado" aria-labelledby="comp-ia-aprender-entender-o-entregar"><h2 id="comp-ia-aprender-entender-o-entregar">Checked in</h2><ul><li><a href="https://scale.stanford.edu/ai/evidence-base-review/evidence-base-ai-k12-november-review" target="_blank" rel="noopener">The Evidence Base on AI in K-12: A November 2026 Review (SCALE, Stanford University)</a></li><li><a href="https://doi.org/10.1073/pnas.2422633122" target="_blank" rel="noopener">Bastani et al. (2025). Generative AI without guardrails can harm learning: Evidence from high school mathematics. PNAS 122(26)</a></li><li><a href="https://www.oecd.org/content/dam/oecd/en/publications/reports/2026/01/oecd-digital-education-outlook-2026_940e0dd8/062a7394-en.pdf" target="_blank" rel="noopener">OECD Digital Education Outlook 2026 (OECD, PDF)</a></li><li><a href="https://digital-skills-jobs.europa.eu/en/latest/news/oecd-digital-education-outlook-2026-how-generative-ai-can-support-learning-when-used" target="_blank" rel="noopener">OECD Digital Education Outlook 2026: how generative AI can support learning (European Digital Skills and Jobs Platform)</a></li><li><a href="https://arxiv.org/abs/2611.20061v1" target="_blank" rel="noopener">Asher, Cao and Carvalho (2026). Turning Errors into Successes: Designing LLM Tutoring Around Scaffolded Error Correction. arXiv:2611.20061 (Carnegie Mellon)</a></li><li><a href="https://doi.org/10.3102/00346543053004445" target="_blank" rel="noopener">Clark, R. E. (1983). Reconsidering Research on Learning from Media. Review of Educational Research 53(4)</a></li><li><a href="https://doi.org/10.1007/BF02299088" target="_blank" rel="noopener">Clark, R. E. (1994). Media will never influence learning. Educational Technology Research and Development 42(2)</a></li><li><a href="https://doi.org/10.1007/BF02299087" target="_blank" rel="noopener">Kozma, R. B. (1994). Will media influence learning? Reframing the debate. Educational Technology Research and Development 42(2)</a></li><li><a href="https://www.consilium.europa.eu/en/press/press-releases/2026/11/19/equipping-europeans-for-the-age-of-ai-council-approves-conclusions/" target="_blank" rel="noopener">Council of the EU: “Equipping Europeans for the age of AI: Council approves conclusions” (press release, 19-11-2026)</a></li><li><a href="https://data.consilium.europa.eu/doc/document/ST-14902-2026-INIT/en/pdf" target="_blank" rel="noopener">Council of the EU: Draft Council Conclusions on skills and competences to engage with artificial intelligence (document 14902/26)</a></li><li><a href="https://intef.es/Noticias/nueva-version-de-la-guia-sobre-el-uso-de-la-inteligencia-artificial-en-el-ambito-educativo/" target="_blank" rel="noopener">INTEF: Nueva versión de la “Guía sobre el uso de la inteligencia artificial en el ámbito educativo” (version 2.0) (in Spanish)</a></li><li><a href="https://www.parlamentodegalicia.es/sitios/web/BibliotecaBoletinsOficiais/B120458_2.pdf" target="_blank" rel="noopener">Ditame da Comisión 4ª sobre o Proxecto de lei de educación dixital de Galicia (BOPG no. 458, fascicle 2) (in Galician)</a></li><li><a href="https://openai.com/index/chatgpt-study-mode/" target="_blank" rel="noopener">OpenAI: Introducing study mode (29-07-2025)</a></li><li><a href="https://help.openai.com/en/articles/11780217-chatgpt-study-mode-faq" target="_blank" rel="noopener">OpenAI: Using study mode in ChatGPT (help centre)</a></li><li><a href="https://blog.google/outreach-initiatives/education/guided-learning/" target="_blank" rel="noopener">Google: Guided Learning in Gemini: From answers to understanding (Maureen Heymans, 6-8-2025)</a></li></ul></section>
   </article>
 <article id="p-gemini-notebook-api-oficial" class="sec-herramientas">
@@ -141,6 +187,52 @@ if(nueva||cuenta)navigator.sendBeacon('https://bilateria.org/app/diario-ia-educa
     
     <p class="origen"><a href="https://t.me/ChatGPTedu/54598" target="_blank" rel="noopener">Read the original conversation in ChatGPT-IA-edu</a></p>
     <script src="../../compartir.js?v=7e10cc95" defer></script>
+    <section class="comentarios" id="comentarios" aria-labelledby="t-comentarios" hidden>
+    <h2 id="t-comentarios">Comments</h2>
+    <ol class="comentarios-lista" hidden></ol>
+    <p class="comentarios-aviso" hidden>Commenting requires a <a href="https://github.com/signup" target="_blank" rel="noopener">free GitHub account</a>. Comments are public and stored on GitHub.</p>
+    <div class="comentarios-caja" hidden></div>
+    <script>
+    (function(){
+      var raiz=document.documentElement, sec=document.currentScript.parentNode, caja=sec.querySelector('.comentarios-caja'),
+          aviso=sec.querySelector('.comentarios-aviso'), lista=sec.querySelector('.comentarios-lista'),
+          boton=document.querySelector('.comentarios-ver'), T={"borrado": "Comment deleted", "mes": ["{s}, {d} January", "{s}, {d} February", "{s}, {d} March", "{s}, {d} April", "{s}, {d} May", "{s}, {d} June", "{s}, {d} July", "{s}, {d} August", "{s}, {d} September", "{s}, {d} October", "{s}, {d} November", "{s}, {d} December"], "mes_anyo": ["{s}, {d} January {a}", "{s}, {d} February {a}", "{s}, {d} March {a}", "{s}, {d} April {a}", "{s}, {d} May {a}", "{s}, {d} June {a}", "{s}, {d} July {a}", "{s}, {d} August {a}", "{s}, {d} September {a}", "{s}, {d} October {a}", "{s}, {d} November {a}", "{s}, {d} December {a}"], "dias": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"]};
+      function tema(){var t=raiz.dataset.theme; return (t? t==='dark' : matchMedia('(prefers-color-scheme: dark)').matches)?'transparent_dark':'light';}
+      function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
+      function fecha(iso){
+        var d=new Date(iso), a=d.getFullYear(), p=(a===new Date().getFullYear()? T.mes : T.mes_anyo)[d.getMonth()];
+        return p.replace('{d}',d.getDate()).replace('{a}',a).replace('{s}',T.dias[(d.getDay()+6)%7])+', '+('0'+d.getHours()).slice(-2)+':'+('0'+d.getMinutes()).slice(-2);
+      }
+      function uno(c){
+        var autor=c.perfil? '<a href="'+esc(c.perfil)+'" target="_blank" rel="noopener nofollow">'+esc(c.autor)+'</a>' : esc(c.autor);
+        var h='<li class="comentario'+(c.borrado?' borrado':'')+'"><p class="comentario-quien"><span class="comentario-autor">'+autor+'</span> · <time datetime="'+esc(c.fecha)+'">'+esc(fecha(c.fecha))+'</time></p>'+
+              '<div class="comentario-texto">'+(c.borrado? '<p>'+esc(T.borrado)+'</p>' : c.html)+'</div>';
+        if(c.respuestas&&c.respuestas.length) h+='<ol class="comentario-respuestas">'+c.respuestas.map(uno).join('')+'</ol>';
+        return h+'</li>';
+      }
+      // Primero el índice de las piezas con comentarios: sin ellos, no se pide el archivo de la pieza (daría un 404) y
+      // solo queda el botón. Si falta el índice, se pide el archivo directamente, como antes
+      var clave='2026-11-21/gemini-notebook-api-oficial';
+      function json(u){return fetch(u,{cache:'no-cache'}).then(function(r){return r.ok? r.json() : null;});}
+      json('/comentarios/indice.json').then(function(ind){
+        return ind&&ind.piezas&&ind.piezas.indexOf(clave)<0? null : json('/comentarios/'+clave+'.json');
+      }).then(function(d){
+        if(!d||!d.comentarios||!d.comentarios.length||!caja.hidden) return;
+        lista.innerHTML=d.comentarios.map(uno).join(''); lista.hidden=false; sec.hidden=false;
+        if(boton) boton.querySelector('.comentarios-n').textContent=' ('+d.comentarios.length+')';
+      }).catch(function(){});
+      if(boton) boton.addEventListener('click',function(){
+        if(!caja.hidden) return;
+        boton.setAttribute('aria-expanded','true'); sec.hidden=false; lista.hidden=true; aviso.hidden=false; caja.hidden=false;
+        var s=document.createElement('script'); s.src='https://giscus.app/client.js'; s.async=true; s.crossOrigin='anonymous';
+        s.setAttribute("data-repo","diarioiaeducativa/diarioiaeducativa.github.io");s.setAttribute("data-repo-id","R_kgDOVfWo0w");s.setAttribute("data-category","Comentarios");s.setAttribute("data-category-id","DIC_kwDOVfWo084DKlp3");s.setAttribute("data-mapping","specific");s.setAttribute("data-term","2026-11-21/gemini-notebook-api-oficial");s.setAttribute("data-strict","1");s.setAttribute("data-reactions-enabled","0");s.setAttribute("data-emit-metadata","0");s.setAttribute("data-input-position","top");s.setAttribute("data-lang","en");s.setAttribute("data-loading","lazy");s.setAttribute('data-theme',tema()); caja.appendChild(s);
+        // Al cambiar el tema del diario, también el de los comentarios
+        new MutationObserver(function(){var f=document.querySelector('iframe.giscus-frame');
+          if(f) f.contentWindow.postMessage({giscus:{setConfig:{theme:tema()}}},'https://giscus.app');}).observe(raiz,{attributes:true,attributeFilter:['data-theme']});
+      });
+    })();
+    </script>
+  </section>
     <section class="comprobado" aria-labelledby="comp-gemini-notebook-api-oficial"><h2 id="comp-gemini-notebook-api-oficial">Checked in</h2><ul><li><a href="https://developers.google.com/notebook/docs" target="_blank" rel="noopener">Gemini Notebook API documentation (Google)</a></li><li><a href="https://github.com/teng-lin/notebooklm-py" target="_blank" rel="noopener">notebooklm-py (unofficial library)</a></li></ul></section>
   </article>
 <article id="p-android-distribucion-limitada-50" class="sec-vibecoding">
@@ -173,6 +265,52 @@ if(nueva||cuenta)navigator.sendBeacon('https://bilateria.org/app/diario-ia-educa
     
     <p class="origen"><a href="https://t.me/vceduca/15187" target="_blank" rel="noopener">Read the original conversation in Vibe Coding Educativo</a></p>
     <script src="../../compartir.js?v=7e10cc95" defer></script>
+    <section class="comentarios" id="comentarios" aria-labelledby="t-comentarios" hidden>
+    <h2 id="t-comentarios">Comments</h2>
+    <ol class="comentarios-lista" hidden></ol>
+    <p class="comentarios-aviso" hidden>Commenting requires a <a href="https://github.com/signup" target="_blank" rel="noopener">free GitHub account</a>. Comments are public and stored on GitHub.</p>
+    <div class="comentarios-caja" hidden></div>
+    <script>
+    (function(){
+      var raiz=document.documentElement, sec=document.currentScript.parentNode, caja=sec.querySelector('.comentarios-caja'),
+          aviso=sec.querySelector('.comentarios-aviso'), lista=sec.querySelector('.comentarios-lista'),
+          boton=document.querySelector('.comentarios-ver'), T={"borrado": "Comment deleted", "mes": ["{s}, {d} January", "{s}, {d} February", "{s}, {d} March", "{s}, {d} April", "{s}, {d} May", "{s}, {d} June", "{s}, {d} July", "{s}, {d} August", "{s}, {d} September", "{s}, {d} October", "{s}, {d} November", "{s}, {d} December"], "mes_anyo": ["{s}, {d} January {a}", "{s}, {d} February {a}", "{s}, {d} March {a}", "{s}, {d} April {a}", "{s}, {d} May {a}", "{s}, {d} June {a}", "{s}, {d} July {a}", "{s}, {d} August {a}", "{s}, {d} September {a}", "{s}, {d} October {a}", "{s}, {d} November {a}", "{s}, {d} December {a}"], "dias": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"]};
+      function tema(){var t=raiz.dataset.theme; return (t? t==='dark' : matchMedia('(prefers-color-scheme: dark)').matches)?'transparent_dark':'light';}
+      function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
+      function fecha(iso){
+        var d=new Date(iso), a=d.getFullYear(), p=(a===new Date().getFullYear()? T.mes : T.mes_anyo)[d.getMonth()];
+        return p.replace('{d}',d.getDate()).replace('{a}',a).replace('{s}',T.dias[(d.getDay()+6)%7])+', '+('0'+d.getHours()).slice(-2)+':'+('0'+d.getMinutes()).slice(-2);
+      }
+      function uno(c){
+        var autor=c.perfil? '<a href="'+esc(c.perfil)+'" target="_blank" rel="noopener nofollow">'+esc(c.autor)+'</a>' : esc(c.autor);
+        var h='<li class="comentario'+(c.borrado?' borrado':'')+'"><p class="comentario-quien"><span class="comentario-autor">'+autor+'</span> · <time datetime="'+esc(c.fecha)+'">'+esc(fecha(c.fecha))+'</time></p>'+
+              '<div class="comentario-texto">'+(c.borrado? '<p>'+esc(T.borrado)+'</p>' : c.html)+'</div>';
+        if(c.respuestas&&c.respuestas.length) h+='<ol class="comentario-respuestas">'+c.respuestas.map(uno).join('')+'</ol>';
+        return h+'</li>';
+      }
+      // Primero el índice de las piezas con comentarios: sin ellos, no se pide el archivo de la pieza (daría un 404) y
+      // solo queda el botón. Si falta el índice, se pide el archivo directamente, como antes
+      var clave='2026-11-21/android-distribucion-limitada-50';
+      function json(u){return fetch(u,{cache:'no-cache'}).then(function(r){return r.ok? r.json() : null;});}
+      json('/comentarios/indice.json').then(function(ind){
+        return ind&&ind.piezas&&ind.piezas.indexOf(clave)<0? null : json('/comentarios/'+clave+'.json');
+      }).then(function(d){
+        if(!d||!d.comentarios||!d.comentarios.length||!caja.hidden) return;
+        lista.innerHTML=d.comentarios.map(uno).join(''); lista.hidden=false; sec.hidden=false;
+        if(boton) boton.querySelector('.comentarios-n').textContent=' ('+d.comentarios.length+')';
+      }).catch(function(){});
+      if(boton) boton.addEventListener('click',function(){
+        if(!caja.hidden) return;
+        boton.setAttribute('aria-expanded','true'); sec.hidden=false; lista.hidden=true; aviso.hidden=false; caja.hidden=false;
+        var s=document.createElement('script'); s.src='https://giscus.app/client.js'; s.async=true; s.crossOrigin='anonymous';
+        s.setAttribute("data-repo","diarioiaeducativa/diarioiaeducativa.github.io");s.setAttribute("data-repo-id","R_kgDOVfWo0w");s.setAttribute("data-category","Comentarios");s.setAttribute("data-category-id","DIC_kwDOVfWo084DKlp3");s.setAttribute("data-mapping","specific");s.setAttribute("data-term","2026-11-21/android-distribucion-limitada-50");s.setAttribute("data-strict","1");s.setAttribute("data-reactions-enabled","0");s.setAttribute("data-emit-metadata","0");s.setAttribute("data-input-position","top");s.setAttribute("data-lang","en");s.setAttribute("data-loading","lazy");s.setAttribute('data-theme',tema()); caja.appendChild(s);
+        // Al cambiar el tema del diario, también el de los comentarios
+        new MutationObserver(function(){var f=document.querySelector('iframe.giscus-frame');
+          if(f) f.contentWindow.postMessage({giscus:{setConfig:{theme:tema()}}},'https://giscus.app');}).observe(raiz,{attributes:true,attributeFilter:['data-theme']});
+      });
+    })();
+    </script>
+  </section>
     <section class="comprobado" aria-labelledby="comp-android-distribucion-limitada-50"><h2 id="comp-android-distribucion-limitada-50">Checked in</h2><ul><li><a href="https://developer.android.com/developer-verification/guides/limited-distribution" target="_blank" rel="noopener">Sign up for limited distribution on Android devices (Android Developers)</a></li></ul></section>
   </article>
 <article id="p-manual-ia-aula-abya-yala" class="sec-biblioteca">
@@ -188,6 +326,52 @@ if(nueva||cuenta)navigator.sendBeacon('https://bilateria.org/app/diario-ia-educa
     
     <p class="origen"><a href="https://t.me/ChatGPTedu/54608" target="_blank" rel="noopener">See the document in the ChatGPT-IA-edu Digital Library</a></p>
     <script src="../../compartir.js?v=7e10cc95" defer></script>
+    <section class="comentarios" id="comentarios" aria-labelledby="t-comentarios" hidden>
+    <h2 id="t-comentarios">Comments</h2>
+    <ol class="comentarios-lista" hidden></ol>
+    <p class="comentarios-aviso" hidden>Commenting requires a <a href="https://github.com/signup" target="_blank" rel="noopener">free GitHub account</a>. Comments are public and stored on GitHub.</p>
+    <div class="comentarios-caja" hidden></div>
+    <script>
+    (function(){
+      var raiz=document.documentElement, sec=document.currentScript.parentNode, caja=sec.querySelector('.comentarios-caja'),
+          aviso=sec.querySelector('.comentarios-aviso'), lista=sec.querySelector('.comentarios-lista'),
+          boton=document.querySelector('.comentarios-ver'), T={"borrado": "Comment deleted", "mes": ["{s}, {d} January", "{s}, {d} February", "{s}, {d} March", "{s}, {d} April", "{s}, {d} May", "{s}, {d} June", "{s}, {d} July", "{s}, {d} August", "{s}, {d} September", "{s}, {d} October", "{s}, {d} November", "{s}, {d} December"], "mes_anyo": ["{s}, {d} January {a}", "{s}, {d} February {a}", "{s}, {d} March {a}", "{s}, {d} April {a}", "{s}, {d} May {a}", "{s}, {d} June {a}", "{s}, {d} July {a}", "{s}, {d} August {a}", "{s}, {d} September {a}", "{s}, {d} October {a}", "{s}, {d} November {a}", "{s}, {d} December {a}"], "dias": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"]};
+      function tema(){var t=raiz.dataset.theme; return (t? t==='dark' : matchMedia('(prefers-color-scheme: dark)').matches)?'transparent_dark':'light';}
+      function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
+      function fecha(iso){
+        var d=new Date(iso), a=d.getFullYear(), p=(a===new Date().getFullYear()? T.mes : T.mes_anyo)[d.getMonth()];
+        return p.replace('{d}',d.getDate()).replace('{a}',a).replace('{s}',T.dias[(d.getDay()+6)%7])+', '+('0'+d.getHours()).slice(-2)+':'+('0'+d.getMinutes()).slice(-2);
+      }
+      function uno(c){
+        var autor=c.perfil? '<a href="'+esc(c.perfil)+'" target="_blank" rel="noopener nofollow">'+esc(c.autor)+'</a>' : esc(c.autor);
+        var h='<li class="comentario'+(c.borrado?' borrado':'')+'"><p class="comentario-quien"><span class="comentario-autor">'+autor+'</span> · <time datetime="'+esc(c.fecha)+'">'+esc(fecha(c.fecha))+'</time></p>'+
+              '<div class="comentario-texto">'+(c.borrado? '<p>'+esc(T.borrado)+'</p>' : c.html)+'</div>';
+        if(c.respuestas&&c.respuestas.length) h+='<ol class="comentario-respuestas">'+c.respuestas.map(uno).join('')+'</ol>';
+        return h+'</li>';
+      }
+      // Primero el índice de las piezas con comentarios: sin ellos, no se pide el archivo de la pieza (daría un 404) y
+      // solo queda el botón. Si falta el índice, se pide el archivo directamente, como antes
+      var clave='2026-11-21/manual-ia-aula-abya-yala';
+      function json(u){return fetch(u,{cache:'no-cache'}).then(function(r){return r.ok? r.json() : null;});}
+      json('/comentarios/indice.json').then(function(ind){
+        return ind&&ind.piezas&&ind.piezas.indexOf(clave)<0? null : json('/comentarios/'+clave+'.json');
+      }).then(function(d){
+        if(!d||!d.comentarios||!d.comentarios.length||!caja.hidden) return;
+        lista.innerHTML=d.comentarios.map(uno).join(''); lista.hidden=false; sec.hidden=false;
+        if(boton) boton.querySelector('.comentarios-n').textContent=' ('+d.comentarios.length+')';
+      }).catch(function(){});
+      if(boton) boton.addEventListener('click',function(){
+        if(!caja.hidden) return;
+        boton.setAttribute('aria-expanded','true'); sec.hidden=false; lista.hidden=true; aviso.hidden=false; caja.hidden=false;
+        var s=document.createElement('script'); s.src='https://giscus.app/client.js'; s.async=true; s.crossOrigin='anonymous';
+        s.setAttribute("data-repo","diarioiaeducativa/diarioiaeducativa.github.io");s.setAttribute("data-repo-id","R_kgDOVfWo0w");s.setAttribute("data-category","Comentarios");s.setAttribute("data-category-id","DIC_kwDOVfWo084DKlp3");s.setAttribute("data-mapping","specific");s.setAttribute("data-term","2026-11-21/manual-ia-aula-abya-yala");s.setAttribute("data-strict","1");s.setAttribute("data-reactions-enabled","0");s.setAttribute("data-emit-metadata","0");s.setAttribute("data-input-position","top");s.setAttribute("data-lang","en");s.setAttribute("data-loading","lazy");s.setAttribute('data-theme',tema()); caja.appendChild(s);
+        // Al cambiar el tema del diario, también el de los comentarios
+        new MutationObserver(function(){var f=document.querySelector('iframe.giscus-frame');
+          if(f) f.contentWindow.postMessage({giscus:{setConfig:{theme:tema()}}},'https://giscus.app');}).observe(raiz,{attributes:true,attributeFilter:['data-theme']});
+      });
+    })();
+    </script>
+  </section>
     <section class="comprobado" aria-labelledby="comp-manual-ia-aula-abya-yala"><h2 id="comp-manual-ia-aula-abya-yala">Checked in</h2><ul><li><a href="https://t.me/ChatGPTedu/21753/54608" target="_blank" rel="noopener">Manual urgente sobre IA en el aula, in the ChatGPT-IA-edu Digital Library (message with the PDF) (in Spanish)</a></li><li><a href="https://data.consilium.europa.eu/doc/document/ST-14902-2026-INIT/es/pdf" target="_blank" rel="noopener">Conclusiones del Consejo de la UE sobre competencias en IA (in Spanish)</a></li></ul></section>
   </article>
 <article id="p-gemini-exploraciones-inmersivas" class="sec-multimedia">
@@ -213,6 +397,52 @@ if(nueva||cuenta)navigator.sendBeacon('https://bilateria.org/app/diario-ia-educa
     
     <p class="origen"><a href="https://t.me/EduMediaIAG/12384" target="_blank" rel="noopener">Read the original conversation in EduMedia-IAG</a></p>
     <script src="../../compartir.js?v=7e10cc95" defer></script>
+    <section class="comentarios" id="comentarios" aria-labelledby="t-comentarios" hidden>
+    <h2 id="t-comentarios">Comments</h2>
+    <ol class="comentarios-lista" hidden></ol>
+    <p class="comentarios-aviso" hidden>Commenting requires a <a href="https://github.com/signup" target="_blank" rel="noopener">free GitHub account</a>. Comments are public and stored on GitHub.</p>
+    <div class="comentarios-caja" hidden></div>
+    <script>
+    (function(){
+      var raiz=document.documentElement, sec=document.currentScript.parentNode, caja=sec.querySelector('.comentarios-caja'),
+          aviso=sec.querySelector('.comentarios-aviso'), lista=sec.querySelector('.comentarios-lista'),
+          boton=document.querySelector('.comentarios-ver'), T={"borrado": "Comment deleted", "mes": ["{s}, {d} January", "{s}, {d} February", "{s}, {d} March", "{s}, {d} April", "{s}, {d} May", "{s}, {d} June", "{s}, {d} July", "{s}, {d} August", "{s}, {d} September", "{s}, {d} October", "{s}, {d} November", "{s}, {d} December"], "mes_anyo": ["{s}, {d} January {a}", "{s}, {d} February {a}", "{s}, {d} March {a}", "{s}, {d} April {a}", "{s}, {d} May {a}", "{s}, {d} June {a}", "{s}, {d} July {a}", "{s}, {d} August {a}", "{s}, {d} September {a}", "{s}, {d} October {a}", "{s}, {d} November {a}", "{s}, {d} December {a}"], "dias": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"]};
+      function tema(){var t=raiz.dataset.theme; return (t? t==='dark' : matchMedia('(prefers-color-scheme: dark)').matches)?'transparent_dark':'light';}
+      function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
+      function fecha(iso){
+        var d=new Date(iso), a=d.getFullYear(), p=(a===new Date().getFullYear()? T.mes : T.mes_anyo)[d.getMonth()];
+        return p.replace('{d}',d.getDate()).replace('{a}',a).replace('{s}',T.dias[(d.getDay()+6)%7])+', '+('0'+d.getHours()).slice(-2)+':'+('0'+d.getMinutes()).slice(-2);
+      }
+      function uno(c){
+        var autor=c.perfil? '<a href="'+esc(c.perfil)+'" target="_blank" rel="noopener nofollow">'+esc(c.autor)+'</a>' : esc(c.autor);
+        var h='<li class="comentario'+(c.borrado?' borrado':'')+'"><p class="comentario-quien"><span class="comentario-autor">'+autor+'</span> · <time datetime="'+esc(c.fecha)+'">'+esc(fecha(c.fecha))+'</time></p>'+
+              '<div class="comentario-texto">'+(c.borrado? '<p>'+esc(T.borrado)+'</p>' : c.html)+'</div>';
+        if(c.respuestas&&c.respuestas.length) h+='<ol class="comentario-respuestas">'+c.respuestas.map(uno).join('')+'</ol>';
+        return h+'</li>';
+      }
+      // Primero el índice de las piezas con comentarios: sin ellos, no se pide el archivo de la pieza (daría un 404) y
+      // solo queda el botón. Si falta el índice, se pide el archivo directamente, como antes
+      var clave='2026-11-21/gemini-exploraciones-inmersivas';
+      function json(u){return fetch(u,{cache:'no-cache'}).then(function(r){return r.ok? r.json() : null;});}
+      json('/comentarios/indice.json').then(function(ind){
+        return ind&&ind.piezas&&ind.piezas.indexOf(clave)<0? null : json('/comentarios/'+clave+'.json');
+      }).then(function(d){
+        if(!d||!d.comentarios||!d.comentarios.length||!caja.hidden) return;
+        lista.innerHTML=d.comentarios.map(uno).join(''); lista.hidden=false; sec.hidden=false;
+        if(boton) boton.querySelector('.comentarios-n').textContent=' ('+d.comentarios.length+')';
+      }).catch(function(){});
+      if(boton) boton.addEventListener('click',function(){
+        if(!caja.hidden) return;
+        boton.setAttribute('aria-expanded','true'); sec.hidden=false; lista.hidden=true; aviso.hidden=false; caja.hidden=false;
+        var s=document.createElement('script'); s.src='https://giscus.app/client.js'; s.async=true; s.crossOrigin='anonymous';
+        s.setAttribute("data-repo","diarioiaeducativa/diarioiaeducativa.github.io");s.setAttribute("data-repo-id","R_kgDOVfWo0w");s.setAttribute("data-category","Comentarios");s.setAttribute("data-category-id","DIC_kwDOVfWo084DKlp3");s.setAttribute("data-mapping","specific");s.setAttribute("data-term","2026-11-21/gemini-exploraciones-inmersivas");s.setAttribute("data-strict","1");s.setAttribute("data-reactions-enabled","0");s.setAttribute("data-emit-metadata","0");s.setAttribute("data-input-position","top");s.setAttribute("data-lang","en");s.setAttribute("data-loading","lazy");s.setAttribute('data-theme',tema()); caja.appendChild(s);
+        // Al cambiar el tema del diario, también el de los comentarios
+        new MutationObserver(function(){var f=document.querySelector('iframe.giscus-frame');
+          if(f) f.contentWindow.postMessage({giscus:{setConfig:{theme:tema()}}},'https://giscus.app');}).observe(raiz,{attributes:true,attributeFilter:['data-theme']});
+      });
+    })();
+    </script>
+  </section>
     <section class="comprobado" aria-labelledby="comp-gemini-exploraciones-inmersivas"><h2 id="comp-gemini-exploraciones-inmersivas">Checked in</h2><ul><li><a href="https://blog.google/innovation-and-ai/products/gemini-app/immersive-explorations-student-hub/" target="_blank" rel="noopener">Immersive explorations in the Gemini student hub (Google)</a></li></ul></section>
   </article>
 <article id="p-maquina-rube-goldberg-simple" class="sec-vibecoding">
@@ -238,6 +468,52 @@ if(nueva||cuenta)navigator.sendBeacon('https://bilateria.org/app/diario-ia-educa
     
     <p class="origen"><a href="https://t.me/vceduca/15196" target="_blank" rel="noopener">Read the original conversation in Vibe Coding Educativo</a></p>
     <script src="../../compartir.js?v=7e10cc95" defer></script>
+    <section class="comentarios" id="comentarios" aria-labelledby="t-comentarios" hidden>
+    <h2 id="t-comentarios">Comments</h2>
+    <ol class="comentarios-lista" hidden></ol>
+    <p class="comentarios-aviso" hidden>Commenting requires a <a href="https://github.com/signup" target="_blank" rel="noopener">free GitHub account</a>. Comments are public and stored on GitHub.</p>
+    <div class="comentarios-caja" hidden></div>
+    <script>
+    (function(){
+      var raiz=document.documentElement, sec=document.currentScript.parentNode, caja=sec.querySelector('.comentarios-caja'),
+          aviso=sec.querySelector('.comentarios-aviso'), lista=sec.querySelector('.comentarios-lista'),
+          boton=document.querySelector('.comentarios-ver'), T={"borrado": "Comment deleted", "mes": ["{s}, {d} January", "{s}, {d} February", "{s}, {d} March", "{s}, {d} April", "{s}, {d} May", "{s}, {d} June", "{s}, {d} July", "{s}, {d} August", "{s}, {d} September", "{s}, {d} October", "{s}, {d} November", "{s}, {d} December"], "mes_anyo": ["{s}, {d} January {a}", "{s}, {d} February {a}", "{s}, {d} March {a}", "{s}, {d} April {a}", "{s}, {d} May {a}", "{s}, {d} June {a}", "{s}, {d} July {a}", "{s}, {d} August {a}", "{s}, {d} September {a}", "{s}, {d} October {a}", "{s}, {d} November {a}", "{s}, {d} December {a}"], "dias": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"]};
+      function tema(){var t=raiz.dataset.theme; return (t? t==='dark' : matchMedia('(prefers-color-scheme: dark)').matches)?'transparent_dark':'light';}
+      function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
+      function fecha(iso){
+        var d=new Date(iso), a=d.getFullYear(), p=(a===new Date().getFullYear()? T.mes : T.mes_anyo)[d.getMonth()];
+        return p.replace('{d}',d.getDate()).replace('{a}',a).replace('{s}',T.dias[(d.getDay()+6)%7])+', '+('0'+d.getHours()).slice(-2)+':'+('0'+d.getMinutes()).slice(-2);
+      }
+      function uno(c){
+        var autor=c.perfil? '<a href="'+esc(c.perfil)+'" target="_blank" rel="noopener nofollow">'+esc(c.autor)+'</a>' : esc(c.autor);
+        var h='<li class="comentario'+(c.borrado?' borrado':'')+'"><p class="comentario-quien"><span class="comentario-autor">'+autor+'</span> · <time datetime="'+esc(c.fecha)+'">'+esc(fecha(c.fecha))+'</time></p>'+
+              '<div class="comentario-texto">'+(c.borrado? '<p>'+esc(T.borrado)+'</p>' : c.html)+'</div>';
+        if(c.respuestas&&c.respuestas.length) h+='<ol class="comentario-respuestas">'+c.respuestas.map(uno).join('')+'</ol>';
+        return h+'</li>';
+      }
+      // Primero el índice de las piezas con comentarios: sin ellos, no se pide el archivo de la pieza (daría un 404) y
+      // solo queda el botón. Si falta el índice, se pide el archivo directamente, como antes
+      var clave='2026-11-21/maquina-rube-goldberg-simple';
+      function json(u){return fetch(u,{cache:'no-cache'}).then(function(r){return r.ok? r.json() : null;});}
+      json('/comentarios/indice.json').then(function(ind){
+        return ind&&ind.piezas&&ind.piezas.indexOf(clave)<0? null : json('/comentarios/'+clave+'.json');
+      }).then(function(d){
+        if(!d||!d.comentarios||!d.comentarios.length||!caja.hidden) return;
+        lista.innerHTML=d.comentarios.map(uno).join(''); lista.hidden=false; sec.hidden=false;
+        if(boton) boton.querySelector('.comentarios-n').textContent=' ('+d.comentarios.length+')';
+      }).catch(function(){});
+      if(boton) boton.addEventListener('click',function(){
+        if(!caja.hidden) return;
+        boton.setAttribute('aria-expanded','true'); sec.hidden=false; lista.hidden=true; aviso.hidden=false; caja.hidden=false;
+        var s=document.createElement('script'); s.src='https://giscus.app/client.js'; s.async=true; s.crossOrigin='anonymous';
+        s.setAttribute("data-repo","diarioiaeducativa/diarioiaeducativa.github.io");s.setAttribute("data-repo-id","R_kgDOVfWo0w");s.setAttribute("data-category","Comentarios");s.setAttribute("data-category-id","DIC_kwDOVfWo084DKlp3");s.setAttribute("data-mapping","specific");s.setAttribute("data-term","2026-11-21/maquina-rube-goldberg-simple");s.setAttribute("data-strict","1");s.setAttribute("data-reactions-enabled","0");s.setAttribute("data-emit-metadata","0");s.setAttribute("data-input-position","top");s.setAttribute("data-lang","en");s.setAttribute("data-loading","lazy");s.setAttribute('data-theme',tema()); caja.appendChild(s);
+        // Al cambiar el tema del diario, también el de los comentarios
+        new MutationObserver(function(){var f=document.querySelector('iframe.giscus-frame');
+          if(f) f.contentWindow.postMessage({giscus:{setConfig:{theme:tema()}}},'https://giscus.app');}).observe(raiz,{attributes:true,attributeFilter:['data-theme']});
+      });
+    })();
+    </script>
+  </section>
     <section class="comprobado" aria-labelledby="comp-maquina-rube-goldberg-simple"><h2 id="comp-maquina-rube-goldberg-simple">Checked in</h2><ul><li><a href="https://mfeu-edu.github.io/simulador-maquines-simples/" target="_blank" rel="noopener">Màquina de Rube Goldberg (amb màquines simples) (in Catalan)</a></li></ul></section>
   </article>
 <article id="p-nano-banana-pro-poligonos-precio" class="sec-hace-un-ano">
@@ -253,6 +529,52 @@ if(nueva||cuenta)navigator.sendBeacon('https://bilateria.org/app/diario-ia-educa
     
     <p class="origen"><a href="https://t.me/ChatGPTedu/42534" target="_blank" rel="noopener">Read the original conversation in ChatGPT-IA-edu</a></p>
     <script src="../../compartir.js?v=7e10cc95" defer></script>
+    <section class="comentarios" id="comentarios" aria-labelledby="t-comentarios" hidden>
+    <h2 id="t-comentarios">Comments</h2>
+    <ol class="comentarios-lista" hidden></ol>
+    <p class="comentarios-aviso" hidden>Commenting requires a <a href="https://github.com/signup" target="_blank" rel="noopener">free GitHub account</a>. Comments are public and stored on GitHub.</p>
+    <div class="comentarios-caja" hidden></div>
+    <script>
+    (function(){
+      var raiz=document.documentElement, sec=document.currentScript.parentNode, caja=sec.querySelector('.comentarios-caja'),
+          aviso=sec.querySelector('.comentarios-aviso'), lista=sec.querySelector('.comentarios-lista'),
+          boton=document.querySelector('.comentarios-ver'), T={"borrado": "Comment deleted", "mes": ["{s}, {d} January", "{s}, {d} February", "{s}, {d} March", "{s}, {d} April", "{s}, {d} May", "{s}, {d} June", "{s}, {d} July", "{s}, {d} August", "{s}, {d} September", "{s}, {d} October", "{s}, {d} November", "{s}, {d} December"], "mes_anyo": ["{s}, {d} January {a}", "{s}, {d} February {a}", "{s}, {d} March {a}", "{s}, {d} April {a}", "{s}, {d} May {a}", "{s}, {d} June {a}", "{s}, {d} July {a}", "{s}, {d} August {a}", "{s}, {d} September {a}", "{s}, {d} October {a}", "{s}, {d} November {a}", "{s}, {d} December {a}"], "dias": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"]};
+      function tema(){var t=raiz.dataset.theme; return (t? t==='dark' : matchMedia('(prefers-color-scheme: dark)').matches)?'transparent_dark':'light';}
+      function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
+      function fecha(iso){
+        var d=new Date(iso), a=d.getFullYear(), p=(a===new Date().getFullYear()? T.mes : T.mes_anyo)[d.getMonth()];
+        return p.replace('{d}',d.getDate()).replace('{a}',a).replace('{s}',T.dias[(d.getDay()+6)%7])+', '+('0'+d.getHours()).slice(-2)+':'+('0'+d.getMinutes()).slice(-2);
+      }
+      function uno(c){
+        var autor=c.perfil? '<a href="'+esc(c.perfil)+'" target="_blank" rel="noopener nofollow">'+esc(c.autor)+'</a>' : esc(c.autor);
+        var h='<li class="comentario'+(c.borrado?' borrado':'')+'"><p class="comentario-quien"><span class="comentario-autor">'+autor+'</span> · <time datetime="'+esc(c.fecha)+'">'+esc(fecha(c.fecha))+'</time></p>'+
+              '<div class="comentario-texto">'+(c.borrado? '<p>'+esc(T.borrado)+'</p>' : c.html)+'</div>';
+        if(c.respuestas&&c.respuestas.length) h+='<ol class="comentario-respuestas">'+c.respuestas.map(uno).join('')+'</ol>';
+        return h+'</li>';
+      }
+      // Primero el índice de las piezas con comentarios: sin ellos, no se pide el archivo de la pieza (daría un 404) y
+      // solo queda el botón. Si falta el índice, se pide el archivo directamente, como antes
+      var clave='2026-11-21/nano-banana-pro-poligonos-precio';
+      function json(u){return fetch(u,{cache:'no-cache'}).then(function(r){return r.ok? r.json() : null;});}
+      json('/comentarios/indice.json').then(function(ind){
+        return ind&&ind.piezas&&ind.piezas.indexOf(clave)<0? null : json('/comentarios/'+clave+'.json');
+      }).then(function(d){
+        if(!d||!d.comentarios||!d.comentarios.length||!caja.hidden) return;
+        lista.innerHTML=d.comentarios.map(uno).join(''); lista.hidden=false; sec.hidden=false;
+        if(boton) boton.querySelector('.comentarios-n').textContent=' ('+d.comentarios.length+')';
+      }).catch(function(){});
+      if(boton) boton.addEventListener('click',function(){
+        if(!caja.hidden) return;
+        boton.setAttribute('aria-expanded','true'); sec.hidden=false; lista.hidden=true; aviso.hidden=false; caja.hidden=false;
+        var s=document.createElement('script'); s.src='https://giscus.app/client.js'; s.async=true; s.crossOrigin='anonymous';
+        s.setAttribute("data-repo","diarioiaeducativa/diarioiaeducativa.github.io");s.setAttribute("data-repo-id","R_kgDOVfWo0w");s.setAttribute("data-category","Comentarios");s.setAttribute("data-category-id","DIC_kwDOVfWo084DKlp3");s.setAttribute("data-mapping","specific");s.setAttribute("data-term","2026-11-21/nano-banana-pro-poligonos-precio");s.setAttribute("data-strict","1");s.setAttribute("data-reactions-enabled","0");s.setAttribute("data-emit-metadata","0");s.setAttribute("data-input-position","top");s.setAttribute("data-lang","en");s.setAttribute("data-loading","lazy");s.setAttribute('data-theme',tema()); caja.appendChild(s);
+        // Al cambiar el tema del diario, también el de los comentarios
+        new MutationObserver(function(){var f=document.querySelector('iframe.giscus-frame');
+          if(f) f.contentWindow.postMessage({giscus:{setConfig:{theme:tema()}}},'https://giscus.app');}).observe(raiz,{attributes:true,attributeFilter:['data-theme']});
+      });
+    })();
+    </script>
+  </section>
     <section class="comprobado" aria-labelledby="comp-nano-banana-pro-poligonos-precio"><h2 id="comp-nano-banana-pro-poligonos-precio">Checked in</h2><ul><li><a href="https://blog.google/innovation-and-ai/technology/ai/nano-banana-2/" target="_blank" rel="noopener">Nano Banana 2: Combining Pro capabilities with lightning-fast speed (Google, 26-2-2026)</a></li><li><a href="https://aistudio.google.com/docs/changelog" target="_blank" rel="noopener">Gemini API release notes (Google AI Studio)</a></li><li><a href="https://aistudio.google.com/docs/pricing" target="_blank" rel="noopener">Gemini API pricing (Google AI Studio)</a></li></ul></section>
   </article>
 <section class="vineta sec-vineta" aria-labelledby="t-vineta-2026-11-21">

@@ -817,10 +817,11 @@ body.con-visor { overflow: hidden; }
 }
 
 /* Comentarios (ADR 0030): al pie de la pieza, con giscus */
-.comentarios { margin-top: 2.4rem; padding-top: 1rem; border-top: 3px solid var(--tinta); }
+/* Los comentarios, justo debajo de la fila de «Compartir», donde está su botón */
+.comentarios { margin-top: 1rem; padding-top: 0.8rem; border-top: 1px solid var(--filete); }
+.comentarios[hidden], .comentarios-aviso[hidden] { display: none; }
 .comentarios h2 { margin: 0 0 0.4rem; font-size: calc(1.2rem * var(--letra)); }
 .comentarios-aviso { margin: 0 0 1rem; color: var(--tinta-2); font-size: calc(0.95rem * var(--letra)); }
-.comentarios-abrir { margin: 0; }
 .comentarios-caja { min-height: 8rem; }
 .comentarios-caja[hidden] { display: none; }
 /* Lo ya comentado, de la copia del propio diario: cada comentario con una franja, las respuestas sangradas */

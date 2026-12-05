@@ -52,7 +52,7 @@ if(nueva||cuenta)navigator.sendBeacon('https://bilateria.org/app/diario-ia-educa
 <meta name="theme-color" content="#16181d">
 <link rel="stylesheet" href="../../fuentes.css?v=e8b00d22">
 <link rel="stylesheet" href="../../comun.css?v=041cd2c3">
-<link rel="stylesheet" href="../../diario.css?v=c50e2108">
+<link rel="stylesheet" href="../../diario.css?v=522188cd">
 </head>
 <body class="pag-papel">
 <a class="saltar" href="#contenido">Joan edukira</a>
@@ -106,6 +106,52 @@ if(nueva||cuenta)navigator.sendBeacon('https://bilateria.org/app/diario-ia-educa
     
     <p class="origen"><a href="https://t.me/ChatGPTedu/54645" target="_blank" rel="noopener">Irakurri jatorrizko elkarrizketa hemen: ChatGPT-IA-edu</a></p>
     <script src="../../compartir.js?v=7e10cc95" defer></script>
+    <section class="comentarios" id="comentarios" aria-labelledby="t-comentarios" hidden>
+    <h2 id="t-comentarios">Iruzkinak</h2>
+    <ol class="comentarios-lista" hidden></ol>
+    <p class="comentarios-aviso" hidden>Iruzkinak idazteko, <a href="https://github.com/signup" target="_blank" rel="noopener">doako GitHub kontu bat</a> behar da. Iruzkinak publikoak dira eta GitHub-en gordetzen dira.</p>
+    <div class="comentarios-caja" hidden></div>
+    <script>
+    (function(){
+      var raiz=document.documentElement, sec=document.currentScript.parentNode, caja=sec.querySelector('.comentarios-caja'),
+          aviso=sec.querySelector('.comentarios-aviso'), lista=sec.querySelector('.comentarios-lista'),
+          boton=document.querySelector('.comentarios-ver'), T={"borrado": "Iruzkina ezabatu da", "mes": ["urtarrilaren {d}a, {s}", "otsailaren {d}a, {s}", "martxoaren {d}a, {s}", "apirilaren {d}a, {s}", "maiatzaren {d}a, {s}", "ekainaren {d}a, {s}", "uztailaren {d}a, {s}", "abuztuaren {d}a, {s}", "irailaren {d}a, {s}", "urriaren {d}a, {s}", "azaroaren {d}a, {s}", "abenduaren {d}a, {s}"], "mes_anyo": ["{a}ko urtarrilaren {d}a, {s}", "{a}ko otsailaren {d}a, {s}", "{a}ko martxoaren {d}a, {s}", "{a}ko apirilaren {d}a, {s}", "{a}ko maiatzaren {d}a, {s}", "{a}ko ekainaren {d}a, {s}", "{a}ko uztailaren {d}a, {s}", "{a}ko abuztuaren {d}a, {s}", "{a}ko irailaren {d}a, {s}", "{a}ko urriaren {d}a, {s}", "{a}ko azaroaren {d}a, {s}", "{a}ko abenduaren {d}a, {s}"], "dias": ["astelehena", "asteartea", "asteazkena", "osteguna", "ostirala", "larunbata", "igandea"]};
+      function tema(){var t=raiz.dataset.theme; return (t? t==='dark' : matchMedia('(prefers-color-scheme: dark)').matches)?'transparent_dark':'light';}
+      function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
+      function fecha(iso){
+        var d=new Date(iso), a=d.getFullYear(), p=(a===new Date().getFullYear()? T.mes : T.mes_anyo)[d.getMonth()];
+        return p.replace('{d}',d.getDate()).replace('{a}',a).replace('{s}',T.dias[(d.getDay()+6)%7])+', '+('0'+d.getHours()).slice(-2)+':'+('0'+d.getMinutes()).slice(-2);
+      }
+      function uno(c){
+        var autor=c.perfil? '<a href="'+esc(c.perfil)+'" target="_blank" rel="noopener nofollow">'+esc(c.autor)+'</a>' : esc(c.autor);
+        var h='<li class="comentario'+(c.borrado?' borrado':'')+'"><p class="comentario-quien"><span class="comentario-autor">'+autor+'</span> · <time datetime="'+esc(c.fecha)+'">'+esc(fecha(c.fecha))+'</time></p>'+
+              '<div class="comentario-texto">'+(c.borrado? '<p>'+esc(T.borrado)+'</p>' : c.html)+'</div>';
+        if(c.respuestas&&c.respuestas.length) h+='<ol class="comentario-respuestas">'+c.respuestas.map(uno).join('')+'</ol>';
+        return h+'</li>';
+      }
+      // Primero el índice de las piezas con comentarios: sin ellos, no se pide el archivo de la pieza (daría un 404) y
+      // solo queda el botón. Si falta el índice, se pide el archivo directamente, como antes
+      var clave='2026-11-28/semaforo-intef-datos-alumnado';
+      function json(u){return fetch(u,{cache:'no-cache'}).then(function(r){return r.ok? r.json() : null;});}
+      json('/comentarios/indice.json').then(function(ind){
+        return ind&&ind.piezas&&ind.piezas.indexOf(clave)<0? null : json('/comentarios/'+clave+'.json');
+      }).then(function(d){
+        if(!d||!d.comentarios||!d.comentarios.length||!caja.hidden) return;
+        lista.innerHTML=d.comentarios.map(uno).join(''); lista.hidden=false; sec.hidden=false;
+        if(boton) boton.querySelector('.comentarios-n').textContent=' ('+d.comentarios.length+')';
+      }).catch(function(){});
+      if(boton) boton.addEventListener('click',function(){
+        if(!caja.hidden) return;
+        boton.setAttribute('aria-expanded','true'); sec.hidden=false; lista.hidden=true; aviso.hidden=false; caja.hidden=false;
+        var s=document.createElement('script'); s.src='https://giscus.app/client.js'; s.async=true; s.crossOrigin='anonymous';
+        s.setAttribute("data-repo","diarioiaeducativa/diarioiaeducativa.github.io");s.setAttribute("data-repo-id","R_kgDOVfWo0w");s.setAttribute("data-category","Comentarios");s.setAttribute("data-category-id","DIC_kwDOVfWo084DKlp3");s.setAttribute("data-mapping","specific");s.setAttribute("data-term","2026-11-28/semaforo-intef-datos-alumnado");s.setAttribute("data-strict","1");s.setAttribute("data-reactions-enabled","0");s.setAttribute("data-emit-metadata","0");s.setAttribute("data-input-position","top");s.setAttribute("data-lang","eu");s.setAttribute("data-loading","lazy");s.setAttribute('data-theme',tema()); caja.appendChild(s);
+        // Al cambiar el tema del diario, también el de los comentarios
+        new MutationObserver(function(){var f=document.querySelector('iframe.giscus-frame');
+          if(f) f.contentWindow.postMessage({giscus:{setConfig:{theme:tema()}}},'https://giscus.app');}).observe(raiz,{attributes:true,attributeFilter:['data-theme']});
+      });
+    })();
+    </script>
+  </section>
     <section class="comprobado" aria-labelledby="comp-semaforo-intef-datos-alumnado"><h2 id="comp-semaforo-intef-datos-alumnado">Hemen egiaztatua:</h2><ul><li><a href="https://intef.es/Noticias/actualizacion-de-las-orientaciones-sobre-el-uso-de-herramientas-digitales-en-el-ambito-educativo-desde-la-perspectiva-de-la-proteccion-de-datos/" target="_blank" rel="noopener">Actualización de las Orientaciones sobre el uso de herramientas digitales en el ámbito educativo desde la perspectiva de la protección de datos (INTEF, 2026-07-13) (gaztelaniaz)</a></li><li><a href="https://intef.es/wp-content/uploads/2026/07/Orientaciones_sobre_el_uso_de_herramientas_digital.pdf" target="_blank" rel="noopener">Orientaciones sobre el uso de herramientas digitales en el ámbito educativo desde la perspectiva de la protección de datos, versión 3.0 (INTEF, 2026ko ekaina, PDFa) (gaztelaniaz)</a></li><li><a href="https://t.me/ChatGPTedu/21753/50331" target="_blank" rel="noopener">Las Orientaciones del INTEF v3.0 en la Biblioteca digital de ChatGPT-IA-edu (gaztelaniaz)</a></li><li><a href="https://www.aepd.es/preguntas-frecuentes/10-menores-y-educacion/FAQ-1009-pueden-los-centros-educativos-impartir-clases-y-realizar-examenes-online-sin-el-consentimiento-de-los-interesados" target="_blank" rel="noopener">¿Pueden los centros educativos impartir clases y realizar exámenes online sin el consentimiento de los interesados? (AEPD, galdera ohikoak) (gaztelaniaz)</a></li><li><a href="https://www.aepd.es/prensa-y-comunicacion/notas-de-prensa/la-aepd-publica-un-informe-sobre-la-utilizacion-de" target="_blank" rel="noopener">La AEPD publica un informe sobre la utilización de aplicaciones que almacenan datos de alumnos en la nube (AEPD, 2018-03-06) (gaztelaniaz)</a></li><li><a href="https://www.aepd.es/prensa-y-comunicacion/notas-de-prensa/las-autoridades-proteccion-datos-publican-decalogo-contratacion-plataformas-educativas" target="_blank" rel="noopener">Las autoridades de protección de datos publican un decálogo para la contratación y el uso de plataformas educativas digitales (AEPD, APDCAT, AVPD eta CTPDA, 2026-03-23) (gaztelaniaz)</a></li><li><a href="https://www.boe.es/buscar/act.php?id=BOE-A-2006-7899#davigesimotercera" target="_blank" rel="noopener">Ley Orgánica 2/2006, de Educación, disposición adicional vigesimotercera (BOE) (gaztelaniaz)</a></li><li><a href="https://portal.edu.gva.es/appsedu/" target="_blank" rel="noopener">AppsEdu (Conselleria d&#x27;Educació, Cultura i Universitats) (valentzieraz)</a></li><li><a href="https://portal.edu.gva.es/cefire/wp-content/uploads/sites/1992/2026/09/Guia_accions_formatives_IA_PAF_2026-2027_VAL.pdf" target="_blank" rel="noopener">Guia de les accions formatives sobre IA del Pla Anual de Formació 2026-2027 (CEFIRE, Generalitat Valenciana) (valentzieraz)</a></li><li><a href="https://www.gobiernodecanarias.org/cmsweb/export/sites/educacion/web/_galerias/descargas/normativa-internas/circular-sobre-uso-de-aplicaciones-de-terceros.pdf" target="_blank" rel="noopener">Circular sobre el uso de aplicaciones de terceros no convenidas a través del servicio G Suite educativo (Kanarietako Gobernuaren Hezkuntza Kontseilaritza, 2022-09-16) (gaztelaniaz)</a></li><li><a href="https://www.educastur.es/documents/34868/38433/Anexo_F_PROTECCION_DATOSPERSONALES_CPUBLICOS.pdf/c639b6d8-b281-8274-f2cf-5d11b8631cca" target="_blank" rel="noopener">Circular de inicio de curso, anexo F: protección de datos personales (Asturiasko Hezkuntza Kontseilaritza) (gaztelaniaz)</a></li><li><a href="https://www.larioja.org/edu-proteccion-datos/es/guias-recomendaciones" target="_blank" rel="noopener">Protección de datos en educación: guías y recomendaciones (Errioxako Gobernua) (gaztelaniaz)</a></li><li><a href="https://www3.gobiernodecanarias.org/medusa/ecoescuela/ia/2026/01/13/recomendacionesusoia/" target="_blank" rel="noopener">Recomendaciones de uso de la IA (Kanarietako Gobernuaren Hezkuntza Kontseilaritza, 2026-01-13) (gaztelaniaz)</a></li><li><a href="https://intef.es/wp-content/uploads/2026/09/ACTUALIZACION-GUIA-DE-LA-IA-DEF-1-SEPT-2026-Publicable-v5-2.pdf" target="_blank" rel="noopener">Guía sobre el uso de la inteligencia artificial en el ámbito educativo, versión 2.0 (INTEF, 2026ko iraila) (gaztelaniaz)</a></li><li><a href="https://docs.ideogram.ai/frequently-asked-questions" target="_blank" rel="noopener">Ideogramen galdera ohikoak (ingelesez)</a></li><li><a href="https://www.heygen.com/terms" target="_blank" rel="noopener">HeyGenen erabilera-baldintzak (ingelesez)</a></li><li><a href="https://poly.cam/privacy_policy" target="_blank" rel="noopener">Polycamen pribatutasun-oharra (ingelesez)</a></li><li><a href="https://guia-privacidad-edu.github.io/" target="_blank" rel="noopener">Guía de privacidad de herramientas educativas (Juan José de Haro) (gaztelaniaz)</a></li></ul></section>
   </article>
 <article id="p-skills-planes-gratuitos" class="sec-herramientas">
@@ -121,6 +167,52 @@ if(nueva||cuenta)navigator.sendBeacon('https://bilateria.org/app/diario-ia-educa
     
     <p class="origen"><a href="https://t.me/ChatGPTedu/54736" target="_blank" rel="noopener">Irakurri jatorrizko elkarrizketa hemen: ChatGPT-IA-edu</a></p>
     <script src="../../compartir.js?v=7e10cc95" defer></script>
+    <section class="comentarios" id="comentarios" aria-labelledby="t-comentarios" hidden>
+    <h2 id="t-comentarios">Iruzkinak</h2>
+    <ol class="comentarios-lista" hidden></ol>
+    <p class="comentarios-aviso" hidden>Iruzkinak idazteko, <a href="https://github.com/signup" target="_blank" rel="noopener">doako GitHub kontu bat</a> behar da. Iruzkinak publikoak dira eta GitHub-en gordetzen dira.</p>
+    <div class="comentarios-caja" hidden></div>
+    <script>
+    (function(){
+      var raiz=document.documentElement, sec=document.currentScript.parentNode, caja=sec.querySelector('.comentarios-caja'),
+          aviso=sec.querySelector('.comentarios-aviso'), lista=sec.querySelector('.comentarios-lista'),
+          boton=document.querySelector('.comentarios-ver'), T={"borrado": "Iruzkina ezabatu da", "mes": ["urtarrilaren {d}a, {s}", "otsailaren {d}a, {s}", "martxoaren {d}a, {s}", "apirilaren {d}a, {s}", "maiatzaren {d}a, {s}", "ekainaren {d}a, {s}", "uztailaren {d}a, {s}", "abuztuaren {d}a, {s}", "irailaren {d}a, {s}", "urriaren {d}a, {s}", "azaroaren {d}a, {s}", "abenduaren {d}a, {s}"], "mes_anyo": ["{a}ko urtarrilaren {d}a, {s}", "{a}ko otsailaren {d}a, {s}", "{a}ko martxoaren {d}a, {s}", "{a}ko apirilaren {d}a, {s}", "{a}ko maiatzaren {d}a, {s}", "{a}ko ekainaren {d}a, {s}", "{a}ko uztailaren {d}a, {s}", "{a}ko abuztuaren {d}a, {s}", "{a}ko irailaren {d}a, {s}", "{a}ko urriaren {d}a, {s}", "{a}ko azaroaren {d}a, {s}", "{a}ko abenduaren {d}a, {s}"], "dias": ["astelehena", "asteartea", "asteazkena", "osteguna", "ostirala", "larunbata", "igandea"]};
+      function tema(){var t=raiz.dataset.theme; return (t? t==='dark' : matchMedia('(prefers-color-scheme: dark)').matches)?'transparent_dark':'light';}
+      function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
+      function fecha(iso){
+        var d=new Date(iso), a=d.getFullYear(), p=(a===new Date().getFullYear()? T.mes : T.mes_anyo)[d.getMonth()];
+        return p.replace('{d}',d.getDate()).replace('{a}',a).replace('{s}',T.dias[(d.getDay()+6)%7])+', '+('0'+d.getHours()).slice(-2)+':'+('0'+d.getMinutes()).slice(-2);
+      }
+      function uno(c){
+        var autor=c.perfil? '<a href="'+esc(c.perfil)+'" target="_blank" rel="noopener nofollow">'+esc(c.autor)+'</a>' : esc(c.autor);
+        var h='<li class="comentario'+(c.borrado?' borrado':'')+'"><p class="comentario-quien"><span class="comentario-autor">'+autor+'</span> · <time datetime="'+esc(c.fecha)+'">'+esc(fecha(c.fecha))+'</time></p>'+
+              '<div class="comentario-texto">'+(c.borrado? '<p>'+esc(T.borrado)+'</p>' : c.html)+'</div>';
+        if(c.respuestas&&c.respuestas.length) h+='<ol class="comentario-respuestas">'+c.respuestas.map(uno).join('')+'</ol>';
+        return h+'</li>';
+      }
+      // Primero el índice de las piezas con comentarios: sin ellos, no se pide el archivo de la pieza (daría un 404) y
+      // solo queda el botón. Si falta el índice, se pide el archivo directamente, como antes
+      var clave='2026-11-28/skills-planes-gratuitos';
+      function json(u){return fetch(u,{cache:'no-cache'}).then(function(r){return r.ok? r.json() : null;});}
+      json('/comentarios/indice.json').then(function(ind){
+        return ind&&ind.piezas&&ind.piezas.indexOf(clave)<0? null : json('/comentarios/'+clave+'.json');
+      }).then(function(d){
+        if(!d||!d.comentarios||!d.comentarios.length||!caja.hidden) return;
+        lista.innerHTML=d.comentarios.map(uno).join(''); lista.hidden=false; sec.hidden=false;
+        if(boton) boton.querySelector('.comentarios-n').textContent=' ('+d.comentarios.length+')';
+      }).catch(function(){});
+      if(boton) boton.addEventListener('click',function(){
+        if(!caja.hidden) return;
+        boton.setAttribute('aria-expanded','true'); sec.hidden=false; lista.hidden=true; aviso.hidden=false; caja.hidden=false;
+        var s=document.createElement('script'); s.src='https://giscus.app/client.js'; s.async=true; s.crossOrigin='anonymous';
+        s.setAttribute("data-repo","diarioiaeducativa/diarioiaeducativa.github.io");s.setAttribute("data-repo-id","R_kgDOVfWo0w");s.setAttribute("data-category","Comentarios");s.setAttribute("data-category-id","DIC_kwDOVfWo084DKlp3");s.setAttribute("data-mapping","specific");s.setAttribute("data-term","2026-11-28/skills-planes-gratuitos");s.setAttribute("data-strict","1");s.setAttribute("data-reactions-enabled","0");s.setAttribute("data-emit-metadata","0");s.setAttribute("data-input-position","top");s.setAttribute("data-lang","eu");s.setAttribute("data-loading","lazy");s.setAttribute('data-theme',tema()); caja.appendChild(s);
+        // Al cambiar el tema del diario, también el de los comentarios
+        new MutationObserver(function(){var f=document.querySelector('iframe.giscus-frame');
+          if(f) f.contentWindow.postMessage({giscus:{setConfig:{theme:tema()}}},'https://giscus.app');}).observe(raiz,{attributes:true,attributeFilter:['data-theme']});
+      });
+    })();
+    </script>
+  </section>
     <section class="comprobado" aria-labelledby="comp-skills-planes-gratuitos"><h2 id="comp-skills-planes-gratuitos">Hemen egiaztatua:</h2><ul><li><a href="https://support.claude.com/en/articles/12512180-what-are-skills" target="_blank" rel="noopener">What are skills? (Anthropic) (ingelesez)</a></li><li><a href="https://support.google.com/gemini/answer/18560919" target="_blank" rel="noopener">About the transition from Gems to skills (Google) (ingelesez)</a></li><li><a href="https://help.openai.com/en/articles/10128477-chatgpt-enterprise-edu-release-notes" target="_blank" rel="noopener">ChatGPT Enterprise &amp; Edu release notes (OpenAI) (ingelesez)</a></li></ul></section>
   </article>
 <article id="p-posiciones-soldeo-3d" class="sec-vibecoding">
@@ -136,6 +228,52 @@ if(nueva||cuenta)navigator.sendBeacon('https://bilateria.org/app/diario-ia-educa
     
     <p class="origen"><a href="https://t.me/vceduca/15400" target="_blank" rel="noopener">Irakurri jatorrizko elkarrizketa hemen: Vibe Coding Educativo</a></p>
     <script src="../../compartir.js?v=7e10cc95" defer></script>
+    <section class="comentarios" id="comentarios" aria-labelledby="t-comentarios" hidden>
+    <h2 id="t-comentarios">Iruzkinak</h2>
+    <ol class="comentarios-lista" hidden></ol>
+    <p class="comentarios-aviso" hidden>Iruzkinak idazteko, <a href="https://github.com/signup" target="_blank" rel="noopener">doako GitHub kontu bat</a> behar da. Iruzkinak publikoak dira eta GitHub-en gordetzen dira.</p>
+    <div class="comentarios-caja" hidden></div>
+    <script>
+    (function(){
+      var raiz=document.documentElement, sec=document.currentScript.parentNode, caja=sec.querySelector('.comentarios-caja'),
+          aviso=sec.querySelector('.comentarios-aviso'), lista=sec.querySelector('.comentarios-lista'),
+          boton=document.querySelector('.comentarios-ver'), T={"borrado": "Iruzkina ezabatu da", "mes": ["urtarrilaren {d}a, {s}", "otsailaren {d}a, {s}", "martxoaren {d}a, {s}", "apirilaren {d}a, {s}", "maiatzaren {d}a, {s}", "ekainaren {d}a, {s}", "uztailaren {d}a, {s}", "abuztuaren {d}a, {s}", "irailaren {d}a, {s}", "urriaren {d}a, {s}", "azaroaren {d}a, {s}", "abenduaren {d}a, {s}"], "mes_anyo": ["{a}ko urtarrilaren {d}a, {s}", "{a}ko otsailaren {d}a, {s}", "{a}ko martxoaren {d}a, {s}", "{a}ko apirilaren {d}a, {s}", "{a}ko maiatzaren {d}a, {s}", "{a}ko ekainaren {d}a, {s}", "{a}ko uztailaren {d}a, {s}", "{a}ko abuztuaren {d}a, {s}", "{a}ko irailaren {d}a, {s}", "{a}ko urriaren {d}a, {s}", "{a}ko azaroaren {d}a, {s}", "{a}ko abenduaren {d}a, {s}"], "dias": ["astelehena", "asteartea", "asteazkena", "osteguna", "ostirala", "larunbata", "igandea"]};
+      function tema(){var t=raiz.dataset.theme; return (t? t==='dark' : matchMedia('(prefers-color-scheme: dark)').matches)?'transparent_dark':'light';}
+      function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
+      function fecha(iso){
+        var d=new Date(iso), a=d.getFullYear(), p=(a===new Date().getFullYear()? T.mes : T.mes_anyo)[d.getMonth()];
+        return p.replace('{d}',d.getDate()).replace('{a}',a).replace('{s}',T.dias[(d.getDay()+6)%7])+', '+('0'+d.getHours()).slice(-2)+':'+('0'+d.getMinutes()).slice(-2);
+      }
+      function uno(c){
+        var autor=c.perfil? '<a href="'+esc(c.perfil)+'" target="_blank" rel="noopener nofollow">'+esc(c.autor)+'</a>' : esc(c.autor);
+        var h='<li class="comentario'+(c.borrado?' borrado':'')+'"><p class="comentario-quien"><span class="comentario-autor">'+autor+'</span> · <time datetime="'+esc(c.fecha)+'">'+esc(fecha(c.fecha))+'</time></p>'+
+              '<div class="comentario-texto">'+(c.borrado? '<p>'+esc(T.borrado)+'</p>' : c.html)+'</div>';
+        if(c.respuestas&&c.respuestas.length) h+='<ol class="comentario-respuestas">'+c.respuestas.map(uno).join('')+'</ol>';
+        return h+'</li>';
+      }
+      // Primero el índice de las piezas con comentarios: sin ellos, no se pide el archivo de la pieza (daría un 404) y
+      // solo queda el botón. Si falta el índice, se pide el archivo directamente, como antes
+      var clave='2026-11-28/posiciones-soldeo-3d';
+      function json(u){return fetch(u,{cache:'no-cache'}).then(function(r){return r.ok? r.json() : null;});}
+      json('/comentarios/indice.json').then(function(ind){
+        return ind&&ind.piezas&&ind.piezas.indexOf(clave)<0? null : json('/comentarios/'+clave+'.json');
+      }).then(function(d){
+        if(!d||!d.comentarios||!d.comentarios.length||!caja.hidden) return;
+        lista.innerHTML=d.comentarios.map(uno).join(''); lista.hidden=false; sec.hidden=false;
+        if(boton) boton.querySelector('.comentarios-n').textContent=' ('+d.comentarios.length+')';
+      }).catch(function(){});
+      if(boton) boton.addEventListener('click',function(){
+        if(!caja.hidden) return;
+        boton.setAttribute('aria-expanded','true'); sec.hidden=false; lista.hidden=true; aviso.hidden=false; caja.hidden=false;
+        var s=document.createElement('script'); s.src='https://giscus.app/client.js'; s.async=true; s.crossOrigin='anonymous';
+        s.setAttribute("data-repo","diarioiaeducativa/diarioiaeducativa.github.io");s.setAttribute("data-repo-id","R_kgDOVfWo0w");s.setAttribute("data-category","Comentarios");s.setAttribute("data-category-id","DIC_kwDOVfWo084DKlp3");s.setAttribute("data-mapping","specific");s.setAttribute("data-term","2026-11-28/posiciones-soldeo-3d");s.setAttribute("data-strict","1");s.setAttribute("data-reactions-enabled","0");s.setAttribute("data-emit-metadata","0");s.setAttribute("data-input-position","top");s.setAttribute("data-lang","eu");s.setAttribute("data-loading","lazy");s.setAttribute('data-theme',tema()); caja.appendChild(s);
+        // Al cambiar el tema del diario, también el de los comentarios
+        new MutationObserver(function(){var f=document.querySelector('iframe.giscus-frame');
+          if(f) f.contentWindow.postMessage({giscus:{setConfig:{theme:tema()}}},'https://giscus.app');}).observe(raiz,{attributes:true,attributeFilter:['data-theme']});
+      });
+    })();
+    </script>
+  </section>
     <section class="comprobado" aria-labelledby="comp-posiciones-soldeo-3d"><h2 id="comp-posiciones-soldeo-3d">Hemen egiaztatua:</h2><ul><li><a href="https://jmga2025.github.io/posicionesdesoldeo/" target="_blank" rel="noopener">Posiciones de soldeo (gaztelaniaz)</a></li></ul></section>
   </article>
 <article id="p-forxa" class="sec-vibecoding">
@@ -151,6 +289,52 @@ if(nueva||cuenta)navigator.sendBeacon('https://bilateria.org/app/diario-ia-educa
     
     <p class="origen"><a href="https://vibe-coding-educativo.github.io/app_edu/" target="_blank" rel="noopener">Ikusi Vibe Coding Educativoren Baliabideen biltegia</a></p>
     <script src="../../compartir.js?v=7e10cc95" defer></script>
+    <section class="comentarios" id="comentarios" aria-labelledby="t-comentarios" hidden>
+    <h2 id="t-comentarios">Iruzkinak</h2>
+    <ol class="comentarios-lista" hidden></ol>
+    <p class="comentarios-aviso" hidden>Iruzkinak idazteko, <a href="https://github.com/signup" target="_blank" rel="noopener">doako GitHub kontu bat</a> behar da. Iruzkinak publikoak dira eta GitHub-en gordetzen dira.</p>
+    <div class="comentarios-caja" hidden></div>
+    <script>
+    (function(){
+      var raiz=document.documentElement, sec=document.currentScript.parentNode, caja=sec.querySelector('.comentarios-caja'),
+          aviso=sec.querySelector('.comentarios-aviso'), lista=sec.querySelector('.comentarios-lista'),
+          boton=document.querySelector('.comentarios-ver'), T={"borrado": "Iruzkina ezabatu da", "mes": ["urtarrilaren {d}a, {s}", "otsailaren {d}a, {s}", "martxoaren {d}a, {s}", "apirilaren {d}a, {s}", "maiatzaren {d}a, {s}", "ekainaren {d}a, {s}", "uztailaren {d}a, {s}", "abuztuaren {d}a, {s}", "irailaren {d}a, {s}", "urriaren {d}a, {s}", "azaroaren {d}a, {s}", "abenduaren {d}a, {s}"], "mes_anyo": ["{a}ko urtarrilaren {d}a, {s}", "{a}ko otsailaren {d}a, {s}", "{a}ko martxoaren {d}a, {s}", "{a}ko apirilaren {d}a, {s}", "{a}ko maiatzaren {d}a, {s}", "{a}ko ekainaren {d}a, {s}", "{a}ko uztailaren {d}a, {s}", "{a}ko abuztuaren {d}a, {s}", "{a}ko irailaren {d}a, {s}", "{a}ko urriaren {d}a, {s}", "{a}ko azaroaren {d}a, {s}", "{a}ko abenduaren {d}a, {s}"], "dias": ["astelehena", "asteartea", "asteazkena", "osteguna", "ostirala", "larunbata", "igandea"]};
+      function tema(){var t=raiz.dataset.theme; return (t? t==='dark' : matchMedia('(prefers-color-scheme: dark)').matches)?'transparent_dark':'light';}
+      function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
+      function fecha(iso){
+        var d=new Date(iso), a=d.getFullYear(), p=(a===new Date().getFullYear()? T.mes : T.mes_anyo)[d.getMonth()];
+        return p.replace('{d}',d.getDate()).replace('{a}',a).replace('{s}',T.dias[(d.getDay()+6)%7])+', '+('0'+d.getHours()).slice(-2)+':'+('0'+d.getMinutes()).slice(-2);
+      }
+      function uno(c){
+        var autor=c.perfil? '<a href="'+esc(c.perfil)+'" target="_blank" rel="noopener nofollow">'+esc(c.autor)+'</a>' : esc(c.autor);
+        var h='<li class="comentario'+(c.borrado?' borrado':'')+'"><p class="comentario-quien"><span class="comentario-autor">'+autor+'</span> · <time datetime="'+esc(c.fecha)+'">'+esc(fecha(c.fecha))+'</time></p>'+
+              '<div class="comentario-texto">'+(c.borrado? '<p>'+esc(T.borrado)+'</p>' : c.html)+'</div>';
+        if(c.respuestas&&c.respuestas.length) h+='<ol class="comentario-respuestas">'+c.respuestas.map(uno).join('')+'</ol>';
+        return h+'</li>';
+      }
+      // Primero el índice de las piezas con comentarios: sin ellos, no se pide el archivo de la pieza (daría un 404) y
+      // solo queda el botón. Si falta el índice, se pide el archivo directamente, como antes
+      var clave='2026-11-28/forxa';
+      function json(u){return fetch(u,{cache:'no-cache'}).then(function(r){return r.ok? r.json() : null;});}
+      json('/comentarios/indice.json').then(function(ind){
+        return ind&&ind.piezas&&ind.piezas.indexOf(clave)<0? null : json('/comentarios/'+clave+'.json');
+      }).then(function(d){
+        if(!d||!d.comentarios||!d.comentarios.length||!caja.hidden) return;
+        lista.innerHTML=d.comentarios.map(uno).join(''); lista.hidden=false; sec.hidden=false;
+        if(boton) boton.querySelector('.comentarios-n').textContent=' ('+d.comentarios.length+')';
+      }).catch(function(){});
+      if(boton) boton.addEventListener('click',function(){
+        if(!caja.hidden) return;
+        boton.setAttribute('aria-expanded','true'); sec.hidden=false; lista.hidden=true; aviso.hidden=false; caja.hidden=false;
+        var s=document.createElement('script'); s.src='https://giscus.app/client.js'; s.async=true; s.crossOrigin='anonymous';
+        s.setAttribute("data-repo","diarioiaeducativa/diarioiaeducativa.github.io");s.setAttribute("data-repo-id","R_kgDOVfWo0w");s.setAttribute("data-category","Comentarios");s.setAttribute("data-category-id","DIC_kwDOVfWo084DKlp3");s.setAttribute("data-mapping","specific");s.setAttribute("data-term","2026-11-28/forxa");s.setAttribute("data-strict","1");s.setAttribute("data-reactions-enabled","0");s.setAttribute("data-emit-metadata","0");s.setAttribute("data-input-position","top");s.setAttribute("data-lang","eu");s.setAttribute("data-loading","lazy");s.setAttribute('data-theme',tema()); caja.appendChild(s);
+        // Al cambiar el tema del diario, también el de los comentarios
+        new MutationObserver(function(){var f=document.querySelector('iframe.giscus-frame');
+          if(f) f.contentWindow.postMessage({giscus:{setConfig:{theme:tema()}}},'https://giscus.app');}).observe(raiz,{attributes:true,attributeFilter:['data-theme']});
+      });
+    })();
+    </script>
+  </section>
     <section class="comprobado" aria-labelledby="comp-forxa"><h2 id="comp-forxa">Hemen egiaztatua:</h2><ul><li><a href="https://forxa.edumind.es" target="_blank" rel="noopener">Forxa, aplikazioa (gaztelaniaz)</a></li><li><a href="https://github.com/edumind-es/forxa" target="_blank" rel="noopener">Forxa GitHub-en (dokumentazioa eta kodea) (gaztelaniaz)</a></li><li><a href="https://t.me/vceduca/7674/15436" target="_blank" rel="noopener">Aurkezpena Vibe Coding Educativon (gaztelaniaz)</a></li></ul></section>
   </article>
 <article id="p-vheer-imagenes-y-video-gratis" class="sec-multimedia">
@@ -166,6 +350,52 @@ if(nueva||cuenta)navigator.sendBeacon('https://bilateria.org/app/diario-ia-educa
     
     <p class="origen"><a href="https://t.me/EduMediaIAG/1499" target="_blank" rel="noopener">Irakurri jatorrizko elkarrizketa hemen: EduMedia-IAG</a></p>
     <script src="../../compartir.js?v=7e10cc95" defer></script>
+    <section class="comentarios" id="comentarios" aria-labelledby="t-comentarios" hidden>
+    <h2 id="t-comentarios">Iruzkinak</h2>
+    <ol class="comentarios-lista" hidden></ol>
+    <p class="comentarios-aviso" hidden>Iruzkinak idazteko, <a href="https://github.com/signup" target="_blank" rel="noopener">doako GitHub kontu bat</a> behar da. Iruzkinak publikoak dira eta GitHub-en gordetzen dira.</p>
+    <div class="comentarios-caja" hidden></div>
+    <script>
+    (function(){
+      var raiz=document.documentElement, sec=document.currentScript.parentNode, caja=sec.querySelector('.comentarios-caja'),
+          aviso=sec.querySelector('.comentarios-aviso'), lista=sec.querySelector('.comentarios-lista'),
+          boton=document.querySelector('.comentarios-ver'), T={"borrado": "Iruzkina ezabatu da", "mes": ["urtarrilaren {d}a, {s}", "otsailaren {d}a, {s}", "martxoaren {d}a, {s}", "apirilaren {d}a, {s}", "maiatzaren {d}a, {s}", "ekainaren {d}a, {s}", "uztailaren {d}a, {s}", "abuztuaren {d}a, {s}", "irailaren {d}a, {s}", "urriaren {d}a, {s}", "azaroaren {d}a, {s}", "abenduaren {d}a, {s}"], "mes_anyo": ["{a}ko urtarrilaren {d}a, {s}", "{a}ko otsailaren {d}a, {s}", "{a}ko martxoaren {d}a, {s}", "{a}ko apirilaren {d}a, {s}", "{a}ko maiatzaren {d}a, {s}", "{a}ko ekainaren {d}a, {s}", "{a}ko uztailaren {d}a, {s}", "{a}ko abuztuaren {d}a, {s}", "{a}ko irailaren {d}a, {s}", "{a}ko urriaren {d}a, {s}", "{a}ko azaroaren {d}a, {s}", "{a}ko abenduaren {d}a, {s}"], "dias": ["astelehena", "asteartea", "asteazkena", "osteguna", "ostirala", "larunbata", "igandea"]};
+      function tema(){var t=raiz.dataset.theme; return (t? t==='dark' : matchMedia('(prefers-color-scheme: dark)').matches)?'transparent_dark':'light';}
+      function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
+      function fecha(iso){
+        var d=new Date(iso), a=d.getFullYear(), p=(a===new Date().getFullYear()? T.mes : T.mes_anyo)[d.getMonth()];
+        return p.replace('{d}',d.getDate()).replace('{a}',a).replace('{s}',T.dias[(d.getDay()+6)%7])+', '+('0'+d.getHours()).slice(-2)+':'+('0'+d.getMinutes()).slice(-2);
+      }
+      function uno(c){
+        var autor=c.perfil? '<a href="'+esc(c.perfil)+'" target="_blank" rel="noopener nofollow">'+esc(c.autor)+'</a>' : esc(c.autor);
+        var h='<li class="comentario'+(c.borrado?' borrado':'')+'"><p class="comentario-quien"><span class="comentario-autor">'+autor+'</span> · <time datetime="'+esc(c.fecha)+'">'+esc(fecha(c.fecha))+'</time></p>'+
+              '<div class="comentario-texto">'+(c.borrado? '<p>'+esc(T.borrado)+'</p>' : c.html)+'</div>';
+        if(c.respuestas&&c.respuestas.length) h+='<ol class="comentario-respuestas">'+c.respuestas.map(uno).join('')+'</ol>';
+        return h+'</li>';
+      }
+      // Primero el índice de las piezas con comentarios: sin ellos, no se pide el archivo de la pieza (daría un 404) y
+      // solo queda el botón. Si falta el índice, se pide el archivo directamente, como antes
+      var clave='2026-11-28/vheer-imagenes-y-video-gratis';
+      function json(u){return fetch(u,{cache:'no-cache'}).then(function(r){return r.ok? r.json() : null;});}
+      json('/comentarios/indice.json').then(function(ind){
+        return ind&&ind.piezas&&ind.piezas.indexOf(clave)<0? null : json('/comentarios/'+clave+'.json');
+      }).then(function(d){
+        if(!d||!d.comentarios||!d.comentarios.length||!caja.hidden) return;
+        lista.innerHTML=d.comentarios.map(uno).join(''); lista.hidden=false; sec.hidden=false;
+        if(boton) boton.querySelector('.comentarios-n').textContent=' ('+d.comentarios.length+')';
+      }).catch(function(){});
+      if(boton) boton.addEventListener('click',function(){
+        if(!caja.hidden) return;
+        boton.setAttribute('aria-expanded','true'); sec.hidden=false; lista.hidden=true; aviso.hidden=false; caja.hidden=false;
+        var s=document.createElement('script'); s.src='https://giscus.app/client.js'; s.async=true; s.crossOrigin='anonymous';
+        s.setAttribute("data-repo","diarioiaeducativa/diarioiaeducativa.github.io");s.setAttribute("data-repo-id","R_kgDOVfWo0w");s.setAttribute("data-category","Comentarios");s.setAttribute("data-category-id","DIC_kwDOVfWo084DKlp3");s.setAttribute("data-mapping","specific");s.setAttribute("data-term","2026-11-28/vheer-imagenes-y-video-gratis");s.setAttribute("data-strict","1");s.setAttribute("data-reactions-enabled","0");s.setAttribute("data-emit-metadata","0");s.setAttribute("data-input-position","top");s.setAttribute("data-lang","eu");s.setAttribute("data-loading","lazy");s.setAttribute('data-theme',tema()); caja.appendChild(s);
+        // Al cambiar el tema del diario, también el de los comentarios
+        new MutationObserver(function(){var f=document.querySelector('iframe.giscus-frame');
+          if(f) f.contentWindow.postMessage({giscus:{setConfig:{theme:tema()}}},'https://giscus.app');}).observe(raiz,{attributes:true,attributeFilter:['data-theme']});
+      });
+    })();
+    </script>
+  </section>
     <section class="comprobado" aria-labelledby="comp-vheer-imagenes-y-video-gratis"><h2 id="comp-vheer-imagenes-y-video-gratis">Hemen egiaztatua:</h2><ul><li><a href="https://vheer.com/" target="_blank" rel="noopener">Vheer (ingelesez)</a></li><li><a href="https://vheer.com/terms" target="_blank" rel="noopener">Vheer: erabilera-baldintzak (ingelesez)</a></li><li><a href="https://vheer.com/pricing" target="_blank" rel="noopener">Vheer: prezioak (ingelesez)</a></li></ul></section>
   </article>
 <article id="p-problemas-erdos-ia" class="sec-hace-un-ano">
@@ -194,6 +424,52 @@ if(nueva||cuenta)navigator.sendBeacon('https://bilateria.org/app/diario-ia-educa
     
     <p class="origen"><a href="https://t.me/ChatGPTedu/43024" target="_blank" rel="noopener">Irakurri jatorrizko elkarrizketa hemen: ChatGPT-IA-edu</a></p>
     <script src="../../compartir.js?v=7e10cc95" defer></script>
+    <section class="comentarios" id="comentarios" aria-labelledby="t-comentarios" hidden>
+    <h2 id="t-comentarios">Iruzkinak</h2>
+    <ol class="comentarios-lista" hidden></ol>
+    <p class="comentarios-aviso" hidden>Iruzkinak idazteko, <a href="https://github.com/signup" target="_blank" rel="noopener">doako GitHub kontu bat</a> behar da. Iruzkinak publikoak dira eta GitHub-en gordetzen dira.</p>
+    <div class="comentarios-caja" hidden></div>
+    <script>
+    (function(){
+      var raiz=document.documentElement, sec=document.currentScript.parentNode, caja=sec.querySelector('.comentarios-caja'),
+          aviso=sec.querySelector('.comentarios-aviso'), lista=sec.querySelector('.comentarios-lista'),
+          boton=document.querySelector('.comentarios-ver'), T={"borrado": "Iruzkina ezabatu da", "mes": ["urtarrilaren {d}a, {s}", "otsailaren {d}a, {s}", "martxoaren {d}a, {s}", "apirilaren {d}a, {s}", "maiatzaren {d}a, {s}", "ekainaren {d}a, {s}", "uztailaren {d}a, {s}", "abuztuaren {d}a, {s}", "irailaren {d}a, {s}", "urriaren {d}a, {s}", "azaroaren {d}a, {s}", "abenduaren {d}a, {s}"], "mes_anyo": ["{a}ko urtarrilaren {d}a, {s}", "{a}ko otsailaren {d}a, {s}", "{a}ko martxoaren {d}a, {s}", "{a}ko apirilaren {d}a, {s}", "{a}ko maiatzaren {d}a, {s}", "{a}ko ekainaren {d}a, {s}", "{a}ko uztailaren {d}a, {s}", "{a}ko abuztuaren {d}a, {s}", "{a}ko irailaren {d}a, {s}", "{a}ko urriaren {d}a, {s}", "{a}ko azaroaren {d}a, {s}", "{a}ko abenduaren {d}a, {s}"], "dias": ["astelehena", "asteartea", "asteazkena", "osteguna", "ostirala", "larunbata", "igandea"]};
+      function tema(){var t=raiz.dataset.theme; return (t? t==='dark' : matchMedia('(prefers-color-scheme: dark)').matches)?'transparent_dark':'light';}
+      function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
+      function fecha(iso){
+        var d=new Date(iso), a=d.getFullYear(), p=(a===new Date().getFullYear()? T.mes : T.mes_anyo)[d.getMonth()];
+        return p.replace('{d}',d.getDate()).replace('{a}',a).replace('{s}',T.dias[(d.getDay()+6)%7])+', '+('0'+d.getHours()).slice(-2)+':'+('0'+d.getMinutes()).slice(-2);
+      }
+      function uno(c){
+        var autor=c.perfil? '<a href="'+esc(c.perfil)+'" target="_blank" rel="noopener nofollow">'+esc(c.autor)+'</a>' : esc(c.autor);
+        var h='<li class="comentario'+(c.borrado?' borrado':'')+'"><p class="comentario-quien"><span class="comentario-autor">'+autor+'</span> · <time datetime="'+esc(c.fecha)+'">'+esc(fecha(c.fecha))+'</time></p>'+
+              '<div class="comentario-texto">'+(c.borrado? '<p>'+esc(T.borrado)+'</p>' : c.html)+'</div>';
+        if(c.respuestas&&c.respuestas.length) h+='<ol class="comentario-respuestas">'+c.respuestas.map(uno).join('')+'</ol>';
+        return h+'</li>';
+      }
+      // Primero el índice de las piezas con comentarios: sin ellos, no se pide el archivo de la pieza (daría un 404) y
+      // solo queda el botón. Si falta el índice, se pide el archivo directamente, como antes
+      var clave='2026-11-28/problemas-erdos-ia';
+      function json(u){return fetch(u,{cache:'no-cache'}).then(function(r){return r.ok? r.json() : null;});}
+      json('/comentarios/indice.json').then(function(ind){
+        return ind&&ind.piezas&&ind.piezas.indexOf(clave)<0? null : json('/comentarios/'+clave+'.json');
+      }).then(function(d){
+        if(!d||!d.comentarios||!d.comentarios.length||!caja.hidden) return;
+        lista.innerHTML=d.comentarios.map(uno).join(''); lista.hidden=false; sec.hidden=false;
+        if(boton) boton.querySelector('.comentarios-n').textContent=' ('+d.comentarios.length+')';
+      }).catch(function(){});
+      if(boton) boton.addEventListener('click',function(){
+        if(!caja.hidden) return;
+        boton.setAttribute('aria-expanded','true'); sec.hidden=false; lista.hidden=true; aviso.hidden=false; caja.hidden=false;
+        var s=document.createElement('script'); s.src='https://giscus.app/client.js'; s.async=true; s.crossOrigin='anonymous';
+        s.setAttribute("data-repo","diarioiaeducativa/diarioiaeducativa.github.io");s.setAttribute("data-repo-id","R_kgDOVfWo0w");s.setAttribute("data-category","Comentarios");s.setAttribute("data-category-id","DIC_kwDOVfWo084DKlp3");s.setAttribute("data-mapping","specific");s.setAttribute("data-term","2026-11-28/problemas-erdos-ia");s.setAttribute("data-strict","1");s.setAttribute("data-reactions-enabled","0");s.setAttribute("data-emit-metadata","0");s.setAttribute("data-input-position","top");s.setAttribute("data-lang","eu");s.setAttribute("data-loading","lazy");s.setAttribute('data-theme',tema()); caja.appendChild(s);
+        // Al cambiar el tema del diario, también el de los comentarios
+        new MutationObserver(function(){var f=document.querySelector('iframe.giscus-frame');
+          if(f) f.contentWindow.postMessage({giscus:{setConfig:{theme:tema()}}},'https://giscus.app');}).observe(raiz,{attributes:true,attributeFilter:['data-theme']});
+      });
+    })();
+    </script>
+  </section>
     <section class="comprobado" aria-labelledby="comp-problemas-erdos-ia"><h2 id="comp-problemas-erdos-ia">Hemen egiaztatua:</h2><ul><li><a href="https://github.com/teorth/erdosproblems/wiki/AI-contributions-to-Erd%C5%91s-problems" target="_blank" rel="noopener">AI contributions to Erdős problems (teorth/erdosproblems wikia) (ingelesez)</a></li><li><a href="https://openai.com/index/model-disproves-discrete-geometry-conjecture/" target="_blank" rel="noopener">OpenAI: model disproves discrete geometry conjecture (ingelesez)</a></li><li><a href="https://www.quantamagazine.org/why-the-legendary-erdos-problems-are-falling-to-ai-20260803/" target="_blank" rel="noopener">Quanta Magazine: Why the Legendary Erdős Problems Are Falling to AI (ingelesez)</a></li><li><a href="https://harmonic.fun/" target="_blank" rel="noopener">Harmonic: Aristotle (ingelesez)</a></li><li><a href="https://lean-lang.org/" target="_blank" rel="noopener">Lean (ingelesez)</a></li></ul></section>
   </article>
 <section class="vineta sec-vineta" aria-labelledby="t-vineta-2026-11-28">

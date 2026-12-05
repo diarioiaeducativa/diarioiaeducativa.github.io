@@ -52,7 +52,7 @@ if(nueva||cuenta)navigator.sendBeacon('https://bilateria.org/app/diario-ia-educa
 <meta name="theme-color" content="#16181d">
 <link rel="stylesheet" href="../../fuentes.css?v=e8b00d22">
 <link rel="stylesheet" href="../../comun.css?v=041cd2c3">
-<link rel="stylesheet" href="../../diario.css?v=c50e2108">
+<link rel="stylesheet" href="../../diario.css?v=522188cd">
 </head>
 <body class="pag-articulo">
 <a class="saltar" href="#contenido">Skip to content</a>
@@ -74,20 +74,17 @@ if(nueva||cuenta)navigator.sendBeacon('https://bilateria.org/app/diario-ia-educa
     <h1 class="solo-lector">David Cordones has created Operacions Combinades, an app in Catalan for practising the order of operations…</h1>
     <p class="breve-texto">David Cordones has created Operacions Combinades, an app in Catalan for practising the order of operations step by step in the fifth and sixth years of primary school (pupils aged 10 to 12), with challenges to place brackets and to find mistakes, and a printable report.</p>
     <p class="breve-enlaces"><a href="https://elcordones.github.io/operacions-combinades/" target="_blank" rel="noopener">Source</a> · <a href="https://t.me/vceduca/15463" target="_blank" rel="noopener">Conversation</a></p>
-    <p class="acciones" data-pagefind-ignore><button type="button" class="compartir" data-copiado="Link copied"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" x2="15.42" y1="13.51" y2="17.49"/><line x1="15.41" x2="8.59" y1="6.51" y2="10.49"/></svg><span>Share</span></button></p>
-  </article>
-  
-  <aside class="mas " aria-labelledby="t-mas"><h2 id="t-mas">More in the paper</h2><ul><li><span class="fecha-pieza">Saturday, 5 December</span><a href="../2026-12-04/ia-corregir-examenes.html">Teachers debate whether AI can mark exams and what European regulation requires</a></li><li><span class="fecha-pieza">Saturday, 5 December</span><a href="../2026-12-04/declarar-uso-ia-debate.html">Declaring AI use: two recent cases reopen the discussion among teachers</a></li><li><span class="fecha-pieza">Saturday, 5 December</span><a href="../2026-12-04/codiaula-robotica.html">CodiAula generates robotics and programming activities with a rubric and adaptations</a></li></ul></aside>
-  <section class="comentarios" data-pagefind-ignore aria-labelledby="t-comentarios">
+    <p class="acciones" data-pagefind-ignore><button type="button" class="compartir" data-copiado="Link copied"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" x2="15.42" y1="13.51" y2="17.49"/><line x1="15.41" x2="8.59" y1="6.51" y2="10.49"/></svg><span>Share</span></button> <button type="button" class="compartir comentarios-ver" aria-controls="comentarios" aria-expanded="false"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 17a2 2 0 0 1-2 2H6.828a2 2 0 0 0-1.414.586l-2.202 2.202A.71.71 0 0 1 2 21.286V5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2z"/></svg><span>Comment<span class="comentarios-n"></span></span></button></p>
+    <section class="comentarios" id="comentarios" data-pagefind-ignore aria-labelledby="t-comentarios" hidden>
     <h2 id="t-comentarios">Comments</h2>
     <ol class="comentarios-lista" hidden></ol>
-    <p class="comentarios-aviso">Commenting requires a <a href="https://github.com/signup" target="_blank" rel="noopener">free GitHub account</a>. Comments are public and stored on GitHub.</p>
-    <p class="comentarios-abrir"><button type="button" class="compartir comentarios-ver"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 17a2 2 0 0 1-2 2H6.828a2 2 0 0 0-1.414.586l-2.202 2.202A.71.71 0 0 1 2 21.286V5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2z"/></svg><span>Comment</span></button></p>
+    <p class="comentarios-aviso" hidden>Commenting requires a <a href="https://github.com/signup" target="_blank" rel="noopener">free GitHub account</a>. Comments are public and stored on GitHub.</p>
     <div class="comentarios-caja" hidden></div>
     <script>
     (function(){
-      var raiz=document.documentElement, caja=document.currentScript.previousElementSibling, abrir=caja.previousElementSibling,
-          lista=caja.parentNode.querySelector('.comentarios-lista'), T={"borrado": "Comment deleted", "mes": ["{s}, {d} January", "{s}, {d} February", "{s}, {d} March", "{s}, {d} April", "{s}, {d} May", "{s}, {d} June", "{s}, {d} July", "{s}, {d} August", "{s}, {d} September", "{s}, {d} October", "{s}, {d} November", "{s}, {d} December"], "mes_anyo": ["{s}, {d} January {a}", "{s}, {d} February {a}", "{s}, {d} March {a}", "{s}, {d} April {a}", "{s}, {d} May {a}", "{s}, {d} June {a}", "{s}, {d} July {a}", "{s}, {d} August {a}", "{s}, {d} September {a}", "{s}, {d} October {a}", "{s}, {d} November {a}", "{s}, {d} December {a}"], "dias": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"]};
+      var raiz=document.documentElement, sec=document.currentScript.parentNode, caja=sec.querySelector('.comentarios-caja'),
+          aviso=sec.querySelector('.comentarios-aviso'), lista=sec.querySelector('.comentarios-lista'),
+          boton=document.querySelector('.comentarios-ver'), T={"borrado": "Comment deleted", "mes": ["{s}, {d} January", "{s}, {d} February", "{s}, {d} March", "{s}, {d} April", "{s}, {d} May", "{s}, {d} June", "{s}, {d} July", "{s}, {d} August", "{s}, {d} September", "{s}, {d} October", "{s}, {d} November", "{s}, {d} December"], "mes_anyo": ["{s}, {d} January {a}", "{s}, {d} February {a}", "{s}, {d} March {a}", "{s}, {d} April {a}", "{s}, {d} May {a}", "{s}, {d} June {a}", "{s}, {d} July {a}", "{s}, {d} August {a}", "{s}, {d} September {a}", "{s}, {d} October {a}", "{s}, {d} November {a}", "{s}, {d} December {a}"], "dias": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"]};
       function tema(){var t=raiz.dataset.theme; return (t? t==='dark' : matchMedia('(prefers-color-scheme: dark)').matches)?'transparent_dark':'light';}
       function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
       function fecha(iso){
@@ -109,10 +106,12 @@ if(nueva||cuenta)navigator.sendBeacon('https://bilateria.org/app/diario-ia-educa
         return ind&&ind.piezas&&ind.piezas.indexOf(clave)<0? null : json('/comentarios/'+clave+'.json');
       }).then(function(d){
         if(!d||!d.comentarios||!d.comentarios.length||!caja.hidden) return;
-        lista.innerHTML=d.comentarios.map(uno).join(''); lista.hidden=false;
+        lista.innerHTML=d.comentarios.map(uno).join(''); lista.hidden=false; sec.hidden=false;
+        if(boton) boton.querySelector('.comentarios-n').textContent=' ('+d.comentarios.length+')';
       }).catch(function(){});
-      abrir.querySelector('button').addEventListener('click',function(){
-        abrir.hidden=true; lista.hidden=true; caja.hidden=false;
+      if(boton) boton.addEventListener('click',function(){
+        if(!caja.hidden) return;
+        boton.setAttribute('aria-expanded','true'); sec.hidden=false; lista.hidden=true; aviso.hidden=false; caja.hidden=false;
         var s=document.createElement('script'); s.src='https://giscus.app/client.js'; s.async=true; s.crossOrigin='anonymous';
         s.setAttribute("data-repo","diarioiaeducativa/diarioiaeducativa.github.io");s.setAttribute("data-repo-id","R_kgDOVfWo0w");s.setAttribute("data-category","Comentarios");s.setAttribute("data-category-id","DIC_kwDOVfWo084DKlp3");s.setAttribute("data-mapping","specific");s.setAttribute("data-term","2026-11-29/breve-1");s.setAttribute("data-strict","1");s.setAttribute("data-reactions-enabled","0");s.setAttribute("data-emit-metadata","0");s.setAttribute("data-input-position","top");s.setAttribute("data-lang","en");s.setAttribute("data-loading","lazy");s.setAttribute('data-theme',tema()); caja.appendChild(s);
         // Al cambiar el tema del diario, también el de los comentarios
@@ -122,6 +121,9 @@ if(nueva||cuenta)navigator.sendBeacon('https://bilateria.org/app/diario-ia-educa
     })();
     </script>
   </section>
+  </article>
+  
+  <aside class="mas " aria-labelledby="t-mas"><h2 id="t-mas">More in the paper</h2><ul><li><span class="fecha-pieza">Saturday, 5 December</span><a href="../2026-12-04/ia-corregir-examenes.html">Teachers debate whether AI can mark exams and what European regulation requires</a></li><li><span class="fecha-pieza">Saturday, 5 December</span><a href="../2026-12-04/declarar-uso-ia-debate.html">Declaring AI use: two recent cases reopen the discussion among teachers</a></li><li><span class="fecha-pieza">Saturday, 5 December</span><a href="../2026-12-04/codiaula-robotica.html">CodiAula generates robotics and programming activities with a rubric and adaptations</a></li></ul></aside>
   <p class="volver"><a href="../">Back to the front page</a></p>
 </main>
 <footer class="pie">

@@ -52,7 +52,7 @@ if(nueva||cuenta)navigator.sendBeacon('https://bilateria.org/app/diario-ia-educa
 <meta name="theme-color" content="#16181d">
 <link rel="stylesheet" href="../../fuentes.css?v=e8b00d22">
 <link rel="stylesheet" href="../../comun.css?v=041cd2c3">
-<link rel="stylesheet" href="../../diario.css?v=c50e2108">
+<link rel="stylesheet" href="../../diario.css?v=522188cd">
 </head>
 <body class="pag-papel">
 <a class="saltar" href="#contenido">Joan edukira</a>
@@ -97,6 +97,52 @@ if(nueva||cuenta)navigator.sendBeacon('https://bilateria.org/app/diario-ia-educa
     
     <p class="origen"><a href="https://t.me/ChatGPTedu/54628" target="_blank" rel="noopener">Irakurri jatorrizko elkarrizketa hemen: ChatGPT-IA-edu</a></p>
     <script src="../../compartir.js?v=7e10cc95" defer></script>
+    <section class="comentarios" id="comentarios" aria-labelledby="t-comentarios" hidden>
+    <h2 id="t-comentarios">Iruzkinak</h2>
+    <ol class="comentarios-lista" hidden></ol>
+    <p class="comentarios-aviso" hidden>Iruzkinak idazteko, <a href="https://github.com/signup" target="_blank" rel="noopener">doako GitHub kontu bat</a> behar da. Iruzkinak publikoak dira eta GitHub-en gordetzen dira.</p>
+    <div class="comentarios-caja" hidden></div>
+    <script>
+    (function(){
+      var raiz=document.documentElement, sec=document.currentScript.parentNode, caja=sec.querySelector('.comentarios-caja'),
+          aviso=sec.querySelector('.comentarios-aviso'), lista=sec.querySelector('.comentarios-lista'),
+          boton=document.querySelector('.comentarios-ver'), T={"borrado": "Iruzkina ezabatu da", "mes": ["urtarrilaren {d}a, {s}", "otsailaren {d}a, {s}", "martxoaren {d}a, {s}", "apirilaren {d}a, {s}", "maiatzaren {d}a, {s}", "ekainaren {d}a, {s}", "uztailaren {d}a, {s}", "abuztuaren {d}a, {s}", "irailaren {d}a, {s}", "urriaren {d}a, {s}", "azaroaren {d}a, {s}", "abenduaren {d}a, {s}"], "mes_anyo": ["{a}ko urtarrilaren {d}a, {s}", "{a}ko otsailaren {d}a, {s}", "{a}ko martxoaren {d}a, {s}", "{a}ko apirilaren {d}a, {s}", "{a}ko maiatzaren {d}a, {s}", "{a}ko ekainaren {d}a, {s}", "{a}ko uztailaren {d}a, {s}", "{a}ko abuztuaren {d}a, {s}", "{a}ko irailaren {d}a, {s}", "{a}ko urriaren {d}a, {s}", "{a}ko azaroaren {d}a, {s}", "{a}ko abenduaren {d}a, {s}"], "dias": ["astelehena", "asteartea", "asteazkena", "osteguna", "ostirala", "larunbata", "igandea"]};
+      function tema(){var t=raiz.dataset.theme; return (t? t==='dark' : matchMedia('(prefers-color-scheme: dark)').matches)?'transparent_dark':'light';}
+      function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
+      function fecha(iso){
+        var d=new Date(iso), a=d.getFullYear(), p=(a===new Date().getFullYear()? T.mes : T.mes_anyo)[d.getMonth()];
+        return p.replace('{d}',d.getDate()).replace('{a}',a).replace('{s}',T.dias[(d.getDay()+6)%7])+', '+('0'+d.getHours()).slice(-2)+':'+('0'+d.getMinutes()).slice(-2);
+      }
+      function uno(c){
+        var autor=c.perfil? '<a href="'+esc(c.perfil)+'" target="_blank" rel="noopener nofollow">'+esc(c.autor)+'</a>' : esc(c.autor);
+        var h='<li class="comentario'+(c.borrado?' borrado':'')+'"><p class="comentario-quien"><span class="comentario-autor">'+autor+'</span> · <time datetime="'+esc(c.fecha)+'">'+esc(fecha(c.fecha))+'</time></p>'+
+              '<div class="comentario-texto">'+(c.borrado? '<p>'+esc(T.borrado)+'</p>' : c.html)+'</div>';
+        if(c.respuestas&&c.respuestas.length) h+='<ol class="comentario-respuestas">'+c.respuestas.map(uno).join('')+'</ol>';
+        return h+'</li>';
+      }
+      // Primero el índice de las piezas con comentarios: sin ellos, no se pide el archivo de la pieza (daría un 404) y
+      // solo queda el botón. Si falta el índice, se pide el archivo directamente, como antes
+      var clave='2026-11-22/autoria-cuento-ilustrado-ia';
+      function json(u){return fetch(u,{cache:'no-cache'}).then(function(r){return r.ok? r.json() : null;});}
+      json('/comentarios/indice.json').then(function(ind){
+        return ind&&ind.piezas&&ind.piezas.indexOf(clave)<0? null : json('/comentarios/'+clave+'.json');
+      }).then(function(d){
+        if(!d||!d.comentarios||!d.comentarios.length||!caja.hidden) return;
+        lista.innerHTML=d.comentarios.map(uno).join(''); lista.hidden=false; sec.hidden=false;
+        if(boton) boton.querySelector('.comentarios-n').textContent=' ('+d.comentarios.length+')';
+      }).catch(function(){});
+      if(boton) boton.addEventListener('click',function(){
+        if(!caja.hidden) return;
+        boton.setAttribute('aria-expanded','true'); sec.hidden=false; lista.hidden=true; aviso.hidden=false; caja.hidden=false;
+        var s=document.createElement('script'); s.src='https://giscus.app/client.js'; s.async=true; s.crossOrigin='anonymous';
+        s.setAttribute("data-repo","diarioiaeducativa/diarioiaeducativa.github.io");s.setAttribute("data-repo-id","R_kgDOVfWo0w");s.setAttribute("data-category","Comentarios");s.setAttribute("data-category-id","DIC_kwDOVfWo084DKlp3");s.setAttribute("data-mapping","specific");s.setAttribute("data-term","2026-11-22/autoria-cuento-ilustrado-ia");s.setAttribute("data-strict","1");s.setAttribute("data-reactions-enabled","0");s.setAttribute("data-emit-metadata","0");s.setAttribute("data-input-position","top");s.setAttribute("data-lang","eu");s.setAttribute("data-loading","lazy");s.setAttribute('data-theme',tema()); caja.appendChild(s);
+        // Al cambiar el tema del diario, también el de los comentarios
+        new MutationObserver(function(){var f=document.querySelector('iframe.giscus-frame');
+          if(f) f.contentWindow.postMessage({giscus:{setConfig:{theme:tema()}}},'https://giscus.app');}).observe(raiz,{attributes:true,attributeFilter:['data-theme']});
+      });
+    })();
+    </script>
+  </section>
     <section class="comprobado" aria-labelledby="comp-autoria-cuento-ilustrado-ia"><h2 id="comp-autoria-cuento-ilustrado-ia">Hemen egiaztatua:</h2><ul><li><a href="https://profechef.substack.com/p/quien-firma" target="_blank" rel="noopener">¿Quién firma? (Chema Falcó, «Familias con inteligencia») (gaztelaniaz)</a></li></ul></section>
   </article>
 <article id="p-informes-a-viva-voz" class="sec-vibecoding">
@@ -127,6 +173,52 @@ if(nueva||cuenta)navigator.sendBeacon('https://bilateria.org/app/diario-ia-educa
     
     <p class="origen"><a href="https://t.me/vceduca/15204" target="_blank" rel="noopener">Irakurri jatorrizko elkarrizketa hemen: Vibe Coding Educativo</a></p>
     <script src="../../compartir.js?v=7e10cc95" defer></script>
+    <section class="comentarios" id="comentarios" aria-labelledby="t-comentarios" hidden>
+    <h2 id="t-comentarios">Iruzkinak</h2>
+    <ol class="comentarios-lista" hidden></ol>
+    <p class="comentarios-aviso" hidden>Iruzkinak idazteko, <a href="https://github.com/signup" target="_blank" rel="noopener">doako GitHub kontu bat</a> behar da. Iruzkinak publikoak dira eta GitHub-en gordetzen dira.</p>
+    <div class="comentarios-caja" hidden></div>
+    <script>
+    (function(){
+      var raiz=document.documentElement, sec=document.currentScript.parentNode, caja=sec.querySelector('.comentarios-caja'),
+          aviso=sec.querySelector('.comentarios-aviso'), lista=sec.querySelector('.comentarios-lista'),
+          boton=document.querySelector('.comentarios-ver'), T={"borrado": "Iruzkina ezabatu da", "mes": ["urtarrilaren {d}a, {s}", "otsailaren {d}a, {s}", "martxoaren {d}a, {s}", "apirilaren {d}a, {s}", "maiatzaren {d}a, {s}", "ekainaren {d}a, {s}", "uztailaren {d}a, {s}", "abuztuaren {d}a, {s}", "irailaren {d}a, {s}", "urriaren {d}a, {s}", "azaroaren {d}a, {s}", "abenduaren {d}a, {s}"], "mes_anyo": ["{a}ko urtarrilaren {d}a, {s}", "{a}ko otsailaren {d}a, {s}", "{a}ko martxoaren {d}a, {s}", "{a}ko apirilaren {d}a, {s}", "{a}ko maiatzaren {d}a, {s}", "{a}ko ekainaren {d}a, {s}", "{a}ko uztailaren {d}a, {s}", "{a}ko abuztuaren {d}a, {s}", "{a}ko irailaren {d}a, {s}", "{a}ko urriaren {d}a, {s}", "{a}ko azaroaren {d}a, {s}", "{a}ko abenduaren {d}a, {s}"], "dias": ["astelehena", "asteartea", "asteazkena", "osteguna", "ostirala", "larunbata", "igandea"]};
+      function tema(){var t=raiz.dataset.theme; return (t? t==='dark' : matchMedia('(prefers-color-scheme: dark)').matches)?'transparent_dark':'light';}
+      function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
+      function fecha(iso){
+        var d=new Date(iso), a=d.getFullYear(), p=(a===new Date().getFullYear()? T.mes : T.mes_anyo)[d.getMonth()];
+        return p.replace('{d}',d.getDate()).replace('{a}',a).replace('{s}',T.dias[(d.getDay()+6)%7])+', '+('0'+d.getHours()).slice(-2)+':'+('0'+d.getMinutes()).slice(-2);
+      }
+      function uno(c){
+        var autor=c.perfil? '<a href="'+esc(c.perfil)+'" target="_blank" rel="noopener nofollow">'+esc(c.autor)+'</a>' : esc(c.autor);
+        var h='<li class="comentario'+(c.borrado?' borrado':'')+'"><p class="comentario-quien"><span class="comentario-autor">'+autor+'</span> · <time datetime="'+esc(c.fecha)+'">'+esc(fecha(c.fecha))+'</time></p>'+
+              '<div class="comentario-texto">'+(c.borrado? '<p>'+esc(T.borrado)+'</p>' : c.html)+'</div>';
+        if(c.respuestas&&c.respuestas.length) h+='<ol class="comentario-respuestas">'+c.respuestas.map(uno).join('')+'</ol>';
+        return h+'</li>';
+      }
+      // Primero el índice de las piezas con comentarios: sin ellos, no se pide el archivo de la pieza (daría un 404) y
+      // solo queda el botón. Si falta el índice, se pide el archivo directamente, como antes
+      var clave='2026-11-22/informes-a-viva-voz';
+      function json(u){return fetch(u,{cache:'no-cache'}).then(function(r){return r.ok? r.json() : null;});}
+      json('/comentarios/indice.json').then(function(ind){
+        return ind&&ind.piezas&&ind.piezas.indexOf(clave)<0? null : json('/comentarios/'+clave+'.json');
+      }).then(function(d){
+        if(!d||!d.comentarios||!d.comentarios.length||!caja.hidden) return;
+        lista.innerHTML=d.comentarios.map(uno).join(''); lista.hidden=false; sec.hidden=false;
+        if(boton) boton.querySelector('.comentarios-n').textContent=' ('+d.comentarios.length+')';
+      }).catch(function(){});
+      if(boton) boton.addEventListener('click',function(){
+        if(!caja.hidden) return;
+        boton.setAttribute('aria-expanded','true'); sec.hidden=false; lista.hidden=true; aviso.hidden=false; caja.hidden=false;
+        var s=document.createElement('script'); s.src='https://giscus.app/client.js'; s.async=true; s.crossOrigin='anonymous';
+        s.setAttribute("data-repo","diarioiaeducativa/diarioiaeducativa.github.io");s.setAttribute("data-repo-id","R_kgDOVfWo0w");s.setAttribute("data-category","Comentarios");s.setAttribute("data-category-id","DIC_kwDOVfWo084DKlp3");s.setAttribute("data-mapping","specific");s.setAttribute("data-term","2026-11-22/informes-a-viva-voz");s.setAttribute("data-strict","1");s.setAttribute("data-reactions-enabled","0");s.setAttribute("data-emit-metadata","0");s.setAttribute("data-input-position","top");s.setAttribute("data-lang","eu");s.setAttribute("data-loading","lazy");s.setAttribute('data-theme',tema()); caja.appendChild(s);
+        // Al cambiar el tema del diario, también el de los comentarios
+        new MutationObserver(function(){var f=document.querySelector('iframe.giscus-frame');
+          if(f) f.contentWindow.postMessage({giscus:{setConfig:{theme:tema()}}},'https://giscus.app');}).observe(raiz,{attributes:true,attributeFilter:['data-theme']});
+      });
+    })();
+    </script>
+  </section>
     <section class="comprobado" aria-labelledby="comp-informes-a-viva-voz"><h2 id="comp-informes-a-viva-voz">Hemen egiaztatua:</h2><ul><li><a href="https://eboixader-del.github.io/mi-web/informes-de-evaluacion/" target="_blank" rel="noopener">Informes a viva voz (Ernesto Boixader) (gaztelaniaz)</a></li></ul></section>
   </article>
 <article id="p-buzz-cortometraje-terminado" class="sec-multimedia">
@@ -160,6 +252,52 @@ if(nueva||cuenta)navigator.sendBeacon('https://bilateria.org/app/diario-ia-educa
     
     <p class="origen"><a href="https://t.me/EduMediaIAG/12398" target="_blank" rel="noopener">Irakurri jatorrizko elkarrizketa hemen: EduMedia-IAG</a></p>
     <script src="../../compartir.js?v=7e10cc95" defer></script>
+    <section class="comentarios" id="comentarios" aria-labelledby="t-comentarios" hidden>
+    <h2 id="t-comentarios">Iruzkinak</h2>
+    <ol class="comentarios-lista" hidden></ol>
+    <p class="comentarios-aviso" hidden>Iruzkinak idazteko, <a href="https://github.com/signup" target="_blank" rel="noopener">doako GitHub kontu bat</a> behar da. Iruzkinak publikoak dira eta GitHub-en gordetzen dira.</p>
+    <div class="comentarios-caja" hidden></div>
+    <script>
+    (function(){
+      var raiz=document.documentElement, sec=document.currentScript.parentNode, caja=sec.querySelector('.comentarios-caja'),
+          aviso=sec.querySelector('.comentarios-aviso'), lista=sec.querySelector('.comentarios-lista'),
+          boton=document.querySelector('.comentarios-ver'), T={"borrado": "Iruzkina ezabatu da", "mes": ["urtarrilaren {d}a, {s}", "otsailaren {d}a, {s}", "martxoaren {d}a, {s}", "apirilaren {d}a, {s}", "maiatzaren {d}a, {s}", "ekainaren {d}a, {s}", "uztailaren {d}a, {s}", "abuztuaren {d}a, {s}", "irailaren {d}a, {s}", "urriaren {d}a, {s}", "azaroaren {d}a, {s}", "abenduaren {d}a, {s}"], "mes_anyo": ["{a}ko urtarrilaren {d}a, {s}", "{a}ko otsailaren {d}a, {s}", "{a}ko martxoaren {d}a, {s}", "{a}ko apirilaren {d}a, {s}", "{a}ko maiatzaren {d}a, {s}", "{a}ko ekainaren {d}a, {s}", "{a}ko uztailaren {d}a, {s}", "{a}ko abuztuaren {d}a, {s}", "{a}ko irailaren {d}a, {s}", "{a}ko urriaren {d}a, {s}", "{a}ko azaroaren {d}a, {s}", "{a}ko abenduaren {d}a, {s}"], "dias": ["astelehena", "asteartea", "asteazkena", "osteguna", "ostirala", "larunbata", "igandea"]};
+      function tema(){var t=raiz.dataset.theme; return (t? t==='dark' : matchMedia('(prefers-color-scheme: dark)').matches)?'transparent_dark':'light';}
+      function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
+      function fecha(iso){
+        var d=new Date(iso), a=d.getFullYear(), p=(a===new Date().getFullYear()? T.mes : T.mes_anyo)[d.getMonth()];
+        return p.replace('{d}',d.getDate()).replace('{a}',a).replace('{s}',T.dias[(d.getDay()+6)%7])+', '+('0'+d.getHours()).slice(-2)+':'+('0'+d.getMinutes()).slice(-2);
+      }
+      function uno(c){
+        var autor=c.perfil? '<a href="'+esc(c.perfil)+'" target="_blank" rel="noopener nofollow">'+esc(c.autor)+'</a>' : esc(c.autor);
+        var h='<li class="comentario'+(c.borrado?' borrado':'')+'"><p class="comentario-quien"><span class="comentario-autor">'+autor+'</span> · <time datetime="'+esc(c.fecha)+'">'+esc(fecha(c.fecha))+'</time></p>'+
+              '<div class="comentario-texto">'+(c.borrado? '<p>'+esc(T.borrado)+'</p>' : c.html)+'</div>';
+        if(c.respuestas&&c.respuestas.length) h+='<ol class="comentario-respuestas">'+c.respuestas.map(uno).join('')+'</ol>';
+        return h+'</li>';
+      }
+      // Primero el índice de las piezas con comentarios: sin ellos, no se pide el archivo de la pieza (daría un 404) y
+      // solo queda el botón. Si falta el índice, se pide el archivo directamente, como antes
+      var clave='2026-11-22/buzz-cortometraje-terminado';
+      function json(u){return fetch(u,{cache:'no-cache'}).then(function(r){return r.ok? r.json() : null;});}
+      json('/comentarios/indice.json').then(function(ind){
+        return ind&&ind.piezas&&ind.piezas.indexOf(clave)<0? null : json('/comentarios/'+clave+'.json');
+      }).then(function(d){
+        if(!d||!d.comentarios||!d.comentarios.length||!caja.hidden) return;
+        lista.innerHTML=d.comentarios.map(uno).join(''); lista.hidden=false; sec.hidden=false;
+        if(boton) boton.querySelector('.comentarios-n').textContent=' ('+d.comentarios.length+')';
+      }).catch(function(){});
+      if(boton) boton.addEventListener('click',function(){
+        if(!caja.hidden) return;
+        boton.setAttribute('aria-expanded','true'); sec.hidden=false; lista.hidden=true; aviso.hidden=false; caja.hidden=false;
+        var s=document.createElement('script'); s.src='https://giscus.app/client.js'; s.async=true; s.crossOrigin='anonymous';
+        s.setAttribute("data-repo","diarioiaeducativa/diarioiaeducativa.github.io");s.setAttribute("data-repo-id","R_kgDOVfWo0w");s.setAttribute("data-category","Comentarios");s.setAttribute("data-category-id","DIC_kwDOVfWo084DKlp3");s.setAttribute("data-mapping","specific");s.setAttribute("data-term","2026-11-22/buzz-cortometraje-terminado");s.setAttribute("data-strict","1");s.setAttribute("data-reactions-enabled","0");s.setAttribute("data-emit-metadata","0");s.setAttribute("data-input-position","top");s.setAttribute("data-lang","eu");s.setAttribute("data-loading","lazy");s.setAttribute('data-theme',tema()); caja.appendChild(s);
+        // Al cambiar el tema del diario, también el de los comentarios
+        new MutationObserver(function(){var f=document.querySelector('iframe.giscus-frame');
+          if(f) f.contentWindow.postMessage({giscus:{setConfig:{theme:tema()}}},'https://giscus.app');}).observe(raiz,{attributes:true,attributeFilter:['data-theme']});
+      });
+    })();
+    </script>
+  </section>
     <section class="comprobado" aria-labelledby="comp-buzz-cortometraje-terminado"><h2 id="comp-buzz-cortometraje-terminado">Hemen egiaztatua:</h2><ul><li><a href="https://www.youtube.com/watch?v=j2XJSyWlVZ8" target="_blank" rel="noopener">Buzz | AI Short Film (YouTube) (ingelesez)</a></li><li><a href="https://raultorres-ia.github.io/apps/buzz_making_off/" target="_blank" rel="noopener">BUZZ · Making Off (Raül Torresen orria) (ingelesez)</a></li><li><a href="https://www.youtube.com/watch?v=ROi4QuPJtrU" target="_blank" rel="noopener">Buzz Behind the Scenes (YouTube) (ingelesez)</a></li></ul></section>
   </article>
 <article id="p-editor-musical-interactivo-con-audio" class="sec-vibecoding">
@@ -175,6 +313,52 @@ if(nueva||cuenta)navigator.sendBeacon('https://bilateria.org/app/diario-ia-educa
     
     <p class="origen"><a href="https://vibe-coding-educativo.github.io/app_edu/" target="_blank" rel="noopener">Ikusi Vibe Coding Educativoren Baliabideen biltegia</a></p>
     <script src="../../compartir.js?v=7e10cc95" defer></script>
+    <section class="comentarios" id="comentarios" aria-labelledby="t-comentarios" hidden>
+    <h2 id="t-comentarios">Iruzkinak</h2>
+    <ol class="comentarios-lista" hidden></ol>
+    <p class="comentarios-aviso" hidden>Iruzkinak idazteko, <a href="https://github.com/signup" target="_blank" rel="noopener">doako GitHub kontu bat</a> behar da. Iruzkinak publikoak dira eta GitHub-en gordetzen dira.</p>
+    <div class="comentarios-caja" hidden></div>
+    <script>
+    (function(){
+      var raiz=document.documentElement, sec=document.currentScript.parentNode, caja=sec.querySelector('.comentarios-caja'),
+          aviso=sec.querySelector('.comentarios-aviso'), lista=sec.querySelector('.comentarios-lista'),
+          boton=document.querySelector('.comentarios-ver'), T={"borrado": "Iruzkina ezabatu da", "mes": ["urtarrilaren {d}a, {s}", "otsailaren {d}a, {s}", "martxoaren {d}a, {s}", "apirilaren {d}a, {s}", "maiatzaren {d}a, {s}", "ekainaren {d}a, {s}", "uztailaren {d}a, {s}", "abuztuaren {d}a, {s}", "irailaren {d}a, {s}", "urriaren {d}a, {s}", "azaroaren {d}a, {s}", "abenduaren {d}a, {s}"], "mes_anyo": ["{a}ko urtarrilaren {d}a, {s}", "{a}ko otsailaren {d}a, {s}", "{a}ko martxoaren {d}a, {s}", "{a}ko apirilaren {d}a, {s}", "{a}ko maiatzaren {d}a, {s}", "{a}ko ekainaren {d}a, {s}", "{a}ko uztailaren {d}a, {s}", "{a}ko abuztuaren {d}a, {s}", "{a}ko irailaren {d}a, {s}", "{a}ko urriaren {d}a, {s}", "{a}ko azaroaren {d}a, {s}", "{a}ko abenduaren {d}a, {s}"], "dias": ["astelehena", "asteartea", "asteazkena", "osteguna", "ostirala", "larunbata", "igandea"]};
+      function tema(){var t=raiz.dataset.theme; return (t? t==='dark' : matchMedia('(prefers-color-scheme: dark)').matches)?'transparent_dark':'light';}
+      function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
+      function fecha(iso){
+        var d=new Date(iso), a=d.getFullYear(), p=(a===new Date().getFullYear()? T.mes : T.mes_anyo)[d.getMonth()];
+        return p.replace('{d}',d.getDate()).replace('{a}',a).replace('{s}',T.dias[(d.getDay()+6)%7])+', '+('0'+d.getHours()).slice(-2)+':'+('0'+d.getMinutes()).slice(-2);
+      }
+      function uno(c){
+        var autor=c.perfil? '<a href="'+esc(c.perfil)+'" target="_blank" rel="noopener nofollow">'+esc(c.autor)+'</a>' : esc(c.autor);
+        var h='<li class="comentario'+(c.borrado?' borrado':'')+'"><p class="comentario-quien"><span class="comentario-autor">'+autor+'</span> · <time datetime="'+esc(c.fecha)+'">'+esc(fecha(c.fecha))+'</time></p>'+
+              '<div class="comentario-texto">'+(c.borrado? '<p>'+esc(T.borrado)+'</p>' : c.html)+'</div>';
+        if(c.respuestas&&c.respuestas.length) h+='<ol class="comentario-respuestas">'+c.respuestas.map(uno).join('')+'</ol>';
+        return h+'</li>';
+      }
+      // Primero el índice de las piezas con comentarios: sin ellos, no se pide el archivo de la pieza (daría un 404) y
+      // solo queda el botón. Si falta el índice, se pide el archivo directamente, como antes
+      var clave='2026-11-22/editor-musical-interactivo-con-audio';
+      function json(u){return fetch(u,{cache:'no-cache'}).then(function(r){return r.ok? r.json() : null;});}
+      json('/comentarios/indice.json').then(function(ind){
+        return ind&&ind.piezas&&ind.piezas.indexOf(clave)<0? null : json('/comentarios/'+clave+'.json');
+      }).then(function(d){
+        if(!d||!d.comentarios||!d.comentarios.length||!caja.hidden) return;
+        lista.innerHTML=d.comentarios.map(uno).join(''); lista.hidden=false; sec.hidden=false;
+        if(boton) boton.querySelector('.comentarios-n').textContent=' ('+d.comentarios.length+')';
+      }).catch(function(){});
+      if(boton) boton.addEventListener('click',function(){
+        if(!caja.hidden) return;
+        boton.setAttribute('aria-expanded','true'); sec.hidden=false; lista.hidden=true; aviso.hidden=false; caja.hidden=false;
+        var s=document.createElement('script'); s.src='https://giscus.app/client.js'; s.async=true; s.crossOrigin='anonymous';
+        s.setAttribute("data-repo","diarioiaeducativa/diarioiaeducativa.github.io");s.setAttribute("data-repo-id","R_kgDOVfWo0w");s.setAttribute("data-category","Comentarios");s.setAttribute("data-category-id","DIC_kwDOVfWo084DKlp3");s.setAttribute("data-mapping","specific");s.setAttribute("data-term","2026-11-22/editor-musical-interactivo-con-audio");s.setAttribute("data-strict","1");s.setAttribute("data-reactions-enabled","0");s.setAttribute("data-emit-metadata","0");s.setAttribute("data-input-position","top");s.setAttribute("data-lang","eu");s.setAttribute("data-loading","lazy");s.setAttribute('data-theme',tema()); caja.appendChild(s);
+        // Al cambiar el tema del diario, también el de los comentarios
+        new MutationObserver(function(){var f=document.querySelector('iframe.giscus-frame');
+          if(f) f.contentWindow.postMessage({giscus:{setConfig:{theme:tema()}}},'https://giscus.app');}).observe(raiz,{attributes:true,attributeFilter:['data-theme']});
+      });
+    })();
+    </script>
+  </section>
     <section class="comprobado" aria-labelledby="comp-editor-musical-interactivo-con-audio"><h2 id="comp-editor-musical-interactivo-con-audio">Hemen egiaztatua:</h2><ul><li><a href="https://mtgonzalezm.github.io/editor-musicalsonido-teresagonzalez/" target="_blank" rel="noopener">Editor Musical Interactivo con Audio (gaztelaniaz)</a></li><li><a href="https://t.me/vceduca/1674" target="_blank" rel="noopener">Vibe Coding Educativoko aurkezpena (gaztelaniaz)</a></li></ul></section>
   </article>
 <article id="p-opal-google-cierre-skills-gemini" class="sec-hace-un-ano">
@@ -190,6 +374,52 @@ if(nueva||cuenta)navigator.sendBeacon('https://bilateria.org/app/diario-ia-educa
     
     <p class="origen"><a href="https://t.me/vceduca/6834" target="_blank" rel="noopener">Irakurri jatorrizko elkarrizketa hemen: Vibe Coding Educativo</a></p>
     <script src="../../compartir.js?v=7e10cc95" defer></script>
+    <section class="comentarios" id="comentarios" aria-labelledby="t-comentarios" hidden>
+    <h2 id="t-comentarios">Iruzkinak</h2>
+    <ol class="comentarios-lista" hidden></ol>
+    <p class="comentarios-aviso" hidden>Iruzkinak idazteko, <a href="https://github.com/signup" target="_blank" rel="noopener">doako GitHub kontu bat</a> behar da. Iruzkinak publikoak dira eta GitHub-en gordetzen dira.</p>
+    <div class="comentarios-caja" hidden></div>
+    <script>
+    (function(){
+      var raiz=document.documentElement, sec=document.currentScript.parentNode, caja=sec.querySelector('.comentarios-caja'),
+          aviso=sec.querySelector('.comentarios-aviso'), lista=sec.querySelector('.comentarios-lista'),
+          boton=document.querySelector('.comentarios-ver'), T={"borrado": "Iruzkina ezabatu da", "mes": ["urtarrilaren {d}a, {s}", "otsailaren {d}a, {s}", "martxoaren {d}a, {s}", "apirilaren {d}a, {s}", "maiatzaren {d}a, {s}", "ekainaren {d}a, {s}", "uztailaren {d}a, {s}", "abuztuaren {d}a, {s}", "irailaren {d}a, {s}", "urriaren {d}a, {s}", "azaroaren {d}a, {s}", "abenduaren {d}a, {s}"], "mes_anyo": ["{a}ko urtarrilaren {d}a, {s}", "{a}ko otsailaren {d}a, {s}", "{a}ko martxoaren {d}a, {s}", "{a}ko apirilaren {d}a, {s}", "{a}ko maiatzaren {d}a, {s}", "{a}ko ekainaren {d}a, {s}", "{a}ko uztailaren {d}a, {s}", "{a}ko abuztuaren {d}a, {s}", "{a}ko irailaren {d}a, {s}", "{a}ko urriaren {d}a, {s}", "{a}ko azaroaren {d}a, {s}", "{a}ko abenduaren {d}a, {s}"], "dias": ["astelehena", "asteartea", "asteazkena", "osteguna", "ostirala", "larunbata", "igandea"]};
+      function tema(){var t=raiz.dataset.theme; return (t? t==='dark' : matchMedia('(prefers-color-scheme: dark)').matches)?'transparent_dark':'light';}
+      function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
+      function fecha(iso){
+        var d=new Date(iso), a=d.getFullYear(), p=(a===new Date().getFullYear()? T.mes : T.mes_anyo)[d.getMonth()];
+        return p.replace('{d}',d.getDate()).replace('{a}',a).replace('{s}',T.dias[(d.getDay()+6)%7])+', '+('0'+d.getHours()).slice(-2)+':'+('0'+d.getMinutes()).slice(-2);
+      }
+      function uno(c){
+        var autor=c.perfil? '<a href="'+esc(c.perfil)+'" target="_blank" rel="noopener nofollow">'+esc(c.autor)+'</a>' : esc(c.autor);
+        var h='<li class="comentario'+(c.borrado?' borrado':'')+'"><p class="comentario-quien"><span class="comentario-autor">'+autor+'</span> · <time datetime="'+esc(c.fecha)+'">'+esc(fecha(c.fecha))+'</time></p>'+
+              '<div class="comentario-texto">'+(c.borrado? '<p>'+esc(T.borrado)+'</p>' : c.html)+'</div>';
+        if(c.respuestas&&c.respuestas.length) h+='<ol class="comentario-respuestas">'+c.respuestas.map(uno).join('')+'</ol>';
+        return h+'</li>';
+      }
+      // Primero el índice de las piezas con comentarios: sin ellos, no se pide el archivo de la pieza (daría un 404) y
+      // solo queda el botón. Si falta el índice, se pide el archivo directamente, como antes
+      var clave='2026-11-22/opal-google-cierre-skills-gemini';
+      function json(u){return fetch(u,{cache:'no-cache'}).then(function(r){return r.ok? r.json() : null;});}
+      json('/comentarios/indice.json').then(function(ind){
+        return ind&&ind.piezas&&ind.piezas.indexOf(clave)<0? null : json('/comentarios/'+clave+'.json');
+      }).then(function(d){
+        if(!d||!d.comentarios||!d.comentarios.length||!caja.hidden) return;
+        lista.innerHTML=d.comentarios.map(uno).join(''); lista.hidden=false; sec.hidden=false;
+        if(boton) boton.querySelector('.comentarios-n').textContent=' ('+d.comentarios.length+')';
+      }).catch(function(){});
+      if(boton) boton.addEventListener('click',function(){
+        if(!caja.hidden) return;
+        boton.setAttribute('aria-expanded','true'); sec.hidden=false; lista.hidden=true; aviso.hidden=false; caja.hidden=false;
+        var s=document.createElement('script'); s.src='https://giscus.app/client.js'; s.async=true; s.crossOrigin='anonymous';
+        s.setAttribute("data-repo","diarioiaeducativa/diarioiaeducativa.github.io");s.setAttribute("data-repo-id","R_kgDOVfWo0w");s.setAttribute("data-category","Comentarios");s.setAttribute("data-category-id","DIC_kwDOVfWo084DKlp3");s.setAttribute("data-mapping","specific");s.setAttribute("data-term","2026-11-22/opal-google-cierre-skills-gemini");s.setAttribute("data-strict","1");s.setAttribute("data-reactions-enabled","0");s.setAttribute("data-emit-metadata","0");s.setAttribute("data-input-position","top");s.setAttribute("data-lang","eu");s.setAttribute("data-loading","lazy");s.setAttribute('data-theme',tema()); caja.appendChild(s);
+        // Al cambiar el tema del diario, también el de los comentarios
+        new MutationObserver(function(){var f=document.querySelector('iframe.giscus-frame');
+          if(f) f.contentWindow.postMessage({giscus:{setConfig:{theme:tema()}}},'https://giscus.app');}).observe(raiz,{attributes:true,attributeFilter:['data-theme']});
+      });
+    })();
+    </script>
+  </section>
     <section class="comprobado" aria-labelledby="comp-opal-google-cierre-skills-gemini"><h2 id="comp-opal-google-cierre-skills-gemini">Hemen egiaztatua:</h2><ul><li><a href="https://developers.google.com/opal/faq" target="_blank" rel="noopener">Frequently asked questions | Opal | Google for Developers (ingelesez)</a></li><li><a href="https://blog.google/technology/google-labs/mini-apps-opal-gemini-app-experiment/" target="_blank" rel="noopener">Build interactive mini apps with Opal in the Gemini app (Googleren blogea, 2025eko abenduaren 17a) (ingelesez)</a></li></ul></section>
   </article>
 <section class="vineta sec-vineta" aria-labelledby="t-vineta-2026-11-22">

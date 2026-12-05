@@ -52,7 +52,7 @@ if(nueva||cuenta)navigator.sendBeacon('https://bilateria.org/app/diario-ia-educa
 <meta name="theme-color" content="#16181d">
 <link rel="stylesheet" href="../../fuentes.css?v=e8b00d22">
 <link rel="stylesheet" href="../../comun.css?v=041cd2c3">
-<link rel="stylesheet" href="../../diario.css?v=c50e2108">
+<link rel="stylesheet" href="../../diario.css?v=522188cd">
 </head>
 <body class="pag-papel">
 <a class="saltar" href="#contenido">Salta al contingut</a>
@@ -111,6 +111,52 @@ if(nueva||cuenta)navigator.sendBeacon('https://bilateria.org/app/diario-ia-educa
     
     <p class="origen"><a href="https://t.me/ChatGPTedu/54810" target="_blank" rel="noopener">Llegeix la conversa original a ChatGPT-IA-edu</a> · <a href="https://t.me/ChatGPTedu/54810" target="_blank" rel="noopener">Mira el document a la Biblioteca digital de ChatGPT-IA-edu</a></p>
     <script src="../../compartir.js?v=7e10cc95" defer></script>
+    <section class="comentarios" id="comentarios" aria-labelledby="t-comentarios" hidden>
+    <h2 id="t-comentarios">Comentaris</h2>
+    <ol class="comentarios-lista" hidden></ol>
+    <p class="comentarios-aviso" hidden>Per comentar cal un <a href="https://github.com/signup" target="_blank" rel="noopener">compte gratuït de GitHub</a>. Els comentaris són públics i es desen a GitHub.</p>
+    <div class="comentarios-caja" hidden></div>
+    <script>
+    (function(){
+      var raiz=document.documentElement, sec=document.currentScript.parentNode, caja=sec.querySelector('.comentarios-caja'),
+          aviso=sec.querySelector('.comentarios-aviso'), lista=sec.querySelector('.comentarios-lista'),
+          boton=document.querySelector('.comentarios-ver'), T={"borrado": "Comentari esborrat", "mes": ["{s}, {d} de gener", "{s}, {d} de febrer", "{s}, {d} de març", "{s}, {d} d'abril", "{s}, {d} de maig", "{s}, {d} de juny", "{s}, {d} de juliol", "{s}, {d} d'agost", "{s}, {d} de setembre", "{s}, {d} d'octubre", "{s}, {d} de novembre", "{s}, {d} de desembre"], "mes_anyo": ["{s}, {d} de gener de {a}", "{s}, {d} de febrer de {a}", "{s}, {d} de març de {a}", "{s}, {d} d'abril de {a}", "{s}, {d} de maig de {a}", "{s}, {d} de juny de {a}", "{s}, {d} de juliol de {a}", "{s}, {d} d'agost de {a}", "{s}, {d} de setembre de {a}", "{s}, {d} d'octubre de {a}", "{s}, {d} de novembre de {a}", "{s}, {d} de desembre de {a}"], "dias": ["dilluns", "dimarts", "dimecres", "dijous", "divendres", "dissabte", "diumenge"]};
+      function tema(){var t=raiz.dataset.theme; return (t? t==='dark' : matchMedia('(prefers-color-scheme: dark)').matches)?'transparent_dark':'light';}
+      function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
+      function fecha(iso){
+        var d=new Date(iso), a=d.getFullYear(), p=(a===new Date().getFullYear()? T.mes : T.mes_anyo)[d.getMonth()];
+        return p.replace('{d}',d.getDate()).replace('{a}',a).replace('{s}',T.dias[(d.getDay()+6)%7])+', '+('0'+d.getHours()).slice(-2)+':'+('0'+d.getMinutes()).slice(-2);
+      }
+      function uno(c){
+        var autor=c.perfil? '<a href="'+esc(c.perfil)+'" target="_blank" rel="noopener nofollow">'+esc(c.autor)+'</a>' : esc(c.autor);
+        var h='<li class="comentario'+(c.borrado?' borrado':'')+'"><p class="comentario-quien"><span class="comentario-autor">'+autor+'</span> · <time datetime="'+esc(c.fecha)+'">'+esc(fecha(c.fecha))+'</time></p>'+
+              '<div class="comentario-texto">'+(c.borrado? '<p>'+esc(T.borrado)+'</p>' : c.html)+'</div>';
+        if(c.respuestas&&c.respuestas.length) h+='<ol class="comentario-respuestas">'+c.respuestas.map(uno).join('')+'</ol>';
+        return h+'</li>';
+      }
+      // Primero el índice de las piezas con comentarios: sin ellos, no se pide el archivo de la pieza (daría un 404) y
+      // solo queda el botón. Si falta el índice, se pide el archivo directamente, como antes
+      var clave='2026-11-30/guia-aepd-datos-ambito-educativo';
+      function json(u){return fetch(u,{cache:'no-cache'}).then(function(r){return r.ok? r.json() : null;});}
+      json('/comentarios/indice.json').then(function(ind){
+        return ind&&ind.piezas&&ind.piezas.indexOf(clave)<0? null : json('/comentarios/'+clave+'.json');
+      }).then(function(d){
+        if(!d||!d.comentarios||!d.comentarios.length||!caja.hidden) return;
+        lista.innerHTML=d.comentarios.map(uno).join(''); lista.hidden=false; sec.hidden=false;
+        if(boton) boton.querySelector('.comentarios-n').textContent=' ('+d.comentarios.length+')';
+      }).catch(function(){});
+      if(boton) boton.addEventListener('click',function(){
+        if(!caja.hidden) return;
+        boton.setAttribute('aria-expanded','true'); sec.hidden=false; lista.hidden=true; aviso.hidden=false; caja.hidden=false;
+        var s=document.createElement('script'); s.src='https://giscus.app/client.js'; s.async=true; s.crossOrigin='anonymous';
+        s.setAttribute("data-repo","diarioiaeducativa/diarioiaeducativa.github.io");s.setAttribute("data-repo-id","R_kgDOVfWo0w");s.setAttribute("data-category","Comentarios");s.setAttribute("data-category-id","DIC_kwDOVfWo084DKlp3");s.setAttribute("data-mapping","specific");s.setAttribute("data-term","2026-11-30/guia-aepd-datos-ambito-educativo");s.setAttribute("data-strict","1");s.setAttribute("data-reactions-enabled","0");s.setAttribute("data-emit-metadata","0");s.setAttribute("data-input-position","top");s.setAttribute("data-lang","ca");s.setAttribute("data-loading","lazy");s.setAttribute('data-theme',tema()); caja.appendChild(s);
+        // Al cambiar el tema del diario, también el de los comentarios
+        new MutationObserver(function(){var f=document.querySelector('iframe.giscus-frame');
+          if(f) f.contentWindow.postMessage({giscus:{setConfig:{theme:tema()}}},'https://giscus.app');}).observe(raiz,{attributes:true,attributeFilter:['data-theme']});
+      });
+    })();
+    </script>
+  </section>
     <section class="comprobado" aria-labelledby="comp-guia-aepd-datos-ambito-educativo"><h2 id="comp-guia-aepd-datos-ambito-educativo">Comprovat a</h2><ul><li><a href="https://www.aepd.es/guias/guia-proteccion-datos-ambito-educativo.pdf" target="_blank" rel="noopener">Guía sobre protección de datos personales en el ámbito educativo (AEPD, novembre de 2026, PDF) (en castellà)</a></li><li><a href="https://www.aepd.es/prensa-y-comunicacion/notas-de-prensa/aepd-publica-una-nueva-guia-para-la-comunidad-educativa" target="_blank" rel="noopener">La AEPD publica una nueva guía para la comunidad educativa con más de un centenar de preguntas y respuestas (AEPD, 30-11-2026) (en castellà)</a></li><li><a href="https://t.me/ChatGPTedu/21753/54810" target="_blank" rel="noopener">La guia a la Biblioteca digital de ChatGPT-IA-edu (30-11-2026) (en castellà)</a></li><li><a href="https://www.aepd.es/guias/guia-centros-educativos.pdf" target="_blank" rel="noopener">Guía para centros educativos (AEPD, 2018, PDF) (en castellà)</a></li><li><a href="https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX:32024R1689" target="_blank" rel="noopener">Reglamento (UE) 2024/1689, de Inteligencia Artificial (EUR-Lex) (en castellà)</a></li><li><a href="https://eur-lex.europa.eu/eli/reg/2026/1744/oj/spa" target="_blank" rel="noopener">Reglamento (UE) 2026/1744, Ómnibus Digital sobre IA (EUR-Lex) (en castellà)</a></li><li><a href="https://www.aepd.es/prensa-y-comunicacion/notas-de-prensa/las-autoridades-proteccion-datos-publican-decalogo-contratacion-plataformas-educativas" target="_blank" rel="noopener">Las autoridades de protección de datos publican un decálogo para la contratación y el uso de plataformas educativas digitales (AEPD, APDCAT, AVPD y CTPDA, març de 2026) (en castellà)</a></li><li><a href="https://www.apdcat.cat/ca" target="_blank" rel="noopener">Autoritat Catalana de Protecció de Dades</a></li><li><a href="https://www.avpd.eus" target="_blank" rel="noopener">Autoridad Vasca de Protección de Datos (en castellà)</a></li><li><a href="https://www.ctpdandalucia.es" target="_blank" rel="noopener">Consejo de Transparencia y Protección de Datos de Andalucía (en castellà)</a></li><li><a href="https://www.euskadi.eus/la-proteccion-de-datos-en-el-ambito-educativo/web01-a2hikast/es/" target="_blank" rel="noopener">La protección de datos en el ámbito educativo, guía rápida (Departamento de Educación del Gobierno Vasco) (en castellà)</a></li><li><a href="https://www.aepd.es/documento/contactos-dpd-educacion-ccaa.pdf" target="_blank" rel="noopener">Contactos de los delegados de protección de datos de educación de las comunidades autónomas (AEPD, PDF) (en castellà)</a></li></ul></section>
   </article>
 <article id="p-fabrica-software-agentes" class="sec-vibecoding">
@@ -140,6 +186,52 @@ if(nueva||cuenta)navigator.sendBeacon('https://bilateria.org/app/diario-ia-educa
     
     <p class="origen"><a href="https://t.me/vceduca/15543" target="_blank" rel="noopener">Llegeix la conversa original a Vibe Coding Educativo</a></p>
     <script src="../../compartir.js?v=7e10cc95" defer></script>
+    <section class="comentarios" id="comentarios" aria-labelledby="t-comentarios" hidden>
+    <h2 id="t-comentarios">Comentaris</h2>
+    <ol class="comentarios-lista" hidden></ol>
+    <p class="comentarios-aviso" hidden>Per comentar cal un <a href="https://github.com/signup" target="_blank" rel="noopener">compte gratuït de GitHub</a>. Els comentaris són públics i es desen a GitHub.</p>
+    <div class="comentarios-caja" hidden></div>
+    <script>
+    (function(){
+      var raiz=document.documentElement, sec=document.currentScript.parentNode, caja=sec.querySelector('.comentarios-caja'),
+          aviso=sec.querySelector('.comentarios-aviso'), lista=sec.querySelector('.comentarios-lista'),
+          boton=document.querySelector('.comentarios-ver'), T={"borrado": "Comentari esborrat", "mes": ["{s}, {d} de gener", "{s}, {d} de febrer", "{s}, {d} de març", "{s}, {d} d'abril", "{s}, {d} de maig", "{s}, {d} de juny", "{s}, {d} de juliol", "{s}, {d} d'agost", "{s}, {d} de setembre", "{s}, {d} d'octubre", "{s}, {d} de novembre", "{s}, {d} de desembre"], "mes_anyo": ["{s}, {d} de gener de {a}", "{s}, {d} de febrer de {a}", "{s}, {d} de març de {a}", "{s}, {d} d'abril de {a}", "{s}, {d} de maig de {a}", "{s}, {d} de juny de {a}", "{s}, {d} de juliol de {a}", "{s}, {d} d'agost de {a}", "{s}, {d} de setembre de {a}", "{s}, {d} d'octubre de {a}", "{s}, {d} de novembre de {a}", "{s}, {d} de desembre de {a}"], "dias": ["dilluns", "dimarts", "dimecres", "dijous", "divendres", "dissabte", "diumenge"]};
+      function tema(){var t=raiz.dataset.theme; return (t? t==='dark' : matchMedia('(prefers-color-scheme: dark)').matches)?'transparent_dark':'light';}
+      function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
+      function fecha(iso){
+        var d=new Date(iso), a=d.getFullYear(), p=(a===new Date().getFullYear()? T.mes : T.mes_anyo)[d.getMonth()];
+        return p.replace('{d}',d.getDate()).replace('{a}',a).replace('{s}',T.dias[(d.getDay()+6)%7])+', '+('0'+d.getHours()).slice(-2)+':'+('0'+d.getMinutes()).slice(-2);
+      }
+      function uno(c){
+        var autor=c.perfil? '<a href="'+esc(c.perfil)+'" target="_blank" rel="noopener nofollow">'+esc(c.autor)+'</a>' : esc(c.autor);
+        var h='<li class="comentario'+(c.borrado?' borrado':'')+'"><p class="comentario-quien"><span class="comentario-autor">'+autor+'</span> · <time datetime="'+esc(c.fecha)+'">'+esc(fecha(c.fecha))+'</time></p>'+
+              '<div class="comentario-texto">'+(c.borrado? '<p>'+esc(T.borrado)+'</p>' : c.html)+'</div>';
+        if(c.respuestas&&c.respuestas.length) h+='<ol class="comentario-respuestas">'+c.respuestas.map(uno).join('')+'</ol>';
+        return h+'</li>';
+      }
+      // Primero el índice de las piezas con comentarios: sin ellos, no se pide el archivo de la pieza (daría un 404) y
+      // solo queda el botón. Si falta el índice, se pide el archivo directamente, como antes
+      var clave='2026-11-30/fabrica-software-agentes';
+      function json(u){return fetch(u,{cache:'no-cache'}).then(function(r){return r.ok? r.json() : null;});}
+      json('/comentarios/indice.json').then(function(ind){
+        return ind&&ind.piezas&&ind.piezas.indexOf(clave)<0? null : json('/comentarios/'+clave+'.json');
+      }).then(function(d){
+        if(!d||!d.comentarios||!d.comentarios.length||!caja.hidden) return;
+        lista.innerHTML=d.comentarios.map(uno).join(''); lista.hidden=false; sec.hidden=false;
+        if(boton) boton.querySelector('.comentarios-n').textContent=' ('+d.comentarios.length+')';
+      }).catch(function(){});
+      if(boton) boton.addEventListener('click',function(){
+        if(!caja.hidden) return;
+        boton.setAttribute('aria-expanded','true'); sec.hidden=false; lista.hidden=true; aviso.hidden=false; caja.hidden=false;
+        var s=document.createElement('script'); s.src='https://giscus.app/client.js'; s.async=true; s.crossOrigin='anonymous';
+        s.setAttribute("data-repo","diarioiaeducativa/diarioiaeducativa.github.io");s.setAttribute("data-repo-id","R_kgDOVfWo0w");s.setAttribute("data-category","Comentarios");s.setAttribute("data-category-id","DIC_kwDOVfWo084DKlp3");s.setAttribute("data-mapping","specific");s.setAttribute("data-term","2026-11-30/fabrica-software-agentes");s.setAttribute("data-strict","1");s.setAttribute("data-reactions-enabled","0");s.setAttribute("data-emit-metadata","0");s.setAttribute("data-input-position","top");s.setAttribute("data-lang","ca");s.setAttribute("data-loading","lazy");s.setAttribute('data-theme',tema()); caja.appendChild(s);
+        // Al cambiar el tema del diario, también el de los comentarios
+        new MutationObserver(function(){var f=document.querySelector('iframe.giscus-frame');
+          if(f) f.contentWindow.postMessage({giscus:{setConfig:{theme:tema()}}},'https://giscus.app');}).observe(raiz,{attributes:true,attributeFilter:['data-theme']});
+      });
+    })();
+    </script>
+  </section>
     <section class="comprobado" aria-labelledby="comp-fabrica-software-agentes"><h2 id="comp-fabrica-software-agentes">Comprovat a</h2><ul><li><a href="https://kudmitry.com/articles/self-hosted-software-development-factory/" target="_blank" rel="noopener">Self-hosted software development factory, de Dmitry Kudryavtsev (en anglès)</a></li></ul></section>
   </article>
 <article id="p-gestor-de-patis-herramienta-de-organizac" class="sec-vibecoding">
@@ -155,6 +247,52 @@ if(nueva||cuenta)navigator.sendBeacon('https://bilateria.org/app/diario-ia-educa
     
     <p class="origen"><a href="https://vibe-coding-educativo.github.io/app_edu/" target="_blank" rel="noopener">Mira el Repositori de recursos de Vibe Coding Educativo</a></p>
     <script src="../../compartir.js?v=7e10cc95" defer></script>
+    <section class="comentarios" id="comentarios" aria-labelledby="t-comentarios" hidden>
+    <h2 id="t-comentarios">Comentaris</h2>
+    <ol class="comentarios-lista" hidden></ol>
+    <p class="comentarios-aviso" hidden>Per comentar cal un <a href="https://github.com/signup" target="_blank" rel="noopener">compte gratuït de GitHub</a>. Els comentaris són públics i es desen a GitHub.</p>
+    <div class="comentarios-caja" hidden></div>
+    <script>
+    (function(){
+      var raiz=document.documentElement, sec=document.currentScript.parentNode, caja=sec.querySelector('.comentarios-caja'),
+          aviso=sec.querySelector('.comentarios-aviso'), lista=sec.querySelector('.comentarios-lista'),
+          boton=document.querySelector('.comentarios-ver'), T={"borrado": "Comentari esborrat", "mes": ["{s}, {d} de gener", "{s}, {d} de febrer", "{s}, {d} de març", "{s}, {d} d'abril", "{s}, {d} de maig", "{s}, {d} de juny", "{s}, {d} de juliol", "{s}, {d} d'agost", "{s}, {d} de setembre", "{s}, {d} d'octubre", "{s}, {d} de novembre", "{s}, {d} de desembre"], "mes_anyo": ["{s}, {d} de gener de {a}", "{s}, {d} de febrer de {a}", "{s}, {d} de març de {a}", "{s}, {d} d'abril de {a}", "{s}, {d} de maig de {a}", "{s}, {d} de juny de {a}", "{s}, {d} de juliol de {a}", "{s}, {d} d'agost de {a}", "{s}, {d} de setembre de {a}", "{s}, {d} d'octubre de {a}", "{s}, {d} de novembre de {a}", "{s}, {d} de desembre de {a}"], "dias": ["dilluns", "dimarts", "dimecres", "dijous", "divendres", "dissabte", "diumenge"]};
+      function tema(){var t=raiz.dataset.theme; return (t? t==='dark' : matchMedia('(prefers-color-scheme: dark)').matches)?'transparent_dark':'light';}
+      function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
+      function fecha(iso){
+        var d=new Date(iso), a=d.getFullYear(), p=(a===new Date().getFullYear()? T.mes : T.mes_anyo)[d.getMonth()];
+        return p.replace('{d}',d.getDate()).replace('{a}',a).replace('{s}',T.dias[(d.getDay()+6)%7])+', '+('0'+d.getHours()).slice(-2)+':'+('0'+d.getMinutes()).slice(-2);
+      }
+      function uno(c){
+        var autor=c.perfil? '<a href="'+esc(c.perfil)+'" target="_blank" rel="noopener nofollow">'+esc(c.autor)+'</a>' : esc(c.autor);
+        var h='<li class="comentario'+(c.borrado?' borrado':'')+'"><p class="comentario-quien"><span class="comentario-autor">'+autor+'</span> · <time datetime="'+esc(c.fecha)+'">'+esc(fecha(c.fecha))+'</time></p>'+
+              '<div class="comentario-texto">'+(c.borrado? '<p>'+esc(T.borrado)+'</p>' : c.html)+'</div>';
+        if(c.respuestas&&c.respuestas.length) h+='<ol class="comentario-respuestas">'+c.respuestas.map(uno).join('')+'</ol>';
+        return h+'</li>';
+      }
+      // Primero el índice de las piezas con comentarios: sin ellos, no se pide el archivo de la pieza (daría un 404) y
+      // solo queda el botón. Si falta el índice, se pide el archivo directamente, como antes
+      var clave='2026-11-30/gestor-de-patis-herramienta-de-organizac';
+      function json(u){return fetch(u,{cache:'no-cache'}).then(function(r){return r.ok? r.json() : null;});}
+      json('/comentarios/indice.json').then(function(ind){
+        return ind&&ind.piezas&&ind.piezas.indexOf(clave)<0? null : json('/comentarios/'+clave+'.json');
+      }).then(function(d){
+        if(!d||!d.comentarios||!d.comentarios.length||!caja.hidden) return;
+        lista.innerHTML=d.comentarios.map(uno).join(''); lista.hidden=false; sec.hidden=false;
+        if(boton) boton.querySelector('.comentarios-n').textContent=' ('+d.comentarios.length+')';
+      }).catch(function(){});
+      if(boton) boton.addEventListener('click',function(){
+        if(!caja.hidden) return;
+        boton.setAttribute('aria-expanded','true'); sec.hidden=false; lista.hidden=true; aviso.hidden=false; caja.hidden=false;
+        var s=document.createElement('script'); s.src='https://giscus.app/client.js'; s.async=true; s.crossOrigin='anonymous';
+        s.setAttribute("data-repo","diarioiaeducativa/diarioiaeducativa.github.io");s.setAttribute("data-repo-id","R_kgDOVfWo0w");s.setAttribute("data-category","Comentarios");s.setAttribute("data-category-id","DIC_kwDOVfWo084DKlp3");s.setAttribute("data-mapping","specific");s.setAttribute("data-term","2026-11-30/gestor-de-patis-herramienta-de-organizac");s.setAttribute("data-strict","1");s.setAttribute("data-reactions-enabled","0");s.setAttribute("data-emit-metadata","0");s.setAttribute("data-input-position","top");s.setAttribute("data-lang","ca");s.setAttribute("data-loading","lazy");s.setAttribute('data-theme',tema()); caja.appendChild(s);
+        // Al cambiar el tema del diario, también el de los comentarios
+        new MutationObserver(function(){var f=document.querySelector('iframe.giscus-frame');
+          if(f) f.contentWindow.postMessage({giscus:{setConfig:{theme:tema()}}},'https://giscus.app');}).observe(raiz,{attributes:true,attributeFilter:['data-theme']});
+      });
+    })();
+    </script>
+  </section>
     <section class="comprobado" aria-labelledby="comp-gestor-de-patis-herramienta-de-organizac"><h2 id="comp-gestor-de-patis-herramienta-de-organizac">Comprovat a</h2><ul><li><a href="https://sites.google.com/xtec.cat/gestordepatis/p%C3%A0gina-principal?authuser=0" target="_blank" rel="noopener">Gestor de Patis (web del recurs)</a></li></ul></section>
   </article>
 <article id="p-gemini-notebook-resumenes-video" class="sec-multimedia">
@@ -189,6 +327,52 @@ if(nueva||cuenta)navigator.sendBeacon('https://bilateria.org/app/diario-ia-educa
     
     <p class="origen"><a href="https://t.me/EduMediaIAG/2147" target="_blank" rel="noopener">Llegeix la conversa original a EduMedia-IAG</a></p>
     <script src="../../compartir.js?v=7e10cc95" defer></script>
+    <section class="comentarios" id="comentarios" aria-labelledby="t-comentarios" hidden>
+    <h2 id="t-comentarios">Comentaris</h2>
+    <ol class="comentarios-lista" hidden></ol>
+    <p class="comentarios-aviso" hidden>Per comentar cal un <a href="https://github.com/signup" target="_blank" rel="noopener">compte gratuït de GitHub</a>. Els comentaris són públics i es desen a GitHub.</p>
+    <div class="comentarios-caja" hidden></div>
+    <script>
+    (function(){
+      var raiz=document.documentElement, sec=document.currentScript.parentNode, caja=sec.querySelector('.comentarios-caja'),
+          aviso=sec.querySelector('.comentarios-aviso'), lista=sec.querySelector('.comentarios-lista'),
+          boton=document.querySelector('.comentarios-ver'), T={"borrado": "Comentari esborrat", "mes": ["{s}, {d} de gener", "{s}, {d} de febrer", "{s}, {d} de març", "{s}, {d} d'abril", "{s}, {d} de maig", "{s}, {d} de juny", "{s}, {d} de juliol", "{s}, {d} d'agost", "{s}, {d} de setembre", "{s}, {d} d'octubre", "{s}, {d} de novembre", "{s}, {d} de desembre"], "mes_anyo": ["{s}, {d} de gener de {a}", "{s}, {d} de febrer de {a}", "{s}, {d} de març de {a}", "{s}, {d} d'abril de {a}", "{s}, {d} de maig de {a}", "{s}, {d} de juny de {a}", "{s}, {d} de juliol de {a}", "{s}, {d} d'agost de {a}", "{s}, {d} de setembre de {a}", "{s}, {d} d'octubre de {a}", "{s}, {d} de novembre de {a}", "{s}, {d} de desembre de {a}"], "dias": ["dilluns", "dimarts", "dimecres", "dijous", "divendres", "dissabte", "diumenge"]};
+      function tema(){var t=raiz.dataset.theme; return (t? t==='dark' : matchMedia('(prefers-color-scheme: dark)').matches)?'transparent_dark':'light';}
+      function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
+      function fecha(iso){
+        var d=new Date(iso), a=d.getFullYear(), p=(a===new Date().getFullYear()? T.mes : T.mes_anyo)[d.getMonth()];
+        return p.replace('{d}',d.getDate()).replace('{a}',a).replace('{s}',T.dias[(d.getDay()+6)%7])+', '+('0'+d.getHours()).slice(-2)+':'+('0'+d.getMinutes()).slice(-2);
+      }
+      function uno(c){
+        var autor=c.perfil? '<a href="'+esc(c.perfil)+'" target="_blank" rel="noopener nofollow">'+esc(c.autor)+'</a>' : esc(c.autor);
+        var h='<li class="comentario'+(c.borrado?' borrado':'')+'"><p class="comentario-quien"><span class="comentario-autor">'+autor+'</span> · <time datetime="'+esc(c.fecha)+'">'+esc(fecha(c.fecha))+'</time></p>'+
+              '<div class="comentario-texto">'+(c.borrado? '<p>'+esc(T.borrado)+'</p>' : c.html)+'</div>';
+        if(c.respuestas&&c.respuestas.length) h+='<ol class="comentario-respuestas">'+c.respuestas.map(uno).join('')+'</ol>';
+        return h+'</li>';
+      }
+      // Primero el índice de las piezas con comentarios: sin ellos, no se pide el archivo de la pieza (daría un 404) y
+      // solo queda el botón. Si falta el índice, se pide el archivo directamente, como antes
+      var clave='2026-11-30/gemini-notebook-resumenes-video';
+      function json(u){return fetch(u,{cache:'no-cache'}).then(function(r){return r.ok? r.json() : null;});}
+      json('/comentarios/indice.json').then(function(ind){
+        return ind&&ind.piezas&&ind.piezas.indexOf(clave)<0? null : json('/comentarios/'+clave+'.json');
+      }).then(function(d){
+        if(!d||!d.comentarios||!d.comentarios.length||!caja.hidden) return;
+        lista.innerHTML=d.comentarios.map(uno).join(''); lista.hidden=false; sec.hidden=false;
+        if(boton) boton.querySelector('.comentarios-n').textContent=' ('+d.comentarios.length+')';
+      }).catch(function(){});
+      if(boton) boton.addEventListener('click',function(){
+        if(!caja.hidden) return;
+        boton.setAttribute('aria-expanded','true'); sec.hidden=false; lista.hidden=true; aviso.hidden=false; caja.hidden=false;
+        var s=document.createElement('script'); s.src='https://giscus.app/client.js'; s.async=true; s.crossOrigin='anonymous';
+        s.setAttribute("data-repo","diarioiaeducativa/diarioiaeducativa.github.io");s.setAttribute("data-repo-id","R_kgDOVfWo0w");s.setAttribute("data-category","Comentarios");s.setAttribute("data-category-id","DIC_kwDOVfWo084DKlp3");s.setAttribute("data-mapping","specific");s.setAttribute("data-term","2026-11-30/gemini-notebook-resumenes-video");s.setAttribute("data-strict","1");s.setAttribute("data-reactions-enabled","0");s.setAttribute("data-emit-metadata","0");s.setAttribute("data-input-position","top");s.setAttribute("data-lang","ca");s.setAttribute("data-loading","lazy");s.setAttribute('data-theme',tema()); caja.appendChild(s);
+        // Al cambiar el tema del diario, también el de los comentarios
+        new MutationObserver(function(){var f=document.querySelector('iframe.giscus-frame');
+          if(f) f.contentWindow.postMessage({giscus:{setConfig:{theme:tema()}}},'https://giscus.app');}).observe(raiz,{attributes:true,attributeFilter:['data-theme']});
+      });
+    })();
+    </script>
+  </section>
     <section class="comprobado" aria-labelledby="comp-gemini-notebook-resumenes-video"><h2 id="comp-gemini-notebook-resumenes-video">Comprovat a</h2><ul><li><a href="https://notebook.google.com/" target="_blank" rel="noopener">Gemini Notebook</a></li><li><a href="https://support.google.com/gemininotebook/answer/16454555?hl=es" target="_blank" rel="noopener">Generar resúmenes de vídeo en Gemini Notebook (ayuda de Google) (en castellà)</a></li><li><a href="https://edu.google.com/intl/ALL_es/ai-gemini-notebook/" target="_blank" rel="noopener">Gemini Notebook en Google for Education (en castellà)</a></li></ul></section>
   </article>
 <article id="p-gems-diez-archivos-habilidades" class="sec-hace-un-ano">
@@ -204,6 +388,52 @@ if(nueva||cuenta)navigator.sendBeacon('https://bilateria.org/app/diario-ia-educa
     
     <p class="origen"><a href="https://t.me/vceduca/7048" target="_blank" rel="noopener">Llegeix la conversa original a Vibe Coding Educativo</a></p>
     <script src="../../compartir.js?v=7e10cc95" defer></script>
+    <section class="comentarios" id="comentarios" aria-labelledby="t-comentarios" hidden>
+    <h2 id="t-comentarios">Comentaris</h2>
+    <ol class="comentarios-lista" hidden></ol>
+    <p class="comentarios-aviso" hidden>Per comentar cal un <a href="https://github.com/signup" target="_blank" rel="noopener">compte gratuït de GitHub</a>. Els comentaris són públics i es desen a GitHub.</p>
+    <div class="comentarios-caja" hidden></div>
+    <script>
+    (function(){
+      var raiz=document.documentElement, sec=document.currentScript.parentNode, caja=sec.querySelector('.comentarios-caja'),
+          aviso=sec.querySelector('.comentarios-aviso'), lista=sec.querySelector('.comentarios-lista'),
+          boton=document.querySelector('.comentarios-ver'), T={"borrado": "Comentari esborrat", "mes": ["{s}, {d} de gener", "{s}, {d} de febrer", "{s}, {d} de març", "{s}, {d} d'abril", "{s}, {d} de maig", "{s}, {d} de juny", "{s}, {d} de juliol", "{s}, {d} d'agost", "{s}, {d} de setembre", "{s}, {d} d'octubre", "{s}, {d} de novembre", "{s}, {d} de desembre"], "mes_anyo": ["{s}, {d} de gener de {a}", "{s}, {d} de febrer de {a}", "{s}, {d} de març de {a}", "{s}, {d} d'abril de {a}", "{s}, {d} de maig de {a}", "{s}, {d} de juny de {a}", "{s}, {d} de juliol de {a}", "{s}, {d} d'agost de {a}", "{s}, {d} de setembre de {a}", "{s}, {d} d'octubre de {a}", "{s}, {d} de novembre de {a}", "{s}, {d} de desembre de {a}"], "dias": ["dilluns", "dimarts", "dimecres", "dijous", "divendres", "dissabte", "diumenge"]};
+      function tema(){var t=raiz.dataset.theme; return (t? t==='dark' : matchMedia('(prefers-color-scheme: dark)').matches)?'transparent_dark':'light';}
+      function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
+      function fecha(iso){
+        var d=new Date(iso), a=d.getFullYear(), p=(a===new Date().getFullYear()? T.mes : T.mes_anyo)[d.getMonth()];
+        return p.replace('{d}',d.getDate()).replace('{a}',a).replace('{s}',T.dias[(d.getDay()+6)%7])+', '+('0'+d.getHours()).slice(-2)+':'+('0'+d.getMinutes()).slice(-2);
+      }
+      function uno(c){
+        var autor=c.perfil? '<a href="'+esc(c.perfil)+'" target="_blank" rel="noopener nofollow">'+esc(c.autor)+'</a>' : esc(c.autor);
+        var h='<li class="comentario'+(c.borrado?' borrado':'')+'"><p class="comentario-quien"><span class="comentario-autor">'+autor+'</span> · <time datetime="'+esc(c.fecha)+'">'+esc(fecha(c.fecha))+'</time></p>'+
+              '<div class="comentario-texto">'+(c.borrado? '<p>'+esc(T.borrado)+'</p>' : c.html)+'</div>';
+        if(c.respuestas&&c.respuestas.length) h+='<ol class="comentario-respuestas">'+c.respuestas.map(uno).join('')+'</ol>';
+        return h+'</li>';
+      }
+      // Primero el índice de las piezas con comentarios: sin ellos, no se pide el archivo de la pieza (daría un 404) y
+      // solo queda el botón. Si falta el índice, se pide el archivo directamente, como antes
+      var clave='2026-11-30/gems-diez-archivos-habilidades';
+      function json(u){return fetch(u,{cache:'no-cache'}).then(function(r){return r.ok? r.json() : null;});}
+      json('/comentarios/indice.json').then(function(ind){
+        return ind&&ind.piezas&&ind.piezas.indexOf(clave)<0? null : json('/comentarios/'+clave+'.json');
+      }).then(function(d){
+        if(!d||!d.comentarios||!d.comentarios.length||!caja.hidden) return;
+        lista.innerHTML=d.comentarios.map(uno).join(''); lista.hidden=false; sec.hidden=false;
+        if(boton) boton.querySelector('.comentarios-n').textContent=' ('+d.comentarios.length+')';
+      }).catch(function(){});
+      if(boton) boton.addEventListener('click',function(){
+        if(!caja.hidden) return;
+        boton.setAttribute('aria-expanded','true'); sec.hidden=false; lista.hidden=true; aviso.hidden=false; caja.hidden=false;
+        var s=document.createElement('script'); s.src='https://giscus.app/client.js'; s.async=true; s.crossOrigin='anonymous';
+        s.setAttribute("data-repo","diarioiaeducativa/diarioiaeducativa.github.io");s.setAttribute("data-repo-id","R_kgDOVfWo0w");s.setAttribute("data-category","Comentarios");s.setAttribute("data-category-id","DIC_kwDOVfWo084DKlp3");s.setAttribute("data-mapping","specific");s.setAttribute("data-term","2026-11-30/gems-diez-archivos-habilidades");s.setAttribute("data-strict","1");s.setAttribute("data-reactions-enabled","0");s.setAttribute("data-emit-metadata","0");s.setAttribute("data-input-position","top");s.setAttribute("data-lang","ca");s.setAttribute("data-loading","lazy");s.setAttribute('data-theme',tema()); caja.appendChild(s);
+        // Al cambiar el tema del diario, también el de los comentarios
+        new MutationObserver(function(){var f=document.querySelector('iframe.giscus-frame');
+          if(f) f.contentWindow.postMessage({giscus:{setConfig:{theme:tema()}}},'https://giscus.app');}).observe(raiz,{attributes:true,attributeFilter:['data-theme']});
+      });
+    })();
+    </script>
+  </section>
     <section class="comprobado" aria-labelledby="comp-gems-diez-archivos-habilidades"><h2 id="comp-gems-diez-archivos-habilidades">Comprovat a</h2><ul><li><a href="https://blog.google/products-and-platforms/products/gemini/automate-tasks-with-skills/" target="_blank" rel="noopener">Let skills in Gemini tackle your most repetitive tasks (Google, 30-09-2026) (en anglès)</a></li><li><a href="https://support.google.com/gemini/answer/18560919?hl=es" target="_blank" rel="noopener">Transició de Gems a habilitats (Ajuda de Gemini) (en castellà)</a></li><li><a href="https://workspaceupdates.googleblog.com/2026/11/share-skills-add-files-from-Drive-Notebook-Photos-to-skills-Gemini-app.html" target="_blank" rel="noopener">Share skills and add files from Drive, Gemini Notebook and Photos to skills in the Gemini app (Google Workspace Updates, 16-11-2026) (en anglès)</a></li><li><a href="https://workspaceupdates.googleblog.com/2024/11/upload-google-docs-and-other-file-types-to-gems.html" target="_blank" rel="noopener">Upload Google Docs and other file types to Gems (Google Workspace Updates, 12-11-2024) (en anglès)</a></li></ul></section>
   </article>
 <section class="vineta sec-vineta" aria-labelledby="t-vineta-2026-11-30">
