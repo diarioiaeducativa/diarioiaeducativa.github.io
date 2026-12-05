@@ -9,6 +9,15 @@
   <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Diario de IA Educativa · Vibe coding</title><link>https://diarioiaeducativa.github.io/gl/</link></image>
   <item>
+    <title>CodiAula xera actividades de robótica e programación coa súa rúbrica e adaptacións</title>
+    <link>https://diarioiaeducativa.github.io/gl/2026-12-04/codiaula-robotica.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/gl/2026-12-04/codiaula-robotica.html</guid>
+    <pubDate>Sat, 05 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>A web, en catalán, está pensada para primaria e prepáraas a partir duns poucos datos que elixe cada docente.</description>
+    <media:content url="https://diarioiaeducativa.github.io/gl/ilustraciones/2026-12-04-codiaula-robotica.svg" medium="image" type="image/svg+xml"><media:description>Unha persoa coa etiqueta «Docente escolle» envía os seus datos a unhas chispas coa etiqueta «CodiAula», das que saen tres resultados: un documento coa etiqueta «Actividade», unha folla de avaliación coa etiqueta «Rúbrica» e un grupo de persoas coa etiqueta «Adaptación DUA».</media:description></media:content>
+  </item>
+  <item>
     <title>Un xestor de proxectos e tarefas garda os datos en arquivos do propio dispositivo</title>
     <link>https://diarioiaeducativa.github.io/gl/2026-12-03/gestor-de-proyectos.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/gl/2026-12-03/gestor-de-proyectos.html</guid>
@@ -446,15 +455,6 @@
     <category>Vibe coding</category>
     <description>Calendari, creado por José Luis Miralles Bono coa axuda de Claude, permite montar o calendario escolar dun centro desde o navegador, partindo do oficial valenciano ou desde cero.</description>
     <media:content url="https://diarioiaeducativa.github.io/capturas/2026-11-08-calendari-planificador-de-curso.jpg" medium="image" type="image/png"><media:description>Pantalla de inicio de Calendari con catro tarxetas: calendario oficial da Comunitat Valenciana, crear calendario novo, importar desde ficheiro e ver calendarios publicados.</media:description></media:content>
-  </item>
-  <item>
-    <title>Holmio converte a táboa periódica nun xogo diario de detectives</title>
-    <link>https://diarioiaeducativa.github.io/gl/2026-11-07/holmio-juego-quimica.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/gl/2026-11-07/holmio-juego-quimica.html</guid>
-    <pubDate>Sun, 08 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>Cada día hai un caso novo con 118 sospeitosos, os elementos químicos, e seis acusacións para dar co culpable; segundo o seu autor, non require rexistro.</description>
-    <media:content url="https://diarioiaeducativa.github.io/gl/ilustraciones/2026-11-07-holmio-juego-quimica.svg" medium="image" type="image/svg+xml"><media:description>Unha cuadrícula de caselas que imita a táboa periódica, co rótulo «Caso do día» enriba e «Un caso por elemento» debaixo; unha lupa azul sinala unha casela. Á dereita, seis círculos, un cunha cruz vermella, co rótulo «6 acusacións».</media:description></media:content>
   </item>
 </channel>
 </rss>

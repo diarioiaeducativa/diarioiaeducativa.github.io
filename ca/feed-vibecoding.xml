@@ -9,6 +9,15 @@
   <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Diari d&#x27;IA Educativa · Vibe coding</title><link>https://diarioiaeducativa.github.io/ca/</link></image>
   <item>
+    <title>CodiAula genera activitats de robòtica i programació amb la seva rúbrica i adaptacions</title>
+    <link>https://diarioiaeducativa.github.io/ca/2026-12-04/codiaula-robotica.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-04/codiaula-robotica.html</guid>
+    <pubDate>Sat, 05 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>El web, en català, està pensat per a primària i les prepara a partir d&#x27;unes poques dades que tria cada docent.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-12-04-codiaula-robotica.svg" medium="image" type="image/svg+xml"><media:description>Una persona amb el rètol «Docent tria» envia les seves dades a unes espurnes amb el rètol «CodiAula», de les quals surten tres resultats: un document amb el rètol «Activitat», un full d&#x27;avaluació amb el rètol «Rúbrica» i un grup de persones amb el rètol «Adaptació DUA».</media:description></media:content>
+  </item>
+  <item>
     <title>Un gestor de projectes i tasques desa les dades en arxius del mateix dispositiu</title>
     <link>https://diarioiaeducativa.github.io/ca/2026-12-03/gestor-de-proyectos.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-03/gestor-de-proyectos.html</guid>
@@ -446,15 +455,6 @@
     <category>Vibe coding</category>
     <description>Xifres i Lletres entrena lèxic i càlcul mental per edats; Aula d&#x27;Acollida Digital ofereix suport lingüístic inicial.</description>
     <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-11-09-xifres-i-lletres-acollida.svg" medium="image" type="image/svg+xml"><media:description>Dos panells: a l&#x27;esquerra, una calculadora i tres caselles amb el rètol «Xifres i Lletres»; a la dreta, una icona de traducció amb el rètol «Aula d&#x27;Acollida»; a sota, un requadre de traços discontinus amb el rètol «Codi obert».</media:description></media:content>
-  </item>
-  <item>
-    <title>Una web difon el belsetà, varietat aragonesa en perill, amb jocs i fitxes d&#x27;aula</title>
-    <link>https://diarioiaeducativa.github.io/ca/2026-11-09/belsetan-lengua-aragonesa.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-11-09/belsetan-lengua-aragonesa.html</guid>
-    <pubDate>Tue, 10 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>«El aprendiz del pastor» reuneix història, textos, jocs i materials didàctics sobre la llengua de la vall de Bielsa.</description>
-    <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-11-09-belsetan-lengua-aragonesa.svg" medium="image" type="image/svg+xml"><media:description>Una muntanya amb el rètol «Vall de Bielsa» porta a un llibre obert amb el rètol «Belsetán», del qual surten dues fletxes: una a uns daus amb el rètol «Jocs» i una altra a un document amb el rètol «Fitxes».</media:description></media:content>
   </item>
 </channel>
 </rss>

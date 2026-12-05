@@ -9,6 +9,59 @@
   <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Diario de IA Educativa</title><link>https://diarioiaeducativa.github.io/</link></image>
   <item>
+    <title>Docentes debaten si la IA puede corregir exámenes y qué exige la normativa europea</title>
+    <link>https://diarioiaeducativa.github.io/2026-12-04/ia-corregir-examenes.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-04/ia-corregir-examenes.html</guid>
+    <pubDate>Sat, 05 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Debates</category>
+    <description>Un vídeo sobre una máquina china que corrige deberes escritos a mano abre la discusión. Una de las posturas sostiene que la IA puede corregir respuestas cerradas, pero que, si pone la nota a respuestas abiertas, hacen falta autorización y revisión.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-12-04-ia-corregir-examenes.svg" medium="image" type="image/svg+xml"><media:description>Esquema en dos filas. Arriba, una hoja de test con la etiqueta «Respuesta cerrada» lleva con una flecha a una insignia de verificación con la etiqueta «Automática». Abajo, una hoja escrita con la etiqueta «Respuesta abierta» pasa por una lupa con la etiqueta «Alto riesgo» y llega a una persona con la etiqueta «Revisión humana».</media:description></media:content>
+  </item>
+  <item>
+    <title>Declarar el uso de IA: dos casos recientes reabren la discusión entre docentes</title>
+    <link>https://diarioiaeducativa.github.io/2026-12-04/declarar-uso-ia-debate.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-04/declarar-uso-ia-debate.html</guid>
+    <pubDate>Sat, 05 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Debates</category>
+    <description>Un blog sostiene que, por ahora, conviene explicar siempre cómo se ha usado la IA; en un grupo de docentes se debate dónde está el límite.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-12-04-declarar-uso-ia-debate.svg" medium="image" type="image/svg+xml"><media:description>Esquema en dos filas. Arriba, un texto con la etiqueta «Uso declarado» pasa ante un ojo lector y termina en una insignia de verificación con la etiqueta «Confianza». Abajo, un texto con la etiqueta «Uso sin declarar» pasa ante el ojo y termina en una cruz roja con la etiqueta «Confianza rota».</media:description></media:content>
+  </item>
+  <item>
+    <title>CodiAula genera actividades de robótica y programación con su rúbrica y adaptaciones</title>
+    <link>https://diarioiaeducativa.github.io/2026-12-04/codiaula-robotica.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-04/codiaula-robotica.html</guid>
+    <pubDate>Sat, 05 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>La web, en catalán, está pensada para Primaria y las prepara a partir de unos pocos datos que elige cada docente.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-12-04-codiaula-robotica.svg" medium="image" type="image/svg+xml"><media:description>Una persona con la etiqueta «Docente elige» envía sus datos a unas chispas con la etiqueta «CodiAula», de las que salen tres resultados: un documento con la etiqueta «Actividad», una hoja de evaluación con la etiqueta «Rúbrica» y un grupo de personas con la etiqueta «Adaptación DUA».</media:description></media:content>
+  </item>
+  <item>
+    <title>ElevenLabs graba 100 horas de cretense para que su IA de voz reconozca este dialecto</title>
+    <link>https://diarioiaeducativa.github.io/2026-12-04/elevenlabs-cretense.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-04/elevenlabs-cretense.html</guid>
+    <pubDate>Sat, 05 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Multimedia</category>
+    <description>El proyecto de la empresa, con un centro de investigación griego, busca que las personas que hablan cretense puedan recibir ayuda en su dialecto.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-12-04-elevenlabs-cretense.svg" medium="image" type="image/svg+xml"><media:description>Esquema en dos filas. Arriba, un micrófono con la etiqueta «Habla cretense» lleva a una onda de sonido con la etiqueta «100 horas» y a un símbolo de idiomas con la etiqueta «Voz de IA». Abajo, un edificio público con la etiqueta «Servicios públicos» y un candado abierto con la etiqueta «Datos abiertos».</media:description></media:content>
+  </item>
+  <item>
+    <title>Firebase chocaba con las cuentas educativas; Firebase Studio cierra en marzo de 2027</title>
+    <link>https://diarioiaeducativa.github.io/2026-12-04/firebase-studio-cuentas-educativas.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-04/firebase-studio-cuentas-educativas.html</guid>
+    <pubDate>Sat, 05 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Hace un año</category>
+    <description>En diciembre de 2025, usar Firebase con una cuenta educativa chocaba con los permisos de Google Cloud. Un año después, Firebase Studio, el entorno de Google para crear aplicaciones con IA, no admite proyectos nuevos y cerrará en marzo de 2027.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-12-04-firebase-studio-cuentas-educativas.svg" medium="image" type="image/svg+xml"><media:description>Díptico partido por una línea vertical. Izquierda, «Dic. 2025»: una ventana de aplicación con una flecha hacia un candado y el rótulo «Sin acceso». Derecha, «Hoy»: la misma ventana con una flecha hacia un calendario tachado y el rótulo «Cierra en 2027».</media:description></media:content>
+  </item>
+  <item>
+    <title>Familias de ocho estados de EE.</title>
+    <link>https://diarioiaeducativa.github.io/2026-12-04/breve-1.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-04/breve-1.html</guid>
+    <pubDate>Sat, 05 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Breves</category>
+    <description>Familias de ocho estados de EE. UU. han presentado una demanda colectiva contra Google por integrar sus herramientas de IA en las escuelas. Según Fortune, Google dice que revisará las alegaciones y que sus cambios dan «más opciones» a los centros. El asunto sigue la línea de lo que ya publicó el diario sobre Chicago.</description>
+  </item>
+  <item>
     <title>Google presenta Gemini 4 Live y Live Translate, modelos de voz y de traducción en directo</title>
     <link>https://diarioiaeducativa.github.io/2026-12-03/gemini4-live-translate.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-03/gemini4-live-translate.html</guid>
@@ -828,60 +881,6 @@
     <pubDate>Sun, 22 Nov 2026 06:00:00 +0000</pubDate>
     <category>Breves</category>
     <description>Google DeepMind ofrece, en inglés, una guía interactiva que explica con su modelo Gemma 4 cómo un modelo de lenguaje, el tipo de programa que hay detrás de ChatGPT, genera a partir de un texto el fragmento que viene a continuación. Recorre cinco etapas, desde dividir el texto hasta el formato de chat.</description>
-  </item>
-  <item>
-    <title>El Consejo de la UE aprueba conclusiones sobre las competencias de la ciudadanía en IA</title>
-    <link>https://diarioiaeducativa.github.io/2026-11-20/consejo-ue-competencias-ia.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-11-20/consejo-ue-competencias-ia.html</guid>
-    <pubDate>Sat, 21 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Instituciones y empresas</category>
-    <description>Los Estados miembros respaldan que las personas de cualquier edad aprendan a usar la inteligencia artificial con criterio y de forma responsable. Son orientaciones políticas, no una norma que obligue a los centros.</description>
-    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-11-20-consejo-ue-competencias-ia.svg" medium="image" type="image/svg+xml"><media:description>Esquema de tres escalones unidos por flechas: un edificio con columnas, «Marco europeo»; una bandera, «Cada Estado»; y un libro abierto, «Aulas». La flecha roja punteada entre los dos últimos lleva el rótulo «Solo orientación».</media:description></media:content>
-  </item>
-  <item>
-    <title>Chicago estudia qué hacer si Google retira su buscador a los distritos que rechazan su IA</title>
-    <link>https://diarioiaeducativa.github.io/2026-11-20/google-distritos-ia-buscador.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-11-20/google-distritos-ia-buscador.html</guid>
-    <pubDate>Sat, 21 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Instituciones y empresas</category>
-    <description>Según el Chicago Sun-Times, Google avisa de que los distritos escolares que no permitan sus herramientas de IA perderán el acceso al buscador el año próximo.</description>
-    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-11-20-google-distritos-ia-buscador.svg" medium="image" type="image/svg+xml"><media:description>Un edificio, «Distrito», con una flecha rotulada «Rechaza la IA» que apunta a una lupa tachada con un círculo rojo, «Buscador», y debajo la pregunta «¿Sin acceso?».</media:description></media:content>
-  </item>
-  <item>
-    <title>Un puzle de trenes en catalán para planificar maniobras, nuevo en el repositorio</title>
-    <link>https://diarioiaeducativa.github.io/2026-11-20/semana-del-repositorio.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-11-20/semana-del-repositorio.html</guid>
-    <pubDate>Sat, 21 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>El Repositorio de recursos de Vibe Coding Educativo suma en la semana que termina el 20 de noviembre ocho recursos: uno se presenta aquí y siete ya tuvieron su artículo.</description>
-    <media:content url="https://diarioiaeducativa.github.io/capturas/2026-11-20-maniobres-cada-moviment-compta.jpg" medium="image" type="image/png"><media:description>Pantalla de bienvenida del juego sobre un tablero de vías con vagones numerados de colores, con un campo para escribir el nombre de jugador.</media:description></media:content>
-  </item>
-  <item>
-    <title>El Manchester Animation Festival no aceptará películas hechas con IA generativa desde 2027</title>
-    <link>https://diarioiaeducativa.github.io/2026-11-20/manchester-festival-sin-ia.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-11-20/manchester-festival-sin-ia.html</guid>
-    <pubDate>Sat, 21 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Multimedia</category>
-    <description>El festival británico lo anunció el 13 de noviembre junto con sus premios de este año. Su director lo presenta como una forma de respaldar a los artistas de la animación.</description>
-    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-11-20-manchester-festival-sin-ia.svg" medium="image" type="image/svg+xml"><media:description>Una claqueta de cine, «Película con IA», con una flecha rotulada «Desde 2027» cortada por una barra roja que no llega al edificio con columnas, «Festival».</media:description></media:content>
-  </item>
-  <item>
-    <title>Trama añade lecturas agrupadas por «universos» y versiones de distinta dificultad</title>
-    <link>https://diarioiaeducativa.github.io/2026-11-20/trama-universos-variantes.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-11-20/trama-universos-variantes.html</guid>
-    <pubDate>Sat, 21 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>El catálogo de comprensión lectora permite elegir lecturas que comparten un mismo mundo y versiones del mismo texto con distinto nivel. Su autor pide ayuda para traducirlo al gallego, al euskera y al aranés.</description>
-    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-11-20-trama-universos-variantes.svg" medium="image" type="image/svg+xml"><media:description>A la izquierda, tres libros abiertos dentro de un círculo punteado, «Universo»; a la derecha, tres hojas apiladas con líneas de texto de distinta longitud, «Variantes».</media:description></media:content>
-  </item>
-  <item>
-    <title>Del 9 % al 36 % en física de investigación: la IA aún falla casi dos de cada tres</title>
-    <link>https://diarioiaeducativa.github.io/2026-11-20/critpt-fisica-investigacion-modelos.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-11-20/critpt-fisica-investigacion-modelos.html</guid>
-    <pubDate>Sat, 21 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Hace un año</category>
-    <description>En noviembre de 2025 se estrenaba una evaluación con problemas inéditos de física en la que ningún modelo de IA llegaba al 10 %. Un año después, el mejor resultado roza el 36 %.</description>
-    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-11-20-critpt-fisica-investigacion-modelos.svg" medium="image" type="image/svg+xml"><media:description>Díptico en dos mitades. A la izquierda, rotulada «Nov. 2025», una hoja de tres retos de física con los tres marcados con una cruz y el rótulo «Falla casi todo». A la derecha, rotulada «Hoy», la misma hoja con el primer reto resuelto, con una marca azul, y los otros dos aún con cruz, con el rótulo «Aún falla mucho».</media:description></media:content>
   </item>
 </channel>
 </rss>

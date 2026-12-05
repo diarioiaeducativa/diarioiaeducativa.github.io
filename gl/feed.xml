@@ -9,6 +9,59 @@
   <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Diario de IA Educativa</title><link>https://diarioiaeducativa.github.io/gl/</link></image>
   <item>
+    <title>Docentes debaten se a IA pode corrixir exames e que esixe a normativa europea</title>
+    <link>https://diarioiaeducativa.github.io/gl/2026-12-04/ia-corregir-examenes.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/gl/2026-12-04/ia-corregir-examenes.html</guid>
+    <pubDate>Sat, 05 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Debates</category>
+    <description>Un vídeo sobre unha máquina chinesa que corrixe deberes escritos a man abre a discusión. Unha das posturas sostén que a IA pode corrixir respostas pechadas, pero que, se pon a nota a respostas abertas, fan falta autorización e revisión.</description>
+    <media:content url="https://diarioiaeducativa.github.io/gl/ilustraciones/2026-12-04-ia-corregir-examenes.svg" medium="image" type="image/svg+xml"><media:description>Esquema en dúas filas. Arriba, unha folla de test coa etiqueta «Resposta pechada» leva cunha frecha a unha insignia de verificación coa etiqueta «Automática». Abaixo, unha folla escrita coa etiqueta «Resposta aberta» pasa por unha lupa coa etiqueta «Risco alto» e chega a unha persoa coa etiqueta «Revisión humana».</media:description></media:content>
+  </item>
+  <item>
+    <title>Declarar o uso de IA: dous casos recentes reabren a discusión entre docentes</title>
+    <link>https://diarioiaeducativa.github.io/gl/2026-12-04/declarar-uso-ia-debate.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/gl/2026-12-04/declarar-uso-ia-debate.html</guid>
+    <pubDate>Sat, 05 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Debates</category>
+    <description>Un blog sostén que, polo de agora, convén explicar sempre como se usou a IA; nun grupo de docentes debátese onde está o límite.</description>
+    <media:content url="https://diarioiaeducativa.github.io/gl/ilustraciones/2026-12-04-declarar-uso-ia-debate.svg" medium="image" type="image/svg+xml"><media:description>Esquema en dúas filas. Arriba, un texto coa etiqueta «Uso declarado» pasa ante un ollo lector e remata nunha insignia de verificación coa etiqueta «Confianza». Abaixo, un texto coa etiqueta «Uso sen declarar» pasa ante o ollo e remata nunha cruz vermella coa etiqueta «Confianza rota».</media:description></media:content>
+  </item>
+  <item>
+    <title>CodiAula xera actividades de robótica e programación coa súa rúbrica e adaptacións</title>
+    <link>https://diarioiaeducativa.github.io/gl/2026-12-04/codiaula-robotica.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/gl/2026-12-04/codiaula-robotica.html</guid>
+    <pubDate>Sat, 05 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>A web, en catalán, está pensada para primaria e prepáraas a partir duns poucos datos que elixe cada docente.</description>
+    <media:content url="https://diarioiaeducativa.github.io/gl/ilustraciones/2026-12-04-codiaula-robotica.svg" medium="image" type="image/svg+xml"><media:description>Unha persoa coa etiqueta «Docente escolle» envía os seus datos a unhas chispas coa etiqueta «CodiAula», das que saen tres resultados: un documento coa etiqueta «Actividade», unha folla de avaliación coa etiqueta «Rúbrica» e un grupo de persoas coa etiqueta «Adaptación DUA».</media:description></media:content>
+  </item>
+  <item>
+    <title>ElevenLabs grava 100 horas de cretense para que a súa IA de voz recoñeza este dialecto</title>
+    <link>https://diarioiaeducativa.github.io/gl/2026-12-04/elevenlabs-cretense.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/gl/2026-12-04/elevenlabs-cretense.html</guid>
+    <pubDate>Sat, 05 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Multimedia</category>
+    <description>O proxecto da empresa, cun centro de investigación grego, busca que as persoas que falan cretense poidan recibir axuda no seu dialecto.</description>
+    <media:content url="https://diarioiaeducativa.github.io/gl/ilustraciones/2026-12-04-elevenlabs-cretense.svg" medium="image" type="image/svg+xml"><media:description>Esquema en dúas filas. Arriba, un micrófono coa etiqueta «Fala cretense» leva a unha onda de son coa etiqueta «100 horas» e a un símbolo de idiomas coa etiqueta «Voz de IA». Abaixo, un edificio público coa etiqueta «Servizos públicos» e un cadeado aberto coa etiqueta «Datos abertos».</media:description></media:content>
+  </item>
+  <item>
+    <title>Firebase chocaba coas contas educativas; Firebase Studio pecha en marzo de 2027</title>
+    <link>https://diarioiaeducativa.github.io/gl/2026-12-04/firebase-studio-cuentas-educativas.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/gl/2026-12-04/firebase-studio-cuentas-educativas.html</guid>
+    <pubDate>Sat, 05 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Hai un ano</category>
+    <description>En decembro de 2025, usar Firebase cunha conta educativa chocaba cos permisos de Google Cloud. Un ano despois, Firebase Studio, o contorno de Google para crear aplicacións con IA, non admite proxectos novos e pechará en marzo de 2027.</description>
+    <media:content url="https://diarioiaeducativa.github.io/gl/ilustraciones/2026-12-04-firebase-studio-cuentas-educativas.svg" medium="image" type="image/svg+xml"><media:description>Díptico partido por unha liña vertical. Á esquerda, «Dec. 2025»: unha xanela de aplicación cunha frecha cara a un cadeado e o rótulo «Sen acceso». Á dereita, «Hoxe»: a mesma xanela cunha frecha cara a un calendario riscado e o rótulo «Pecha en 2027».</media:description></media:content>
+  </item>
+  <item>
+    <title>Familias de oito estados dos EUA presentaron unha demanda colectiva contra Google por integrar as súas…</title>
+    <link>https://diarioiaeducativa.github.io/gl/2026-12-04/breve-1.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/gl/2026-12-04/breve-1.html</guid>
+    <pubDate>Sat, 05 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Breves</category>
+    <description>Familias de oito estados dos EUA presentaron unha demanda colectiva contra Google por integrar as súas ferramentas de IA nas escolas. Segundo Fortune, Google di que revisará as alegacións e que os seus cambios dan «máis opcións» aos centros. O asunto segue a liña do que xa publicou o diario sobre Chicago.</description>
+  </item>
+  <item>
     <title>Google presenta Gemini 4 Live e Live Translate, modelos de voz e de tradución en directo</title>
     <link>https://diarioiaeducativa.github.io/gl/2026-12-03/gemini4-live-translate.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/gl/2026-12-03/gemini4-live-translate.html</guid>
@@ -832,59 +885,6 @@
     <category>Biblioteca</category>
     <description>O Goberno canadense puxo en marcha, co instituto Amii, unha iniciativa nacional de alfabetización en IA con tres vías de formación, unha delas aínda por lanzar. O documento compartido na biblioteca preséntaa e sinálalle carencias.</description>
     <media:content url="https://diarioiaeducativa.github.io/gl/ilustraciones/2026-11-19-canada-alfabetizacion-ia.svg" medium="image" type="image/svg+xml"><media:description>Esquema: un recadro á esquerda, «Alfabetización IA», do que saen tres camiños cunha icona cada un: un birrete co rótulo «Estudantes», un encerado con «Docentes» e un grupo de persoas con «Cidadanía»; baixo este último, unha liña descontinua co rótulo «Por lanzar».</media:description></media:content>
-  </item>
-  <item>
-    <title>O debate de 1994 entre Clark e Kozma serve para ler os estudos de Stanford sobre IA</title>
-    <link>https://diarioiaeducativa.github.io/gl/2026-11-19/clark-kozma-medios-aprendizaje.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/gl/2026-11-19/clark-kozma-medios-aprendizaje.html</guid>
-    <pubDate>Fri, 20 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Debates</category>
-    <description>Unha discusión académica sobre se a tecnoloxía inflúe na aprendizaxe ou só importa o método, lembrada no grupo a propósito da revisión de Stanford.</description>
-    <media:content url="https://diarioiaeducativa.github.io/gl/ilustraciones/2026-11-19-clark-kozma-medios-aprendizaje.svg" medium="image" type="image/svg+xml"><media:description>Debuxo dividido en dúas metades. Á esquerda, un paquete rotulado «Método» sobre un camión rotulado «Medio», co nome «Clark»: o medio só transporta o método. Á dereita, dous círculos que se solapan, co nome «Kozma»: medio e método non se separan.</media:description></media:content>
-  </item>
-  <item>
-    <title>Un diario reflexivo docente con IA plantexa se o asistente apoia ou substitúe o criterio</title>
-    <link>https://diarioiaeducativa.github.io/gl/2026-11-19/diario-reflexivo-docente-ia.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/gl/2026-11-19/diario-reflexivo-docente-ia.html</guid>
-    <pubDate>Fri, 20 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Debates</category>
-    <description>Un traballo de fin de máster propón ditar despois de cada clase e que un asistente ordene o texto e devolva preguntas; o grupo discute se iso debilita o criterio.</description>
-    <media:content url="https://diarioiaeducativa.github.io/gl/ilustraciones/2026-11-19-diario-reflexivo-docente-ia.svg" medium="image" type="image/svg+xml"><media:description>Un micrófono rotulado «Dictado» leva a un documento rotulado «Síntese» e a un globo cun signo de interrogación rotulado «Preguntas». Unha frecha baixa do documento a un recadro rotulado «Decide o docente».</media:description></media:content>
-  </item>
-  <item>
-    <title>ChatGPT gratis para docentes só en Estados Unidos: un ano despois, a fronteira segue</title>
-    <link>https://diarioiaeducativa.github.io/gl/2026-11-19/chatgpt-for-teachers-solo-estados-unidos.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/gl/2026-11-19/chatgpt-for-teachers-solo-estados-unidos.html</guid>
-    <pubDate>Fri, 20 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Hai un ano</category>
-    <description>En novembro de 2025, OpenAI estreaba ChatGPT for Teachers e o profesorado español preguntábase se chegaría. Un ano despois creceu nas escolas de Estados Unidos, pero non cruzou o océano.</description>
-    <media:content url="https://diarioiaeducativa.github.io/gl/ilustraciones/2026-11-19-chatgpt-for-teachers-solo-estados-unidos.svg" medium="image" type="image/svg+xml"><media:description>Díptico. Á esquerda, «Nov. 2025»: un globo terráqueo cunha soa chincheta sobre «EUA» e debaixo un cadeado pechado. Á dereita, «Hoxe»: o mesmo globo con tres chinchetas azuis sobre «EUA» e o cadeado segue pechado, xunto ao rótulo «España».</media:description></media:content>
-  </item>
-  <item>
-    <title>Eduvers, a plataforma de simulacións que o diario presentou o 12 de novembro, xa ten en liña «Laboratorio…</title>
-    <link>https://diarioiaeducativa.github.io/gl/2026-11-19/breve-1.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/gl/2026-11-19/breve-1.html</guid>
-    <pubDate>Fri, 20 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Breves</category>
-    <description>Eduvers, a plataforma de simulacións que o diario presentou o 12 de novembro, xa ten en liña «Laboratorio XR: Ensayo a la llama» e unha simulación do ollo humano. A páxina non explica que requisitos ten o laboratorio nin indica quen o fai.</description>
-  </item>
-  <item>
-    <title>Stanford reúne 52 estudos causais sobre IA na escola e ve resultados desiguais</title>
-    <link>https://diarioiaeducativa.github.io/gl/2026-11-18/stanford-evidencia-ia-escuela.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/gl/2026-11-18/stanford-evidencia-ia-escuela.html</guid>
-    <pubDate>Thu, 19 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Ferramentas</category>
-    <description>A revisión de novembro pasa de 20 a 52 traballos e conclúe que a IA parece máis prometedora para entender material novo que para producir tarefas, pero ningún uso mellora a aprendizaxe de forma consistente.</description>
-    <media:content url="https://diarioiaeducativa.github.io/gl/ilustraciones/2026-11-18-stanford-evidencia-ia-escuela.svg" medium="image" type="image/svg+xml"><media:description>Esquema: unha persoa usa un asistente, do que saen dous camiños: un cara a «Entender» e outro, en vermello, cara a «Facer a tarefa», e ao final unha balanza. Rótulos: Asistente, Entender, Facer a tarefa, Desiguais.</media:description></media:content>
-  </item>
-  <item>
-    <title>O Parlamento de Galicia aproba a lei que regula móbiles, pantallas e IA nas aulas</title>
-    <link>https://diarioiaeducativa.github.io/gl/2026-11-18/galicia-ley-educacion-digital.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/gl/2026-11-18/galicia-ley-educacion-digital.html</guid>
-    <pubDate>Thu, 19 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Institucións e empresas</category>
-    <description>A Lei de educación dixital limita o uso individual de dispositivos ata 5.º de primaria e aprobouse cos votos do PPdeG e o rexeitamento do BNG e do PSdeG.</description>
-    <media:content url="https://diarioiaeducativa.github.io/gl/ilustraciones/2026-11-18-galicia-ley-educacion-digital.svg" medium="image" type="image/svg+xml"><media:description>Esquema: un edificio de parlamento leva a unha lei, da que saen un móbil riscado en vermello e unha cámara de vídeo. Rótulos: Parlamento, Lei dixital, Móbiles, Sen gravar.</media:description></media:content>
   </item>
 </channel>
 </rss>

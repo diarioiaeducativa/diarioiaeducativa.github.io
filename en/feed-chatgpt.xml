@@ -9,6 +9,23 @@
   <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Educational AI Daily · ChatGPT-IA-edu</title><link>https://diarioiaeducativa.github.io/en/</link></image>
   <item>
+    <title>Declaring AI use: two recent cases reopen the discussion among teachers</title>
+    <link>https://diarioiaeducativa.github.io/en/2026-12-04/declarar-uso-ia-debate.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-04/declarar-uso-ia-debate.html</guid>
+    <pubDate>Sat, 05 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Debates</category>
+    <description>A blog argues that, for now, it is best to always explain how AI has been used; in a teachers’ group, people debate where the line lies.</description>
+    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-12-04-declarar-uso-ia-debate.svg" medium="image" type="image/svg+xml"><media:description>Diagram in two rows. Top, a text labelled “Use declared” passes before a reading eye and ends at a verification badge labelled “Trust”. Bottom, a text labelled “Use not declared” passes before the eye and ends at a red cross labelled “Trust broken”.</media:description></media:content>
+  </item>
+  <item>
+    <title>Families in eight US states have filed a class action against Google for building its AI tools into schools.</title>
+    <link>https://diarioiaeducativa.github.io/en/2026-12-04/breve-1.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-04/breve-1.html</guid>
+    <pubDate>Sat, 05 Dec 2026 06:00:00 +0000</pubDate>
+    <category>In brief</category>
+    <description>Families in eight US states have filed a class action against Google for building its AI tools into schools. According to Fortune, Google says it will review the allegations and that its changes give schools “more options”. The matter follows the line of what the paper already published about Chicago.</description>
+  </item>
+  <item>
     <title>The World Bank proposes replacing screen-time limits with concrete family habits in early childhood</title>
     <link>https://diarioiaeducativa.github.io/en/2026-12-03/bm-pantalla-infantil.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-03/bm-pantalla-infantil.html</guid>
@@ -433,23 +450,6 @@
     <category>Library</category>
     <description>Carnegie Mellon researchers compare four ways of giving feedback after a mistake and suggest that what works is sending the student back to the task until they get it right.</description>
     <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-11-18-cmu-tutoria-socratica-errores.svg" medium="image" type="image/svg+xml"><media:description>Two paths after a mistake, marked with a red cross. At the top, the mistake leads to a box labelled “Explanation” and from there to the next problems. At the bottom, the mistake leads to “Question”, then to “Retry”, with an arrow returning from “Retry” to “Question” until the answer is right, and finally to a tick under the label “Success”. Above, the label “64%”.</media:description></media:content>
-  </item>
-  <item>
-    <title>Google is rolling out temporary threads in AI Mode in its search engine: the questions in those…</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-11-18/breve-1.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-11-18/breve-1.html</guid>
-    <pubDate>Thu, 19 Nov 2026 06:00:00 +0000</pubDate>
-    <category>In brief</category>
-    <description>Google is rolling out temporary threads in AI Mode in its search engine: the questions in those conversations are not saved in the history or used for personalisation, according to its announcement of 17 November.</description>
-  </item>
-  <item>
-    <title>Gemini Notebook turns a notebook’s sources into an interactive website</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-11-17/gemini-notebook-sitios.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-11-17/gemini-notebook-sitios.html</guid>
-    <pubDate>Wed, 18 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Tools</category>
-    <description>All it takes is typing “make me a site” in the notebook’s chat. Members of the groups have already tried it, and one has uploaded the result to Moodle.</description>
-    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-11-17-gemini-notebook-sitios.svg" medium="image" type="image/svg+xml"><media:description>Diagram from left to right: three documents labelled “Sources” go into a notebook with a chat bubble labelled “make me a site”; out of it comes a web page with a panel and lines of text, labelled “Website”, which is downloaded as a “.html” file and uploaded to “Moodle”.</media:description></media:content>
   </item>
 </channel>
 </rss>
