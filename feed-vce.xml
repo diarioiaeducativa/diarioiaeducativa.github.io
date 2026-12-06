@@ -9,6 +9,41 @@
   <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Diario de IA Educativa · Vibe Coding Educativo</title><link>https://diarioiaeducativa.github.io/</link></image>
   <item>
+    <title>La IA ya puede ayudar a corregir, pero la nota tiene que ponerla el docente</title>
+    <link>https://diarioiaeducativa.github.io/2026-12-05/ia-ayuda-corregir-nota-docente.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-05/ia-ayuda-corregir-nota-docente.html</guid>
+    <pubDate>Sun, 06 Dec 2026 06:00:00 +0000</pubDate>
+    <category>El reportaje del domingo</category>
+    <description>Una máquina china que corrige deberes escritos a mano reabrió el 4 de diciembre, entre docentes, una duda que circula desde hace año y medio: si se pueden poner notas con inteligencia artificial. Este reportaje separa tres usos (comparar respuestas cerradas con una plantilla, ayudar al docente sin valorar al alumno y proponer la nota de una respuesta abierta), explica qué exigen la protección de datos y el Reglamento europeo de IA y qué dicen los estudios, y propone cinco usos que ahorran tiempo sin pagar nada ni saltarse la norma.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-12-05-ia-ayuda-corregir-nota-docente.svg" medium="image" type="image/svg+xml"><media:description>Infografía en tres columnas sobre corregir con IA. Plantilla, con una lista de casillas marcadas: «Menos riesgo». Apoyo, con una rúbrica y un bocadillo de comentario. Respuesta abierta, con un documento y un triángulo de alerta rojo: «Alto riesgo». Debajo, una persona docente y un bolígrafo rojo: «La nota la pone el docente». Al pie, una línea de tiempo con dos fechas: «RGPD: ya» y «Reglamento de IA: 2-12-2027».</media:description></media:content>
+  </item>
+  <item>
+    <title>Bloops Blocks, un videojuego de programación por bloques, se juega sin registro</title>
+    <link>https://diarioiaeducativa.github.io/2026-12-05/bloops-blocks.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-05/bloops-blocks.html</guid>
+    <pubDate>Sun, 06 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>Tomás Brunstein, docente de Informática y Educación Tecnológica en Argentina, ha compartido un juego en español e inglés con un modo para clases en el que el alumnado entra con un código y un alias.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-12-05-bloops-blocks.svg" medium="image" type="image/svg+xml"><media:description>Tres bloques de instrucciones apilados, rotulados «Bloques», con una flecha hacia un mando de videojuego; a la derecha, un grupo de personas, un recuadro rotulado «Código» y el texto «Sin registro».</media:description></media:content>
+  </item>
+  <item>
+    <title>Un escape room digital reta al alumnado de secundaria a salvar el planeta en 15 minutos</title>
+    <link>https://diarioiaeducativa.github.io/2026-12-05/mision-terra-viva-escape-room-digital.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-05/mision-terra-viva-escape-room-digital.html</guid>
+    <pubDate>Sun, 06 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>«Missió TERRA VIVA», de Raül Torres, propone cuatro enigmas sobre sostenibilidad dentro de una historia de ciencia ficción. Se juega en el navegador y está en catalán, castellano e inglés.</description>
+    <media:content url="https://diarioiaeducativa.github.io/capturas/2026-12-05-mision-terra-viva-escape-room-digital.jpg" medium="image" type="image/png"><media:description>Pantalla inicial sobre fondo azul oscuro con el título luminoso «Missió Terra Viva», el texto de la misión en catalán y el botón «Començar Missió».</media:description></media:content>
+  </item>
+  <item>
+    <title>Mercè Feu ha actualizado su simulador de máquinas de Rube Goldberg con más pantallas de actividades…</title>
+    <link>https://diarioiaeducativa.github.io/2026-12-05/breve-1.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-05/breve-1.html</guid>
+    <pubDate>Sun, 06 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Breves</category>
+    <description>Mercè Feu ha actualizado su simulador de máquinas de Rube Goldberg con más pantallas de actividades guiadas y documentos de trabajo para secundaria.</description>
+  </item>
+  <item>
     <title>Docentes debaten si la IA puede corregir exámenes y qué exige la normativa europea</title>
     <link>https://diarioiaeducativa.github.io/2026-12-04/ia-corregir-examenes.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-04/ia-corregir-examenes.html</guid>
@@ -406,41 +441,6 @@
     <pubDate>Fri, 20 Nov 2026 06:00:00 +0000</pubDate>
     <category>Breves</category>
     <description>Eduvers, la plataforma de simulaciones que el diario presentó el 12 de noviembre, ya tiene en línea «Laboratorio XR: Ensayo a la llama» y una simulación del ojo humano. La página no explica qué requisitos tiene el laboratorio ni indica quién lo hace.</description>
-  </item>
-  <item>
-    <title>Un docente mide el uso de sus aplicaciones con Umami, unas estadísticas sin cookies</title>
-    <link>https://diarioiaeducativa.github.io/2026-11-18/umami-analitica-privacidad.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-11-18/umami-analitica-privacidad.html</guid>
-    <pubDate>Thu, 19 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>Esta herramienta permite saber qué funciones usa el alumnado sin recoger nombres ni correos.</description>
-    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-11-18-umami-analitica-privacidad.svg" medium="image" type="image/svg+xml"><media:description>Esquema: una ventana de aplicación con un puntero que hace clic envía su uso a un panel con un ojo tachado; al lado, una galleta tachada en rojo y una bandera. Rótulos: Aplicación, Umami, Sin cookies, Aviso de error.</media:description></media:content>
-  </item>
-  <item>
-    <title>Antigravity se saturaba en su estreno gratuito; un año después tiene planes de pago</title>
-    <link>https://diarioiaeducativa.github.io/2026-11-18/antigravity-saturado-estreno-un-ano-despues.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-11-18/antigravity-saturado-estreno-un-ano-despues.html</guid>
-    <pubDate>Thu, 19 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Hace un año</category>
-    <description>En noviembre de 2025, el entorno de programación con agentes de Google se estrenaba, gratis y desbordado. Un año después va por la versión 2.32 y ampliar el uso exige suscripción.</description>
-    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-11-18-antigravity-saturado-estreno-un-ano-despues.svg" medium="image" type="image/svg+xml"><media:description>Díptico con dos ventanas iguales. A la izquierda, «Nov. 2025»: una ventana con un triángulo de aviso y el rótulo «Saturado». A la derecha, «Hoy»: la misma ventana con un candado azul y los rótulos «Límites semanales» y «Pro y Ultra».</media:description></media:content>
-  </item>
-  <item>
-    <title>Trama ya tiene 245 lecturas en catalán y castellano, de 3.º de primaria a 1.º de ESO, según su propia web.</title>
-    <link>https://diarioiaeducativa.github.io/2026-11-18/breve-2.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-11-18/breve-2.html</guid>
-    <pubDate>Thu, 19 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Breves</category>
-    <description>Trama ya tiene 245 lecturas en catalán y castellano, de 3.º de primaria a 1.º de ESO, según su propia web.</description>
-  </item>
-  <item>
-    <title>Tres aplicaciones en catalán: una subasta en el aula y dos laboratorios de densidad</title>
-    <link>https://diarioiaeducativa.github.io/2026-11-17/sarroca-subhasta-densitat.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-11-17/sarroca-subhasta-densitat.html</guid>
-    <pubDate>Wed, 18 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>Felip Sarroca i Gil comparte Subhasta, para trabajar escasez y presupuesto, y Densitats y Densitat, para estudiar flotación con el principio de Arquímedes.</description>
-    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-11-17-sarroca-subhasta-densitat.svg" medium="image" type="image/svg+xml"><media:description>A la izquierda, un mazo de subastador sobre su base, con monedas, rotulado «Subasta». A la derecha, un tanque con agua en el que flota un bloque, con una flecha hacia arriba rotulada «Empuje» y el rótulo «Flotación».</media:description></media:content>
   </item>
 </channel>
 </rss>

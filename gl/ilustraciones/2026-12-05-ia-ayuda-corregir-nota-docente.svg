@@ -1,0 +1,22 @@
+<svg class="ilu-d" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400"><style>svg.ilu-d{background:var(--sec-tinte,#eef1fa)}.ilu-d .t{stroke: var(--ilu-tinta,#16181d); fill: none; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round;}.ilu-d .a{stroke: var(--ilu-azul,#1c3faa); fill: none; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round;}.ilu-d .r{stroke: var(--ilu-rojo,#c8202c); fill: none; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round;}.ilu-d .fa{fill: var(--ilu-relleno,#dfe5f7); stroke: none;}.ilu-d .ft{fill: var(--ilu-tinta,#16181d); stroke: none;}.ilu-d .fz{fill: var(--ilu-azul,#1c3faa); stroke: none;}.ilu-d .sr{fill: #e0403a; stroke: none;}.ilu-d .sa{fill: #f2a516; stroke: none;}.ilu-d .sv{fill: #2fa84f; stroke: none;}.ilu-d .lbl{fill: var(--ilu-tinta,#16181d); font-family: 'Newsreader', Georgia, serif; font-style: italic; font-size: 18px;}.ilu-d .num{fill: var(--ilu-tinta,#16181d); font-family: 'Newsreader', Georgia, serif; font-size: 34px; font-weight: 600;}.ilu-d .num-tres{font-size: 38px; font-weight: 700;}.ilu-d .nom-chatgpt{fill: var(--c-herramientas,#1c3faa);}.ilu-d .nom-vce{fill: var(--c-comunidad,#1d7547);}.ilu-d .nom-edumedia{fill: var(--c-multimedia,#a8206f);}.ilu-d .total{fill: var(--ilu-tinta,#16181d); font-family: 'Newsreader', Georgia, serif; font-size: 60px; font-weight: 700;}.ilu-d g.li2{stroke-width: 1.25;}.ilu-d g.li3{stroke-width: 0.8333;}.ilu-d g.li4{stroke-width: 0.625;}</style>
+<g class="t li3" transform="translate(64 25) scale(3)"><!-- Lucide: list-checks (ISC) --><path d="M13 5h8"/><path d="M13 12h8"/><path d="M13 19h8"/><path d="m3 17 2 2 4-4"/><path d="m3 7 2 2 4-4"/></g>
+<g class="t li3" transform="translate(228 25) scale(3)"><!-- Lucide: clipboard-list (ISC) --><rect width="8" height="4" x="8" y="2" rx="1" ry="1"/><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><path d="M12 11h4"/><path d="M12 16h4"/><path d="M8 11h.01"/><path d="M8 16h.01"/></g>
+<g class="t li3" transform="translate(300 25) scale(3)"><!-- Lucide: message-square-text (ISC) --><path d="M22 17a2 2 0 0 1-2 2H6.828a2 2 0 0 0-1.414.586l-2.202 2.202A.71.71 0 0 1 2 21.286V5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2z"/><path d="M7 11h10"/><path d="M7 15h6"/><path d="M7 7h8"/></g>
+<g class="t li3" transform="translate(428 25) scale(3)"><!-- Lucide: file-text (ISC) --><path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z"/><path d="M14 2v5a1 1 0 0 0 1 1h5"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></g>
+<g class="r li3" transform="translate(500 25) scale(3)"><!-- Lucide: triangle-alert (ISC) --><path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3"/><path d="M12 9v4"/><path d="M12 17h.01"/></g>
+<text class="lbl" x="100" y="128" text-anchor="middle">Plantilla</text>
+<text class="lbl" x="300" y="128" text-anchor="middle">Apoio</text>
+<text class="lbl" x="500" y="128" text-anchor="middle">Resposta aberta</text>
+<text class="a lbl" x="100" y="154" text-anchor="middle">Menos risco</text>
+<text class="r lbl" x="500" y="154" text-anchor="middle">Alto risco</text>
+<line class="t" x1="30" y1="176" x2="570" y2="176"/>
+<g class="a li3" transform="translate(70 192) scale(3)"><!-- Lucide: user-round (ISC) --><circle cx="12" cy="8" r="5"/><path d="M20 21a8 8 0 0 0-16 0"/></g>
+<g class="r li3" transform="translate(160 192) scale(3)"><!-- Lucide: pen (ISC) --><path d="M21.174 6.812a1 1 0 0 0-3.986-3.987L3.842 16.174a2 2 0 0 0-.5.83l-1.321 4.352a.5.5 0 0 0 .623.622l4.353-1.32a2 2 0 0 0 .83-.497z"/></g>
+<text class="a lbl" x="410" y="236" text-anchor="middle">A nota pónea o docente</text>
+<line class="t" x1="30" y1="288" x2="570" y2="288"/>
+<line class="t" x1="60" y1="330" x2="540" y2="330"/>
+<circle class="ft" cx="140" cy="330" r="8"/>
+<circle class="ft" cx="440" cy="330" r="8"/>
+<text class="lbl" x="140" y="372" text-anchor="middle">RXPD: xa</text>
+<text class="lbl" x="440" y="372" text-anchor="middle">Regulamento de IA: 2-12-2027</text>
+</svg>

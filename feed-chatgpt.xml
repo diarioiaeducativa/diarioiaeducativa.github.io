@@ -9,6 +9,32 @@
   <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Diario de IA Educativa · ChatGPT-IA-edu</title><link>https://diarioiaeducativa.github.io/</link></image>
   <item>
+    <title>Una aplicación libre pasa las notas por criterios de Moodle a una hoja de cálculo propia</title>
+    <link>https://diarioiaeducativa.github.io/2026-12-05/moodle-libro-calificaciones.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-05/moodle-libro-calificaciones.html</guid>
+    <pubDate>Sun, 06 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>El profesor Joaquín Mesa ha creado, con ayuda de IA, una web que traslada las calificaciones exportadas de Moodle al libro de calificaciones de cada docente sin que los datos salgan del navegador.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-12-05-moodle-libro-calificaciones.svg" medium="image" type="image/svg+xml"><media:description>Una hoja de cálculo rotulada «Notas de Moodle» a la izquierda y otra rotulada «Tu libro» a la derecha, unidas por flechas a través de una ventana de navegador con un candado azul, rotulada «Solo en tu navegador».</media:description></media:content>
+  </item>
+  <item>
+    <title>Se hablaba de un Gemini 4 en la recámara; llegó casi diez meses después</title>
+    <link>https://diarioiaeducativa.github.io/2026-12-05/gemini-4-recamara-diez-meses.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-05/gemini-4-recamara-diez-meses.html</guid>
+    <pubDate>Sun, 06 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Hace un año</category>
+    <description>En diciembre de 2025, mientras OpenAI apuraba GPT-5.2, se comentaba que Google podía tener listo un Gemini 4 por si la competencia lo adelantaba. El primero se anunció a finales de septiembre de 2026, y solo para unos pocos.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-12-05-gemini-4-recamara-diez-meses.svg" medium="image" type="image/svg+xml"><media:description>Díptico partido por una línea vertical. A la izquierda, «Dic. 2025»: una tarjeta rotulada «Gemini 3» y, al lado, otra tarjeta con un candado rotulada «¿Gemini 4?». A la derecha, «Hoy»: la primera tarjeta igual y, al lado, una tarjeta azul con destellos rotulada «Gemini 4».</media:description></media:content>
+  </item>
+  <item>
+    <title>Joaquín Mesa ha actualizado para eXeLearning 4.06, un programa libre y gratuito para crear recursos…</title>
+    <link>https://diarioiaeducativa.github.io/2026-12-05/breve-2.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-05/breve-2.html</guid>
+    <pubDate>Sun, 06 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Breves</category>
+    <description>Joaquín Mesa ha actualizado para eXeLearning 4.06, un programa libre y gratuito para crear recursos educativos interactivos, el estilo EducaAnd Adultos, que usa el profesorado de Educación Permanente de Andalucía.</description>
+  </item>
+  <item>
     <title>Declarar el uso de IA: dos casos recientes reabren la discusión entre docentes</title>
     <link>https://diarioiaeducativa.github.io/2026-12-04/declarar-uso-ia-debate.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-04/declarar-uso-ia-debate.html</guid>
@@ -423,33 +449,6 @@
     <category>Herramientas</category>
     <description>La revisión de noviembre pasa de 20 a 52 trabajos y concluye que la IA parece más prometedora para entender material nuevo que para producir tareas, pero ningún uso mejora el aprendizaje de forma consistente.</description>
     <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-11-18-stanford-evidencia-ia-escuela.svg" medium="image" type="image/svg+xml"><media:description>Esquema: una persona usa un asistente, del que salen dos caminos: uno hacia «Entender» y otro, en rojo, hacia «Producir tarea», y al final una balanza. Rótulos: Asistente, Entender, Producir tarea, Desiguales.</media:description></media:content>
-  </item>
-  <item>
-    <title>El Parlamento de Galicia aprueba la ley que regula móviles, pantallas e IA en las aulas</title>
-    <link>https://diarioiaeducativa.github.io/2026-11-18/galicia-ley-educacion-digital.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-11-18/galicia-ley-educacion-digital.html</guid>
-    <pubDate>Thu, 19 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Instituciones y empresas</category>
-    <description>La Ley de educación digital limita el uso individual de dispositivos hasta 5.º de Primaria y se aprobó con los votos del PPdeG y el rechazo del BNG y el PSdeG.</description>
-    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-11-18-galicia-ley-educacion-digital.svg" medium="image" type="image/svg+xml"><media:description>Esquema: un edificio de parlamento lleva a una ley, de la que salen un móvil tachado en rojo y una cámara de vídeo. Rótulos: Parlamento, Ley digital, Móviles, Sin grabar.</media:description></media:content>
-  </item>
-  <item>
-    <title>Madrid incorpora a EducaMadrid un agente de IA que prepara materiales personalizados</title>
-    <link>https://diarioiaeducativa.github.io/2026-11-18/educamadrid-agente-ia.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-11-18/educamadrid-agente-ia.html</guid>
-    <pubDate>Thu, 19 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Instituciones y empresas</category>
-    <description>Según la Comunidad de Madrid, el agente lo han desarrollado funcionarios de su Consejería de Digitalización y puede usarlo el profesorado de los centros sostenidos con fondos públicos.</description>
-    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-11-18-educamadrid-agente-ia.svg" medium="image" type="image/svg+xml"><media:description>Esquema: una persona docente usa un agente, del que salen tres resultados: un documento, una marca de verificación y un sobre. Rótulos: Docente, Agente, Apuntes, Cuestionarios, Correos.</media:description></media:content>
-  </item>
-  <item>
-    <title>Un experimento con 400 adultos halla que un tutor de IA socrático enseña más que explicar el error</title>
-    <link>https://diarioiaeducativa.github.io/2026-11-18/cmu-tutoria-socratica-errores.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-11-18/cmu-tutoria-socratica-errores.html</guid>
-    <pubDate>Thu, 19 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Biblioteca</category>
-    <description>Investigadores de Carnegie Mellon comparan cuatro formas de dar retroalimentación tras un fallo y sugieren que lo que funciona es devolver al alumno a la tarea hasta que acierte.</description>
-    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-11-18-cmu-tutoria-socratica-errores.svg" medium="image" type="image/svg+xml"><media:description>Dos caminos tras un error, marcado con una cruz roja. Arriba, el error lleva a un recuadro «Explicación» y de ahí a los siguientes problemas. Abajo, el error lleva a «Pregunta», luego a «Reintento», con una flecha que vuelve de «Reintento» a «Pregunta» mientras no se acierta, y por fin a una marca de verificación bajo el rótulo «Acierto». Encima, el rótulo «64 %».</media:description></media:content>
   </item>
 </channel>
 </rss>

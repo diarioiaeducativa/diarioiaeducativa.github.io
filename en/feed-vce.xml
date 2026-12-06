@@ -9,6 +9,41 @@
   <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Educational AI Daily · Vibe Coding Educativo</title><link>https://diarioiaeducativa.github.io/en/</link></image>
   <item>
+    <title>AI can now help with marking, but the mark must be given by the teacher</title>
+    <link>https://diarioiaeducativa.github.io/en/2026-12-05/ia-ayuda-corregir-nota-docente.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-05/ia-ayuda-corregir-nota-docente.html</guid>
+    <pubDate>Sun, 06 Dec 2026 06:00:00 +0000</pubDate>
+    <category>The Sunday feature</category>
+    <description>A Chinese machine that marks handwritten homework reopened a question among teachers on 4 December that has been circulating for a year and a half: can marks be given with artificial intelligence? This report separates three uses (comparing closed answers with a template, helping the teacher without assessing the student, and proposing the mark for an open answer), explains what data protection law and the European AI Act require and what the studies say, and suggests five uses that save time without paying anything or breaking the rules.</description>
+    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-12-05-ia-ayuda-corregir-nota-docente.svg" medium="image" type="image/svg+xml"><media:description>Three-column infographic about marking with AI. Template, with a list of ticked boxes: “Lower risk”. Support, with a rubric and a comment bubble. Open answer, with a document and a red warning triangle: “High risk”. Below, a teacher and a red pen: “The teacher sets the mark”. At the bottom, a timeline with two dates: “GDPR: now” and “AI Act: 2 Dec 2027”.</media:description></media:content>
+  </item>
+  <item>
+    <title>Bloops Blocks, a block-based programming game, can be played without signing up</title>
+    <link>https://diarioiaeducativa.github.io/en/2026-12-05/bloops-blocks.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-05/bloops-blocks.html</guid>
+    <pubDate>Sun, 06 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>Tomás Brunstein, an Argentine teacher of computing and technology education, has shared a game in Spanish and English with a classroom mode in which students join with a code and an alias.</description>
+    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-12-05-bloops-blocks.svg" medium="image" type="image/svg+xml"><media:description>Three stacked blocks of instructions, labelled “Blocks”, with an arrow towards a game controller; on the right, a group of people, a box labelled “Code” and the text “No sign-up”.</media:description></media:content>
+  </item>
+  <item>
+    <title>A digital escape room challenges secondary students to save the planet in 15 minutes</title>
+    <link>https://diarioiaeducativa.github.io/en/2026-12-05/mision-terra-viva-escape-room-digital.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-05/mision-terra-viva-escape-room-digital.html</guid>
+    <pubDate>Sun, 06 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>“Missió TERRA VIVA”, by Raül Torres, sets four sustainability puzzles inside a science-fiction story. It is played in the browser and is available in Catalan, Spanish and English.</description>
+    <media:content url="https://diarioiaeducativa.github.io/capturas/2026-12-05-mision-terra-viva-escape-room-digital.jpg" medium="image" type="image/png"><media:description>Opening screen on a dark blue background with the glowing title “Missió Terra Viva”, the mission text in Catalan and the “Començar Missió” button.</media:description></media:content>
+  </item>
+  <item>
+    <title>Mercè Feu has updated her Rube Goldberg machine simulator with more screens of guided activities and…</title>
+    <link>https://diarioiaeducativa.github.io/en/2026-12-05/breve-1.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-05/breve-1.html</guid>
+    <pubDate>Sun, 06 Dec 2026 06:00:00 +0000</pubDate>
+    <category>In brief</category>
+    <description>Mercè Feu has updated her Rube Goldberg machine simulator with more screens of guided activities and worksheets for secondary school.</description>
+  </item>
+  <item>
     <title>Teachers debate whether AI can mark exams and what European regulation requires</title>
     <link>https://diarioiaeducativa.github.io/en/2026-12-04/ia-corregir-examenes.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-04/ia-corregir-examenes.html</guid>
@@ -406,41 +441,6 @@
     <pubDate>Fri, 20 Nov 2026 06:00:00 +0000</pubDate>
     <category>In brief</category>
     <description>Eduvers, the simulation platform that the paper introduced on 12 November, now has “Laboratorio XR: Ensayo a la llama” (an XR flame-test lab) and a simulation of the human eye online. The page does not explain the lab’s requirements or say who makes it.</description>
-  </item>
-  <item>
-    <title>A teacher measures the use of their apps with Umami, cookie-free statistics</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-11-18/umami-analitica-privacidad.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-11-18/umami-analitica-privacidad.html</guid>
-    <pubDate>Thu, 19 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>This tool shows which features students use without collecting names or email addresses.</description>
-    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-11-18-umami-analitica-privacidad.svg" medium="image" type="image/svg+xml"><media:description>Diagram: an app window with a pointer clicking sends its usage to a dashboard with a crossed-out eye; beside it, a cookie crossed out in red and a flag. Labels: App, Umami, No cookies, Error flag.</media:description></media:content>
-  </item>
-  <item>
-    <title>Antigravity buckled under demand at its free launch; a year on, it has paid plans</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-11-18/antigravity-saturado-estreno-un-ano-despues.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-11-18/antigravity-saturado-estreno-un-ano-despues.html</guid>
-    <pubDate>Thu, 19 Nov 2026 06:00:00 +0000</pubDate>
-    <category>A year ago</category>
-    <description>In November 2025, Google’s agent-based coding environment launched, free and overwhelmed. A year later it is on version 2.32, and extra usage requires a subscription.</description>
-    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-11-18-antigravity-saturado-estreno-un-ano-despues.svg" medium="image" type="image/svg+xml"><media:description>Diptych with two identical windows. On the left, “Nov. 2025”: a window with a warning triangle and the label “Overloaded”. On the right, “Today”: the same window with a blue padlock and the labels “Weekly limits” and “Pro and Ultra”.</media:description></media:content>
-  </item>
-  <item>
-    <title>Trama now has 245 reading texts in Catalan and Spanish, from the third year of primary school to the first…</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-11-18/breve-2.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-11-18/breve-2.html</guid>
-    <pubDate>Thu, 19 Nov 2026 06:00:00 +0000</pubDate>
-    <category>In brief</category>
-    <description>Trama now has 245 reading texts in Catalan and Spanish, from the third year of primary school to the first year of ESO, according to its own website.</description>
-  </item>
-  <item>
-    <title>Three apps in Catalan: a classroom auction and two density labs</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-11-17/sarroca-subhasta-densitat.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-11-17/sarroca-subhasta-densitat.html</guid>
-    <pubDate>Wed, 18 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>Felip Sarroca i Gil shares Subhasta, for working on scarcity and budgeting, and Densitats and Densitat, for studying flotation with Archimedes’ principle.</description>
-    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-11-17-sarroca-subhasta-densitat.svg" medium="image" type="image/svg+xml"><media:description>On the left, an auctioneer’s gavel on its block, with coins, labelled “Auction”. On the right, a tank of water in which a block floats, with an upward arrow labelled “Buoyancy” and the label “Flotation”.</media:description></media:content>
   </item>
 </channel>
 </rss>

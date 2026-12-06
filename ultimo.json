@@ -1,31 +1,31 @@
 {
- "numero": 34,
- "sale": "2026-12-05",
+ "numero": 35,
+ "sale": "2026-12-06",
  "idiomas": {
   "es": {
    "url": "https://diarioiaeducativa.github.io/",
    "titulo": "Diario de IA Educativa",
-   "titular": "Docentes debaten si la IA puede corregir exámenes y qué exige la normativa europea"
+   "titular": "Una aplicación libre pasa las notas por criterios de Moodle a una hoja de cálculo propia"
   },
   "ca": {
    "url": "https://diarioiaeducativa.github.io/ca/",
    "titulo": "Diari d'IA Educativa",
-   "titular": "Docents debaten si la IA pot corregir exàmens i què exigeix la normativa europea"
+   "titular": "Una aplicació lliure passa les notes per criteris de Moodle a un full de càlcul propi"
   },
   "gl": {
    "url": "https://diarioiaeducativa.github.io/gl/",
    "titulo": "Diario de IA Educativa",
-   "titular": "Docentes debaten se a IA pode corrixir exames e que esixe a normativa europea"
+   "titular": "Unha aplicación libre pasa as notas por criterios de Moodle a unha folla de cálculo propia"
   },
   "eu": {
    "url": "https://diarioiaeducativa.github.io/eu/",
    "titulo": "Hezkuntzako AA Egunkaria",
-   "titular": "Irakasleek eztabaidatzen dute AAk azterketak zuzendu ditzakeen eta Europako araudiak zer eskatzen duen"
+   "titular": "Aplikazio libre batek Moodle-ko irizpideen araberako notak irakaslearen kalkulu-orrira pasatzen ditu"
   },
   "en": {
    "url": "https://diarioiaeducativa.github.io/en/",
    "titulo": "Educational AI Daily",
-   "titular": "Teachers debate whether AI can mark exams and what European regulation requires"
+   "titular": "A free app moves Moodle’s criteria-based grades into a teacher’s own spreadsheet"
   }
  }
 }

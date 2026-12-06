@@ -1,0 +1,19 @@
+<svg class="ilu-d" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 340"><style>svg.ilu-d{background:var(--sec-tinte,#fae4f0)}.ilu-d .t{stroke: var(--ilu-tinta,#16181d); fill: none; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round;}.ilu-d .a{stroke: var(--ilu-azul,#a8206f); fill: none; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round;}.ilu-d .r{stroke: var(--ilu-rojo,#c8202c); fill: none; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round;}.ilu-d .fa{fill: var(--ilu-relleno,#f2bedb); stroke: none;}.ilu-d .ft{fill: var(--ilu-tinta,#16181d); stroke: none;}.ilu-d .fz{fill: var(--ilu-azul,#a8206f); stroke: none;}.ilu-d .sr{fill: #e0403a; stroke: none;}.ilu-d .sa{fill: #f2a516; stroke: none;}.ilu-d .sv{fill: #2fa84f; stroke: none;}.ilu-d .lbl{fill: var(--ilu-tinta,#16181d); font-family: 'Newsreader', Georgia, serif; font-style: italic; font-size: 18px;}.ilu-d .num{fill: var(--ilu-tinta,#16181d); font-family: 'Newsreader', Georgia, serif; font-size: 34px; font-weight: 600;}.ilu-d .num-tres{font-size: 38px; font-weight: 700;}.ilu-d .nom-chatgpt{fill: var(--c-herramientas,#1c3faa);}.ilu-d .nom-vce{fill: var(--c-comunidad,#1d7547);}.ilu-d .nom-edumedia{fill: var(--c-multimedia,#a8206f);}.ilu-d .total{fill: var(--ilu-tinta,#16181d); font-family: 'Newsreader', Georgia, serif; font-size: 60px; font-weight: 700;}.ilu-d g.li2{stroke-width: 1.25;}.ilu-d g.li3{stroke-width: 0.8333;}.ilu-d g.li4{stroke-width: 0.625;}</style>
+<g class="t li4" transform="translate(30 40) scale(4)"><!-- Lucide: circle-dollar-sign (ISC) --><circle cx="12" cy="12" r="10"/><path d="M16 8h-6a2 2 0 1 0 0 4h4a2 2 0 1 1 0 4H8"/><path d="M12 18V6"/></g>
+<text class="lbl" x="78" y="170" text-anchor="middle">Subscripció</text>
+<path class="t" d="M140 88H250M242 80L250 88L242 96"/>
+<path class="t" d="M280 60V110M280 60L320 52V102"/>
+<ellipse class="ft" cx="268" cy="112" rx="14" ry="10"/>
+<ellipse class="ft" cx="308" cy="104" rx="14" ry="10"/>
+<g class="a li4" transform="translate(440 40) scale(4)"><!-- Lucide: user (ISC) --><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></g>
+<text class="a lbl" x="488" y="170" text-anchor="middle">Artistes</text>
+<path class="a" d="M340 88H430M422 80L430 88L422 96"/>
+<line class="t" x1="30" y1="200" x2="570" y2="200"/>
+<g class="r li4" transform="translate(30 224) scale(4)"><!-- Lucide: sparkles (ISC) --><path d="M11.017 2.814a1 1 0 0 1 1.966 0l1.051 5.558a2 2 0 0 0 1.594 1.594l5.558 1.051a1 1 0 0 1 0 1.966l-5.558 1.051a2 2 0 0 0-1.594 1.594l-1.051 5.558a1 1 0 0 1-1.966 0l-1.051-5.558a2 2 0 0 0-1.594-1.594l-5.558-1.051a1 1 0 0 1 0-1.966l5.558-1.051a2 2 0 0 0 1.594-1.594z"/><path d="M20 2v4"/><path d="M22 4h-4"/><circle cx="4" cy="20" r="2"/></g>
+<path class="t" d="M140 272H250"/>
+<g class="r li4" transform="translate(264 224) scale(4)"><!-- Lucide: ban (ISC) --><circle cx="12" cy="12" r="10"/><path d="M4.929 4.929 19.07 19.071"/></g>
+<text class="r lbl" x="78" y="330" text-anchor="middle">Música d'IA</text>
+<text class="lbl" x="312" y="330" text-anchor="middle">Sense repartiment</text>
+<g class="t li3" transform="translate(440 236) scale(3)"><!-- Lucide: tag (ISC) --><path d="M12.586 2.586A2 2 0 0 0 11.172 2H4a2 2 0 0 0-2 2v7.172a2 2 0 0 0 .586 1.414l8.704 8.704a2.426 2.426 0 0 0 3.42 0l6.58-6.58a2.426 2.426 0 0 0 0-3.42z"/><circle class="ft" cx="7.5" cy="7.5" r=".5"/></g>
+<text class="lbl" x="476" y="330" text-anchor="middle">Etiqueta</text>
+</svg>

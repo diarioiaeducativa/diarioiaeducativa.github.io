@@ -9,6 +9,41 @@
   <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Diario de IA Educativa · Vibe Coding Educativo</title><link>https://diarioiaeducativa.github.io/gl/</link></image>
   <item>
+    <title>A IA xa pode axudar a corrixir, pero a nota ten que poñela o docente</title>
+    <link>https://diarioiaeducativa.github.io/gl/2026-12-05/ia-ayuda-corregir-nota-docente.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/gl/2026-12-05/ia-ayuda-corregir-nota-docente.html</guid>
+    <pubDate>Sun, 06 Dec 2026 06:00:00 +0000</pubDate>
+    <category>A reportaxe do domingo</category>
+    <description>Unha máquina chinesa que corrixe deberes escritos a man reabriu o 4 de decembro, entre docentes, unha dúbida que circula desde hai ano e medio: se se poden poñer notas con intelixencia artificial. Este reportaxe separa tres usos (comparar respostas pechadas cunha plantilla, axudar o docente sen valorar o alumno e propor a nota dunha resposta aberta), explica que esixen a protección de datos e o Regulamento europeo de IA e que din os estudos, e propón cinco usos que aforran tempo sen pagar nada nin saltarse a norma.</description>
+    <media:content url="https://diarioiaeducativa.github.io/gl/ilustraciones/2026-12-05-ia-ayuda-corregir-nota-docente.svg" medium="image" type="image/svg+xml"><media:description>Infografía en tres columnas sobre corrixir con IA. Plantilla, cunha lista de caselas marcadas: «Menos risco». Apoio, cunha rúbrica e un bocadillo de comentario. Resposta aberta, cun documento e un triángulo de alerta vermello: «Alto risco». Debaixo, unha persoa docente e un bolígrafo vermello: «A nota pónea o docente». Ao pé, unha liña do tempo con dúas datas: «RXPD: xa» e «Regulamento de IA: 2-12-2027».</media:description></media:content>
+  </item>
+  <item>
+    <title>Bloops Blocks, un videoxogo de programación por bloques, xógase sen rexistro</title>
+    <link>https://diarioiaeducativa.github.io/gl/2026-12-05/bloops-blocks.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/gl/2026-12-05/bloops-blocks.html</guid>
+    <pubDate>Sun, 06 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>Tomás Brunstein, docente de Informática e Educación Tecnolóxica na Arxentina, compartiu un xogo en español e inglés cun modo para clases no que o alumnado entra cun código e un alcume.</description>
+    <media:content url="https://diarioiaeducativa.github.io/gl/ilustraciones/2026-12-05-bloops-blocks.svg" medium="image" type="image/svg+xml"><media:description>Tres bloques de instrucións apilados, coa etiqueta «Bloques», cunha frecha cara a un mando de videoxogo; á dereita, un grupo de persoas, un cadro coa etiqueta «Código» e o texto «Sen rexistro».</media:description></media:content>
+  </item>
+  <item>
+    <title>Un escape room dixital rétao alumnado de secundaria a salvar o planeta en 15 minutos</title>
+    <link>https://diarioiaeducativa.github.io/gl/2026-12-05/mision-terra-viva-escape-room-digital.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/gl/2026-12-05/mision-terra-viva-escape-room-digital.html</guid>
+    <pubDate>Sun, 06 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>«Missió TERRA VIVA», de Raül Torres, propón catro enigmas sobre sustentabilidade dentro dunha historia de ciencia ficción. Xógase no navegador e está en catalán, castelán e inglés.</description>
+    <media:content url="https://diarioiaeducativa.github.io/capturas/2026-12-05-mision-terra-viva-escape-room-digital.jpg" medium="image" type="image/png"><media:description>Pantalla inicial sobre fondo azul escuro co título luminoso «Missió Terra Viva», o texto da misión en catalán e o botón «Començar Missió».</media:description></media:content>
+  </item>
+  <item>
+    <title>Mercè Feu actualizou o seu simulador de máquinas de Rube Goldberg con máis pantallas de actividades…</title>
+    <link>https://diarioiaeducativa.github.io/gl/2026-12-05/breve-1.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/gl/2026-12-05/breve-1.html</guid>
+    <pubDate>Sun, 06 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Breves</category>
+    <description>Mercè Feu actualizou o seu simulador de máquinas de Rube Goldberg con máis pantallas de actividades guiadas e documentos de traballo para secundaria.</description>
+  </item>
+  <item>
     <title>Docentes debaten se a IA pode corrixir exames e que esixe a normativa europea</title>
     <link>https://diarioiaeducativa.github.io/gl/2026-12-04/ia-corregir-examenes.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/gl/2026-12-04/ia-corregir-examenes.html</guid>
@@ -407,42 +442,6 @@
     <pubDate>Thu, 19 Nov 2026 06:00:00 +0000</pubDate>
     <category>Breves</category>
     <description>Trama xa ten 245 lecturas en catalán e castelán, de 3.º de primaria a 1.º da ESO, segundo a súa propia web.</description>
-  </item>
-  <item>
-    <title>Tres aplicacións en catalán: unha poxa na aula e dous laboratorios de densidade</title>
-    <link>https://diarioiaeducativa.github.io/gl/2026-11-17/sarroca-subhasta-densitat.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/gl/2026-11-17/sarroca-subhasta-densitat.html</guid>
-    <pubDate>Wed, 18 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>Felip Sarroca i Gil comparte Subhasta, para traballar escaseza e orzamento, e Densitats e Densitat, para estudar a flotación co principio de Arquimedes.</description>
-    <media:content url="https://diarioiaeducativa.github.io/gl/ilustraciones/2026-11-17-sarroca-subhasta-densitat.svg" medium="image" type="image/svg+xml"><media:description>Á esquerda, un martelo de poxador sobre a súa base, con moedas, rotulado «Poxa». Á dereita, un tanque con auga no que flota un bloque, cunha frecha cara arriba rotulada «Empuxe» e o rótulo «Flotación».</media:description></media:content>
-  </item>
-  <item>
-    <title>Agente Clima IES analiza no navegador a temperatura e a humidade das aulas</title>
-    <link>https://diarioiaeducativa.github.io/gl/2026-11-17/agente-clima-ies.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/gl/2026-11-17/agente-clima-ies.html</guid>
-    <pubDate>Wed, 18 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>A aplicación le os rexistros de sensores e compáraos cos límites da norma sobre lugares de traballo.</description>
-    <media:content url="https://diarioiaeducativa.github.io/gl/ilustraciones/2026-11-17-agente-clima-ies.svg" medium="image" type="image/svg+xml"><media:description>Un documento rotulado «CSV» pasa a unha xanela de navegador, rotulada «No navegador», que contén un termómetro co rótulo «17–27 °C» e pingas de auga co rótulo «30–70 %».</media:description></media:content>
-  </item>
-  <item>
-    <title>Unha cela robotizada de paletizado simúlase no navegador e exporta a escena en .glb</title>
-    <link>https://diarioiaeducativa.github.io/gl/2026-11-16/celda-paletizado-3d.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/gl/2026-11-16/celda-paletizado-3d.html</guid>
-    <pubDate>Tue, 17 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>Segundo a mensaxe da persoa que a comparte, a aplicación fíxose con modelos de IA; permite parar, retomar e vixiar unha cela industrial virtual e exportar a escena para Blender.</description>
-    <media:content url="https://diarioiaeducativa.github.io/gl/ilustraciones/2026-11-16-celda-paletizado-3d.svg" medium="image" type="image/svg+xml"><media:description>Esquema de esquerda a dereita: unha xanela de navegador cunha cela robotizada (cinta con caixas, brazo robótico e palé) e unha liña vermella vertical que marca a cortina de seguridade; unha frecha azul cara a un cubo en 3D. Rótulos: «Cela no navegador», «Cortina óptica», «.glb» e «Blender».</media:description></media:content>
-  </item>
-  <item>
-    <title>Trama ofrece 206 lecturas con preguntas para preparar fichas de comprensión lectora</title>
-    <link>https://diarioiaeducativa.github.io/gl/2026-11-16/trama-comprensio-lectora.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/gl/2026-11-16/trama-comprensio-lectora.html</guid>
-    <pubDate>Tue, 17 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>O catálogo, en catalán e en castelán, está pensado sobre todo para 4.º a 6.º de primaria e permite escoller as preguntas antes de imprimir a ficha ou descargala en PDF.</description>
-    <media:content url="https://diarioiaeducativa.github.io/capturas/2026-11-16-trama-comprensio-lectora.jpg" medium="image" type="image/png"><media:description>Catálogo de lecturas de Trama con filtros á esquerda e tarxetas con ilustración, título, curso, dificultade e botón «Prepara la fitxa».</media:description></media:content>
   </item>
 </channel>
 </rss>

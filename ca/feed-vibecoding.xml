@@ -9,6 +9,33 @@
   <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Diari d&#x27;IA Educativa · Vibe coding</title><link>https://diarioiaeducativa.github.io/ca/</link></image>
   <item>
+    <title>Una aplicació lliure passa les notes per criteris de Moodle a un full de càlcul propi</title>
+    <link>https://diarioiaeducativa.github.io/ca/2026-12-05/moodle-libro-calificaciones.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-05/moodle-libro-calificaciones.html</guid>
+    <pubDate>Sun, 06 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>El professor Joaquín Mesa ha creat, amb ajuda d&#x27;IA, un web que trasllada les qualificacions exportades de Moodle al llibre de qualificacions de cada docent sense que les dades surtin del navegador.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-12-05-moodle-libro-calificaciones.svg" medium="image" type="image/svg+xml"><media:description>Un full de càlcul amb el rètol «Notes de Moodle» a l&#x27;esquerra i un altre amb el rètol «El teu llibre» a la dreta, units per fletxes a través d&#x27;una finestra de navegador amb un cadenat blau, amb el rètol «Només al teu navegador».</media:description></media:content>
+  </item>
+  <item>
+    <title>Bloops Blocks, un videojoc de programació per blocs, es juga sense registre</title>
+    <link>https://diarioiaeducativa.github.io/ca/2026-12-05/bloops-blocks.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-05/bloops-blocks.html</guid>
+    <pubDate>Sun, 06 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>Tomás Brunstein, docent d&#x27;Informàtica i Educació Tecnològica a l&#x27;Argentina, ha compartit un joc en castellà i anglès amb un mode per a classes en què l&#x27;alumnat entra amb un codi i un àlies.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-12-05-bloops-blocks.svg" medium="image" type="image/svg+xml"><media:description>Tres blocs d&#x27;instruccions apilats, amb el rètol «Blocs», amb una fletxa cap a un comandament de videojoc; a la dreta, un grup de persones, un requadre amb el rètol «Codi» i el text «Sense registre».</media:description></media:content>
+  </item>
+  <item>
+    <title>Un escape room digital reta l&#x27;alumnat de secundària a salvar el planeta en 15 minuts</title>
+    <link>https://diarioiaeducativa.github.io/ca/2026-12-05/mision-terra-viva-escape-room-digital.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-05/mision-terra-viva-escape-room-digital.html</guid>
+    <pubDate>Sun, 06 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>«Missió TERRA VIVA», de Raül Torres, proposa quatre enigmes sobre sostenibilitat dins d&#x27;una història de ciència-ficció. Es juga al navegador i està en català, castellà i anglès.</description>
+    <media:content url="https://diarioiaeducativa.github.io/capturas/2026-12-05-mision-terra-viva-escape-room-digital.jpg" medium="image" type="image/png"><media:description>Pantalla inicial sobre fons blau fosc amb el títol lluminós «Missió Terra Viva», el text de la missió en català i el botó «Començar Missió».</media:description></media:content>
+  </item>
+  <item>
     <title>CodiAula genera activitats de robòtica i programació amb la seva rúbrica i adaptacions</title>
     <link>https://diarioiaeducativa.github.io/ca/2026-12-04/codiaula-robotica.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-04/codiaula-robotica.html</guid>
@@ -428,33 +455,6 @@
     <category>Vibe coding</category>
     <description>Pentagrama Maestro, creada per Iñaki Fernández, sona nota a nota i ofereix tres nivells i partides sense límit.</description>
     <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-11-10-pentagrama-maestro.svg" medium="image" type="image/svg+xml"><media:description>Un pentagrama amb quatre notes que pugen, amb el rètol «Pentagrama», i una fletxa que porta a un altaveu amb el rètol «Escoltar»; a baix, tres barres d&#x27;alçada creixent amb el rètol «3 nivells».</media:description></media:content>
-  </item>
-  <item>
-    <title>Tribunator organitza tribunals, aules i horaris de les proves d&#x27;accés d&#x27;un conservatori</title>
-    <link>https://diarioiaeducativa.github.io/ca/2026-11-10/tribunator.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-11-10/tribunator.html</guid>
-    <pubDate>Wed, 11 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>José Luis Miralles Bono ha creat, amb ajuda de Claude, una eina que planifica qui forma cada tribunal, en quina aula i a quina hora examina, i comprova que no hi hagi conflictes abans de publicar.</description>
-    <media:content url="https://diarioiaeducativa.github.io/capturas/2026-11-10-tribunator.jpg" medium="image" type="image/png"><media:description>Pantalla de benvinguda de Tribunator amb les pestanyes Inici, Espai, Temps, Plantilles, Tribunals i Verificació, i els botons Començar de zero, Importar dades i Carregar exemple.</media:description></media:content>
-  </item>
-  <item>
-    <title>Un fil del grup usa agents de programació per controlar la domòtica de casa</title>
-    <link>https://diarioiaeducativa.github.io/ca/2026-11-09/domotica-agentes-ia.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-11-09/domotica-agentes-ia.html</guid>
-    <pubDate>Tue, 10 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>Un fil del grup recull usos d&#x27;agents com Claude Code o Antigravity per manejar la televisió, la música i la configuració de Home Assistant, amb el control de la privadesa com a condició.</description>
-    <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-11-09-domotica-agentes-ia.svg" medium="image" type="image/svg+xml"><media:description>Esquema en què un requadre, «Agent», apunta a un document de codi amb el rètol «Configuració», que apunta a una casa amb el rètol «Home Assistant»; a baix, un cadenat vermell amb el rètol «Sense claus».</media:description></media:content>
-  </item>
-  <item>
-    <title>Dues aplicacions en català de David Cordones: un joc de lletres i xifres i una aula d&#x27;acollida</title>
-    <link>https://diarioiaeducativa.github.io/ca/2026-11-09/xifres-i-lletres-acollida.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-11-09/xifres-i-lletres-acollida.html</guid>
-    <pubDate>Tue, 10 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>Xifres i Lletres entrena lèxic i càlcul mental per edats; Aula d&#x27;Acollida Digital ofereix suport lingüístic inicial.</description>
-    <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-11-09-xifres-i-lletres-acollida.svg" medium="image" type="image/svg+xml"><media:description>Dos panells: a l&#x27;esquerra, una calculadora i tres caselles amb el rètol «Xifres i Lletres»; a la dreta, una icona de traducció amb el rètol «Aula d&#x27;Acollida»; a sota, un requadre de traços discontinus amb el rètol «Codi obert».</media:description></media:content>
   </item>
 </channel>
 </rss>

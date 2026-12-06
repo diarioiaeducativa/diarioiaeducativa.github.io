@@ -9,6 +9,33 @@
   <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Diario de IA Educativa · Vibe coding</title><link>https://diarioiaeducativa.github.io/gl/</link></image>
   <item>
+    <title>Unha aplicación libre pasa as notas por criterios de Moodle a unha folla de cálculo propia</title>
+    <link>https://diarioiaeducativa.github.io/gl/2026-12-05/moodle-libro-calificaciones.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/gl/2026-12-05/moodle-libro-calificaciones.html</guid>
+    <pubDate>Sun, 06 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>O profesor Joaquín Mesa creou, con axuda de IA, unha web que traslada as cualificacións exportadas de Moodle ao libro de cualificacións de cada docente sen que os datos saian do navegador.</description>
+    <media:content url="https://diarioiaeducativa.github.io/gl/ilustraciones/2026-12-05-moodle-libro-calificaciones.svg" medium="image" type="image/svg+xml"><media:description>Unha folla de cálculo coa etiqueta «Notas de Moodle» á esquerda e outra coa etiqueta «O teu libro» á dereita, unidas por frechas a través dunha xanela de navegador cun cadeado azul, coa etiqueta «Só no teu navegador».</media:description></media:content>
+  </item>
+  <item>
+    <title>Bloops Blocks, un videoxogo de programación por bloques, xógase sen rexistro</title>
+    <link>https://diarioiaeducativa.github.io/gl/2026-12-05/bloops-blocks.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/gl/2026-12-05/bloops-blocks.html</guid>
+    <pubDate>Sun, 06 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>Tomás Brunstein, docente de Informática e Educación Tecnolóxica na Arxentina, compartiu un xogo en español e inglés cun modo para clases no que o alumnado entra cun código e un alcume.</description>
+    <media:content url="https://diarioiaeducativa.github.io/gl/ilustraciones/2026-12-05-bloops-blocks.svg" medium="image" type="image/svg+xml"><media:description>Tres bloques de instrucións apilados, coa etiqueta «Bloques», cunha frecha cara a un mando de videoxogo; á dereita, un grupo de persoas, un cadro coa etiqueta «Código» e o texto «Sen rexistro».</media:description></media:content>
+  </item>
+  <item>
+    <title>Un escape room dixital rétao alumnado de secundaria a salvar o planeta en 15 minutos</title>
+    <link>https://diarioiaeducativa.github.io/gl/2026-12-05/mision-terra-viva-escape-room-digital.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/gl/2026-12-05/mision-terra-viva-escape-room-digital.html</guid>
+    <pubDate>Sun, 06 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>«Missió TERRA VIVA», de Raül Torres, propón catro enigmas sobre sustentabilidade dentro dunha historia de ciencia ficción. Xógase no navegador e está en catalán, castelán e inglés.</description>
+    <media:content url="https://diarioiaeducativa.github.io/capturas/2026-12-05-mision-terra-viva-escape-room-digital.jpg" medium="image" type="image/png"><media:description>Pantalla inicial sobre fondo azul escuro co título luminoso «Missió Terra Viva», o texto da misión en catalán e o botón «Començar Missió».</media:description></media:content>
+  </item>
+  <item>
     <title>CodiAula xera actividades de robótica e programación coa súa rúbrica e adaptacións</title>
     <link>https://diarioiaeducativa.github.io/gl/2026-12-04/codiaula-robotica.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/gl/2026-12-04/codiaula-robotica.html</guid>
@@ -428,33 +455,6 @@
     <category>Vibe coding</category>
     <description>Un fío do grupo recolle usos de axentes como Claude Code ou Antigravity para manexar televisión, música e a configuración de Home Assistant, co control da privacidade como condición.</description>
     <media:content url="https://diarioiaeducativa.github.io/gl/ilustraciones/2026-11-09-domotica-agentes-ia.svg" medium="image" type="image/svg+xml"><media:description>Esquema no que un recadro, «Axente», apunta a un documento de código co rótulo «Configuración», que apunta a unha casa co rótulo «Home Assistant»; abaixo, un cadeado vermello co rótulo «Sen claves».</media:description></media:content>
-  </item>
-  <item>
-    <title>Dúas aplicacións en catalán de David Cordones: un xogo de letras e cifras e unha aula de acollida</title>
-    <link>https://diarioiaeducativa.github.io/gl/2026-11-09/xifres-i-lletres-acollida.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/gl/2026-11-09/xifres-i-lletres-acollida.html</guid>
-    <pubDate>Tue, 10 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>Xifres i Lletres adestra léxico e cálculo mental por idades; Aula d&#x27;Acollida Digital ofrece apoio lingüístico inicial.</description>
-    <media:content url="https://diarioiaeducativa.github.io/gl/ilustraciones/2026-11-09-xifres-i-lletres-acollida.svg" medium="image" type="image/svg+xml"><media:description>Dous paneis: á esquerda, unha calculadora e tres caselas co rótulo «Xifres i Lletres»; á dereita, unha icona de tradución co rótulo «Aula d&#x27;Acollida»; debaixo, un recadro de trazos descontinuos co rótulo «Código aberto».</media:description></media:content>
-  </item>
-  <item>
-    <title>Unha web difunde o belsetán, variedade aragonesa en perigo, con xogos e fichas de aula</title>
-    <link>https://diarioiaeducativa.github.io/gl/2026-11-09/belsetan-lengua-aragonesa.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/gl/2026-11-09/belsetan-lengua-aragonesa.html</guid>
-    <pubDate>Tue, 10 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>«El aprendiz del pastor» reúne historia, textos, xogos e materiais didácticos sobre a lingua do val de Bielsa.</description>
-    <media:content url="https://diarioiaeducativa.github.io/gl/ilustraciones/2026-11-09-belsetan-lengua-aragonesa.svg" medium="image" type="image/svg+xml"><media:description>Unha montaña co rótulo «Val de Bielsa» leva a un libro aberto co rótulo «Belsetán», do que saen dúas frechas: unha a uns dados co rótulo «Xogos» e outra a un documento co rótulo «Fichas».</media:description></media:content>
-  </item>
-  <item>
-    <title>Un planificador permite montar o calendario do curso a partir do oficial da Comunitat Valenciana ou desde cero</title>
-    <link>https://diarioiaeducativa.github.io/gl/2026-11-08/calendari-planificador-de-curso.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/gl/2026-11-08/calendari-planificador-de-curso.html</guid>
-    <pubDate>Mon, 09 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>Calendari, creado por José Luis Miralles Bono coa axuda de Claude, permite montar o calendario escolar dun centro desde o navegador, partindo do oficial valenciano ou desde cero.</description>
-    <media:content url="https://diarioiaeducativa.github.io/capturas/2026-11-08-calendari-planificador-de-curso.jpg" medium="image" type="image/png"><media:description>Pantalla de inicio de Calendari con catro tarxetas: calendario oficial da Comunitat Valenciana, crear calendario novo, importar desde ficheiro e ver calendarios publicados.</media:description></media:content>
   </item>
 </channel>
 </rss>

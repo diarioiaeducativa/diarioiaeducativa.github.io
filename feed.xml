@@ -9,6 +9,76 @@
   <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Diario de IA Educativa</title><link>https://diarioiaeducativa.github.io/</link></image>
   <item>
+    <title>La IA ya puede ayudar a corregir, pero la nota tiene que ponerla el docente</title>
+    <link>https://diarioiaeducativa.github.io/2026-12-05/ia-ayuda-corregir-nota-docente.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-05/ia-ayuda-corregir-nota-docente.html</guid>
+    <pubDate>Sun, 06 Dec 2026 06:00:00 +0000</pubDate>
+    <category>El reportaje del domingo</category>
+    <description>Una máquina china que corrige deberes escritos a mano reabrió el 4 de diciembre, entre docentes, una duda que circula desde hace año y medio: si se pueden poner notas con inteligencia artificial. Este reportaje separa tres usos (comparar respuestas cerradas con una plantilla, ayudar al docente sin valorar al alumno y proponer la nota de una respuesta abierta), explica qué exigen la protección de datos y el Reglamento europeo de IA y qué dicen los estudios, y propone cinco usos que ahorran tiempo sin pagar nada ni saltarse la norma.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-12-05-ia-ayuda-corregir-nota-docente.svg" medium="image" type="image/svg+xml"><media:description>Infografía en tres columnas sobre corregir con IA. Plantilla, con una lista de casillas marcadas: «Menos riesgo». Apoyo, con una rúbrica y un bocadillo de comentario. Respuesta abierta, con un documento y un triángulo de alerta rojo: «Alto riesgo». Debajo, una persona docente y un bolígrafo rojo: «La nota la pone el docente». Al pie, una línea de tiempo con dos fechas: «RGPD: ya» y «Reglamento de IA: 2-12-2027».</media:description></media:content>
+  </item>
+  <item>
+    <title>Una aplicación libre pasa las notas por criterios de Moodle a una hoja de cálculo propia</title>
+    <link>https://diarioiaeducativa.github.io/2026-12-05/moodle-libro-calificaciones.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-05/moodle-libro-calificaciones.html</guid>
+    <pubDate>Sun, 06 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>El profesor Joaquín Mesa ha creado, con ayuda de IA, una web que traslada las calificaciones exportadas de Moodle al libro de calificaciones de cada docente sin que los datos salgan del navegador.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-12-05-moodle-libro-calificaciones.svg" medium="image" type="image/svg+xml"><media:description>Una hoja de cálculo rotulada «Notas de Moodle» a la izquierda y otra rotulada «Tu libro» a la derecha, unidas por flechas a través de una ventana de navegador con un candado azul, rotulada «Solo en tu navegador».</media:description></media:content>
+  </item>
+  <item>
+    <title>Bloops Blocks, un videojuego de programación por bloques, se juega sin registro</title>
+    <link>https://diarioiaeducativa.github.io/2026-12-05/bloops-blocks.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-05/bloops-blocks.html</guid>
+    <pubDate>Sun, 06 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>Tomás Brunstein, docente de Informática y Educación Tecnológica en Argentina, ha compartido un juego en español e inglés con un modo para clases en el que el alumnado entra con un código y un alias.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-12-05-bloops-blocks.svg" medium="image" type="image/svg+xml"><media:description>Tres bloques de instrucciones apilados, rotulados «Bloques», con una flecha hacia un mando de videojuego; a la derecha, un grupo de personas, un recuadro rotulado «Código» y el texto «Sin registro».</media:description></media:content>
+  </item>
+  <item>
+    <title>YouTube deja de pagar con los ingresos de suscripción la música hecha íntegramente con IA</title>
+    <link>https://diarioiaeducativa.github.io/2026-12-05/youtube-musica-ia-premium.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-05/youtube-musica-ia-premium.html</guid>
+    <pubDate>Sun, 06 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Multimedia</category>
+    <description>La medida, anunciada el 4 de diciembre, afecta solo a las canciones que son totalmente de IA y, según la prensa, no las retira; además, YouTube etiquetará las canciones en las que la IA tenga un papel importante.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-12-05-youtube-musica-ia-premium.svg" medium="image" type="image/svg+xml"><media:description>Arriba, una moneda rotulada «Suscripción» con una flecha hacia una nota musical y otra flecha hacia una persona rotulada «Artistas». Abajo, un icono de destellos rotulado «Música de IA», una línea hasta un símbolo de prohibido rotulado «Sin reparto» y una etiqueta rotulada «Etiqueta».</media:description></media:content>
+  </item>
+  <item>
+    <title>Un escape room digital reta al alumnado de secundaria a salvar el planeta en 15 minutos</title>
+    <link>https://diarioiaeducativa.github.io/2026-12-05/mision-terra-viva-escape-room-digital.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-05/mision-terra-viva-escape-room-digital.html</guid>
+    <pubDate>Sun, 06 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>«Missió TERRA VIVA», de Raül Torres, propone cuatro enigmas sobre sostenibilidad dentro de una historia de ciencia ficción. Se juega en el navegador y está en catalán, castellano e inglés.</description>
+    <media:content url="https://diarioiaeducativa.github.io/capturas/2026-12-05-mision-terra-viva-escape-room-digital.jpg" medium="image" type="image/png"><media:description>Pantalla inicial sobre fondo azul oscuro con el título luminoso «Missió Terra Viva», el texto de la misión en catalán y el botón «Començar Missió».</media:description></media:content>
+  </item>
+  <item>
+    <title>Se hablaba de un Gemini 4 en la recámara; llegó casi diez meses después</title>
+    <link>https://diarioiaeducativa.github.io/2026-12-05/gemini-4-recamara-diez-meses.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-05/gemini-4-recamara-diez-meses.html</guid>
+    <pubDate>Sun, 06 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Hace un año</category>
+    <description>En diciembre de 2025, mientras OpenAI apuraba GPT-5.2, se comentaba que Google podía tener listo un Gemini 4 por si la competencia lo adelantaba. El primero se anunció a finales de septiembre de 2026, y solo para unos pocos.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-12-05-gemini-4-recamara-diez-meses.svg" medium="image" type="image/svg+xml"><media:description>Díptico partido por una línea vertical. A la izquierda, «Dic. 2025»: una tarjeta rotulada «Gemini 3» y, al lado, otra tarjeta con un candado rotulada «¿Gemini 4?». A la derecha, «Hoy»: la primera tarjeta igual y, al lado, una tarjeta azul con destellos rotulada «Gemini 4».</media:description></media:content>
+  </item>
+  <item>
+    <title>Mercè Feu ha actualizado su simulador de máquinas de Rube Goldberg con más pantallas de actividades…</title>
+    <link>https://diarioiaeducativa.github.io/2026-12-05/breve-1.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-05/breve-1.html</guid>
+    <pubDate>Sun, 06 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Breves</category>
+    <description>Mercè Feu ha actualizado su simulador de máquinas de Rube Goldberg con más pantallas de actividades guiadas y documentos de trabajo para secundaria.</description>
+  </item>
+  <item>
+    <title>Joaquín Mesa ha actualizado para eXeLearning 4.06, un programa libre y gratuito para crear recursos…</title>
+    <link>https://diarioiaeducativa.github.io/2026-12-05/breve-2.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-05/breve-2.html</guid>
+    <pubDate>Sun, 06 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Breves</category>
+    <description>Joaquín Mesa ha actualizado para eXeLearning 4.06, un programa libre y gratuito para crear recursos educativos interactivos, el estilo EducaAnd Adultos, que usa el profesorado de Educación Permanente de Andalucía.</description>
+  </item>
+  <item>
     <title>Docentes debaten si la IA puede corregir exámenes y qué exige la normativa europea</title>
     <link>https://diarioiaeducativa.github.io/2026-12-04/ia-corregir-examenes.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-04/ia-corregir-examenes.html</guid>
@@ -810,77 +880,6 @@
     <category>Hace un año</category>
     <description>En noviembre de 2025, Google ofrecía gratis Opal, una herramienta para crear aplicaciones con IA sin saber programar. La cerró el 17 de noviembre de 2026, y lo hecho con ella no pasa solo a Gemini.</description>
     <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-11-22-opal-google-cierre-skills-gemini.svg" medium="image" type="image/svg+xml"><media:description>Díptico partido por una línea vertical. A la izquierda, con el rótulo «Nov. 2025», una ventana de aplicación con el rótulo «Opal». A la derecha, con el rótulo «Hoy», la misma ventana tachada con una cruz roja y el rótulo «Cerrada», y una flecha azul hacia un icono de barra oblicua con el rótulo «Skills».</media:description></media:content>
-  </item>
-  <item>
-    <title>La IA ayuda más a aprender cuando sirve para entender que cuando hace la tarea</title>
-    <link>https://diarioiaeducativa.github.io/2026-11-21/ia-aprender-entender-o-entregar.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-11-21/ia-aprender-entender-o-entregar.html</guid>
-    <pubDate>Sun, 22 Nov 2026 06:00:00 +0000</pubDate>
-    <category>El reportaje del domingo</category>
-    <description>Una revisión de la Universidad de Stanford reúne ya 52 estudios que miden el efecto de la IA en el aprendizaje: usarla para entender material nuevo sale mejor parado que usarla para producir el trabajo, aunque ningún uso mejora los resultados de forma constante. Este reportaje explica cómo leer esos estudios, por qué un tutor que pregunta no basta por sí solo y qué puede hacer un docente para que la IA no haga el trabajo del alumnado.</description>
-    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-11-21-ia-aprender-entender-o-entregar.svg" medium="image" type="image/svg+xml"><media:description>Infografía: un estudiante ante un asistente de IA con dos caminos. Arriba, «Entregar»: la IA hace el trabajo y, sin la herramienta, el resultado cae: «Sin la herramienta: −17 %». Abajo, «Entender»: el asistente pregunta y el estudiante corrige sus errores: «64 % corregidos solos». Debajo, cuatro recomendaciones: «Intento propio», «Tutor pregunta», «Separar tareas» y «Comprobar sin IA».</media:description></media:content>
-  </item>
-  <item>
-    <title>Gemini Notebook ya tiene API oficial, aunque limitada y en versión preliminar</title>
-    <link>https://diarioiaeducativa.github.io/2026-11-21/gemini-notebook-api-oficial.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-11-21/gemini-notebook-api-oficial.html</guid>
-    <pubDate>Sun, 22 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Herramientas</category>
-    <description>Permite crear cuadernos y añadirles fuentes desde otros programas, pero solo con cuentas personales. Una librería de código no oficial hace más, aunque puede dejar de funcionar sin aviso.</description>
-    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-11-21-gemini-notebook-api-oficial.svg" medium="image" type="image/svg+xml"><media:description>Esquema de dos caminos hacia un mismo cuaderno: el de arriba, rotulado «API oficial», pasa por un candado y lleva el rótulo «Solo personales»; el de abajo, rotulado «No oficial», va en trazo discontinuo rojo con el rótulo «Puede romperse». A la derecha, el cuaderno, rotulado «Cuaderno».</media:description></media:content>
-  </item>
-  <item>
-    <title>Android permite compartir una aplicación propia con hasta 50 dispositivos sin Google Play</title>
-    <link>https://diarioiaeducativa.github.io/2026-11-21/android-distribucion-limitada-50.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-11-21/android-distribucion-limitada-50.html</guid>
-    <pubDate>Sun, 22 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>La cuenta de distribución limitada es gratuita y está pensada para las personas que crean aplicaciones para clase o para un grupo pequeño.</description>
-    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-11-21-android-distribucion-limitada-50.svg" medium="image" type="image/svg+xml"><media:description>Un código QR, rotulado «Código QR», con una flecha hacia una cuadrícula de móviles seguida de puntos suspensivos y el rótulo «Hasta 50 dispositivos»; abajo, una cruz roja y el rótulo «Sin Google Play».</media:description></media:content>
-  </item>
-  <item>
-    <title>Un manual argentino lleva al aula el coste ambiental, laboral y social de la IA</title>
-    <link>https://diarioiaeducativa.github.io/2026-11-21/manual-ia-aula-abya-yala.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-11-21/manual-ia-aula-abya-yala.html</guid>
-    <pubDate>Sun, 22 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Biblioteca</category>
-    <description>Dos investigadoras proponen a profesorado de secundaria preguntar para qué, desde dónde y con qué consecuencias se usa la inteligencia artificial, antes de decidir cómo. El manual, de 2026, parte de una mirada latinoamericana y feminista.</description>
-    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-11-21-manual-ia-aula-abya-yala.svg" medium="image" type="image/svg+xml"><media:description>Esquema de capas: una pantalla rotulada «Asistente de IA» se apoya en tres capas apiladas, «Decisiones», «Centros de datos» y «Etiquetado», mientras una lupa baja por ellas junto a una flecha roja y la pregunta «¿Con qué consecuencias?».</media:description></media:content>
-  </item>
-  <item>
-    <title>Gemini ofrece desde octubre recorridos visuales e interactivos por temas para estudiar</title>
-    <link>https://diarioiaeducativa.github.io/2026-11-21/gemini-exploraciones-inmersivas.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-11-21/gemini-exploraciones-inmersivas.html</guid>
-    <pubDate>Sun, 22 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Multimedia</category>
-    <description>Las exploraciones inmersivas son una biblioteca de temas ya preparados que se recorren por capas. Según el grupo, no se pueden crear temas propios, y la experiencia solo está en seis idiomas, sin castellano.</description>
-    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-11-21-gemini-exploraciones-inmersivas.svg" medium="image" type="image/svg+xml"><media:description>A la izquierda, círculos concéntricos como capas que se recorren, rotulados «Por capas»; a la derecha, un globo terráqueo tachado con una raya roja, con los rótulos «6 idiomas» y «Sin castellano».</media:description></media:content>
-  </item>
-  <item>
-    <title>Un simulador permite construir máquinas de Rube Goldberg y analizar sus palancas</title>
-    <link>https://diarioiaeducativa.github.io/2026-11-21/maquina-rube-goldberg-simple.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-11-21/maquina-rube-goldberg-simple.html</guid>
-    <pubDate>Sun, 22 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>El alumnado coloca piezas sobre un tablero, pone en marcha la cadena y revisa el punto de apoyo, la carga y la fuerza de cada máquina simple. Está en catalán.</description>
-    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-11-21-maquina-rube-goldberg-simple.svg" medium="image" type="image/svg+xml"><media:description>Una palanca sobre un punto de apoyo triangular, rotulado «Apoyo»; a la izquierda, una flecha roja hacia abajo con el rótulo «Fuerza», y a la derecha, un bloque sobre la palanca con el rótulo «Carga».</media:description></media:content>
-  </item>
-  <item>
-    <title>El modelo de imágenes que dibujó un eneágono de once lados fue sustituido en Gemini</title>
-    <link>https://diarioiaeducativa.github.io/2026-11-21/nano-banana-pro-poligonos-precio.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-11-21/nano-banana-pro-poligonos-precio.html</guid>
-    <pubDate>Sun, 22 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Hace un año</category>
-    <description>En noviembre de 2025, el nuevo modelo de imágenes de Google acertaba unos polígonos y fallaba otros. En febrero de 2026 Nano Banana 2 lo sustituyó en Gemini, y para los desarrolladores hay otro que cuesta la cuarta parte por imagen de 1K.</description>
-    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-11-21-nano-banana-pro-poligonos-precio.svg" medium="image" type="image/svg+xml"><media:description>Díptico con una línea vertical en el centro. A la izquierda, «Nov. 2025»: cuatro billetes de tinta y debajo «0,134 $». A la derecha, «Hoy»: un solo billete azul, la cuarta parte, y debajo «0,0336 $».</media:description></media:content>
-  </item>
-  <item>
-    <title>Google DeepMind ofrece, en inglés, una guía interactiva que explica con su modelo Gemma 4 cómo un modelo…</title>
-    <link>https://diarioiaeducativa.github.io/2026-11-21/breve-1.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-11-21/breve-1.html</guid>
-    <pubDate>Sun, 22 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Breves</category>
-    <description>Google DeepMind ofrece, en inglés, una guía interactiva que explica con su modelo Gemma 4 cómo un modelo de lenguaje, el tipo de programa que hay detrás de ChatGPT, genera a partir de un texto el fragmento que viene a continuación. Recorre cinco etapas, desde dividir el texto hasta el formato de chat.</description>
   </item>
 </channel>
 </rss>

@@ -9,6 +9,33 @@
   <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Hezkuntzako AA Egunkaria · Vibe coding</title><link>https://diarioiaeducativa.github.io/eu/</link></image>
   <item>
+    <title>Aplikazio libre batek Moodle-ko irizpideen araberako notak irakaslearen kalkulu-orrira pasatzen ditu</title>
+    <link>https://diarioiaeducativa.github.io/eu/2026-12-05/moodle-libro-calificaciones.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/eu/2026-12-05/moodle-libro-calificaciones.html</guid>
+    <pubDate>Sun, 06 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>Joaquín Mesa irakasleak, AAren laguntzaz, Moodle-tik esportatutako kalifikazioak irakasle bakoitzaren kalifikazio-liburura eramaten dituen web bat sortu du, daturik nabigatzailetik atera gabe.</description>
+    <media:content url="https://diarioiaeducativa.github.io/eu/ilustraciones/2026-12-05-moodle-libro-calificaciones.svg" medium="image" type="image/svg+xml"><media:description>«Moodle-ko notak» etiketadun kalkulu-orri bat ezkerrean eta «Zure liburua» etiketadun beste bat eskuinean, geziz lotuta, «Zure nabigatzailean soilik» etiketadun nabigatzaile-leiho baten bidez, giltzapo urdin batekin.</media:description></media:content>
+  </item>
+  <item>
+    <title>Bloops Blocks, blokeen bidezko programazio-bideojoko bat, izena eman gabe jokatzen da</title>
+    <link>https://diarioiaeducativa.github.io/eu/2026-12-05/bloops-blocks.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/eu/2026-12-05/bloops-blocks.html</guid>
+    <pubDate>Sun, 06 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>Tomás Brunstein-ek, Argentinako Informatika eta Hezkuntza Teknologikoko irakasleak, gaztelaniaz eta ingelesez dagoen joko bat partekatu du, ikasgelarako modu batekin: ikasleak kode eta ezizen batekin sartzen dira.</description>
+    <media:content url="https://diarioiaeducativa.github.io/eu/ilustraciones/2026-12-05-bloops-blocks.svg" medium="image" type="image/svg+xml"><media:description>Pilatutako hiru argibide-bloke, «Blokeak» etiketadunak, bideo-joko baten agintea duen gezi batekin; eskuinean, pertsona-talde bat, «Kodea» etiketadun koadro bat eta «Izena eman gabe» testua.</media:description></media:content>
+  </item>
+  <item>
+    <title>Escape room digital batek Bigarren Hezkuntzako ikasleei erronka jarri die 15 minututan planeta salbatzeko</title>
+    <link>https://diarioiaeducativa.github.io/eu/2026-12-05/mision-terra-viva-escape-room-digital.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/eu/2026-12-05/mision-terra-viva-escape-room-digital.html</guid>
+    <pubDate>Sun, 06 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>Raül Torresen «Missió TERRA VIVA» lanak iraunkortasunari buruzko lau enigma proposatzen ditu zientzia-fikziozko istorio batean. Nabigatzailean jokatzen da, eta katalanez, gaztelaniaz eta ingelesez dago.</description>
+    <media:content url="https://diarioiaeducativa.github.io/capturas/2026-12-05-mision-terra-viva-escape-room-digital.jpg" medium="image" type="image/png"><media:description>Hasierako pantaila, urdin ilunezko atzeko planoarekin: «Missió Terra Viva» izenburu argitsua, misioaren testua katalanez eta «Començar Missió» botoia.</media:description></media:content>
+  </item>
+  <item>
     <title>CodiAula-k robotika- eta programazio-jarduerak sortzen ditu, errubrika eta egokitzapenekin</title>
     <link>https://diarioiaeducativa.github.io/eu/2026-12-04/codiaula-robotica.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/eu/2026-12-04/codiaula-robotica.html</guid>
@@ -428,33 +455,6 @@
     <category>Vibe coding</category>
     <description>Iñaki Fernándezek sortutako Pentagrama Maestro-k nota bakoitza jotzen du, eta hiru maila eta mugarik gabeko partidak eskaintzen ditu.</description>
     <media:content url="https://diarioiaeducativa.github.io/eu/ilustraciones/2026-11-10-pentagrama-maestro.svg" medium="image" type="image/svg+xml"><media:description>Gora doazen lau notako pentagrama bat, «Pentagrama» errotulua duena, eta gezi bat «Entzun» errotulua duen bozgorailu batera; behean, altuera gero eta handiagoko hiru barra, «3 maila» errotulua dutenak.</media:description></media:content>
-  </item>
-  <item>
-    <title>Tribunator-ek kontserbatorio baten sarbide-probetako epaimahaiak, gelak eta ordutegiak antolatzen ditu</title>
-    <link>https://diarioiaeducativa.github.io/eu/2026-11-10/tribunator.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/eu/2026-11-10/tribunator.html</guid>
-    <pubDate>Wed, 11 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>José Luis Miralles Bonok Clauderen laguntzarekin tresna bat sortu du, zeinak epaimahai bakoitza nork osatzen duen, zein gelatan eta zer ordutan egiten duen azterketa planifikatzen duen, eta argitaratu aurretik gatazkarik ez dagoela egiaztatzen duen.</description>
-    <media:content url="https://diarioiaeducativa.github.io/capturas/2026-11-10-tribunator.jpg" medium="image" type="image/png"><media:description>Tribunator-en ongietorri-pantaila, Inicio, Espacio, Tiempo, Plantillas, Tribunales eta Verificación fitxekin, eta Empezar de cero, Importar datos eta Cargar ejemplo botoiekin.</media:description></media:content>
-  </item>
-  <item>
-    <title>Taldeko hari batek programazio-agenteak erabiltzen ditu etxeko domotika kontrolatzeko</title>
-    <link>https://diarioiaeducativa.github.io/eu/2026-11-09/domotica-agentes-ia.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/eu/2026-11-09/domotica-agentes-ia.html</guid>
-    <pubDate>Tue, 10 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>Taldeko hari batek Claude Code edo Antigravity bezalako agenteen erabilerak biltzen ditu telebista, musika eta Home Assistanten konfigurazioa kudeatzeko, pribatutasunaren kontrola baldintza gisa.</description>
-    <media:content url="https://diarioiaeducativa.github.io/eu/ilustraciones/2026-11-09-domotica-agentes-ia.svg" medium="image" type="image/svg+xml"><media:description>Eskema bat, non «Agentea» koadro batek «Konfigurazioa» errotulua duen kode-dokumentu bat seinalatzen duen, eta honek «Home Assistant» errotulua duen etxe bat; behean, giltzarrapo gorri bat, «Gakorik gabe» errotuluarekin.</media:description></media:content>
-  </item>
-  <item>
-    <title>David Cordonesen katalanezko bi aplikazio: letra eta zifra jokoa eta harrera-gela bat</title>
-    <link>https://diarioiaeducativa.github.io/eu/2026-11-09/xifres-i-lletres-acollida.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/eu/2026-11-09/xifres-i-lletres-acollida.html</guid>
-    <pubDate>Tue, 10 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>Xifres i Lletres-ek lexikoa eta buruz kalkulatzea lantzen ditu adinaren arabera; Aula d&#x27;Acollida Digital-ek hasierako hizkuntza-laguntza eskaintzen du.</description>
-    <media:content url="https://diarioiaeducativa.github.io/eu/ilustraciones/2026-11-09-xifres-i-lletres-acollida.svg" medium="image" type="image/svg+xml"><media:description>Bi panel: ezkerrean, kalkulagailu bat eta hiru kutxa, «Xifres i Lletres» errotuluarekin; eskuinean, itzulpen-ikono bat, «Aula d&#x27;Acollida» errotuluarekin; azpian, marra etenezko koadro bat, «Kode irekia» errotuluarekin.</media:description></media:content>
   </item>
 </channel>
 </rss>
