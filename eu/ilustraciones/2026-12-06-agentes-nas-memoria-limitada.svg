@@ -1,0 +1,25 @@
+<svg class="ilu-d" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 340"><style>svg.ilu-d{background:var(--sec-tinte,#e2f1e8)}.ilu-d .t{stroke: var(--ilu-tinta,#16181d); fill: none; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round;}.ilu-d .a{stroke: var(--ilu-azul,#1d7547); fill: none; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round;}.ilu-d .r{stroke: var(--ilu-rojo,#c8202c); fill: none; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round;}.ilu-d .fa{fill: var(--ilu-relleno,#bfe0cc); stroke: none;}.ilu-d .ft{fill: var(--ilu-tinta,#16181d); stroke: none;}.ilu-d .fz{fill: var(--ilu-azul,#1d7547); stroke: none;}.ilu-d .sr{fill: #e0403a; stroke: none;}.ilu-d .sa{fill: #f2a516; stroke: none;}.ilu-d .sv{fill: #2fa84f; stroke: none;}.ilu-d .lbl{fill: var(--ilu-tinta,#16181d); font-family: 'Newsreader', Georgia, serif; font-style: italic; font-size: 18px;}.ilu-d .num{fill: var(--ilu-tinta,#16181d); font-family: 'Newsreader', Georgia, serif; font-size: 34px; font-weight: 600;}.ilu-d .num-tres{font-size: 38px; font-weight: 700;}.ilu-d .nom-chatgpt{fill: var(--c-herramientas,#1c3faa);}.ilu-d .nom-vce{fill: var(--c-comunidad,#1d7547);}.ilu-d .nom-edumedia{fill: var(--c-multimedia,#a8206f);}.ilu-d .total{fill: var(--ilu-tinta,#16181d); font-family: 'Newsreader', Georgia, serif; font-size: 60px; font-weight: 700;}.ilu-d g.li2{stroke-width: 1.25;}.ilu-d g.li3{stroke-width: 0.8333;}.ilu-d g.li4{stroke-width: 0.625;}</style>
+<rect class="t fa" x="30" y="40" width="100" height="50" rx="6"/>
+<line class="t" x1="46" y1="65" x2="114" y2="65"/>
+<rect class="a" x="30" y="115" width="100" height="70" rx="6"/>
+<line class="a" x1="46" y1="138" x2="114" y2="138"/>
+<line class="a" x1="46" y1="158" x2="100" y2="158"/>
+<rect class="t" x="30" y="210" width="100" height="100" rx="6"/>
+<line class="t" x1="46" y1="234" x2="114" y2="234"/>
+<line class="t" x1="46" y1="254" x2="114" y2="254"/>
+<line class="t" x1="46" y1="274" x2="114" y2="274"/>
+<line class="t" x1="46" y1="294" x2="90" y2="294"/>
+<text class="lbl" x="145" y="72">Argibideak</text>
+<text class="a lbl" x="145" y="155">Orri laburra</text>
+<text class="lbl" x="145" y="265">Koadernoa</text>
+<text class="a lbl" x="440" y="35" text-anchor="middle">Agente nagusia</text>
+<circle class="a fa" cx="440" cy="85" r="28"/>
+<circle class="ft" cx="430" cy="82" r="3"/>
+<circle class="ft" cx="450" cy="82" r="3"/>
+<path class="t" d="M440 113V150M440 150H360V190M440 150H520V190M440 150V190"/>
+<circle class="t" cx="360" cy="215" r="22"/>
+<circle class="t" cx="440" cy="215" r="22"/>
+<circle class="t" cx="520" cy="215" r="22"/>
+<path class="t" d="M352 215H368M432 215H448M512 215H528"/>
+<text class="lbl" x="440" y="290" text-anchor="middle">Agenteak</text>
+</svg>

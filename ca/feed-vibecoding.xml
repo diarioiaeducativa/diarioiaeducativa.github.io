@@ -9,6 +9,24 @@
   <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Diari d&#x27;IA Educativa · Vibe coding</title><link>https://diarioiaeducativa.github.io/ca/</link></image>
   <item>
+    <title>Un fil explica com muntar a casa un equip de programes d&#x27;IA i delimitar-ne la memòria</title>
+    <link>https://diarioiaeducativa.github.io/ca/2026-12-06/agentes-nas-memoria-limitada.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-06/agentes-nas-memoria-limitada.html</guid>
+    <pubDate>Mon, 07 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>Al grup ChatGPT-IA-edu es va detallar com es reparteixen la feina els agents d&#x27;IA i què es fa perquè no acumulin sense límit allò que guarden de tasques anteriors.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-12-06-agentes-nas-memoria-limitada.svg" medium="image" type="image/svg+xml"><media:description>Tres capes apilades amb els rètols «Instruccions», «Full curt» i «Quadern», cada cop més grans, i a la dreta un cercle amb el rètol «Agent cap» que es ramifica en tres cercles amb el rètol «Agents».</media:description></media:content>
+  </item>
+  <item>
+    <title>Captura desa en PDF pàgines web senceres i, segons el seu autor, converses amb IA</title>
+    <link>https://diarioiaeducativa.github.io/ca/2026-12-06/captura-pdf-paginas-chrome.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-06/captura-pdf-paginas-chrome.html</guid>
+    <pubDate>Mon, 07 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>Felip Sarroca ha creat una extensió de Chrome de codi obert que desa pàgines web senceres en PDF o imatge i, segons el seu autor, també les converses llargues amb assistents d&#x27;IA.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-12-06-captura-pdf-paginas-chrome.svg" medium="image" type="image/svg+xml"><media:description>Una finestra de navegador amb una conversa llarga, amb el rètol «Pàgina sencera», amb una fletxa vermella que baixa de dalt a baix; una fletxa porta a un document amb els rètols «PDF» i «Text i enllaços».</media:description></media:content>
+  </item>
+  <item>
     <title>Una aplicació lliure passa les notes per criteris de Moodle a un full de càlcul propi</title>
     <link>https://diarioiaeducativa.github.io/ca/2026-12-05/moodle-libro-calificaciones.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-05/moodle-libro-calificaciones.html</guid>
@@ -437,24 +455,6 @@
     <category>Vibe coding</category>
     <description>La guia d&#x27;Anthropic per a Fable 5.2 explica que el model es comporta de manera diferent segons qui figuri com a propietari del codi, amb un cost en tokens.</description>
     <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-11-11-prompt-propiedad-codigo-fable.svg" medium="image" type="image/svg+xml"><media:description>Dues columnes: a l&#x27;esquerra, dos blocs de codi idèntics i els rètols «Afegeix» i «Menys del 10 %»; a la dreta, una icona de fusió sobre un sol bloc de codi i els rètols «Unifica» i «75 %».</media:description></media:content>
-  </item>
-  <item>
-    <title>Eduvers reuneix simulacions interactives de Física i Química i prepara laboratoris virtuals en 3D</title>
-    <link>https://diarioiaeducativa.github.io/ca/2026-11-11/eduvers-simulaciones.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-11-11/eduvers-simulaciones.html</guid>
-    <pubDate>Thu, 12 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>El seu autor va afegint simulacions a la web i anuncia que enllaçarà laboratoris en 3D en les properes setmanes.</description>
-    <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-11-11-eduvers-simulaciones.svg" medium="image" type="image/svg+xml"><media:description>Tres targetes sota el rètol «Simulacions i laboratoris»: la trajectòria parabòlica d&#x27;una bola, «Física»; un matràs, «Química»; i un cub en 3D, «Laboratori 3D».</media:description></media:content>
-  </item>
-  <item>
-    <title>Una aplicació per a classe de música proposa col·locar al pentagrama les notes d&#x27;una partitura</title>
-    <link>https://diarioiaeducativa.github.io/ca/2026-11-10/pentagrama-maestro.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-11-10/pentagrama-maestro.html</guid>
-    <pubDate>Wed, 11 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>Pentagrama Maestro, creada per Iñaki Fernández, sona nota a nota i ofereix tres nivells i partides sense límit.</description>
-    <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-11-10-pentagrama-maestro.svg" medium="image" type="image/svg+xml"><media:description>Un pentagrama amb quatre notes que pugen, amb el rètol «Pentagrama», i una fletxa que porta a un altaveu amb el rètol «Escoltar»; a baix, tres barres d&#x27;alçada creixent amb el rètol «3 nivells».</media:description></media:content>
   </item>
 </channel>
 </rss>

@@ -9,6 +9,24 @@
   <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Educational AI Daily · Vibe coding</title><link>https://diarioiaeducativa.github.io/en/</link></image>
   <item>
+    <title>A thread explains how to set up a home team of AI programs and limit their memory</title>
+    <link>https://diarioiaeducativa.github.io/en/2026-12-06/agentes-nas-memoria-limitada.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-06/agentes-nas-memoria-limitada.html</guid>
+    <pubDate>Mon, 07 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>In the ChatGPT-IA-edu group, members detailed how AI agents share out the work and what is done to stop them endlessly accumulating what they keep from earlier tasks.</description>
+    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-12-06-agentes-nas-memoria-limitada.svg" medium="image" type="image/svg+xml"><media:description>Three stacked layers labelled “Instructions”, “Short sheet” and “Notebook”, each one larger than the last, and on the right a circle labelled “Lead agent” that branches into three circles labelled “Agents”.</media:description></media:content>
+  </item>
+  <item>
+    <title>Captura saves whole web pages as PDF and, according to its author, AI conversations too</title>
+    <link>https://diarioiaeducativa.github.io/en/2026-12-06/captura-pdf-paginas-chrome.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-06/captura-pdf-paginas-chrome.html</guid>
+    <pubDate>Mon, 07 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>Felip Sarroca has created an open-source Chrome extension that saves whole web pages as PDF or image and, according to its author, long conversations with AI assistants as well.</description>
+    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-12-06-captura-pdf-paginas-chrome.svg" medium="image" type="image/svg+xml"><media:description>A browser window with a long conversation, labelled “Whole page”, with a red arrow running from top to bottom; an arrow leads to a document labelled “PDF” and “Text and links”.</media:description></media:content>
+  </item>
+  <item>
     <title>A free app moves Moodle’s criteria-based grades into a teacher’s own spreadsheet</title>
     <link>https://diarioiaeducativa.github.io/en/2026-12-05/moodle-libro-calificaciones.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-05/moodle-libro-calificaciones.html</guid>
@@ -437,24 +455,6 @@
     <category>Vibe coding</category>
     <description>Anthropic&#x27;s guide to Fable 5.2 explains that the model behaves differently depending on who is named as the owner of the code, at a cost in tokens.</description>
     <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-11-11-prompt-propiedad-codigo-fable.svg" medium="image" type="image/svg+xml"><media:description>Two columns: on the left, two identical blocks of code and the labels “Adds” and “Under 10%”; on the right, a merge icon above a single block of code and the labels “Merges” and “75%”.</media:description></media:content>
-  </item>
-  <item>
-    <title>Eduvers brings together interactive Physics and Chemistry simulations and is preparing 3D virtual labs</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-11-11/eduvers-simulaciones.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-11-11/eduvers-simulaciones.html</guid>
-    <pubDate>Thu, 12 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>Its author is adding simulations to the website and announces that he will link 3D labs in the coming weeks.</description>
-    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-11-11-eduvers-simulaciones.svg" medium="image" type="image/svg+xml"><media:description>Three cards under the label “Simulations and labs”: the parabolic trajectory of a ball, “Physics”; a flask, “Chemistry”; and a 3D cube, “3D lab”.</media:description></media:content>
-  </item>
-  <item>
-    <title>A music-class app asks students to place the notes of a score on the stave</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-11-10/pentagrama-maestro.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-11-10/pentagrama-maestro.html</guid>
-    <pubDate>Wed, 11 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>Pentagrama Maestro, created by Iñaki Fernández, plays note by note and offers three levels and unlimited games.</description>
-    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-11-10-pentagrama-maestro.svg" medium="image" type="image/svg+xml"><media:description>A stave with four rising notes, labelled “Stave”, and an arrow leading to a loudspeaker labelled “Listen”; below, three bars of increasing height labelled “3 levels”.</media:description></media:content>
   </item>
 </channel>
 </rss>

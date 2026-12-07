@@ -9,6 +9,24 @@
   <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Hezkuntzako AA Egunkaria · Vibe coding</title><link>https://diarioiaeducativa.github.io/eu/</link></image>
   <item>
+    <title>Hari batek azaltzen du nola muntatu etxean AA programa-talde bat eta nola mugatu haien memoria</title>
+    <link>https://diarioiaeducativa.github.io/eu/2026-12-06/agentes-nas-memoria-limitada.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/eu/2026-12-06/agentes-nas-memoria-limitada.html</guid>
+    <pubDate>Mon, 07 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>ChatGPT-IA-edu taldean azaldu zen AA agenteek nola banatzen duten lana eta zer egiten den aurreko zereginetatik gordetzen dutena mugarik gabe pilatu ez dezaten.</description>
+    <media:content url="https://diarioiaeducativa.github.io/eu/ilustraciones/2026-12-06-agentes-nas-memoria-limitada.svg" medium="image" type="image/svg+xml"><media:description>Gainjarritako hiru geruza, «Argibideak», «Orri laburra» eta «Koadernoa» etiketadunak, gero eta handiagoak, eta eskuinean «Agente nagusia» etiketadun zirkulu bat, «Agenteak» etiketadun hiru zirkulutan adarkatzen dena.</media:description></media:content>
+  </item>
+  <item>
+    <title>Captura-k web-orri osoak PDFan gordetzen ditu, eta, bere egilearen arabera, AArekin izandako elkarrizketak ere</title>
+    <link>https://diarioiaeducativa.github.io/eu/2026-12-06/captura-pdf-paginas-chrome.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/eu/2026-12-06/captura-pdf-paginas-chrome.html</guid>
+    <pubDate>Mon, 07 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>Felip Sarrocak kode irekiko Chrome-ko luzapen bat sortu du, web-orri osoak PDFan edo irudi gisa gordetzen dituena eta, bere egilearen arabera, AA laguntzaileekin izandako elkarrizketa luzeak ere.</description>
+    <media:content url="https://diarioiaeducativa.github.io/eu/ilustraciones/2026-12-06-captura-pdf-paginas-chrome.svg" medium="image" type="image/svg+xml"><media:description>Nabigatzaile-leiho bat elkarrizketa luze batekin, «Orria osorik» etiketadunarekin, goitik behera jaisten den gezi gorri batekin; gezi batek «PDF» eta «Testua eta estekak» etiketadun dokumentu batera garamatza.</media:description></media:content>
+  </item>
+  <item>
     <title>Aplikazio libre batek Moodle-ko irizpideen araberako notak irakaslearen kalkulu-orrira pasatzen ditu</title>
     <link>https://diarioiaeducativa.github.io/eu/2026-12-05/moodle-libro-calificaciones.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/eu/2026-12-05/moodle-libro-calificaciones.html</guid>
@@ -437,24 +455,6 @@
     <category>Vibe coding</category>
     <description>Anthropicen Fable 5.2rako gidak azaltzen du eredua modu desberdinean portatzen dela kodearen jabe gisa nor agertzen den, eta tokenetan kostu bat duela.</description>
     <media:content url="https://diarioiaeducativa.github.io/eu/ilustraciones/2026-11-11-prompt-propiedad-codigo-fable.svg" medium="image" type="image/svg+xml"><media:description>Bi zutabe: ezkerrean, kode-bloke berdinak diren bi eta «Gehitzen du» eta «% 10 baino gutxiago» errotuluak; eskuinean, kode-bloke bakar baten gaineko bateratze-ikono bat eta «Bateratzen du» eta «% 75» errotuluak.</media:description></media:content>
-  </item>
-  <item>
-    <title>Eduversek Fisika eta Kimikako simulazio interaktiboak biltzen ditu eta 3Dko laborategi birtualak prestatzen ditu</title>
-    <link>https://diarioiaeducativa.github.io/eu/2026-11-11/eduvers-simulaciones.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/eu/2026-11-11/eduvers-simulaciones.html</guid>
-    <pubDate>Thu, 12 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>Egilea simulazioak gehitzen ari da webgunera eta datozen asteetan 3Dko laborategiak lotuko dituela iragarri du.</description>
-    <media:content url="https://diarioiaeducativa.github.io/eu/ilustraciones/2026-11-11-eduvers-simulaciones.svg" medium="image" type="image/svg+xml"><media:description>«Simulazioak eta laborategiak» errotuluaren azpian hiru txartel: bola baten ibilbide parabolikoa, «Fisika»; matraze bat, «Kimika»; eta 3Dko kubo bat, «3D laborategia».</media:description></media:content>
-  </item>
-  <item>
-    <title>Musika-klaserako aplikazio batek partitura bateko notak pentagraman jartzea proposatzen du</title>
-    <link>https://diarioiaeducativa.github.io/eu/2026-11-10/pentagrama-maestro.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/eu/2026-11-10/pentagrama-maestro.html</guid>
-    <pubDate>Wed, 11 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>Iñaki Fernándezek sortutako Pentagrama Maestro-k nota bakoitza jotzen du, eta hiru maila eta mugarik gabeko partidak eskaintzen ditu.</description>
-    <media:content url="https://diarioiaeducativa.github.io/eu/ilustraciones/2026-11-10-pentagrama-maestro.svg" medium="image" type="image/svg+xml"><media:description>Gora doazen lau notako pentagrama bat, «Pentagrama» errotulua duena, eta gezi bat «Entzun» errotulua duen bozgorailu batera; behean, altuera gero eta handiagoko hiru barra, «3 maila» errotulua dutenak.</media:description></media:content>
   </item>
 </channel>
 </rss>

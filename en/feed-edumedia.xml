@@ -9,6 +9,24 @@
   <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Educational AI Daily · EduMedia-IAG</title><link>https://diarioiaeducativa.github.io/en/</link></image>
   <item>
+    <title>Seed Audio 1.5 generates audio with several voices and dubs videos into more than 30 languages</title>
+    <link>https://diarioiaeducativa.github.io/en/2026-12-06/seed-audio-capcut-dreamina.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-06/seed-audio-capcut-dreamina.html</guid>
+    <pubDate>Mon, 07 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Multimedia</category>
+    <description>The audio model is reaching paying CapCut and Dreamina subscribers first, according to CapCut’s announcement.</description>
+    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-12-06-seed-audio-capcut-dreamina.svg" medium="image" type="image/svg+xml"><media:description>Two rows. At the top, a video camera labelled “Video” leads to a translation icon labelled “30+ languages”. Below, a sound wave labelled “Several voices” leads to a red crossed-out eye labelled “Invisible mark”.</media:description></media:content>
+  </item>
+  <item>
+    <title>Runway launched Gen-4.5 without sound, and a year later it still has no successor</title>
+    <link>https://diarioiaeducativa.github.io/en/2026-12-06/runway-gen-4-5-sin-sonido.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-06/runway-gen-4-5-sin-sonido.html</guid>
+    <pubDate>Mon, 07 Dec 2026 06:00:00 +0000</pubDate>
+    <category>A year ago</category>
+    <description>In December 2025, the video model topping the rankings arrived without sound of its own. A year on, Runway has not presented a successor and, alongside it, offers access to models from Google, Kling and ByteDance.</description>
+    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-12-06-runway-gen-4-5-sin-sonido.svg" medium="image" type="image/svg+xml"><media:description>Diptych with two halves. On the left, labelled “Dec. 2025”, a video camera above a crossed-out loudspeaker and the label “No sound”. On the right, labelled “Today”, the same camera above a loudspeaker with sound waves, in blue, and the label “With sound”.</media:description></media:content>
+  </item>
+  <item>
     <title>YouTube stops paying out subscription revenue for music made entirely with AI</title>
     <link>https://diarioiaeducativa.github.io/en/2026-12-05/youtube-musica-ia-premium.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-05/youtube-musica-ia-premium.html</guid>
@@ -427,15 +445,6 @@
     <category>Multimedia</category>
     <description>MotionVideo offers AI-made videos accompanied by their prompts, and skills that teach a coding agent how to do motion design.</description>
     <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-11-02-motionvideo-skills.svg" medium="image" type="image/svg+xml"><media:description>Three boxes linked by arrows: a written prompt, a skill shaped like a terminal window, and a video with a play button and a red motion path beneath it.</media:description></media:content>
-  </item>
-  <item>
-    <title>An AI-made horror web series documents its workflow step by step</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-10-31/webserie-never-sleep-again.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-10-31/webserie-never-sleep-again.html</guid>
-    <pubDate>Sun, 01 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Multimedia</category>
-    <description>“Never Sleep Again”, seven episodes released between 25 and 31 October, explains on its website how it combines Blender, Claude, a video generator and DaVinci Resolve.</description>
-    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-10-31-webserie-never-sleep-again.svg" medium="image" type="image/svg+xml"><media:description>Horizontal diagram in five steps: “3D house”, a house modelled in 3D; “Reference”, a grey clip showing the camera path; “AI video”, the video generation; “Review”, with an arrow looping back; and “Editing”, a timeline; below, a human figure connected to every step.</media:description></media:content>
   </item>
 </channel>
 </rss>

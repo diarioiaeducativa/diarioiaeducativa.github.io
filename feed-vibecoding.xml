@@ -9,6 +9,24 @@
   <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Diario de IA Educativa · Vibe coding</title><link>https://diarioiaeducativa.github.io/</link></image>
   <item>
+    <title>Un hilo explica cómo montar en casa un equipo de programas de IA y acotar su memoria</title>
+    <link>https://diarioiaeducativa.github.io/2026-12-06/agentes-nas-memoria-limitada.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-06/agentes-nas-memoria-limitada.html</guid>
+    <pubDate>Mon, 07 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>En el grupo ChatGPT-IA-edu se detalló cómo se reparten el trabajo los agentes de IA y qué se hace para que no acumulen sin límite lo que guardan de tareas anteriores.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-12-06-agentes-nas-memoria-limitada.svg" medium="image" type="image/svg+xml"><media:description>Tres capas apiladas rotuladas «Instrucciones», «Hoja corta» y «Cuaderno», cada vez más grandes, y a la derecha un círculo rotulado «Agente jefe» que se ramifica en tres círculos rotulados «Agentes».</media:description></media:content>
+  </item>
+  <item>
+    <title>Captura guarda en PDF páginas web enteras y, según su autor, conversaciones con IA</title>
+    <link>https://diarioiaeducativa.github.io/2026-12-06/captura-pdf-paginas-chrome.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-06/captura-pdf-paginas-chrome.html</guid>
+    <pubDate>Mon, 07 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>Felip Sarroca ha creado una extensión de Chrome de código abierto que guarda páginas web enteras en PDF o imagen y, según su autor, también las conversaciones largas con asistentes de IA.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-12-06-captura-pdf-paginas-chrome.svg" medium="image" type="image/svg+xml"><media:description>Una ventana de navegador con una conversación larga, rotulada «Página entera», con una flecha roja que baja de arriba abajo; una flecha lleva a un documento rotulado «PDF» y «Texto y enlaces».</media:description></media:content>
+  </item>
+  <item>
     <title>Una aplicación libre pasa las notas por criterios de Moodle a una hoja de cálculo propia</title>
     <link>https://diarioiaeducativa.github.io/2026-12-05/moodle-libro-calificaciones.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-05/moodle-libro-calificaciones.html</guid>
@@ -437,24 +455,6 @@
     <category>Vibe coding</category>
     <description>La guía de Anthropic para Fable 5.2 explica que el modelo se comporta distinto según quién figure como dueño del código, con un coste en tokens.</description>
     <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-11-11-prompt-propiedad-codigo-fable.svg" medium="image" type="image/svg+xml"><media:description>Dos columnas: a la izquierda, dos bloques de código idénticos y los rótulos «Añade» y «Menos del 10 %»; a la derecha, un icono de fusión sobre un solo bloque de código y los rótulos «Unifica» y «75 %».</media:description></media:content>
-  </item>
-  <item>
-    <title>Eduvers reúne simulaciones interactivas de Física y Química y prepara laboratorios virtuales en 3D</title>
-    <link>https://diarioiaeducativa.github.io/2026-11-11/eduvers-simulaciones.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-11-11/eduvers-simulaciones.html</guid>
-    <pubDate>Thu, 12 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>Su autor va añadiendo simulaciones a la web y anuncia que enlazará laboratorios en 3D en las próximas semanas.</description>
-    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-11-11-eduvers-simulaciones.svg" medium="image" type="image/svg+xml"><media:description>Tres tarjetas bajo el rótulo «Simulaciones y laboratorios»: la trayectoria parabólica de una bola, «Física»; un matraz, «Química»; y un cubo en 3D, «Laboratorio 3D».</media:description></media:content>
-  </item>
-  <item>
-    <title>Una aplicación para clase de música propone colocar en el pentagrama las notas de una partitura</title>
-    <link>https://diarioiaeducativa.github.io/2026-11-10/pentagrama-maestro.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-11-10/pentagrama-maestro.html</guid>
-    <pubDate>Wed, 11 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>Pentagrama Maestro, creada por Iñaki Fernández, suena nota a nota y ofrece tres niveles y partidas sin límite.</description>
-    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-11-10-pentagrama-maestro.svg" medium="image" type="image/svg+xml"><media:description>Un pentagrama con cuatro notas que suben, con el rótulo «Pentagrama», y una flecha que lleva a un altavoz con el rótulo «Escuchar»; abajo, tres barras de altura creciente con el rótulo «3 niveles».</media:description></media:content>
   </item>
 </channel>
 </rss>

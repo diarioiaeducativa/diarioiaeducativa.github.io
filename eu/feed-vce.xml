@@ -9,6 +9,23 @@
   <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Hezkuntzako AA Egunkaria · Vibe Coding Educativo</title><link>https://diarioiaeducativa.github.io/eu/</link></image>
   <item>
+    <title>Captura-k web-orri osoak PDFan gordetzen ditu, eta, bere egilearen arabera, AArekin izandako elkarrizketak ere</title>
+    <link>https://diarioiaeducativa.github.io/eu/2026-12-06/captura-pdf-paginas-chrome.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/eu/2026-12-06/captura-pdf-paginas-chrome.html</guid>
+    <pubDate>Mon, 07 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>Felip Sarrocak kode irekiko Chrome-ko luzapen bat sortu du, web-orri osoak PDFan edo irudi gisa gordetzen dituena eta, bere egilearen arabera, AA laguntzaileekin izandako elkarrizketa luzeak ere.</description>
+    <media:content url="https://diarioiaeducativa.github.io/eu/ilustraciones/2026-12-06-captura-pdf-paginas-chrome.svg" medium="image" type="image/svg+xml"><media:description>Nabigatzaile-leiho bat elkarrizketa luze batekin, «Orria osorik» etiketadunarekin, goitik behera jaisten den gezi gorri batekin; gezi batek «PDF» eta «Testua eta estekak» etiketadun dokumentu batera garamatza.</media:description></media:content>
+  </item>
+  <item>
+    <title>Traces-en 2.2 bertsioak, Felip Sarrocak dokumentu bat nola idatzi zen erakusten duen luzapenak, Drive-ko…</title>
+    <link>https://diarioiaeducativa.github.io/eu/2026-12-06/breve-1.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/eu/2026-12-06/breve-1.html</guid>
+    <pubDate>Mon, 07 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Laburrak</category>
+    <description>Traces-en 2.2 bertsioak, Felip Sarrocak dokumentu bat nola idatzi zen erakusten duen luzapenak, Drive-ko karpeta bat (120 dokumentu arte) edo Classroom-eko zeregin oso bat aldi berean aztertzen ditu eta talde-lanak ezagutzen ditu, bere egileak iragarri zuenez. Bere orriaren arabera, dena nabigatzailean prozesatzen da. Luzapenari buruzko informazio gehiago, egunkariak eskaini zion artikuluan.</description>
+  </item>
+  <item>
     <title>AAk zuzentzen lagun dezake jada, baina nota irakasleak jarri behar du</title>
     <link>https://diarioiaeducativa.github.io/eu/2026-12-05/ia-ayuda-corregir-nota-docente.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/eu/2026-12-05/ia-ayuda-corregir-nota-docente.html</guid>
@@ -424,23 +441,6 @@
     <category>Vibe coding</category>
     <description>Irakurmena lantzeko katalogoak mundu bera partekatzen duten irakurgaiak eta testu beraren maila desberdineko bertsioak aukeratzeko modua ematen du. Egileak galiziera, euskara eta aranera itzultzen laguntzeko eskatzen du.</description>
     <media:content url="https://diarioiaeducativa.github.io/eu/ilustraciones/2026-11-20-trama-universos-variantes.svg" medium="image" type="image/svg+xml"><media:description>Ezkerrean, hiru liburu ireki zirkulu puntuzko baten barruan, «Unibertsoa»; eskuinean, pilatutako hiru orri, luzera desberdineko testu-lerroekin, «Aldaerak».</media:description></media:content>
-  </item>
-  <item>
-    <title>Google AI Studiok Android aplikazio osoak sortzen ditu deskribapen batetik abiatuta</title>
-    <link>https://diarioiaeducativa.github.io/eu/2026-11-19/ai-studio-apps-android.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/eu/2026-11-19/ai-studio-apps-android.html</guid>
-    <pubDate>Fri, 20 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>Kotlin-eko aplikazioak sortzen ditu saioa hasteko aukerarekin eta datu-basearekin, nabigatzaileko emulatzaile batean probatzen ditu eta Google Playren liburutegi pertsonaletik instalatzeko aukera ematen du.</description>
-    <media:content url="https://diarioiaeducativa.github.io/eu/ilustraciones/2026-11-19-ai-studio-apps-android.svg" medium="image" type="image/svg+xml"><media:description>«Deskribapena» errotulua duen elkarrizketa-globo batek, gezi baten bidez, nabigatzaileko leiho batera garamatza, barruan mugikor bat duela eta «Emuladorea» errotulua daramala; handik, beste gezi batekin, erreproduzitzeko ikurra duen laukizuzen batera, «Google Play» errotulua duena.</media:description></media:content>
-  </item>
-  <item>
-    <title>Eduvers simulazio-plataformak, egunkariak azaroaren 12an aurkeztu zuenak, «Laboratorio XR: Ensayo a la…</title>
-    <link>https://diarioiaeducativa.github.io/eu/2026-11-19/breve-1.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/eu/2026-11-19/breve-1.html</guid>
-    <pubDate>Fri, 20 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Laburrak</category>
-    <description>Eduvers simulazio-plataformak, egunkariak azaroaren 12an aurkeztu zuenak, «Laboratorio XR: Ensayo a la llama» eta giza begiaren simulazio bat ditu dagoeneko linean. Orriak ez du azaltzen laborategiak zer eskakizun dituen ez nork egiten duen.</description>
   </item>
 </channel>
 </rss>

@@ -9,6 +9,24 @@
   <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Diari d&#x27;IA Educativa · ChatGPT-IA-edu</title><link>https://diarioiaeducativa.github.io/ca/</link></image>
   <item>
+    <title>Un fil explica com muntar a casa un equip de programes d&#x27;IA i delimitar-ne la memòria</title>
+    <link>https://diarioiaeducativa.github.io/ca/2026-12-06/agentes-nas-memoria-limitada.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-06/agentes-nas-memoria-limitada.html</guid>
+    <pubDate>Mon, 07 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>Al grup ChatGPT-IA-edu es va detallar com es reparteixen la feina els agents d&#x27;IA i què es fa perquè no acumulin sense límit allò que guarden de tasques anteriors.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-12-06-agentes-nas-memoria-limitada.svg" medium="image" type="image/svg+xml"><media:description>Tres capes apilades amb els rètols «Instruccions», «Full curt» i «Quadern», cada cop més grans, i a la dreta un cercle amb el rètol «Agent cap» que es ramifica en tres cercles amb el rètol «Agents».</media:description></media:content>
+  </item>
+  <item>
+    <title>Bihar exigeix formació en IA als seus docents abans de final d&#x27;any i Virgínia hi veu mancances</title>
+    <link>https://diarioiaeducativa.github.io/ca/2026-12-06/formacion-docente-ia-bihar-virginia.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-06/formacion-docente-ia-bihar-virginia.html</guid>
+    <pubDate>Mon, 07 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Institucions i empreses</category>
+    <description>L&#x27;Índia i els Estats Units aporten dues dades sobre com es prepara el professorat per a la IA: una obligació amb data i una enquesta de districtes escolars.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-12-06-formacion-docente-ia-bihar-virginia.svg" medium="image" type="image/svg+xml"><media:description>Dibuix dividit en dues meitats amb els rètols «Bihar» i «Virgínia». A l&#x27;esquerra, un calendari amb una marca vermella porta a un birret amb el rètol «Curs obligatori». A la dreta, un portapapers amb el rètol «Enquesta» porta a un senyal d&#x27;alerta vermell amb el rètol «Mancances».</media:description></media:content>
+  </item>
+  <item>
     <title>Una aplicació lliure passa les notes per criteris de Moodle a un full de càlcul propi</title>
     <link>https://diarioiaeducativa.github.io/ca/2026-12-05/moodle-libro-calificaciones.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-05/moodle-libro-calificaciones.html</guid>
@@ -431,24 +449,6 @@
     <category>Debats</category>
     <description>Un treball de final de màster proposa dictar després de cada classe i que un assistent ordeni el text i retorni preguntes; el grup discuteix si això afebleix el criteri.</description>
     <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-11-19-diario-reflexivo-docente-ia.svg" medium="image" type="image/svg+xml"><media:description>Un micròfon rotulat «Dictat» porta a un document rotulat «Síntesi» i a un globus amb un signe d&#x27;interrogació rotulat «Preguntes». Una fletxa baixa del document a un requadre rotulat «Decideix el docent».</media:description></media:content>
-  </item>
-  <item>
-    <title>ChatGPT gratuït per a docents només als Estats Units: un any després, la frontera continua</title>
-    <link>https://diarioiaeducativa.github.io/ca/2026-11-19/chatgpt-for-teachers-solo-estados-unidos.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-11-19/chatgpt-for-teachers-solo-estados-unidos.html</guid>
-    <pubDate>Fri, 20 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Fa un any</category>
-    <description>Al novembre de 2025, OpenAI estrenava ChatGPT for Teachers i el professorat espanyol es demanava si arribaria. Un any després ha crescut a les escoles dels Estats Units, però no ha creuat l&#x27;oceà.</description>
-    <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-11-19-chatgpt-for-teachers-solo-estados-unidos.svg" medium="image" type="image/svg+xml"><media:description>Díptic. A l&#x27;esquerra, «Nov. 2025»: un globus terraqüi amb una sola xinxeta sobre «EUA» i a sota un cadenat tancat. A la dreta, «Avui»: el mateix globus amb tres xinxetes blaves sobre «EUA» i el cadenat continua tancat, al costat del rètol «Espanya».</media:description></media:content>
-  </item>
-  <item>
-    <title>Stanford reuneix 52 estudis causals sobre IA a l&#x27;escola i en veu resultats desiguals</title>
-    <link>https://diarioiaeducativa.github.io/ca/2026-11-18/stanford-evidencia-ia-escuela.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-11-18/stanford-evidencia-ia-escuela.html</guid>
-    <pubDate>Thu, 19 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Eines</category>
-    <description>La revisió de novembre passa de 20 a 52 treballs i conclou que la IA sembla més prometedora per entendre material nou que per produir tasques, però cap ús millora l&#x27;aprenentatge de manera consistent.</description>
-    <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-11-18-stanford-evidencia-ia-escuela.svg" medium="image" type="image/svg+xml"><media:description>Esquema: una persona fa servir un assistent, del qual surten dos camins: un cap a «Entendre» i un altre, en vermell, cap a «Produir tasca», i al final una balança. Rètols: Assistent, Entendre, Produir tasca, Desiguals.</media:description></media:content>
   </item>
 </channel>
 </rss>

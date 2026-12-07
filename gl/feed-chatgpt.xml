@@ -9,6 +9,24 @@
   <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Diario de IA Educativa · ChatGPT-IA-edu</title><link>https://diarioiaeducativa.github.io/gl/</link></image>
   <item>
+    <title>Un fío explica como montar na casa un equipo de programas de IA e limitar a súa memoria</title>
+    <link>https://diarioiaeducativa.github.io/gl/2026-12-06/agentes-nas-memoria-limitada.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/gl/2026-12-06/agentes-nas-memoria-limitada.html</guid>
+    <pubDate>Mon, 07 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>No grupo ChatGPT-IA-edu detallouse como se reparten o traballo os axentes de IA e que se fai para que non acumulen sen límite o que gardan de tarefas anteriores.</description>
+    <media:content url="https://diarioiaeducativa.github.io/gl/ilustraciones/2026-12-06-agentes-nas-memoria-limitada.svg" medium="image" type="image/svg+xml"><media:description>Tres capas apiladas coas etiquetas «Instrucións», «Folla curta» e «Caderno», cada vez máis grandes, e á dereita un círculo coa etiqueta «Axente xefe» que se ramifica en tres círculos coa etiqueta «Axentes».</media:description></media:content>
+  </item>
+  <item>
+    <title>Bihar esixe formación en IA aos seus docentes antes de fin de ano e Virxinia ve carencias</title>
+    <link>https://diarioiaeducativa.github.io/gl/2026-12-06/formacion-docente-ia-bihar-virginia.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/gl/2026-12-06/formacion-docente-ia-bihar-virginia.html</guid>
+    <pubDate>Mon, 07 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Institucións e empresas</category>
+    <description>A India e os Estados Unidos achegan dous datos sobre como se prepara o profesorado para a IA: unha obriga con data e unha enquisa de distritos escolares.</description>
+    <media:content url="https://diarioiaeducativa.github.io/gl/ilustraciones/2026-12-06-formacion-docente-ia-bihar-virginia.svg" medium="image" type="image/svg+xml"><media:description>Debuxo dividido en dúas metades coas etiquetas «Bihar» e «Virginia». Á esquerda, un calendario cunha marca vermella leva a un birrete coa etiqueta «Curso obrigatorio». Á dereita, un portapapeis coa etiqueta «Enquisa» leva a un sinal de alerta vermello coa etiqueta «Carencias».</media:description></media:content>
+  </item>
+  <item>
     <title>Unha aplicación libre pasa as notas por criterios de Moodle a unha folla de cálculo propia</title>
     <link>https://diarioiaeducativa.github.io/gl/2026-12-05/moodle-libro-calificaciones.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/gl/2026-12-05/moodle-libro-calificaciones.html</guid>
@@ -433,23 +451,6 @@
     <category>Biblioteca</category>
     <description>Investigadores de Carnegie Mellon comparan catro formas de dar retroalimentación tras un fallo e suxiren que o que funciona é devolver o alumno á tarefa ata que acerte.</description>
     <media:content url="https://diarioiaeducativa.github.io/gl/ilustraciones/2026-11-18-cmu-tutoria-socratica-errores.svg" medium="image" type="image/svg+xml"><media:description>Dous camiños tras un erro, marcado cunha cruz vermella. Arriba, o erro leva a un recadro «Explicación» e de aí aos seguintes problemas. Abaixo, o erro leva a «Pregunta», logo a «Reintento», cunha frecha que volve de «Reintento» a «Pregunta» mentres non se acerta, e por fin a unha marca de verificación baixo o rótulo «Acerto». Enriba, o rótulo «64 %».</media:description></media:content>
-  </item>
-  <item>
-    <title>Google pon en marcha fíos temporais no Modo IA do seu buscador: as preguntas desas conversas non se gardan…</title>
-    <link>https://diarioiaeducativa.github.io/gl/2026-11-18/breve-1.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/gl/2026-11-18/breve-1.html</guid>
-    <pubDate>Thu, 19 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Breves</category>
-    <description>Google pon en marcha fíos temporais no Modo IA do seu buscador: as preguntas desas conversas non se gardan no historial nin inflúen na personalización, segundo o seu anuncio do 17 de novembro.</description>
-  </item>
-  <item>
-    <title>Gemini Notebook converte as fontes dun caderno nun sitio web interactivo</title>
-    <link>https://diarioiaeducativa.github.io/gl/2026-11-17/gemini-notebook-sitios.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/gl/2026-11-17/gemini-notebook-sitios.html</guid>
-    <pubDate>Wed, 18 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Ferramentas</category>
-    <description>Abonda con escribir «make me a site» no chat do caderno. Membros dos grupos xa o probaron e unha persoa subiu o resultado a Moodle.</description>
-    <media:content url="https://diarioiaeducativa.github.io/gl/ilustraciones/2026-11-17-gemini-notebook-sitios.svg" medium="image" type="image/svg+xml"><media:description>Esquema de esquerda a dereita: tres documentos rotulados «Fontes» entran nun caderno cun globo de chat rotulado «make me a site»; del sae unha páxina web cun panel e liñas de texto, rotulada «Sitio web», que se descarga como arquivo «.html» e se sube a «Moodle».</media:description></media:content>
   </item>
 </channel>
 </rss>

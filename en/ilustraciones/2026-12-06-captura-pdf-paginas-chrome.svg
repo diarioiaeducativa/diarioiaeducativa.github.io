@@ -1,0 +1,17 @@
+<svg class="ilu-d" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 340"><style>svg.ilu-d{background:var(--sec-tinte,#e2f1e8)}.ilu-d .t{stroke: var(--ilu-tinta,#16181d); fill: none; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round;}.ilu-d .a{stroke: var(--ilu-azul,#1d7547); fill: none; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round;}.ilu-d .r{stroke: var(--ilu-rojo,#c8202c); fill: none; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round;}.ilu-d .fa{fill: var(--ilu-relleno,#bfe0cc); stroke: none;}.ilu-d .ft{fill: var(--ilu-tinta,#16181d); stroke: none;}.ilu-d .fz{fill: var(--ilu-azul,#1d7547); stroke: none;}.ilu-d .sr{fill: #e0403a; stroke: none;}.ilu-d .sa{fill: #f2a516; stroke: none;}.ilu-d .sv{fill: #2fa84f; stroke: none;}.ilu-d .lbl{fill: var(--ilu-tinta,#16181d); font-family: 'Newsreader', Georgia, serif; font-style: italic; font-size: 18px;}.ilu-d .num{fill: var(--ilu-tinta,#16181d); font-family: 'Newsreader', Georgia, serif; font-size: 34px; font-weight: 600;}.ilu-d .num-tres{font-size: 38px; font-weight: 700;}.ilu-d .nom-chatgpt{fill: var(--c-herramientas,#1c3faa);}.ilu-d .nom-vce{fill: var(--c-comunidad,#1d7547);}.ilu-d .nom-edumedia{fill: var(--c-multimedia,#a8206f);}.ilu-d .total{fill: var(--ilu-tinta,#16181d); font-family: 'Newsreader', Georgia, serif; font-size: 60px; font-weight: 700;}.ilu-d g.li2{stroke-width: 1.25;}.ilu-d g.li3{stroke-width: 0.8333;}.ilu-d g.li4{stroke-width: 0.625;}</style>
+<rect class="t" x="30" y="30" width="180" height="250" rx="8"/>
+<line class="t" x1="30" y1="62" x2="210" y2="62"/>
+<circle class="ft" cx="48" cy="46" r="4"/>
+<circle class="ft" cx="64" cy="46" r="4"/>
+<circle class="ft" cx="80" cy="46" r="4"/>
+<rect class="a fa" x="48" y="80" width="90" height="34" rx="8"/>
+<rect class="t" x="84" y="130" width="90" height="34" rx="8"/>
+<rect class="a fa" x="48" y="180" width="90" height="34" rx="8"/>
+<rect class="t" x="84" y="230" width="90" height="34" rx="8"/>
+<path class="r" d="M192 80V245M184 237L192 245L200 237"/>
+<path class="t" d="M240 155H350M342 147L350 155L342 163"/>
+<g class="a li4" transform="translate(380 70) scale(4)"><!-- Lucide: file-text (ISC) --><path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z"/><path d="M14 2v5a1 1 0 0 0 1 1h5"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></g>
+<text class="a lbl" x="428" y="205" text-anchor="middle">PDF</text>
+<text class="lbl" x="428" y="250" text-anchor="middle">Text and links</text>
+<text class="lbl" x="120" y="320" text-anchor="middle">Whole page</text>
+</svg>

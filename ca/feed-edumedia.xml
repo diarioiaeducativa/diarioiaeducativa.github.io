@@ -9,6 +9,24 @@
   <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Diari d&#x27;IA Educativa · EduMedia-IAG</title><link>https://diarioiaeducativa.github.io/ca/</link></image>
   <item>
+    <title>Seed Audio 1.5 genera àudio amb diverses veus i doblega vídeos a més de 30 idiomes</title>
+    <link>https://diarioiaeducativa.github.io/ca/2026-12-06/seed-audio-capcut-dreamina.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-06/seed-audio-capcut-dreamina.html</guid>
+    <pubDate>Mon, 07 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Multimèdia</category>
+    <description>El model d&#x27;àudio arriba primer a les persones amb pla de pagament de CapCut i Dreamina, segons la nota de CapCut.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-12-06-seed-audio-capcut-dreamina.svg" medium="image" type="image/svg+xml"><media:description>Dues files. A dalt, una càmera de vídeo amb el rètol «Vídeo» porta a una icona de traducció amb el rètol «Més de 30 idiomes». A baix, una ona de so amb el rètol «Diverses veus» porta a un ull tatxat de vermell amb el rètol «Marca invisible».</media:description></media:content>
+  </item>
+  <item>
+    <title>Runway va estrenar Gen-4.5 sense so i un any després encara no té successor</title>
+    <link>https://diarioiaeducativa.github.io/ca/2026-12-06/runway-gen-4-5-sin-sonido.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-06/runway-gen-4-5-sin-sonido.html</guid>
+    <pubDate>Mon, 07 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Fa un any</category>
+    <description>Al desembre de 2025, el model de vídeo que encapçalava les classificacions arribava sense so propi. Un any després, Runway no ha presentat cap successor i, al costat d&#x27;aquest, dona accés als models de Google, Kling o ByteDance.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-12-06-runway-gen-4-5-sin-sonido.svg" medium="image" type="image/svg+xml"><media:description>Díptic amb dues meitats. A l&#x27;esquerra, rotulada «Des. 2025», una càmera de vídeo sobre un altaveu ratllat i el rètol «Sense so». A la dreta, rotulada «Avui», la mateixa càmera sobre un altaveu amb ones de so, en blau, i el rètol «Amb so».</media:description></media:content>
+  </item>
+  <item>
     <title>YouTube deixa de pagar amb els ingressos de subscripció la música feta íntegrament amb IA</title>
     <link>https://diarioiaeducativa.github.io/ca/2026-12-05/youtube-musica-ia-premium.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-05/youtube-musica-ia-premium.html</guid>
@@ -427,15 +445,6 @@
     <category>Multimèdia</category>
     <description>MotionVideo ofereix vídeos fets amb IA acompanyats del prompt, i skills que ensenyen un agent de programació a fer disseny en moviment.</description>
     <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-11-02-motionvideo-skills.svg" medium="image" type="image/svg+xml"><media:description>Tres quadres enllaçats per fletxes: un prompt escrit, una skill amb forma de finestra de terminal i un vídeo amb botó de reproducció i una trajectòria de moviment vermella a sota.</media:description></media:content>
-  </item>
-  <item>
-    <title>Una websèrie de terror feta amb IA documenta pas a pas el seu flux de treball</title>
-    <link>https://diarioiaeducativa.github.io/ca/2026-10-31/webserie-never-sleep-again.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-10-31/webserie-never-sleep-again.html</guid>
-    <pubDate>Sun, 01 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Multimèdia</category>
-    <description>«Never Sleep Again», set episodis publicats entre el 25 i el 31 d&#x27;octubre, explica al seu web com combina Blender, Claude, un generador de vídeo i DaVinci Resolve.</description>
-    <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-10-31-webserie-never-sleep-again.svg" medium="image" type="image/svg+xml"><media:description>Esquema horitzontal de cinc passos: «Casa 3D», una casa modelada en 3D; «Referència», un clip gris amb el recorregut de càmera; «Vídeo IA», la generació de vídeo; «Revisió», amb una fletxa que torna enrere, i «Muntatge», una línia de temps; a sota, una figura humana unida a tots els passos.</media:description></media:content>
   </item>
 </channel>
 </rss>

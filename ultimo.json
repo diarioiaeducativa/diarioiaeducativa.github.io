@@ -1,31 +1,31 @@
 {
- "numero": 35,
- "sale": "2026-12-06",
+ "numero": 36,
+ "sale": "2026-12-07",
  "idiomas": {
   "es": {
    "url": "https://diarioiaeducativa.github.io/",
    "titulo": "Diario de IA Educativa",
-   "titular": "Una aplicación libre pasa las notas por criterios de Moodle a una hoja de cálculo propia"
+   "titular": "Un hilo explica cómo montar en casa un equipo de programas de IA y acotar su memoria"
   },
   "ca": {
    "url": "https://diarioiaeducativa.github.io/ca/",
    "titulo": "Diari d'IA Educativa",
-   "titular": "Una aplicació lliure passa les notes per criteris de Moodle a un full de càlcul propi"
+   "titular": "Un fil explica com muntar a casa un equip de programes d'IA i delimitar-ne la memòria"
   },
   "gl": {
    "url": "https://diarioiaeducativa.github.io/gl/",
    "titulo": "Diario de IA Educativa",
-   "titular": "Unha aplicación libre pasa as notas por criterios de Moodle a unha folla de cálculo propia"
+   "titular": "Un fío explica como montar na casa un equipo de programas de IA e limitar a súa memoria"
   },
   "eu": {
    "url": "https://diarioiaeducativa.github.io/eu/",
    "titulo": "Hezkuntzako AA Egunkaria",
-   "titular": "Aplikazio libre batek Moodle-ko irizpideen araberako notak irakaslearen kalkulu-orrira pasatzen ditu"
+   "titular": "Hari batek azaltzen du nola muntatu etxean AA programa-talde bat eta nola mugatu haien memoria"
   },
   "en": {
    "url": "https://diarioiaeducativa.github.io/en/",
    "titulo": "Educational AI Daily",
-   "titular": "A free app moves Moodle’s criteria-based grades into a teacher’s own spreadsheet"
+   "titular": "A thread explains how to set up a home team of AI programs and limit their memory"
   }
  }
 }

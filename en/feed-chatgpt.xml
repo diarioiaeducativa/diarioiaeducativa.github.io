@@ -9,6 +9,24 @@
   <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Educational AI Daily · ChatGPT-IA-edu</title><link>https://diarioiaeducativa.github.io/en/</link></image>
   <item>
+    <title>A thread explains how to set up a home team of AI programs and limit their memory</title>
+    <link>https://diarioiaeducativa.github.io/en/2026-12-06/agentes-nas-memoria-limitada.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-06/agentes-nas-memoria-limitada.html</guid>
+    <pubDate>Mon, 07 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>In the ChatGPT-IA-edu group, members detailed how AI agents share out the work and what is done to stop them endlessly accumulating what they keep from earlier tasks.</description>
+    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-12-06-agentes-nas-memoria-limitada.svg" medium="image" type="image/svg+xml"><media:description>Three stacked layers labelled “Instructions”, “Short sheet” and “Notebook”, each one larger than the last, and on the right a circle labelled “Lead agent” that branches into three circles labelled “Agents”.</media:description></media:content>
+  </item>
+  <item>
+    <title>Bihar requires teachers to train in AI before the end of the year, and Virginia sees gaps</title>
+    <link>https://diarioiaeducativa.github.io/en/2026-12-06/formacion-docente-ia-bihar-virginia.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-06/formacion-docente-ia-bihar-virginia.html</guid>
+    <pubDate>Mon, 07 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Institutions &amp; Industry</category>
+    <description>India and the United States offer two data points on how teachers are being prepared for AI: a mandate with a deadline and a survey of school districts.</description>
+    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-12-06-formacion-docente-ia-bihar-virginia.svg" medium="image" type="image/svg+xml"><media:description>A drawing split into two halves labelled “Bihar” and “Virginia”. On the left, a calendar with a red mark leads to a graduation cap labelled “Compulsory course”. On the right, a clipboard labelled “Survey” leads to a red alert sign labelled “Gaps”.</media:description></media:content>
+  </item>
+  <item>
     <title>A free app moves Moodle’s criteria-based grades into a teacher’s own spreadsheet</title>
     <link>https://diarioiaeducativa.github.io/en/2026-12-05/moodle-libro-calificaciones.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-05/moodle-libro-calificaciones.html</guid>
@@ -431,24 +449,6 @@
     <category>Debates</category>
     <description>A master’s thesis project proposes dictating after each class and having an assistant organise the text and return questions; the group debates whether that weakens judgement.</description>
     <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-11-19-diario-reflexivo-docente-ia.svg" medium="image" type="image/svg+xml"><media:description>A microphone labelled “Dictation” leads to a document labelled “Summary” and to a speech bubble with a question mark labelled “Questions”. An arrow goes down from the document to a box labelled “The teacher decides”.</media:description></media:content>
-  </item>
-  <item>
-    <title>Free ChatGPT for teachers only in the US: a year on, the border remains</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-11-19/chatgpt-for-teachers-solo-estados-unidos.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-11-19/chatgpt-for-teachers-solo-estados-unidos.html</guid>
-    <pubDate>Fri, 20 Nov 2026 06:00:00 +0000</pubDate>
-    <category>A year ago</category>
-    <description>In November 2025, OpenAI launched ChatGPT for Teachers and Spanish teachers wondered whether it would reach them. A year on, it has grown in US schools, but it has not crossed the ocean.</description>
-    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-11-19-chatgpt-for-teachers-solo-estados-unidos.svg" medium="image" type="image/svg+xml"><media:description>Diptych. On the left, “Nov. 2025”: a globe with a single pin on “US” and a closed padlock below. On the right, “Today”: the same globe with three blue pins on “US” and the padlock still closed, next to the label “Spain”.</media:description></media:content>
-  </item>
-  <item>
-    <title>Stanford gathers 52 causal studies on AI in schools and sees uneven results</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-11-18/stanford-evidencia-ia-escuela.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-11-18/stanford-evidencia-ia-escuela.html</guid>
-    <pubDate>Thu, 19 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Tools</category>
-    <description>The November review goes from 20 to 52 studies and concludes that AI looks more promising for understanding new material than for producing assignments, but no use improves learning consistently.</description>
-    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-11-18-stanford-evidencia-ia-escuela.svg" medium="image" type="image/svg+xml"><media:description>Diagram: a person uses an assistant, from which two paths lead: one towards “Understand” and another, in red, towards “Do the task”, and at the end a balance. Labels: Assistant, Understand, Do the task, Uneven.</media:description></media:content>
   </item>
 </channel>
 </rss>

@@ -9,6 +9,23 @@
   <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Diario de IA Educativa · Vibe Coding Educativo</title><link>https://diarioiaeducativa.github.io/gl/</link></image>
   <item>
+    <title>Captura garda en PDF páxinas web enteiras e, segundo o seu autor, conversas con IA</title>
+    <link>https://diarioiaeducativa.github.io/gl/2026-12-06/captura-pdf-paginas-chrome.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/gl/2026-12-06/captura-pdf-paginas-chrome.html</guid>
+    <pubDate>Mon, 07 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>Felip Sarroca creou unha extensión de Chrome de código aberto que garda páxinas web enteiras en PDF ou imaxe e, segundo o seu autor, tamén as conversas longas con asistentes de IA.</description>
+    <media:content url="https://diarioiaeducativa.github.io/gl/ilustraciones/2026-12-06-captura-pdf-paginas-chrome.svg" medium="image" type="image/svg+xml"><media:description>Unha xanela de navegador cunha conversa longa, coa etiqueta «Páxina enteira», cunha frecha vermella que baixa de arriba abaixo; unha frecha leva a un documento coas etiquetas «PDF» e «Texto e ligazóns».</media:description></media:content>
+  </item>
+  <item>
+    <title>A versión 2.2 de Traces, a extensión de Felip Sarroca que mostra como se escribiu un documento, analiza…</title>
+    <link>https://diarioiaeducativa.github.io/gl/2026-12-06/breve-1.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/gl/2026-12-06/breve-1.html</guid>
+    <pubDate>Mon, 07 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Breves</category>
+    <description>A versión 2.2 de Traces, a extensión de Felip Sarroca que mostra como se escribiu un documento, analiza dunha vez un cartafol de Drive (ata 120 documentos) ou unha tarefa enteira de Classroom e recoñece os traballos en grupo, segundo anunciou o seu autor. Segundo a súa páxina, todo se procesa no navegador. Máis sobre a extensión, no artigo que lle dedicou o diario.</description>
+  </item>
+  <item>
     <title>A IA xa pode axudar a corrixir, pero a nota ten que poñela o docente</title>
     <link>https://diarioiaeducativa.github.io/gl/2026-12-05/ia-ayuda-corregir-nota-docente.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/gl/2026-12-05/ia-ayuda-corregir-nota-docente.html</guid>
@@ -425,23 +442,6 @@
     <category>Vibe coding</category>
     <description>Esta ferramenta permite saber que funcións usa o alumnado sen recoller nomes nin correos.</description>
     <media:content url="https://diarioiaeducativa.github.io/gl/ilustraciones/2026-11-18-umami-analitica-privacidad.svg" medium="image" type="image/svg+xml"><media:description>Esquema: unha xanela de aplicación cun punteiro que fai clic envía o seu uso a un panel cun ollo riscado; ao lado, unha galleta riscada en vermello e unha bandeira. Rótulos: Aplicación, Umami, Sen cookies, Aviso de erro.</media:description></media:content>
-  </item>
-  <item>
-    <title>Antigravity saturábase na súa estrea gratuíta; un ano despois ten plans de pagamento</title>
-    <link>https://diarioiaeducativa.github.io/gl/2026-11-18/antigravity-saturado-estreno-un-ano-despues.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/gl/2026-11-18/antigravity-saturado-estreno-un-ano-despues.html</guid>
-    <pubDate>Thu, 19 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Hai un ano</category>
-    <description>En novembro de 2025, o contorno de programación con axentes de Google estreábase, gratuíto e desbordado. Un ano despois vai pola versión 2.32 e ampliar o uso esixe subscrición.</description>
-    <media:content url="https://diarioiaeducativa.github.io/gl/ilustraciones/2026-11-18-antigravity-saturado-estreno-un-ano-despues.svg" medium="image" type="image/svg+xml"><media:description>Díptico con dúas fiestras iguais. Á esquerda, «nov. 2025»: unha fiestra cun triángulo de aviso e o rótulo «Saturado». Á dereita, «Hoxe»: a mesma fiestra cun cadeado azul e os rótulos «Límites semanais» e «Pro e Ultra».</media:description></media:content>
-  </item>
-  <item>
-    <title>Trama xa ten 245 lecturas en catalán e castelán, de 3.º de primaria a 1.º da ESO, segundo a súa propia web.</title>
-    <link>https://diarioiaeducativa.github.io/gl/2026-11-18/breve-2.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/gl/2026-11-18/breve-2.html</guid>
-    <pubDate>Thu, 19 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Breves</category>
-    <description>Trama xa ten 245 lecturas en catalán e castelán, de 3.º de primaria a 1.º da ESO, segundo a súa propia web.</description>
   </item>
 </channel>
 </rss>

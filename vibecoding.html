@@ -58,8 +58,8 @@ if(nueva||cuenta)navigator.sendBeacon('https://bilateria.org/app/diario-ia-educa
 <header class="cabecera">
   
   <div class="cabecera-fila">
-    <span class="cuando"><time datetime="2026-12-06">Domingo, 6 de diciembre de 2026</time></span>
-    <span class="edicion-num"><span class="anyo">Año I</span><span class="numero"><span class="solo-lector">Número </span><span aria-hidden="true">Núm.&nbsp;</span><b>35</b></span></span>
+    <span class="cuando"><time datetime="2026-12-07">Lunes, 7 de diciembre de 2026</time></span>
+    <span class="edicion-num"><span class="anyo">Año I</span><span class="numero"><span class="solo-lector">Número </span><span aria-hidden="true">Núm.&nbsp;</span><b>36</b></span></span>
     <div class="controles"><a class="ico-video" href="videos.html" title="Vídeos" aria-label="Vídeos"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 9.003a1 1 0 0 1 1.517-.859l4.997 2.997a1 1 0 0 1 0 1.718l-4.997 2.997A1 1 0 0 1 9 14.996z"/><circle cx="12" cy="12" r="10"/></svg></a><a class="lupa" href="buscar.html" title="Buscar en el diario" aria-label="Buscar en el diario"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg><span class="lupa-rotulo">Buscar</span></a><div class="idiomas"><button type="button" class="idioma-boton" aria-expanded="false" aria-controls="menu-idiomas" title="Idioma: Castellano" aria-label="Idioma: Castellano"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 8 6 6"/><path d="m4 14 6-6 2-3"/><path d="M2 5h12"/><path d="M7 2h1"/><path d="m22 22-5-10-5 10"/><path d="M14 18h6"/></svg><span class="idioma-cod" aria-hidden="true">ES</span></button><ul class="idioma-menu" id="menu-idiomas" hidden><li><a href="vibecoding.html" lang="es" hreflang="es" data-idioma="es" aria-current="true">Castellano</a></li><li><a href="ca/vibecoding.html" lang="ca" hreflang="ca" data-idioma="ca">Català</a></li><li><a href="gl/vibecoding.html" lang="gl" hreflang="gl" data-idioma="gl">Galego</a></li><li><a href="eu/vibecoding.html" lang="eu" hreflang="eu" data-idioma="eu">Euskara</a></li><li><a href="en/vibecoding.html" lang="en" hreflang="en" data-idioma="en">English</a></li></ul></div><div class="letras"><button type="button" class="letra" id="letra" aria-expanded="false" aria-controls="menu-letra" data-rotulo="Tamaño de la letra" data-niveles="normal|grande|más grande|muy grande" title="Tamaño de la letra: normal" aria-label="Tamaño de la letra: normal"><span class="aa" aria-hidden="true">A<b>A</b></span></button><ul class="idioma-menu letra-menu" id="menu-letra" hidden><li><button type="button" data-letra="1" style="font-size:0.95rem" aria-current="true">Normal</button></li><li><button type="button" data-letra="2" style="font-size:1.09rem">Grande</button></li><li><button type="button" data-letra="3" style="font-size:1.24rem">Más grande</button></li><li><button type="button" data-letra="4" style="font-size:1.43rem">Muy grande</button></li></ul></div><button type="button" class="tema" id="tema" title="Cambiar entre tema claro y oscuro" aria-label="Cambiar entre tema claro y oscuro"><svg class="luna" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg><svg class="sol" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg></button></div>
   </div>
   <p class="mancheta"><a href="./">Diario de IA Educativa</a></p>
@@ -72,6 +72,60 @@ if(nueva||cuenta)navigator.sendBeacon('https://bilateria.org/app/diario-ia-educa
 <p class="descripcion-seccion">Aplicaciones que el profesorado crea describiéndolas a una inteligencia artificial, sin necesidad de saber programar, y lo que se aprende en los grupos para hacerlas: instrucciones para generar recursos, agentes de programación y soluciones a problemas habituales. Cada aplicación se presenta con el nombre de su autor o autora, y las que entran en el <a href="https://vibe-coding-educativo.github.io/app_edu/" target="_blank" rel="noopener">Repositorio de recursos</a> de Vibe Coding Educativo tienen aquí su artículo.</p>
 <form class="buscador lista-buscar" role="search" action="buscar.html"><label class="solo-lector" for="q">Busca en Vibe coding</label><span class="campo"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg><input id="q" name="q" type="search" autocomplete="off" placeholder="Busca en Vibe coding"></span><input type="hidden" name="seccion" value="Vibe coding"></form>
 <div class="fila fila-seccion" style="--n:3"><article class="pieza destacada sec-vibecoding">
+  <figure class="ilu"><svg role="img" aria-label="Tres capas apiladas rotuladas «Instrucciones», «Hoja corta» y «Cuaderno», cada vez más grandes, y a la derecha un círculo rotulado «Agente jefe» que se ramifica en tres círculos rotulados «Agentes»." xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 340">
+<rect class="t fa" x="30" y="40" width="100" height="50" rx="6"/>
+<line class="t" x1="46" y1="65" x2="114" y2="65"/>
+<rect class="a" x="30" y="115" width="100" height="70" rx="6"/>
+<line class="a" x1="46" y1="138" x2="114" y2="138"/>
+<line class="a" x1="46" y1="158" x2="100" y2="158"/>
+<rect class="t" x="30" y="210" width="100" height="100" rx="6"/>
+<line class="t" x1="46" y1="234" x2="114" y2="234"/>
+<line class="t" x1="46" y1="254" x2="114" y2="254"/>
+<line class="t" x1="46" y1="274" x2="114" y2="274"/>
+<line class="t" x1="46" y1="294" x2="90" y2="294"/>
+<text class="lbl" x="145" y="72">Instrucciones</text>
+<text class="a lbl" x="145" y="155">Hoja corta</text>
+<text class="lbl" x="145" y="265">Cuaderno</text>
+<text class="a lbl" x="440" y="35" text-anchor="middle">Agente jefe</text>
+<circle class="a fa" cx="440" cy="85" r="28"/>
+<circle class="ft" cx="430" cy="82" r="3"/>
+<circle class="ft" cx="450" cy="82" r="3"/>
+<path class="t" d="M440 113V150M440 150H360V190M440 150H520V190M440 150V190"/>
+<circle class="t" cx="360" cy="215" r="22"/>
+<circle class="t" cx="440" cy="215" r="22"/>
+<circle class="t" cx="520" cy="215" r="22"/>
+<path class="t" d="M352 215H368M432 215H448M512 215H528"/>
+<text class="lbl" x="440" y="290" text-anchor="middle">Agentes</text>
+</svg></figure>
+  <div class="texto">
+  <p class="antetitulo con-fecha"> <span class="fecha-pieza" data-pagefind-ignore>lunes, 7 de diciembre</span>Hilo del grupo</p>
+  <h2 class="titular"><a href="2026-12-06/agentes-nas-memoria-limitada.html">Un hilo explica cómo montar en casa un equipo de programas de IA y acotar su memoria</a></h2>
+  <p class="entradilla">En el grupo ChatGPT-IA-edu se detalló cómo se reparten el trabajo los agentes de IA y qué se hace para que no acumulen sin límite lo que guardan de tareas anteriores.</p>
+  </div>
+</article><article class="pieza destacada sec-vibecoding">
+  <figure class="ilu"><svg role="img" aria-label="Una ventana de navegador con una conversación larga, rotulada «Página entera», con una flecha roja que baja de arriba abajo; una flecha lleva a un documento rotulado «PDF» y «Texto y enlaces»." xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 340">
+<rect class="t" x="30" y="30" width="180" height="250" rx="8"/>
+<line class="t" x1="30" y1="62" x2="210" y2="62"/>
+<circle class="ft" cx="48" cy="46" r="4"/>
+<circle class="ft" cx="64" cy="46" r="4"/>
+<circle class="ft" cx="80" cy="46" r="4"/>
+<rect class="a fa" x="48" y="80" width="90" height="34" rx="8"/>
+<rect class="t" x="84" y="130" width="90" height="34" rx="8"/>
+<rect class="a fa" x="48" y="180" width="90" height="34" rx="8"/>
+<rect class="t" x="84" y="230" width="90" height="34" rx="8"/>
+<path class="r" d="M192 80V245M184 237L192 245L200 237"/>
+<path class="t" d="M240 155H350M342 147L350 155L342 163"/>
+<g class="a li4" transform="translate(380 70) scale(4)"><!-- Lucide: file-text (ISC) --><path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z"/><path d="M14 2v5a1 1 0 0 0 1 1h5"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></g>
+<text class="a lbl" x="428" y="205" text-anchor="middle">PDF</text>
+<text class="lbl" x="428" y="250" text-anchor="middle">Texto y enlaces</text>
+<text class="lbl" x="120" y="320" text-anchor="middle">Página entera</text>
+</svg></figure>
+  <div class="texto">
+  <p class="antetitulo con-fecha"> <span class="fecha-pieza" data-pagefind-ignore>lunes, 7 de diciembre</span>Extensión de la comunidad</p>
+  <h2 class="titular"><a href="2026-12-06/captura-pdf-paginas-chrome.html">Captura guarda en PDF páginas web enteras y, según su autor, conversaciones con IA</a></h2>
+  <p class="entradilla">Felip Sarroca ha creado una extensión de Chrome de código abierto que guarda páginas web enteras en PDF o imagen y, según su autor, también las conversaciones largas con asistentes de IA.</p>
+  </div>
+</article><article class="pieza destacada sec-vibecoding">
   <figure class="ilu"><svg role="img" aria-label="Una hoja de cálculo rotulada «Notas de Moodle» a la izquierda y otra rotulada «Tu libro» a la derecha, unidas por flechas a través de una ventana de navegador con un candado azul, rotulada «Solo en tu navegador»." xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 340">
 <g class="t li4" transform="translate(30 90) scale(4)"><!-- Lucide: file-spreadsheet (ISC) --><path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z"/><path d="M14 2v5a1 1 0 0 0 1 1h5"/><path d="M8 13h2"/><path d="M14 13h2"/><path d="M8 17h2"/><path d="M14 17h2"/></g>
 <rect class="fa t" x="215" y="70" width="170" height="130" rx="10"/>
@@ -91,7 +145,7 @@ if(nueva||cuenta)navigator.sendBeacon('https://bilateria.org/app/diario-ia-educa
   <h2 class="titular"><a href="2026-12-05/moodle-libro-calificaciones.html">Una aplicación libre pasa las notas por criterios de Moodle a una hoja de cálculo propia</a></h2>
   <p class="entradilla">El profesor Joaquín Mesa ha creado, con ayuda de IA, una web que traslada las calificaciones exportadas de Moodle al libro de calificaciones de cada docente sin que los datos salgan del navegador.</p>
   </div>
-</article><article class="pieza destacada sec-vibecoding">
+</article></div><div class="fila fila-seccion fila-sigue" style="--n:3"><article class="pieza destacada sec-vibecoding">
   <figure class="ilu"><svg role="img" aria-label="Tres bloques de instrucciones apilados, rotulados «Bloques», con una flecha hacia un mando de videojuego; a la derecha, un grupo de personas, un recuadro rotulado «Código» y el texto «Sin registro»." xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 340">
 <rect class="fa t" x="40" y="50" width="150" height="46" rx="8"/>
 <rect class="fa t" x="40" y="108" width="150" height="46" rx="8"/>
@@ -119,7 +173,7 @@ if(nueva||cuenta)navigator.sendBeacon('https://bilateria.org/app/diario-ia-educa
   <h2 class="titular"><a href="2026-12-05/mision-terra-viva-escape-room-digital.html">Un escape room digital reta al alumnado de secundaria a salvar el planeta en 15 minutos</a></h2>
   <p class="entradilla">«Missió TERRA VIVA», de Raül Torres, propone cuatro enigmas sobre sostenibilidad dentro de una historia de ciencia ficción. Se juega en el navegador y está en catalán, castellano e inglés.</p>
   </div>
-</article></div><div class="fila fila-seccion fila-sigue" style="--n:3"><article class="pieza destacada sec-vibecoding">
+</article><article class="pieza destacada sec-vibecoding">
   <figure class="ilu"><svg role="img" aria-label="Una persona con la etiqueta «Docente elige» envía sus datos a unas chispas con la etiqueta «CodiAula», de las que salen tres resultados: un documento con la etiqueta «Actividad», una hoja de evaluación con la etiqueta «Rúbrica» y un grupo de personas con la etiqueta «Adaptación DUA»." xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 340">
 <g class="t li3" transform="translate(40 134) scale(3)"><!-- Lucide: user (ISC) --><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></g>
 <text class="lbl" x="76" y="250" text-anchor="middle">Docente elige</text>
@@ -147,7 +201,7 @@ if(nueva||cuenta)navigator.sendBeacon('https://bilateria.org/app/diario-ia-educa
   <h2 class="titular"><a href="2026-12-04/codiaula-robotica.html">CodiAula genera actividades de robótica y programación con su rúbrica y adaptaciones</a></h2>
   <p class="entradilla">La web, en catalán, está pensada para Primaria y las prepara a partir de unos pocos datos que elige cada docente.</p>
   </div>
-</article><article class="pieza destacada sec-vibecoding">
+</article></div><div class="fila fila-seccion fila-sigue" style="--n:3"><article class="pieza destacada sec-vibecoding">
   <figure class="ilu relleno" aria-hidden="true"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg></figure>
   <div class="texto">
   <p class="antetitulo con-fecha"> <span class="fecha-pieza" data-pagefind-ignore>viernes, 4 de diciembre</span>Del fondo del repositorio</p>
@@ -178,7 +232,7 @@ if(nueva||cuenta)navigator.sendBeacon('https://bilateria.org/app/diario-ia-educa
   <h2 class="titular"><a href="2026-12-02/cache-claude-coste-agentes.html">Un análisis atribuye a las pausas el 23 % del gasto en Claude al programar con agentes</a></h2>
   <p class="entradilla">Requesty, una empresa que vende acceso a modelos de IA, midió 30 días de uso real: Claude guarda lo ya leído solo 5 minutos y, si la pausa es más larga, hay que volver a pagarlo.</p>
   </div>
-</article></div><div class="fila fila-seccion fila-sigue" style="--n:3"><article class="pieza destacada sec-vibecoding">
+</article><article class="pieza destacada sec-vibecoding">
   <figure class="ilu"><svg role="img" aria-label="Dibujo de un pueblo con cuatro casas en una calle y, en el centro, un grupo de personas; arriba, «Vecinos: agentes de IA», debajo del grupo «Reunión del lunes» y, junto a un ojo rojo, «En directo»." xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 340">
 <text class="lbl" x="300" y="40" text-anchor="middle">Vecinos: agentes de IA</text>
 <g class="t li4" transform="translate(40 156) scale(4)"><!-- Lucide: house (ISC) --><path d="M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8"/><path d="M3 10a2 2 0 0 1 .709-1.528l7-6a2 2 0 0 1 2.582 0l7 6A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></g>
@@ -196,7 +250,7 @@ if(nueva||cuenta)navigator.sendBeacon('https://bilateria.org/app/diario-ia-educa
   <h2 class="titular"><a href="2026-12-02/vilamussol-pueblo-agentes.html">Vilamussol muestra en directo a agentes de IA como vecinos de un pueblo dibujado</a></h2>
   <p class="entradilla">Juan José de Haro, que firma este diario, ha publicado una web que representa a sus agentes como habitantes de un pueblo, con sus casas, una crónica de lo que hacen y reuniones semanales.</p>
   </div>
-</article><article class="pieza destacada sec-vibecoding">
+</article></div><div class="fila fila-seccion fila-sigue" style="--n:3"><article class="pieza destacada sec-vibecoding">
   <figure class="ilu"><svg role="img" aria-label="Cuatro cilindros de un motor con su pistón a distinta altura, rotulados «Admisión», «Compresión», «Explosión» (en azul, el tercero) y «Escape», unidos por bielas a un cigüeñal con el rótulo «Cigüeñal»." xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 340">
 <text class="lbl" x="95" y="30" text-anchor="middle">Admisión</text>
 <text class="lbl" x="225" y="30" text-anchor="middle">Compresión</text>
@@ -233,7 +287,7 @@ if(nueva||cuenta)navigator.sendBeacon('https://bilateria.org/app/diario-ia-educa
   <h2 class="titular"><a href="2026-12-01/resolucion-de-sistemas-de-ecuaciones.html">Una aplicación resuelve sistemas de ecuaciones de 2x2 y 3x3 y genera ejercicios al azar</a></h2>
   <p class="entradilla">«Resolución de Sistemas de Ecuaciones» permite escribir los coeficientes a mano o pedir un sistema aleatorio determinado, indeterminado o incompatible. Se abre en el navegador, sin cuenta, en castellano, catalán e inglés.</p>
   </div>
-</article></div><div class="fila fila-seccion fila-sigue" style="--n:3"><article class="pieza destacada sec-vibecoding">
+</article><article class="pieza destacada sec-vibecoding">
   <figure class="ilu"><svg role="img" aria-label="Tres ordenadores, uno por proyecto, rotulados «Una máquina por proyecto», que no llevan claves («Sin claves»), se comunican con una caja fuerte rotulada «Claves y código» solo a través de un hueco en un muro, la «Ventanilla»." xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 340">
 <g class="t li3" transform="translate(40 30) scale(3)"><!-- Lucide: monitor (ISC) --><rect width="20" height="14" x="2" y="3" rx="2"/><line x1="8" x2="16" y1="21" y2="21"/><line x1="12" x2="12" y1="17" y2="21"/></g>
 <g class="t li3" transform="translate(40 125) scale(3)"><!-- Lucide: monitor (ISC) --><rect width="20" height="14" x="2" y="3" rx="2"/><line x1="8" x2="16" y1="21" y2="21"/><line x1="12" x2="12" y1="17" y2="21"/></g>
@@ -254,29 +308,6 @@ if(nueva||cuenta)navigator.sendBeacon('https://bilateria.org/app/diario-ia-educa
   <h2 class="titular"><a href="2026-11-30/fabrica-software-agentes.html">Un desarrollador monta en casa una fábrica de software con agentes en máquinas virtuales</a></h2>
   <p class="entradilla">Dmitry Kudryavtsev describe en su blog cómo pone a trabajar agentes de Claude Code, la herramienta de programación de Anthropic, en un miniordenador, con una máquina virtual por proyecto y las claves fuera de su alcance.</p>
   </div>
-</article><article class="pieza destacada sec-vibecoding">
-  <figure class="ilu captura"><img src="capturas/2026-11-30-gestor-de-patis-herramienta-de-organizac.jpg" alt="Página principal de Gestor de Patis, con una foto aérea de un patio escolar lleno de alumnado y el texto «Què és el Gestor de Patis?» en catalán." width="1280" height="800" loading="lazy" decoding="async"></figure>
-  <div class="texto">
-  <p class="antetitulo con-fecha"> <span class="fecha-pieza" data-pagefind-ignore>martes, 1 de diciembre</span>Del fondo del repositorio</p>
-  <h2 class="titular"><a href="2026-11-30/gestor-de-patis-herramienta-de-organizac.html">Gestor de Patis asigna los turnos de patio según las restricciones de cada docente</a></h2>
-  <p class="entradilla">Según su página, esta aplicación web de Marc Gúdel Téllez asigna a los maestros a los turnos de vigilancia, gestiona los festivos e imprime los horarios, y se ejecuta en el navegador sin enviar datos a ningún servidor.</p>
-  </div>
-</article><article class="pieza destacada sec-vibecoding">
-  <figure class="ilu"><svg role="img" aria-label="Una barra que representa el documento, con trazos de escritura paso a paso y un bloque pegado en medio, bajo una lupa, y debajo dos personas conversando. Rótulos: «Escrito paso a paso», «Pegado», «Conversar sobre el proceso»." xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 340">
-<rect class="t fa" x="40" y="150" width="520" height="50" rx="8"/>
-<path class="a" d="M60 166 V184 M78 160 V190 M96 168 V182 M114 160 V190 M132 164 V186 M150 160 V190 M168 168 V182 M186 160 V190 M204 164 V186 M222 160 V190 M240 168 V182 M372 160 V190 M390 164 V186 M408 160 V190 M426 168 V182 M444 160 V190 M462 164 V186 M480 160 V190 M498 168 V182 M516 160 V190 M534 164 V186"/>
-<rect class="t fz" x="270" y="150" width="90" height="50"/>
-<g class="a li4" transform="translate(267 36) scale(4)"><!-- Lucide: search (ISC) --><path d="m21 21-4.34-4.34"/><circle cx="11" cy="11" r="8"/></g>
-<text class="lbl" x="150" y="238" text-anchor="middle">Escrito paso a paso</text>
-<text class="lbl" x="315" y="238" text-anchor="middle">Pegado</text>
-<g class="t li3" transform="translate(150 266) scale(3)"><!-- Lucide: users (ISC) --><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><path d="M16 3.128a4 4 0 0 1 0 7.744"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><circle cx="9" cy="7" r="4"/></g>
-<text class="a lbl" x="240" y="312">Conversar sobre el proceso</text>
-</svg></figure>
-  <div class="texto">
-  <p class="antetitulo con-fecha"> <span class="fecha-pieza" data-pagefind-ignore>lunes, 30 de noviembre</span>Extensión de la comunidad</p>
-  <h2 class="titular"><a href="2026-11-29/traces-proceso-escritura.html">Traces muestra cómo se ha escrito un documento de Google para comentarlo con el alumnado</a></h2>
-  <p class="entradilla">La extensión de Chrome de Felip Sarroca enseña cuánto tiempo y en qué días se trabajó un documento y qué partes se escribieron o se pegaron. Su página aclara que no es un detector de IA.</p>
-  </div>
 </article></div><nav class="archivo-meses" aria-labelledby="t-meses"><h2 id="t-meses">Por meses</h2><div class="selector-meses"><div class="meses-anyo" data-anyo="2026"><div class="cal-nav"><button type="button" class="cal-ant" title="Año anterior" aria-label="Año anterior" hidden><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg></button><p class="meses-titulo">2026</p><button type="button" class="cal-sig" title="Año siguiente" aria-label="Año siguiente" hidden><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg></button></div><ol class="meses-rejilla"><li data-mes="2026-01"><span><abbr title="Enero de 2026">ene.</abbr></span></li><li data-mes="2026-02"><span><abbr title="Febrero de 2026">feb.</abbr></span></li><li data-mes="2026-03"><span><abbr title="Marzo de 2026">mar.</abbr></span></li><li data-mes="2026-04"><span><abbr title="Abril de 2026">abr.</abbr></span></li><li data-mes="2026-05"><span><abbr title="Mayo de 2026">may.</abbr></span></li><li data-mes="2026-06"><span><abbr title="Junio de 2026">jun.</abbr></span></li><li data-mes="2026-07"><span><abbr title="Julio de 2026">jul.</abbr></span></li><li data-mes="2026-08"><span><abbr title="Agosto de 2026">ago.</abbr></span></li><li data-mes="2026-09"><span><abbr title="Septiembre de 2026">sept.</abbr></span></li><li data-mes="2026-10"><a href="vibecoding/2026-10.html" title="Octubre de 2026" aria-label="Octubre de 2026">oct.</a></li><li data-mes="2026-11"><a href="vibecoding/2026-11.html" title="Noviembre de 2026" aria-label="Noviembre de 2026">nov.</a></li><li data-mes="2026-12"><a href="vibecoding/2026-12.html" title="Diciembre de 2026" aria-label="Diciembre de 2026">dic.</a></li></ol></div></div><noscript><style>.meses-anyo[hidden]{display:block}</style></noscript></nav>
 </main>
 <footer class="pie">
@@ -288,7 +319,7 @@ if(nueva||cuenta)navigator.sendBeacon('https://bilateria.org/app/diario-ia-educa
   </div>
   <nav class="pie-archivo" aria-label="Archivo por días">
     <h2>Archivo</h2>
-    <ul class="pie-lista"><li><a href="2026-12-05/">Domingo, 6 de diciembre de 2026</a></li><li><a href="2026-12-04/">Sábado, 5 de diciembre de 2026</a></li><li><a href="2026-12-03/">Viernes, 4 de diciembre de 2026</a></li><li><a href="2026-12-02/">Jueves, 3 de diciembre de 2026</a></li><li><a href="2026-12-01/">Miércoles, 2 de diciembre de 2026</a></li><li><a href="2026-11-30/">Martes, 1 de diciembre de 2026</a></li><li><a href="2026-11-29/">Lunes, 30 de noviembre de 2026</a></li></ul>
+    <ul class="pie-lista"><li><a href="2026-12-06/">Lunes, 7 de diciembre de 2026</a></li><li><a href="2026-12-05/">Domingo, 6 de diciembre de 2026</a></li><li><a href="2026-12-04/">Sábado, 5 de diciembre de 2026</a></li><li><a href="2026-12-03/">Viernes, 4 de diciembre de 2026</a></li><li><a href="2026-12-02/">Jueves, 3 de diciembre de 2026</a></li><li><a href="2026-12-01/">Miércoles, 2 de diciembre de 2026</a></li><li><a href="2026-11-30/">Martes, 1 de diciembre de 2026</a></li></ul>
     <ul class="pie-lista pie-mirar"><li><a href="semana/2026-49/">Resumen semanal</a></li><li><a href="archivo.html">Hemeroteca: todos los números</a></li><li><a href="hace-un-ano.html">Hace un año</a></li><li><a href="opinion.html">Opinión</a></li></ul>
   </nav>
   <nav class="pie-diario" aria-label="El diario">

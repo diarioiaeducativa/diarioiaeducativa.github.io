@@ -9,6 +9,59 @@
   <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Diario de IA Educativa</title><link>https://diarioiaeducativa.github.io/</link></image>
   <item>
+    <title>Un hilo explica cómo montar en casa un equipo de programas de IA y acotar su memoria</title>
+    <link>https://diarioiaeducativa.github.io/2026-12-06/agentes-nas-memoria-limitada.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-06/agentes-nas-memoria-limitada.html</guid>
+    <pubDate>Mon, 07 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>En el grupo ChatGPT-IA-edu se detalló cómo se reparten el trabajo los agentes de IA y qué se hace para que no acumulen sin límite lo que guardan de tareas anteriores.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-12-06-agentes-nas-memoria-limitada.svg" medium="image" type="image/svg+xml"><media:description>Tres capas apiladas rotuladas «Instrucciones», «Hoja corta» y «Cuaderno», cada vez más grandes, y a la derecha un círculo rotulado «Agente jefe» que se ramifica en tres círculos rotulados «Agentes».</media:description></media:content>
+  </item>
+  <item>
+    <title>Bihar exige formación en IA a sus docentes antes de fin de año y Virginia ve carencias</title>
+    <link>https://diarioiaeducativa.github.io/2026-12-06/formacion-docente-ia-bihar-virginia.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-06/formacion-docente-ia-bihar-virginia.html</guid>
+    <pubDate>Mon, 07 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Instituciones y empresas</category>
+    <description>La India y Estados Unidos aportan dos datos sobre cómo se prepara el profesorado para la IA: una obligación con fecha y una encuesta de distritos escolares.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-12-06-formacion-docente-ia-bihar-virginia.svg" medium="image" type="image/svg+xml"><media:description>Dibujo dividido en dos mitades rotuladas «Bihar» y «Virginia». A la izquierda, un calendario con una marca roja lleva a un birrete con el rótulo «Curso obligatorio». A la derecha, un portapapeles con el rótulo «Encuesta» lleva a un signo de alerta rojo con el rótulo «Carencias».</media:description></media:content>
+  </item>
+  <item>
+    <title>Captura guarda en PDF páginas web enteras y, según su autor, conversaciones con IA</title>
+    <link>https://diarioiaeducativa.github.io/2026-12-06/captura-pdf-paginas-chrome.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-06/captura-pdf-paginas-chrome.html</guid>
+    <pubDate>Mon, 07 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>Felip Sarroca ha creado una extensión de Chrome de código abierto que guarda páginas web enteras en PDF o imagen y, según su autor, también las conversaciones largas con asistentes de IA.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-12-06-captura-pdf-paginas-chrome.svg" medium="image" type="image/svg+xml"><media:description>Una ventana de navegador con una conversación larga, rotulada «Página entera», con una flecha roja que baja de arriba abajo; una flecha lleva a un documento rotulado «PDF» y «Texto y enlaces».</media:description></media:content>
+  </item>
+  <item>
+    <title>Seed Audio 1.5 genera audio con varias voces y dobla vídeos a más de 30 idiomas</title>
+    <link>https://diarioiaeducativa.github.io/2026-12-06/seed-audio-capcut-dreamina.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-06/seed-audio-capcut-dreamina.html</guid>
+    <pubDate>Mon, 07 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Multimedia</category>
+    <description>El modelo de audio llega primero a las personas con plan de pago de CapCut y Dreamina, según la nota de CapCut.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-12-06-seed-audio-capcut-dreamina.svg" medium="image" type="image/svg+xml"><media:description>Dos filas. Arriba, una cámara de vídeo rotulada «Vídeo» lleva a un icono de traducción rotulado «Más de 30 idiomas». Abajo, una onda de sonido rotulada «Varias voces» lleva a un ojo tachado rojo rotulado «Marca invisible».</media:description></media:content>
+  </item>
+  <item>
+    <title>Runway estrenó Gen-4.5 sin sonido y un año después aún no tiene sucesor</title>
+    <link>https://diarioiaeducativa.github.io/2026-12-06/runway-gen-4-5-sin-sonido.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-06/runway-gen-4-5-sin-sonido.html</guid>
+    <pubDate>Mon, 07 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Hace un año</category>
+    <description>En diciembre de 2025, el modelo de vídeo que encabezaba las clasificaciones llegaba sin sonido propio. Un año después, Runway no ha presentado un sucesor y da acceso, junto a él, a los modelos de Google, Kling o ByteDance.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-12-06-runway-gen-4-5-sin-sonido.svg" medium="image" type="image/svg+xml"><media:description>Díptico con dos mitades. A la izquierda, rotulada «Dic. 2025», una cámara de vídeo sobre un altavoz tachado y el rótulo «Sin sonido». A la derecha, rotulada «Hoy», la misma cámara sobre un altavoz con ondas de sonido, en azul, y el rótulo «Con sonido».</media:description></media:content>
+  </item>
+  <item>
+    <title>La versión 2.2 de Traces, la extensión de Felip Sarroca que muestra cómo se escribió un documento, analiza…</title>
+    <link>https://diarioiaeducativa.github.io/2026-12-06/breve-1.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-06/breve-1.html</guid>
+    <pubDate>Mon, 07 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Breves</category>
+    <description>La versión 2.2 de Traces, la extensión de Felip Sarroca que muestra cómo se escribió un documento, analiza de una vez una carpeta de Drive (hasta 120 documentos) o una tarea entera de Classroom y reconoce los trabajos en grupo, según anunció su autor. Según su página, todo se procesa en el navegador. Más sobre la extensión, en el artículo que le dedicó el diario.</description>
+  </item>
+  <item>
     <title>La IA ya puede ayudar a corregir, pero la nota tiene que ponerla el docente</title>
     <link>https://diarioiaeducativa.github.io/2026-12-05/ia-ayuda-corregir-nota-docente.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-05/ia-ayuda-corregir-nota-docente.html</guid>
@@ -827,59 +880,6 @@
     <category>Hace un año</category>
     <description>En noviembre de 2025, un récord en una prueba de programación se celebraba como señal de que la IA no tenía techo. Tres meses después, OpenAI dejó de publicar resultados en esa prueba, que consideraba defectuosa y contaminada.</description>
     <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-11-23-opus-4-5-swe-bench-verified-retirada.svg" medium="image" type="image/svg+xml"><media:description>Díptico partido por una línea vertical. A la izquierda, «Nov. 2025»: un archivo de código con un sello de verificación y los rótulos «SWE-bench» y «Récord». A la derecha, «Hoy»: el mismo archivo con un símbolo de prohibido en azul y el rótulo «Retirada».</media:description></media:content>
-  </item>
-  <item>
-    <title>Raül Torres ha salido de la lista de espera de Project Genie, el modelo de Google que crea mundos…</title>
-    <link>https://diarioiaeducativa.github.io/2026-11-23/breve-1.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-11-23/breve-1.html</guid>
-    <pubDate>Tue, 24 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Breves</category>
-    <description>Raül Torres ha salido de la lista de espera de Project Genie, el modelo de Google que crea mundos interactivos, y tiene acceso con su suscripción a Google AI Pro, como recogió el diario al presentar Genie 4.</description>
-  </item>
-  <item>
-    <title>Un caso imaginado plantea quién firma un cuento premiado e ilustrado con IA</title>
-    <link>https://diarioiaeducativa.github.io/2026-11-22/autoria-cuento-ilustrado-ia.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-11-22/autoria-cuento-ilustrado-ia.html</guid>
-    <pubDate>Mon, 23 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Debates</category>
-    <description>Una entrega de la serie «Familias con inteligencia» imagina un caso: un alumno declara que ha usado la IA, gana un concurso y una compañera lo cuestiona. Chema Falcó pide a los centros criterios claros.</description>
-    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-11-22-autoria-cuento-ilustrado-ia.svg" medium="image" type="image/svg+xml"><media:description>Tres rótulos, «Texto», «Dirección creativa» y «Ejecución», agrupados por una llave que apunta a un libro rotulado «Cuento»; debajo, un cartel con una medalla y el rótulo «Bases del concurso», con una flecha discontinua roja hacia el cuento.</media:description></media:content>
-  </item>
-  <item>
-    <title>Una aplicación convierte respuestas habladas en informes de evaluación para las familias</title>
-    <link>https://diarioiaeducativa.github.io/2026-11-22/informes-a-viva-voz.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-11-22/informes-a-viva-voz.html</guid>
-    <pubDate>Mon, 23 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>«Informes a viva voz», de Ernesto Boixader, pide al docente que responda a tres o a siete preguntas sobre cada estudiante, y con esas respuestas la IA redacta el informe.</description>
-    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-11-22-informes-a-viva-voz.svg" medium="image" type="image/svg+xml"><media:description>Un micrófono rotulado «Voz», con el rótulo «3 o 7 preguntas», una flecha hacia un robot rotulado «IA redacta» y otra hacia un documento rotulado «Informe»; debajo, una persona con el rótulo «Docente revisa».</media:description></media:content>
-  </item>
-  <item>
-    <title>Raül Torres publica su cortometraje «Buzz» y explica paso a paso cómo lo hizo</title>
-    <link>https://diarioiaeducativa.github.io/2026-11-22/buzz-cortometraje-terminado.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-11-22/buzz-cortometraje-terminado.html</guid>
-    <pubDate>Mon, 23 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Multimedia</category>
-    <description>El director cuenta en una página y en un vídeo cómo rodó a mano en realidad virtual y dejó a la IA solo el revelado de las imágenes.</description>
-    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-11-22-buzz-cortometraje-terminado.svg" medium="image" type="image/svg+xml"><media:description>Una cadena de cuatro pasos con flechas: un cubo rotulado «Decorado 3D», unas gafas de realidad virtual rotuladas «Rodaje a mano», un robot rotulado «IA revela» y una claqueta rotulada «Buzz»; bajo los dos pasos centrales, un corchete rojo discontinuo.</media:description></media:content>
-  </item>
-  <item>
-    <title>Un editor que convierte la notación ABC en partitura y la reproduce en el navegador</title>
-    <link>https://diarioiaeducativa.github.io/2026-11-22/editor-musical-interactivo-con-audio.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-11-22/editor-musical-interactivo-con-audio.html</guid>
-    <pubDate>Mon, 23 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>María Teresa González creó un editor musical sencillo: se escribe la melodía como texto, aparece la partitura y se puede escuchar, sin instalar nada.</description>
-    <media:content url="https://diarioiaeducativa.github.io/capturas/2026-11-22-editor-musical-interactivo-con-audio.jpg" medium="image" type="image/png"><media:description>Editor con un cuadro de texto en notación ABC a la izquierda y, a la derecha, los controles de audio y la partitura de una escala de Do mayor.</media:description></media:content>
-  </item>
-  <item>
-    <title>Google ofrecía Opal para crear aplicaciones sin programar; un año después la ha cerrado</title>
-    <link>https://diarioiaeducativa.github.io/2026-11-22/opal-google-cierre-skills-gemini.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-11-22/opal-google-cierre-skills-gemini.html</guid>
-    <pubDate>Mon, 23 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Hace un año</category>
-    <description>En noviembre de 2025, Google ofrecía gratis Opal, una herramienta para crear aplicaciones con IA sin saber programar. La cerró el 17 de noviembre de 2026, y lo hecho con ella no pasa solo a Gemini.</description>
-    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-11-22-opal-google-cierre-skills-gemini.svg" medium="image" type="image/svg+xml"><media:description>Díptico partido por una línea vertical. A la izquierda, con el rótulo «Nov. 2025», una ventana de aplicación con el rótulo «Opal». A la derecha, con el rótulo «Hoy», la misma ventana tachada con una cruz roja y el rótulo «Cerrada», y una flecha azul hacia un icono de barra oblicua con el rótulo «Skills».</media:description></media:content>
   </item>
 </channel>
 </rss>

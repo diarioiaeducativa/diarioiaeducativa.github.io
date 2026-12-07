@@ -9,6 +9,59 @@
   <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Educational AI Daily</title><link>https://diarioiaeducativa.github.io/en/</link></image>
   <item>
+    <title>A thread explains how to set up a home team of AI programs and limit their memory</title>
+    <link>https://diarioiaeducativa.github.io/en/2026-12-06/agentes-nas-memoria-limitada.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-06/agentes-nas-memoria-limitada.html</guid>
+    <pubDate>Mon, 07 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>In the ChatGPT-IA-edu group, members detailed how AI agents share out the work and what is done to stop them endlessly accumulating what they keep from earlier tasks.</description>
+    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-12-06-agentes-nas-memoria-limitada.svg" medium="image" type="image/svg+xml"><media:description>Three stacked layers labelled “Instructions”, “Short sheet” and “Notebook”, each one larger than the last, and on the right a circle labelled “Lead agent” that branches into three circles labelled “Agents”.</media:description></media:content>
+  </item>
+  <item>
+    <title>Bihar requires teachers to train in AI before the end of the year, and Virginia sees gaps</title>
+    <link>https://diarioiaeducativa.github.io/en/2026-12-06/formacion-docente-ia-bihar-virginia.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-06/formacion-docente-ia-bihar-virginia.html</guid>
+    <pubDate>Mon, 07 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Institutions &amp; Industry</category>
+    <description>India and the United States offer two data points on how teachers are being prepared for AI: a mandate with a deadline and a survey of school districts.</description>
+    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-12-06-formacion-docente-ia-bihar-virginia.svg" medium="image" type="image/svg+xml"><media:description>A drawing split into two halves labelled “Bihar” and “Virginia”. On the left, a calendar with a red mark leads to a graduation cap labelled “Compulsory course”. On the right, a clipboard labelled “Survey” leads to a red alert sign labelled “Gaps”.</media:description></media:content>
+  </item>
+  <item>
+    <title>Captura saves whole web pages as PDF and, according to its author, AI conversations too</title>
+    <link>https://diarioiaeducativa.github.io/en/2026-12-06/captura-pdf-paginas-chrome.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-06/captura-pdf-paginas-chrome.html</guid>
+    <pubDate>Mon, 07 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>Felip Sarroca has created an open-source Chrome extension that saves whole web pages as PDF or image and, according to its author, long conversations with AI assistants as well.</description>
+    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-12-06-captura-pdf-paginas-chrome.svg" medium="image" type="image/svg+xml"><media:description>A browser window with a long conversation, labelled “Whole page”, with a red arrow running from top to bottom; an arrow leads to a document labelled “PDF” and “Text and links”.</media:description></media:content>
+  </item>
+  <item>
+    <title>Seed Audio 1.5 generates audio with several voices and dubs videos into more than 30 languages</title>
+    <link>https://diarioiaeducativa.github.io/en/2026-12-06/seed-audio-capcut-dreamina.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-06/seed-audio-capcut-dreamina.html</guid>
+    <pubDate>Mon, 07 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Multimedia</category>
+    <description>The audio model is reaching paying CapCut and Dreamina subscribers first, according to CapCut’s announcement.</description>
+    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-12-06-seed-audio-capcut-dreamina.svg" medium="image" type="image/svg+xml"><media:description>Two rows. At the top, a video camera labelled “Video” leads to a translation icon labelled “30+ languages”. Below, a sound wave labelled “Several voices” leads to a red crossed-out eye labelled “Invisible mark”.</media:description></media:content>
+  </item>
+  <item>
+    <title>Runway launched Gen-4.5 without sound, and a year later it still has no successor</title>
+    <link>https://diarioiaeducativa.github.io/en/2026-12-06/runway-gen-4-5-sin-sonido.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-06/runway-gen-4-5-sin-sonido.html</guid>
+    <pubDate>Mon, 07 Dec 2026 06:00:00 +0000</pubDate>
+    <category>A year ago</category>
+    <description>In December 2025, the video model topping the rankings arrived without sound of its own. A year on, Runway has not presented a successor and, alongside it, offers access to models from Google, Kling and ByteDance.</description>
+    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-12-06-runway-gen-4-5-sin-sonido.svg" medium="image" type="image/svg+xml"><media:description>Diptych with two halves. On the left, labelled “Dec. 2025”, a video camera above a crossed-out loudspeaker and the label “No sound”. On the right, labelled “Today”, the same camera above a loudspeaker with sound waves, in blue, and the label “With sound”.</media:description></media:content>
+  </item>
+  <item>
+    <title>Version 2.2 of Traces, Felip Sarroca’s extension that shows how a document was written, analyses a whole…</title>
+    <link>https://diarioiaeducativa.github.io/en/2026-12-06/breve-1.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-06/breve-1.html</guid>
+    <pubDate>Mon, 07 Dec 2026 06:00:00 +0000</pubDate>
+    <category>In brief</category>
+    <description>Version 2.2 of Traces, Felip Sarroca’s extension that shows how a document was written, analyses a whole Drive folder (up to 120 documents) or an entire Classroom assignment in one go and recognises group work, according to its author. According to its page, everything is processed in the browser. More about the extension in the article the paper devoted to it.</description>
+  </item>
+  <item>
     <title>AI can now help with marking, but the mark must be given by the teacher</title>
     <link>https://diarioiaeducativa.github.io/en/2026-12-05/ia-ayuda-corregir-nota-docente.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-05/ia-ayuda-corregir-nota-docente.html</guid>
@@ -827,59 +880,6 @@
     <category>A year ago</category>
     <description>In November 2025, a record on a coding benchmark was celebrated as a sign that AI had no ceiling. Three months later, OpenAI stopped publishing results on it, calling it flawed and contaminated.</description>
     <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-11-23-opus-4-5-swe-bench-verified-retirada.svg" medium="image" type="image/svg+xml"><media:description>Diptych split by a vertical line. On the left, “Nov. 2025”: a code file with a verification seal and the labels “SWE-bench” and “Record”. On the right, “Today”: the same file with a blue prohibition symbol and the label “Withdrawn”.</media:description></media:content>
-  </item>
-  <item>
-    <title>Raül Torres has come off the waiting list for Project Genie, the Google model that creates interactive…</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-11-23/breve-1.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-11-23/breve-1.html</guid>
-    <pubDate>Tue, 24 Nov 2026 06:00:00 +0000</pubDate>
-    <category>In brief</category>
-    <description>Raül Torres has come off the waiting list for Project Genie, the Google model that creates interactive worlds, and has access through his Google AI Pro subscription, as the paper reported when presenting Genie 4.</description>
-  </item>
-  <item>
-    <title>An imagined case asks who signs a prize-winning story illustrated with AI</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-11-22/autoria-cuento-ilustrado-ia.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-11-22/autoria-cuento-ilustrado-ia.html</guid>
-    <pubDate>Mon, 23 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Debates</category>
-    <description>An instalment of the series “Familias con inteligencia” imagines a case: a student declares that they used AI, wins a competition and a classmate challenges it. Chema Falcó asks schools for clear criteria.</description>
-    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-11-22-autoria-cuento-ilustrado-ia.svg" medium="image" type="image/svg+xml"><media:description>Three labels, “Text”, “Creative direction” and “Execution”, grouped by a brace that points to a book labelled “Story”; below, a notice with a medal and the label “Competition rules”, with a dashed red arrow towards the story.</media:description></media:content>
-  </item>
-  <item>
-    <title>An app turns spoken answers into assessment reports for families</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-11-22/informes-a-viva-voz.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-11-22/informes-a-viva-voz.html</guid>
-    <pubDate>Mon, 23 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>“Informes a viva voz”, by Ernesto Boixader, asks teachers to answer three or seven questions about each student, and AI writes the report from those answers.</description>
-    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-11-22-informes-a-viva-voz.svg" medium="image" type="image/svg+xml"><media:description>A microphone labelled “Voice”, with the label “3 or 7 questions”, an arrow to a robot labelled “AI writes” and another to a document labelled “Report”; below, a person with the label “Teacher reviews”.</media:description></media:content>
-  </item>
-  <item>
-    <title>Raül Torres releases his short film “Buzz” and explains step by step how he made it</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-11-22/buzz-cortometraje-terminado.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-11-22/buzz-cortometraje-terminado.html</guid>
-    <pubDate>Mon, 23 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Multimedia</category>
-    <description>The director explains on a web page and in a video how he shot it by hand in virtual reality and left only the developing of the images to AI.</description>
-    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-11-22-buzz-cortometraje-terminado.svg" medium="image" type="image/svg+xml"><media:description>A chain of four steps with arrows: a cube labelled “3D set”, virtual reality glasses labelled “Shot by hand”, a robot labelled “AI develops” and a clapperboard labelled “Buzz”; beneath the two middle steps, a dashed red bracket.</media:description></media:content>
-  </item>
-  <item>
-    <title>An editor that turns ABC notation into a score and plays it in the browser</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-11-22/editor-musical-interactivo-con-audio.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-11-22/editor-musical-interactivo-con-audio.html</guid>
-    <pubDate>Mon, 23 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>María Teresa González created a simple music editor: you type the melody as text, the score appears and you can listen to it, with nothing to install.</description>
-    <media:content url="https://diarioiaeducativa.github.io/capturas/2026-11-22-editor-musical-interactivo-con-audio.jpg" medium="image" type="image/png"><media:description>Editor with a text box in ABC notation on the left and, on the right, the audio controls and the score of a C major scale.</media:description></media:content>
-  </item>
-  <item>
-    <title>Google offered Opal for building apps without coding; a year later it has shut it down</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-11-22/opal-google-cierre-skills-gemini.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-11-22/opal-google-cierre-skills-gemini.html</guid>
-    <pubDate>Mon, 23 Nov 2026 06:00:00 +0000</pubDate>
-    <category>A year ago</category>
-    <description>In November 2025, Google offered Opal for free, a tool for building apps with AI without knowing how to code. It shut it down on 17 November 2026, and what people made with it does not move to Gemini on its own.</description>
-    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-11-22-opal-google-cierre-skills-gemini.svg" medium="image" type="image/svg+xml"><media:description>Diptych split by a vertical line. On the left, labelled “Nov. 2025”, an app window labelled “Opal”. On the right, labelled “Today”, the same window crossed out with a red cross and labelled “Closed”, and a blue arrow pointing to a forward-slash icon labelled “Skills”.</media:description></media:content>
   </item>
 </channel>
 </rss>
