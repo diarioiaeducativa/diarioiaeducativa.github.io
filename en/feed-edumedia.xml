@@ -9,6 +9,15 @@
   <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Educational AI Daily · EduMedia-IAG</title><link>https://diarioiaeducativa.github.io/en/</link></image>
   <item>
+    <title>Krea Enhancer upscales low-resolution images, with a limited free version</title>
+    <link>https://diarioiaeducativa.github.io/en/2026-12-07/krea-enhancer-mejorar-resolucion.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-07/krea-enhancer-mejorar-resolucion.html</guid>
+    <pubDate>Tue, 08 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Multimedia</category>
+    <description>Images created with AI often come out at too low a resolution to print or project. Krea offers a tool that enlarges them and adds detail.</description>
+    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-12-07-krea-enhancer-mejorar-resolucion.svg" medium="image" type="image/svg+xml"><media:description>A small, pixelated image, labelled “Low resolution”, passes through a magnifying glass with sparkles, labelled “Enhancer”, and comes out as the same scene of sun and mountain, larger and sharper, with a ruler and the label “More size and detail”.</media:description></media:content>
+  </item>
+  <item>
     <title>Seed Audio 1.5 generates audio with several voices and dubs videos into more than 30 languages</title>
     <link>https://diarioiaeducativa.github.io/en/2026-12-06/seed-audio-capcut-dreamina.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-06/seed-audio-capcut-dreamina.html</guid>
@@ -436,15 +445,6 @@
     <pubDate>Wed, 04 Nov 2026 06:00:00 +0000</pubDate>
     <category>In brief</category>
     <description>In EduMedia-IAG, members explained how to use MotionVideo’s skills: you install the skill in the AI, invoke it and give it the instruction with the details of the video you want to create. Each example video on the site comes with its prompt, as the piece of 3 November reported.</description>
-  </item>
-  <item>
-    <title>A website gathers motion-graphics videos with their prompts and skills for agents</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-11-02/motionvideo-skills.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-11-02/motionvideo-skills.html</guid>
-    <pubDate>Tue, 03 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Multimedia</category>
-    <description>MotionVideo offers AI-made videos accompanied by their prompts, and skills that teach a coding agent how to do motion design.</description>
-    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-11-02-motionvideo-skills.svg" medium="image" type="image/svg+xml"><media:description>Three boxes linked by arrows: a written prompt, a skill shaped like a terminal window, and a video with a play button and a red motion path beneath it.</media:description></media:content>
   </item>
 </channel>
 </rss>

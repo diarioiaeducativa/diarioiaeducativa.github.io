@@ -1,31 +1,31 @@
 {
- "numero": 36,
- "sale": "2026-12-07",
+ "numero": 37,
+ "sale": "2026-12-08",
  "idiomas": {
   "es": {
    "url": "https://diarioiaeducativa.github.io/",
    "titulo": "Diario de IA Educativa",
-   "titular": "Un hilo explica cómo montar en casa un equipo de programas de IA y acotar su memoria"
+   "titular": "Cronografía crea líneas de tiempo con zoom, a mano o con una IA, y no pide cuenta"
   },
   "ca": {
    "url": "https://diarioiaeducativa.github.io/ca/",
    "titulo": "Diari d'IA Educativa",
-   "titular": "Un fil explica com muntar a casa un equip de programes d'IA i delimitar-ne la memòria"
+   "titular": "Cronografía crea línies de temps amb zoom, a mà o amb una IA, i no demana compte"
   },
   "gl": {
    "url": "https://diarioiaeducativa.github.io/gl/",
    "titulo": "Diario de IA Educativa",
-   "titular": "Un fío explica como montar na casa un equipo de programas de IA e limitar a súa memoria"
+   "titular": "Cronografía crea liñas do tempo con zoom, a man ou cunha IA, e non pide conta"
   },
   "eu": {
    "url": "https://diarioiaeducativa.github.io/eu/",
    "titulo": "Hezkuntzako AA Egunkaria",
-   "titular": "Hari batek azaltzen du nola muntatu etxean AA programa-talde bat eta nola mugatu haien memoria"
+   "titular": "Cronografía-k zoomarekin denbora-lerroak sortzen ditu, eskuz edo AA batekin, eta ez du konturik eskatzen"
   },
   "en": {
    "url": "https://diarioiaeducativa.github.io/en/",
    "titulo": "Educational AI Daily",
-   "titular": "A thread explains how to set up a home team of AI programs and limit their memory"
+   "titular": "Cronografía makes timelines with zoom, by hand or with an AI, and needs no account"
   }
  }
 }

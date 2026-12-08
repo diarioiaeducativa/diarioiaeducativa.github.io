@@ -9,6 +9,59 @@
   <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Diari d&#x27;IA Educativa</title><link>https://diarioiaeducativa.github.io/ca/</link></image>
   <item>
+    <title>Cronografía crea línies de temps amb zoom, a mà o amb una IA, i no demana compte</title>
+    <link>https://diarioiaeducativa.github.io/ca/2026-12-07/cronografia-lineas-tiempo.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-07/cronografia-lineas-tiempo.html</guid>
+    <pubDate>Tue, 08 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>Juan José de Haro ha creat una aplicació web lliure per fer línies de temps i compartir-les sense desar-les en cap servidor. Serveix per a història, ciències o qualsevol tema amb dates.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-12-07-cronografia-lineas-tiempo.svg" medium="image" type="image/svg+xml"><media:description>Un enllaç i un paquet zip, amb el rètol «Enllaç o zip», al costat d&#x27;un eix de temps que una lupa amplia; de la lupa surten tres vistes de la línia: «Eix amb zoom», «Fet a fet» i «Llista per eres».</media:description></media:content>
+  </item>
+  <item>
+    <title>Memoria expandida passa a ser una web perquè diversos agents d&#x27;IA comparteixin el que han après</title>
+    <link>https://diarioiaeducativa.github.io/ca/2026-12-07/memoria-expandida-web.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-07/memoria-expandida-web.html</guid>
+    <pubDate>Tue, 08 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Eines</category>
+    <description>Juan José de Haro ha reunit el seu sistema de memòria compartida per a agents d&#x27;IA en una web, que substitueix el seu article anterior. Una correcció feta a un agent també serveix als altres.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-12-07-memoria-expandida-web.svg" medium="image" type="image/svg+xml"><media:description>Un agent amb terminal envia una fletxa vermella, «Correcció», a una pila de capes amb el rètol «Memòria compartida»; d&#x27;ella surten fletxes blaves cap a dos agents més, amb el rètol «Altres agents». Un altre rètol diu «Agent».</media:description></media:content>
+  </item>
+  <item>
+    <title>Un mapa interactiu en català recorre els quatre viatges de Colom amb una línia del temps</title>
+    <link>https://diarioiaeducativa.github.io/ca/2026-12-07/los-viajes-de-colon.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-07/los-viajes-de-colon.html</guid>
+    <pubDate>Tue, 08 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>«Els viatges de Colom», de Felip Sarroca, permet triar una de les quatre expedicions atlàntiques i seguir-la en un mapa, segons la fitxa, amb pestanyes sobre el seu objectiu, els seus vaixells, els seus problemes i els seus resultats.</description>
+    <media:content url="https://diarioiaeducativa.github.io/capturas/2026-12-07-los-viajes-de-colon.jpg" medium="image" type="image/png"><media:description>Pantalla d&#x27;inici sobre un fons de mapa antic amb quatre targetes, una per cada viatge de Colom: descobriment atlàntic, colonització i fortaleses, Sud-amèrica revelada i declivi a Centreamèrica.</media:description></media:content>
+  </item>
+  <item>
+    <title>Krea Enhancer amplia imatges de poca resolució amb una versió gratuïta limitada</title>
+    <link>https://diarioiaeducativa.github.io/ca/2026-12-07/krea-enhancer-mejorar-resolucion.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-07/krea-enhancer-mejorar-resolucion.html</guid>
+    <pubDate>Tue, 08 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Multimèdia</category>
+    <description>Les imatges creades amb IA solen sortir amb poca resolució per imprimir-les o projectar-les. Krea ofereix una eina que les amplia i hi afegeix detall.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-12-07-krea-enhancer-mejorar-resolucion.svg" medium="image" type="image/svg+xml"><media:description>Una imatge petita i pixelada, amb el rètol «Poca resolució», passa per una lupa amb espurnes, amb el rètol «Enhancer», i surt com la mateixa escena de sol i muntanya, més gran i nítida, amb una regla i el rètol «Més mida i detall».</media:description></media:content>
+  </item>
+  <item>
+    <title>NotebookLM estrenava fonts de Word; un any després admet CSV i llibres electrònics</title>
+    <link>https://diarioiaeducativa.github.io/ca/2026-12-07/notebooklm-word-csv-formatos-fuentes.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-07/notebooklm-word-csv-formatos-fuentes.html</guid>
+    <pubDate>Tue, 08 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Fa un any</category>
+    <description>Al desembre de 2025 se celebrava que NotebookLM acceptés documents de Word, i el seu equip posava les taules en CSV com el següent format de la llista. Un any després, l&#x27;eina es diu Gemini Notebook i admet CSV i llibres electrònics en EPUB.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-12-07-notebooklm-word-csv-formatos-fuentes.svg" medium="image" type="image/svg+xml"><media:description>Díptic. A l&#x27;esquerra, «Des. 2025»: un quadern amb un document «Word» i, al costat, un document de taula dibuixat amb línia discontínua, encara sense arribar. A la dreta, «Avui»: el mateix quadern amb el document de Word i, en blau, dues fonts noves: «CSV» i «EPUB».</media:description></media:content>
+  </item>
+  <item>
+    <title>Per tenir una adreça del tipus nom-projecte.github.io, a GitHub (el servei on es desa codi i es poden…</title>
+    <link>https://diarioiaeducativa.github.io/ca/2026-12-07/breve-1.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-07/breve-1.html</guid>
+    <pubDate>Tue, 08 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Breus</category>
+    <description>Per tenir una adreça del tipus nom-projecte.github.io, a GitHub (el servei on es desa codi i es poden publicar webs) es crea una organització i, dins seu, un repositori amb aquest nom, segons es va explicar al grup Vibe Coding Educativo. Així es va publicar Cronografía.</description>
+  </item>
+  <item>
     <title>Un fil explica com muntar a casa un equip de programes d&#x27;IA i delimitar-ne la memòria</title>
     <link>https://diarioiaeducativa.github.io/ca/2026-12-06/agentes-nas-memoria-limitada.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-06/agentes-nas-memoria-limitada.html</guid>
@@ -827,59 +880,6 @@
     <pubDate>Wed, 25 Nov 2026 06:00:00 +0000</pubDate>
     <category>Breus</category>
     <description>Gemini ja mostra a un usuari l&#x27;opció per desactivar l&#x27;ús de les seves converses per entrenar els models de Google, segons una captura compartida a ChatGPT-IA-edu. Context: el canvi anunciat.</description>
-  </item>
-  <item>
-    <title>Segons el cartell compartit a ChatGPT-IA-edu, l&#x27;INTEF manté oberta fins al 27 de novembre la inscripció al…</title>
-    <link>https://diarioiaeducativa.github.io/ca/2026-11-24/breve-4.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-11-24/breve-4.html</guid>
-    <pubDate>Wed, 25 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Breus</category>
-    <description>Segons el cartell compartit a ChatGPT-IA-edu, l&#x27;INTEF manté oberta fins al 27 de novembre la inscripció al NOOC (un curs en línia obert i molt breu) «IA en las aulas: normativa, riesgos y oportunidades».</description>
-  </item>
-  <item>
-    <title>Les orientacions de privacitat de l&#x27;INTEF passen del PDF a una web amb cercador i filtres</title>
-    <link>https://diarioiaeducativa.github.io/ca/2026-11-23/guia-privacidad-herramientas-intef.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-11-23/guia-privacidad-herramientas-intef.html</guid>
-    <pubDate>Tue, 24 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>La guia classifica amb un semàfor les 1.144 eines analitzades per l&#x27;INTEF.</description>
-    <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-11-23-guia-privacidad-herramientas-intef.svg" medium="image" type="image/svg+xml"><media:description>Un semàfor amb tres llums: la vermella, amb el rètol «No utilitzar»; l&#x27;ambre, amb «Amb permís del centre»; i la verda, amb «Es pot utilitzar». A la dreta, una llista amb una lupa i el rètol «1.144 eines».</media:description></media:content>
-  </item>
-  <item>
-    <title>Dimiteix el ministre d&#x27;Educació sud-coreà per les mesures contra les trampes amb IA</title>
-    <link>https://diarioiaeducativa.github.io/ca/2026-11-23/corea-dimision-ministro-ia-examen.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-11-23/corea-dimision-ministro-ia-examen.html</guid>
-    <pubDate>Tue, 24 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Institucions i empreses</category>
-    <description>Els canvis d&#x27;última hora per evitar l&#x27;ús d&#x27;IA a l&#x27;examen nacional d&#x27;accés a la universitat van causar dificultats a estudiants i professorat.</description>
-    <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-11-23-corea-dimision-ministro-ia-examen.svg" medium="image" type="image/svg+xml"><media:description>Tres passos d&#x27;esquerra a dreta: un llapis amb el rètol «Només llapis», un mòbil ratllat amb una ratlla vermella i el rètol «Sense mòbils», i una persona amb el rètol «Dimissió».</media:description></media:content>
-  </item>
-  <item>
-    <title>Un comparador permet triar quin bot de conversa gratuït convé segons el que es necessiti</title>
-    <link>https://diarioiaeducativa.github.io/ca/2026-11-23/comparador-interactivo-de-chatbots-gratu.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-11-23/comparador-interactivo-de-chatbots-gratu.html</guid>
-    <pubDate>Tue, 24 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>Juan José de Haro va crear una aplicació web en què es marca la importància de cada característica i s&#x27;obté una classificació personalitzada de bots de conversa gratuïts.</description>
-    <media:content url="https://diarioiaeducativa.github.io/capturas/2026-11-23-comparador-interactivo-de-chatbots-gratu.jpg" medium="image" type="image/png"><media:description>Dues columnes: a l&#x27;esquerra, lliscadors d&#x27;importància de cada característica; a la dreta, la classificació de bots de conversa amb percentatges, encapçalada per Qwen amb el 91 %.</media:description></media:content>
-  </item>
-  <item>
-    <title>Affinity uneix edició de fotos, dibuix vectorial i maquetació, gratis per a particulars</title>
-    <link>https://diarioiaeducativa.github.io/ca/2026-11-23/affinity-diseno-gratuito.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-11-23/affinity-diseno-gratuito.html</guid>
-    <pubDate>Tue, 24 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Multimèdia</category>
-    <description>Serveix per retocar i compondre les imatges que es generen amb IA. El web oficial el presenta com a gratuït per a particulars; les seves funcions d&#x27;IA, segons el mateix web, només són als plans de pagament de Canva.</description>
-    <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-11-23-affinity-diseno-gratuito.svg" medium="image" type="image/svg+xml"><media:description>Imatges soltes i inclinades, amb el rètol «Soltes», passen per tres eines, un pinzell («Foto»), una ploma («Vectors») i una graella («Maqueta»), que conflueixen en una sola finestra on queda una pàgina de cartell amb títol, dues imatges i un peu, amb el rètol «Cartell».</media:description></media:content>
-  </item>
-  <item>
-    <title>Opus 4.5 va superar el 80 % en una prova de programació que OpenAI ja no fa servir</title>
-    <link>https://diarioiaeducativa.github.io/ca/2026-11-23/opus-4-5-swe-bench-verified-retirada.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-11-23/opus-4-5-swe-bench-verified-retirada.html</guid>
-    <pubDate>Tue, 24 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Fa un any</category>
-    <description>Al novembre de 2025, un rècord en una prova de programació se celebrava com a senyal que la IA no tenia sostre. Tres mesos després, OpenAI va deixar de publicar-hi resultats, perquè la considerava defectuosa i contaminada.</description>
-    <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-11-23-opus-4-5-swe-bench-verified-retirada.svg" medium="image" type="image/svg+xml"><media:description>Díptic partit per una línia vertical. A l&#x27;esquerra, «Nov. 2025»: un fitxer de codi amb un segell de verificació i els rètols «SWE-bench» i «Rècord». A la dreta, «Avui»: el mateix fitxer amb un símbol de prohibit en blau i el rètol «Retirada».</media:description></media:content>
   </item>
 </channel>
 </rss>

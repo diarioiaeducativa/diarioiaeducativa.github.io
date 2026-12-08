@@ -9,6 +9,24 @@
   <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Hezkuntzako AA Egunkaria · Vibe coding</title><link>https://diarioiaeducativa.github.io/eu/</link></image>
   <item>
+    <title>Cronografía-k zoomarekin denbora-lerroak sortzen ditu, eskuz edo AA batekin, eta ez du konturik eskatzen</title>
+    <link>https://diarioiaeducativa.github.io/eu/2026-12-07/cronografia-lineas-tiempo.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/eu/2026-12-07/cronografia-lineas-tiempo.html</guid>
+    <pubDate>Tue, 08 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>Juan José de Harok web-aplikazio libre bat sortu du denbora-lerroak egiteko eta inolako zerbitzaritan gorde gabe partekatzeko. Historiarako, zientziarako edo datak dituen edozein gairako balio du.</description>
+    <media:content url="https://diarioiaeducativa.github.io/eu/ilustraciones/2026-12-07-cronografia-lineas-tiempo.svg" medium="image" type="image/svg+xml"><media:description>Esteka bat eta zip pakete bat, «Esteka edo zip» etiketarekin, denbora-ardatz baten ondoan, lupa batek handitzen duena; lupatik lerroaren hiru ikuspegi ateratzen dira: «Ardatza zoomarekin», «Gertaeraz gertaera» eta «Aroen zerrenda».</media:description></media:content>
+  </item>
+  <item>
+    <title>Katalanezko mapa interaktibo batek Kolonen lau bidaiak aztertzen ditu, denbora-lerro batekin</title>
+    <link>https://diarioiaeducativa.github.io/eu/2026-12-07/los-viajes-de-colon.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/eu/2026-12-07/los-viajes-de-colon.html</guid>
+    <pubDate>Tue, 08 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>Felip Sarrocaren «Els viatges de Colom» lanak Atlantikoko lau espedizioetatik bat hautatzeko eta mapan jarraitzeko aukera ematen du; fitxaren arabera, helburuari, ontziei, arazoei eta emaitzei buruzko atalak ditu.</description>
+    <media:content url="https://diarioiaeducativa.github.io/capturas/2026-12-07-los-viajes-de-colon.jpg" medium="image" type="image/png"><media:description>Hasierako pantaila, mapa zaharraren atzeko planoarekin eta lau txartelekin, Kolonen bidaia bakoitzeko bat: Atlantikoaren aurkikundea, kolonizazioa eta gotorlekuak, agerian geratutako Hegoamerika eta Erdialdeko Amerikako gainbehera.</media:description></media:content>
+  </item>
+  <item>
     <title>Hari batek azaltzen du nola muntatu etxean AA programa-talde bat eta nola mugatu haien memoria</title>
     <link>https://diarioiaeducativa.github.io/eu/2026-12-06/agentes-nas-memoria-limitada.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/eu/2026-12-06/agentes-nas-memoria-limitada.html</guid>
@@ -437,24 +455,6 @@
     <category>Vibe coding</category>
     <description>José Luis Miralles Bonok eskemak, adin-kalkulagailua eta Excel ereduak dituen web-orri bat sortu du, Valentziako Erkidegoko musika- eta dantza-ikastetxeetan 8/2026 Agindua aplikatzeko.</description>
     <media:content url="https://diarioiaeducativa.github.io/capturas/2026-11-12-prelacion-admision-conservatorios-cv.jpg" medium="image" type="image/png"><media:description>«Prelación de acceso a conservatorio» izenburua duen orria, fitxa-barra batekin (Esquema, Timeline, Guía paso a paso, Edad, Reorientación, Definiciones, Modelos) eta esleipenen lau bloke zabalgarrirekin.</media:description></media:content>
-  </item>
-  <item>
-    <title>Katalanezko webgune batek espezien merkataritza kontatzen du Marco Polotik hasita, mapekin, jokoekin eta galderekin</title>
-    <link>https://diarioiaeducativa.github.io/eu/2026-11-12/comerc-especies.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/eu/2026-11-12/comerc-especies.html</guid>
-    <pubDate>Fri, 13 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>«El comerç de les espècies» webguneak bederatzi kapitulu interaktibo proposatzen ditu, bere egilearen arabera bigarren hezkuntzarako eta batxilergorako pentsatuak.</description>
-    <media:content url="https://diarioiaeducativa.github.io/eu/ilustraciones/2026-11-12-comerc-especies.svg" medium="image" type="image/svg+xml"><media:description>Bederatzi punturekin egindako ibilbide bat, «Marco Polo» errotuluko ontzi batetik «Gaur» errotuluko globo lurrekora doana; gainean, «Bederatzi kapitulu» errotulua.</media:description></media:content>
-  </item>
-  <item>
-    <title>Anthropicek gomendatzen du Fable 5.2ri kodea berea dela esatea, berrantolatzea nahi bada</title>
-    <link>https://diarioiaeducativa.github.io/eu/2026-11-11/prompt-propiedad-codigo-fable.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/eu/2026-11-11/prompt-propiedad-codigo-fable.html</guid>
-    <pubDate>Thu, 12 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>Anthropicen Fable 5.2rako gidak azaltzen du eredua modu desberdinean portatzen dela kodearen jabe gisa nor agertzen den, eta tokenetan kostu bat duela.</description>
-    <media:content url="https://diarioiaeducativa.github.io/eu/ilustraciones/2026-11-11-prompt-propiedad-codigo-fable.svg" medium="image" type="image/svg+xml"><media:description>Bi zutabe: ezkerrean, kode-bloke berdinak diren bi eta «Gehitzen du» eta «% 10 baino gutxiago» errotuluak; eskuinean, kode-bloke bakar baten gaineko bateratze-ikono bat eta «Bateratzen du» eta «% 75» errotuluak.</media:description></media:content>
   </item>
 </channel>
 </rss>

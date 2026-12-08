@@ -9,6 +9,15 @@
   <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Diari d&#x27;IA Educativa · EduMedia-IAG</title><link>https://diarioiaeducativa.github.io/ca/</link></image>
   <item>
+    <title>Krea Enhancer amplia imatges de poca resolució amb una versió gratuïta limitada</title>
+    <link>https://diarioiaeducativa.github.io/ca/2026-12-07/krea-enhancer-mejorar-resolucion.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-07/krea-enhancer-mejorar-resolucion.html</guid>
+    <pubDate>Tue, 08 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Multimèdia</category>
+    <description>Les imatges creades amb IA solen sortir amb poca resolució per imprimir-les o projectar-les. Krea ofereix una eina que les amplia i hi afegeix detall.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-12-07-krea-enhancer-mejorar-resolucion.svg" medium="image" type="image/svg+xml"><media:description>Una imatge petita i pixelada, amb el rètol «Poca resolució», passa per una lupa amb espurnes, amb el rètol «Enhancer», i surt com la mateixa escena de sol i muntanya, més gran i nítida, amb una regla i el rètol «Més mida i detall».</media:description></media:content>
+  </item>
+  <item>
     <title>Seed Audio 1.5 genera àudio amb diverses veus i doblega vídeos a més de 30 idiomes</title>
     <link>https://diarioiaeducativa.github.io/ca/2026-12-06/seed-audio-capcut-dreamina.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-06/seed-audio-capcut-dreamina.html</guid>
@@ -436,15 +445,6 @@
     <pubDate>Wed, 04 Nov 2026 06:00:00 +0000</pubDate>
     <category>Breus</category>
     <description>A EduMedia-IAG es va explicar com fer servir les skills de MotionVideo: s&#x27;instal·la la skill a la IA, s&#x27;invoca i se li dona la instrucció amb les dades del vídeo que es vol crear. Cada vídeo d&#x27;exemple del web porta el seu prompt, com explicava la peça del 3 de novembre.</description>
-  </item>
-  <item>
-    <title>Una web reuneix vídeos de motion graphics amb els seus prompts i skills per a agents</title>
-    <link>https://diarioiaeducativa.github.io/ca/2026-11-02/motionvideo-skills.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-11-02/motionvideo-skills.html</guid>
-    <pubDate>Tue, 03 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Multimèdia</category>
-    <description>MotionVideo ofereix vídeos fets amb IA acompanyats del prompt, i skills que ensenyen un agent de programació a fer disseny en moviment.</description>
-    <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-11-02-motionvideo-skills.svg" medium="image" type="image/svg+xml"><media:description>Tres quadres enllaçats per fletxes: un prompt escrit, una skill amb forma de finestra de terminal i un vídeo amb botó de reproducció i una trajectòria de moviment vermella a sota.</media:description></media:content>
   </item>
 </channel>
 </rss>

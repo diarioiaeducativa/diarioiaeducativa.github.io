@@ -9,6 +9,24 @@
   <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Diario de IA Educativa · ChatGPT-IA-edu</title><link>https://diarioiaeducativa.github.io/</link></image>
   <item>
+    <title>Memoria expandida pasa a ser una web para que varios agentes de IA compartan lo aprendido</title>
+    <link>https://diarioiaeducativa.github.io/2026-12-07/memoria-expandida-web.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-07/memoria-expandida-web.html</guid>
+    <pubDate>Tue, 08 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Herramientas</category>
+    <description>Juan José de Haro ha reunido su sistema de memoria compartida para agentes de IA en una web, que sustituye a su artículo anterior. Una corrección hecha a un agente sirve también a los demás.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-12-07-memoria-expandida-web.svg" medium="image" type="image/svg+xml"><media:description>Un agente con terminal envía una flecha roja, «Corrección», a una pila de capas rotulada «Memoria compartida»; de ella salen flechas azules hacia otros dos agentes, rotulados «Otros agentes». Otro rótulo dice «Agente».</media:description></media:content>
+  </item>
+  <item>
+    <title>NotebookLM estrenaba fuentes de Word; un año después admite CSV y libros electrónicos</title>
+    <link>https://diarioiaeducativa.github.io/2026-12-07/notebooklm-word-csv-formatos-fuentes.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-07/notebooklm-word-csv-formatos-fuentes.html</guid>
+    <pubDate>Tue, 08 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Hace un año</category>
+    <description>En diciembre de 2025 se celebraba que NotebookLM aceptara documentos de Word, y su equipo ponía las tablas en CSV como el siguiente formato de la lista. Un año después, la herramienta se llama Gemini Notebook y admite CSV y libros electrónicos en EPUB.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-12-07-notebooklm-word-csv-formatos-fuentes.svg" medium="image" type="image/svg+xml"><media:description>Díptico. A la izquierda, «Dic. 2025»: un cuaderno con un documento «Word» y, al lado, un documento de tabla dibujado con línea discontinua, aún sin llegar. A la derecha, «Hoy»: el mismo cuaderno con el documento de Word y, en azul, dos fuentes nuevas: «CSV» y «EPUB».</media:description></media:content>
+  </item>
+  <item>
     <title>Un hilo explica cómo montar en casa un equipo de programas de IA y acotar su memoria</title>
     <link>https://diarioiaeducativa.github.io/2026-12-06/agentes-nas-memoria-limitada.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-06/agentes-nas-memoria-limitada.html</guid>
@@ -431,24 +449,6 @@
     <category>Biblioteca</category>
     <description>El Gobierno canadiense ha puesto en marcha, con el instituto Amii, una iniciativa nacional de alfabetización en IA con tres vías de formación, una de ellas aún por lanzar. El documento compartido en la biblioteca la presenta y le señala carencias.</description>
     <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-11-19-canada-alfabetizacion-ia.svg" medium="image" type="image/svg+xml"><media:description>Esquema: un recuadro a la izquierda, «Alfabetización IA», de donde salen tres caminos con un icono cada uno: un birrete con el rótulo «Estudiantes», una pizarra con «Docentes» y un grupo de personas con «Ciudadanía»; bajo este último, una línea discontinua con el rótulo «Por lanzar».</media:description></media:content>
-  </item>
-  <item>
-    <title>El debate de 1994 entre Clark y Kozma sirve para leer los estudios de Stanford sobre IA</title>
-    <link>https://diarioiaeducativa.github.io/2026-11-19/clark-kozma-medios-aprendizaje.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-11-19/clark-kozma-medios-aprendizaje.html</guid>
-    <pubDate>Fri, 20 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Debates</category>
-    <description>Una discusión académica sobre si la tecnología influye en el aprendizaje o solo importa el método, recordada en el grupo a propósito de la revisión de Stanford.</description>
-    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-11-19-clark-kozma-medios-aprendizaje.svg" medium="image" type="image/svg+xml"><media:description>Dibujo dividido en dos mitades. A la izquierda, un paquete rotulado «Método» sobre un camión rotulado «Medio», con el nombre «Clark»: el medio solo transporta el método. A la derecha, dos círculos que se solapan, con el nombre «Kozma»: medio y método no se separan.</media:description></media:content>
-  </item>
-  <item>
-    <title>Un diario reflexivo docente con IA plantea si el asistente apoya o sustituye el criterio</title>
-    <link>https://diarioiaeducativa.github.io/2026-11-19/diario-reflexivo-docente-ia.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-11-19/diario-reflexivo-docente-ia.html</guid>
-    <pubDate>Fri, 20 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Debates</category>
-    <description>Un trabajo de fin de máster propone dictar tras cada clase y que un asistente ordene el texto y devuelva preguntas; el grupo discute si eso debilita el criterio.</description>
-    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-11-19-diario-reflexivo-docente-ia.svg" medium="image" type="image/svg+xml"><media:description>Un micrófono rotulado «Dictado» lleva a un documento rotulado «Síntesis» y a un globo con un signo de interrogación rotulado «Preguntas». Una flecha baja del documento a un recuadro rotulado «Decide el docente».</media:description></media:content>
   </item>
 </channel>
 </rss>

@@ -9,6 +9,14 @@
   <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Diari d&#x27;IA Educativa · Breus</title><link>https://diarioiaeducativa.github.io/ca/</link></image>
   <item>
+    <title>Per tenir una adreça del tipus nom-projecte.github.io, a GitHub (el servei on es desa codi i es poden…</title>
+    <link>https://diarioiaeducativa.github.io/ca/2026-12-07/breve-1.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-07/breve-1.html</guid>
+    <pubDate>Tue, 08 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Breus</category>
+    <description>Per tenir una adreça del tipus nom-projecte.github.io, a GitHub (el servei on es desa codi i es poden publicar webs) es crea una organització i, dins seu, un repositori amb aquest nom, segons es va explicar al grup Vibe Coding Educativo. Així es va publicar Cronografía.</description>
+  </item>
+  <item>
     <title>La versió 2.2 de Traces, l&#x27;extensió de Felip Sarroca que mostra com s&#x27;ha escrit un document, analitza…</title>
     <link>https://diarioiaeducativa.github.io/ca/2026-12-06/breve-1.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-06/breve-1.html</guid>
@@ -399,14 +407,6 @@
     <pubDate>Fri, 06 Nov 2026 06:00:00 +0000</pubDate>
     <category>Breus</category>
     <description>OpenAI va presentar Images 2.6, que segons el seu anunci accelera la generació d&#x27;imatges, permet crear GIF a ChatGPT i millora l&#x27;edició. Es va compartir a EduMedia-IAG; la pàgina d&#x27;OpenAI no va carregar i la descripció oficial es va llegir en la seva vista prèvia.</description>
-  </item>
-  <item>
-    <title>Raül Torres, autor de la càmera virtual per a Blender que el diari va explicar, va publicar un exemple amb…</title>
-    <link>https://diarioiaeducativa.github.io/ca/2026-11-05/breve-3.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-11-05/breve-3.html</guid>
-    <pubDate>Fri, 06 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Breus</category>
-    <description>Raül Torres, autor de la càmera virtual per a Blender que el diari va explicar, va publicar un exemple amb la seva eina VirtuCam i unes ulleres Meta Quest 3: cinc plans gravats en VR van servir de referència de càmera a Seedance 2.5. Segons ell, el model va seguir els talls quasi fotograma a fotograma, tot i que va afegir plans no gravats.</description>
   </item>
 </channel>
 </rss>

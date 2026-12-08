@@ -9,6 +9,32 @@
   <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Diario de IA Educativa · Vibe Coding Educativo</title><link>https://diarioiaeducativa.github.io/</link></image>
   <item>
+    <title>Cronografía crea líneas de tiempo con zoom, a mano o con una IA, y no pide cuenta</title>
+    <link>https://diarioiaeducativa.github.io/2026-12-07/cronografia-lineas-tiempo.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-07/cronografia-lineas-tiempo.html</guid>
+    <pubDate>Tue, 08 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>Juan José de Haro ha creado una aplicación web libre para hacer líneas de tiempo y compartirlas sin guardarlas en ningún servidor. Sirve para historia, ciencias o cualquier tema con fechas.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-12-07-cronografia-lineas-tiempo.svg" medium="image" type="image/svg+xml"><media:description>Un enlace y un paquete zip, rotulados «Enlace o zip», junto a un eje de tiempo que una lupa amplía; de la lupa salen tres vistas de la línea: «Eje con zoom», «Hecho a hecho» y «Lista por eras».</media:description></media:content>
+  </item>
+  <item>
+    <title>Un mapa interactivo en catalán recorre los cuatro viajes de Colón con una línea de tiempo</title>
+    <link>https://diarioiaeducativa.github.io/2026-12-07/los-viajes-de-colon.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-07/los-viajes-de-colon.html</guid>
+    <pubDate>Tue, 08 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>«Els viatges de Colom», de Felip Sarroca, permite elegir una de las cuatro expediciones atlánticas y seguirla en un mapa, según su ficha, con pestañas sobre su objetivo, sus barcos, sus problemas y sus resultados.</description>
+    <media:content url="https://diarioiaeducativa.github.io/capturas/2026-12-07-los-viajes-de-colon.jpg" medium="image" type="image/png"><media:description>Pantalla de inicio sobre un fondo de mapa antiguo con cuatro tarjetas, una por cada viaje de Colón: descubrimiento atlántico, colonización y fortalezas, Sudamérica revelada y declive en Centroamérica.</media:description></media:content>
+  </item>
+  <item>
+    <title>Para tener una dirección del tipo nombre-proyecto.github.io, en GitHub (el servicio en el que se guarda…</title>
+    <link>https://diarioiaeducativa.github.io/2026-12-07/breve-1.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-07/breve-1.html</guid>
+    <pubDate>Tue, 08 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Breves</category>
+    <description>Para tener una dirección del tipo nombre-proyecto.github.io, en GitHub (el servicio en el que se guarda código y se pueden publicar webs) se crea una organización y en ella un repositorio con ese nombre, según se explicó en el grupo Vibe Coding Educativo. Así se publicó Cronografía.</description>
+  </item>
+  <item>
     <title>Captura guarda en PDF páginas web enteras y, según su autor, conversaciones con IA</title>
     <link>https://diarioiaeducativa.github.io/2026-12-06/captura-pdf-paginas-chrome.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-06/captura-pdf-paginas-chrome.html</guid>
@@ -414,33 +440,6 @@
     <category>Vibe coding</category>
     <description>La cuenta de distribución limitada es gratuita y está pensada para las personas que crean aplicaciones para clase o para un grupo pequeño.</description>
     <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-11-21-android-distribucion-limitada-50.svg" medium="image" type="image/svg+xml"><media:description>Un código QR, rotulado «Código QR», con una flecha hacia una cuadrícula de móviles seguida de puntos suspensivos y el rótulo «Hasta 50 dispositivos»; abajo, una cruz roja y el rótulo «Sin Google Play».</media:description></media:content>
-  </item>
-  <item>
-    <title>Un simulador permite construir máquinas de Rube Goldberg y analizar sus palancas</title>
-    <link>https://diarioiaeducativa.github.io/2026-11-21/maquina-rube-goldberg-simple.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-11-21/maquina-rube-goldberg-simple.html</guid>
-    <pubDate>Sun, 22 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>El alumnado coloca piezas sobre un tablero, pone en marcha la cadena y revisa el punto de apoyo, la carga y la fuerza de cada máquina simple. Está en catalán.</description>
-    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-11-21-maquina-rube-goldberg-simple.svg" medium="image" type="image/svg+xml"><media:description>Una palanca sobre un punto de apoyo triangular, rotulado «Apoyo»; a la izquierda, una flecha roja hacia abajo con el rótulo «Fuerza», y a la derecha, un bloque sobre la palanca con el rótulo «Carga».</media:description></media:content>
-  </item>
-  <item>
-    <title>Un puzle de trenes en catalán para planificar maniobras, nuevo en el repositorio</title>
-    <link>https://diarioiaeducativa.github.io/2026-11-20/semana-del-repositorio.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-11-20/semana-del-repositorio.html</guid>
-    <pubDate>Sat, 21 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>El Repositorio de recursos de Vibe Coding Educativo suma en la semana que termina el 20 de noviembre ocho recursos: uno se presenta aquí y siete ya tuvieron su artículo.</description>
-    <media:content url="https://diarioiaeducativa.github.io/capturas/2026-11-20-maniobres-cada-moviment-compta.jpg" medium="image" type="image/png"><media:description>Pantalla de bienvenida del juego sobre un tablero de vías con vagones numerados de colores, con un campo para escribir el nombre de jugador.</media:description></media:content>
-  </item>
-  <item>
-    <title>Trama añade lecturas agrupadas por «universos» y versiones de distinta dificultad</title>
-    <link>https://diarioiaeducativa.github.io/2026-11-20/trama-universos-variantes.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-11-20/trama-universos-variantes.html</guid>
-    <pubDate>Sat, 21 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>El catálogo de comprensión lectora permite elegir lecturas que comparten un mismo mundo y versiones del mismo texto con distinto nivel. Su autor pide ayuda para traducirlo al gallego, al euskera y al aranés.</description>
-    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-11-20-trama-universos-variantes.svg" medium="image" type="image/svg+xml"><media:description>A la izquierda, tres libros abiertos dentro de un círculo punteado, «Universo»; a la derecha, tres hojas apiladas con líneas de texto de distinta longitud, «Variantes».</media:description></media:content>
   </item>
 </channel>
 </rss>

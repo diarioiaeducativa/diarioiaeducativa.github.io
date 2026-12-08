@@ -9,6 +9,24 @@
   <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Diario de IA Educativa · Vibe coding</title><link>https://diarioiaeducativa.github.io/</link></image>
   <item>
+    <title>Cronografía crea líneas de tiempo con zoom, a mano o con una IA, y no pide cuenta</title>
+    <link>https://diarioiaeducativa.github.io/2026-12-07/cronografia-lineas-tiempo.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-07/cronografia-lineas-tiempo.html</guid>
+    <pubDate>Tue, 08 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>Juan José de Haro ha creado una aplicación web libre para hacer líneas de tiempo y compartirlas sin guardarlas en ningún servidor. Sirve para historia, ciencias o cualquier tema con fechas.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-12-07-cronografia-lineas-tiempo.svg" medium="image" type="image/svg+xml"><media:description>Un enlace y un paquete zip, rotulados «Enlace o zip», junto a un eje de tiempo que una lupa amplía; de la lupa salen tres vistas de la línea: «Eje con zoom», «Hecho a hecho» y «Lista por eras».</media:description></media:content>
+  </item>
+  <item>
+    <title>Un mapa interactivo en catalán recorre los cuatro viajes de Colón con una línea de tiempo</title>
+    <link>https://diarioiaeducativa.github.io/2026-12-07/los-viajes-de-colon.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-07/los-viajes-de-colon.html</guid>
+    <pubDate>Tue, 08 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>«Els viatges de Colom», de Felip Sarroca, permite elegir una de las cuatro expediciones atlánticas y seguirla en un mapa, según su ficha, con pestañas sobre su objetivo, sus barcos, sus problemas y sus resultados.</description>
+    <media:content url="https://diarioiaeducativa.github.io/capturas/2026-12-07-los-viajes-de-colon.jpg" medium="image" type="image/png"><media:description>Pantalla de inicio sobre un fondo de mapa antiguo con cuatro tarjetas, una por cada viaje de Colón: descubrimiento atlántico, colonización y fortalezas, Sudamérica revelada y declive en Centroamérica.</media:description></media:content>
+  </item>
+  <item>
     <title>Un hilo explica cómo montar en casa un equipo de programas de IA y acotar su memoria</title>
     <link>https://diarioiaeducativa.github.io/2026-12-06/agentes-nas-memoria-limitada.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-06/agentes-nas-memoria-limitada.html</guid>
@@ -437,24 +455,6 @@
     <category>Vibe coding</category>
     <description>José Luis Miralles Bono ha creado una web con esquemas, calculador de edad y modelos de Excel para aplicar la Orden 8/2026 en los centros de música y danza de la Comunitat Valenciana.</description>
     <media:content url="https://diarioiaeducativa.github.io/capturas/2026-11-12-prelacion-admision-conservatorios-cv.jpg" medium="image" type="image/png"><media:description>Página con el título «Prelación de acceso a conservatorio», una barra de pestañas (Esquema, Timeline, Guía paso a paso, Edad, Reorientación, Definiciones, Modelos) y cuatro bloques desplegables de adjudicaciones.</media:description></media:content>
-  </item>
-  <item>
-    <title>Una web en catalán cuenta el comercio de especias desde Marco Polo con mapas, juegos y preguntas</title>
-    <link>https://diarioiaeducativa.github.io/2026-11-12/comerc-especies.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-11-12/comerc-especies.html</guid>
-    <pubDate>Fri, 13 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>«El comerç de les espècies» propone nueve capítulos interactivos, pensados según su autor para secundaria y bachillerato.</description>
-    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-11-12-comerc-especies.svg" medium="image" type="image/svg+xml"><media:description>Una ruta con nueve puntos que va de un barco, con el rótulo «Marco Polo», a un globo terráqueo, con el rótulo «Hoy»; encima, el rótulo «Nueve capítulos».</media:description></media:content>
-  </item>
-  <item>
-    <title>Anthropic recomienda decir a Fable 5.2 que el código es suyo si se quiere que lo reorganice</title>
-    <link>https://diarioiaeducativa.github.io/2026-11-11/prompt-propiedad-codigo-fable.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-11-11/prompt-propiedad-codigo-fable.html</guid>
-    <pubDate>Thu, 12 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>La guía de Anthropic para Fable 5.2 explica que el modelo se comporta distinto según quién figure como dueño del código, con un coste en tokens.</description>
-    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-11-11-prompt-propiedad-codigo-fable.svg" medium="image" type="image/svg+xml"><media:description>Dos columnas: a la izquierda, dos bloques de código idénticos y los rótulos «Añade» y «Menos del 10 %»; a la derecha, un icono de fusión sobre un solo bloque de código y los rótulos «Unifica» y «75 %».</media:description></media:content>
   </item>
 </channel>
 </rss>
