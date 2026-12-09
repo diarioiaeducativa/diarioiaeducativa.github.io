@@ -9,6 +9,38 @@
   <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Educational AI Daily · In brief</title><link>https://diarioiaeducativa.github.io/en/</link></image>
   <item>
+    <title>Suno, a service that creates songs with AI, published its principles on music and human creativity on 7…</title>
+    <link>https://diarioiaeducativa.github.io/en/2026-12-08/breve-1.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-08/breve-1.html</guid>
+    <pubDate>Wed, 09 Dec 2026 06:00:00 +0000</pubDate>
+    <category>In brief</category>
+    <description>Suno, a service that creates songs with AI, published its principles on music and human creativity on 7 December: an optional human-authorship badge and “Liner Notes”, private links showing how much human effort went into a song, due in the coming weeks. It says it agrees with the spirit of YouTube’s decision not to pay for music made entirely with AI, and argues that getting paid should depend on human effort and intention, not just on the tools.</description>
+  </item>
+  <item>
+    <title>A moderator of the LessWrong forum ran 1,226 fragments of human-written texts from before 2020 through…</title>
+    <link>https://diarioiaeducativa.github.io/en/2026-12-08/breve-2.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-08/breve-2.html</guid>
+    <pubDate>Wed, 09 Dec 2026 06:00:00 +0000</pubDate>
+    <category>In brief</category>
+    <description>A moderator of the LessWrong forum ran 1,226 fragments of human-written texts from before 2020 through Pangram, a detector of AI-generated text, and none was flagged as AI. The moderator warns that machine translations are flagged, because many services now use language models; on detectors, the paper previously covered the “witch hunt”.</description>
+  </item>
+  <item>
+    <title>The UK AI Security Institute summarises two years of research: in a 2025 experiment, a conversation of…</title>
+    <link>https://diarioiaeducativa.github.io/en/2026-12-08/breve-3.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-08/breve-3.html</guid>
+    <pubDate>Wed, 09 Dec 2026 06:00:00 +0000</pubDate>
+    <category>In brief</category>
+    <description>The UK AI Security Institute summarises two years of research: in a 2025 experiment, a conversation of about ten minutes with an AI shifted the stated attitudes of 42,300 British adults on political topics by an average of 9.4 points out of 100. These are controlled tests with participants, which show what AI can do, not what happens as a matter of course.</description>
+  </item>
+  <item>
+    <title>Felip Sarroca said in the Vibe Coding Educativo group that the map Els viatges de Colom has been renewed,…</title>
+    <link>https://diarioiaeducativa.github.io/en/2026-12-08/breve-4.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-08/breve-4.html</guid>
+    <pubDate>Wed, 09 Dec 2026 06:00:00 +0000</pubDate>
+    <category>In brief</category>
+    <description>Felip Sarroca said in the Vibe Coding Educativo group that the map Els viatges de Colom has been renewed, the only one of their history resources that was still to be improved.</description>
+  </item>
+  <item>
     <title>To get an address of the form project-name.github.io, on GitHub (the service where code is stored and…</title>
     <link>https://diarioiaeducativa.github.io/en/2026-12-07/breve-1.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-07/breve-1.html</guid>
@@ -375,38 +407,6 @@
     <pubDate>Mon, 09 Nov 2026 06:00:00 +0000</pubDate>
     <category>In brief</category>
     <description>Juan José de Haro has expanded his article with the idea that different agents (Claude Code, Codex, Antigravity) can share a common body of knowledge that all of them can add to, as the paper reported on four-layer memory. It only works with agents installed on the computer, not with web versions.</description>
-  </item>
-  <item>
-    <title>Luis Vilela Acuña released the open-source code of Liga de Valores, his app for school Physical Education…</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-11-06/breve-1.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-11-06/breve-1.html</guid>
-    <pubDate>Sat, 07 Nov 2026 06:00:00 +0000</pubDate>
-    <category>In brief</category>
-    <description>Luis Vilela Acuña released the open-source code of Liga de Valores, his app for school Physical Education leagues in which fair play, refereeing and the stands also score, with an installer to run it on the school&#x27;s own network without an external server. He presents it in an article in the Revista Española de Educación Física y Deportes.</description>
-  </item>
-  <item>
-    <title>Antigravity, Google&#x27;s agent-based programming environment, has run cloud projects managed from the browser…</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-11-06/breve-2.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-11-06/breve-2.html</guid>
-    <pubDate>Sat, 07 Nov 2026 06:00:00 +0000</pubDate>
-    <category>In brief</category>
-    <description>Antigravity, Google&#x27;s agent-based programming environment, has run cloud projects managed from the browser since version 2.29 (3 November), instead of on the user&#x27;s own computer; according to its changelog, it is rolling out to Google AI Pro and Ultra subscribers.</description>
-  </item>
-  <item>
-    <title>The XTEC page on AI links to the 2024 document as its guidance, with the note “Actualització prevista:…</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-11-05/breve-1.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-11-05/breve-1.html</guid>
-    <pubDate>Fri, 06 Nov 2026 06:00:00 +0000</pubDate>
-    <category>In brief</category>
-    <description>The XTEC page on AI links to the 2024 document as its guidance, with the note “Actualització prevista: des.26” (update expected: December 2026), and does not include the 45 guidelines from Catalonia that the paper reported.</description>
-  </item>
-  <item>
-    <title>OpenAI unveiled Images 2.6, which, according to its announcement, speeds up image generation, allows GIFs…</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-11-05/breve-2.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-11-05/breve-2.html</guid>
-    <pubDate>Fri, 06 Nov 2026 06:00:00 +0000</pubDate>
-    <category>In brief</category>
-    <description>OpenAI unveiled Images 2.6, which, according to its announcement, speeds up image generation, allows GIFs to be created in ChatGPT and improves editing. It was shared in EduMedia-IAG; OpenAI’s page would not load, so the official description was read from its preview.</description>
   </item>
 </channel>
 </rss>

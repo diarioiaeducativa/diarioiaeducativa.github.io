@@ -1,31 +1,31 @@
 {
- "numero": 37,
- "sale": "2026-12-08",
+ "numero": 38,
+ "sale": "2026-12-09",
  "idiomas": {
   "es": {
    "url": "https://diarioiaeducativa.github.io/",
    "titulo": "Diario de IA Educativa",
-   "titular": "Cronografía crea líneas de tiempo con zoom, a mano o con una IA, y no pide cuenta"
+   "titular": "El estreno de una película hecha entera con IA reabre el debate sobre premios y créditos"
   },
   "ca": {
    "url": "https://diarioiaeducativa.github.io/ca/",
    "titulo": "Diari d'IA Educativa",
-   "titular": "Cronografía crea línies de temps amb zoom, a mà o amb una IA, i no demana compte"
+   "titular": "L'estrena d'una pel·lícula feta sencera amb IA reobre el debat sobre premis i crèdits"
   },
   "gl": {
    "url": "https://diarioiaeducativa.github.io/gl/",
    "titulo": "Diario de IA Educativa",
-   "titular": "Cronografía crea liñas do tempo con zoom, a man ou cunha IA, e non pide conta"
+   "titular": "A estrea dunha película feita enteira con IA reabre o debate sobre premios e créditos"
   },
   "eu": {
    "url": "https://diarioiaeducativa.github.io/eu/",
    "titulo": "Hezkuntzako AA Egunkaria",
-   "titular": "Cronografía-k zoomarekin denbora-lerroak sortzen ditu, eskuz edo AA batekin, eta ez du konturik eskatzen"
+   "titular": "AArekin osorik egindako film baten estreinaldiak sarien eta kredituen eztabaida berriro piztu du"
   },
   "en": {
    "url": "https://diarioiaeducativa.github.io/en/",
    "titulo": "Educational AI Daily",
-   "titular": "Cronografía makes timelines with zoom, by hand or with an AI, and needs no account"
+   "titular": "The release of a film made entirely with AI reopens the debate over awards and credits"
   }
  }
 }

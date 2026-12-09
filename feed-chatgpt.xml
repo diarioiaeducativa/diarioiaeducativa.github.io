@@ -9,6 +9,49 @@
   <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Diario de IA Educativa · ChatGPT-IA-edu</title><link>https://diarioiaeducativa.github.io/</link></image>
   <item>
+    <title>Solo el 10 % de las actividades de 450 planes de clase hechos con IA usa tecnología</title>
+    <link>https://diarioiaeducativa.github.io/2026-12-08/planes-clase-ia-tecnologia.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-08/planes-clase-ia-tecnologia.html</guid>
+    <pubDate>Wed, 09 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Herramientas</category>
+    <description>Dos docentes de la Universidad de Massachusetts Amherst analizaron planes de educación cívica que escribieron ocho chatbots. Casi siempre la tecnología se reducía a un vídeo o unas diapositivas.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-12-08-planes-clase-ia-tecnologia.svg" medium="image" type="image/svg+xml"><media:description>Un documento rotulado «Plan con IA» se bifurca: una flecha lleva a una pizarra de diapositivas y un símbolo de reproducción, rotulados «Vídeo o diapositivas»; la otra, en azul, lleva a un lápiz rotulado «Crear algo».</media:description></media:content>
+  </item>
+  <item>
+    <title>Países Bajos concretará a comienzos de 2027 sus acuerdos nacionales sobre IA en la escuela</title>
+    <link>https://diarioiaeducativa.github.io/2026-12-08/paises-bajos-ia-escuela-2027.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-08/paises-bajos-ia-escuela-2027.html</guid>
+    <pubDate>Wed, 09 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Instituciones y empresas</category>
+    <description>El Gobierno neerlandés y organizaciones educativas presentaron un plan de digitalización con un principio: la IA no debe hacer el trabajo de pensar del alumnado.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-12-08-paises-bajos-ia-escuela-2027.svg" medium="image" type="image/svg+xml"><media:description>Una línea de tiempo con tres hitos: un edificio oficial rotulado «Plan presentado», un apretón de manos rotulado «Acuerdos en 2027» y un libro abierto rotulado «Escuelas seguras».</media:description></media:content>
+  </item>
+  <item>
+    <title>Docentes comparan dos formas de consultar con IA los documentos de un centro</title>
+    <link>https://diarioiaeducativa.github.io/2026-12-08/asistente-centro-documentos-drive.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-08/asistente-centro-documentos-drive.html</guid>
+    <pubDate>Wed, 09 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Herramientas</category>
+    <description>Ante la duda de cómo montar un asistente con la documentación de un centro guardada en Google Drive, el grupo ChatGPT-IA-edu recibió dos respuestas distintas.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-12-08-asistente-centro-documentos-drive.svg" medium="image" type="image/svg+xml"><media:description>Una carpeta rotulada «Carpeta de Drive» se bifurca: un camino lleva a un libro abierto y un grupo de personas, rotulados «Cuaderno compartido»; el otro, en azul, a un libro con una lupa, rotulado «Biblioteca personal».</media:description></media:content>
+  </item>
+  <item>
+    <title>Un moderador del foro LessWrong pasó por Pangram, un detector de textos generados con IA, 1.226 fragmentos…</title>
+    <link>https://diarioiaeducativa.github.io/2026-12-08/breve-2.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-08/breve-2.html</guid>
+    <pubDate>Wed, 09 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Breves</category>
+    <description>Un moderador del foro LessWrong pasó por Pangram, un detector de textos generados con IA, 1.226 fragmentos de textos humanos anteriores a 2020 y ninguno salió marcado como IA. Advierte de que las traducciones automáticas sí se marcan, porque muchos servicios ya usan modelos de lenguaje; sobre los detectores, el diario recogió antes la «caza de brujas».</description>
+  </item>
+  <item>
+    <title>El Instituto de Seguridad de la IA del Reino Unido resume dos años de investigación: en un experimento de…</title>
+    <link>https://diarioiaeducativa.github.io/2026-12-08/breve-3.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-08/breve-3.html</guid>
+    <pubDate>Wed, 09 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Breves</category>
+    <description>El Instituto de Seguridad de la IA del Reino Unido resume dos años de investigación: en un experimento de 2025, una conversación de unos diez minutos con una IA movió, de media, 9,4 puntos sobre 100 las actitudes declaradas de 42.300 adultos británicos sobre temas políticos. Son pruebas controladas con participantes, que muestran lo que la IA puede hacer, no lo que ocurre de forma habitual.</description>
+  </item>
+  <item>
     <title>Memoria expandida pasa a ser una web para que varios agentes de IA compartan lo aprendido</title>
     <link>https://diarioiaeducativa.github.io/2026-12-07/memoria-expandida-web.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-07/memoria-expandida-web.html</guid>
@@ -404,51 +447,6 @@
     <pubDate>Sun, 22 Nov 2026 06:00:00 +0000</pubDate>
     <category>Breves</category>
     <description>Google DeepMind ofrece, en inglés, una guía interactiva que explica con su modelo Gemma 4 cómo un modelo de lenguaje, el tipo de programa que hay detrás de ChatGPT, genera a partir de un texto el fragmento que viene a continuación. Recorre cinco etapas, desde dividir el texto hasta el formato de chat.</description>
-  </item>
-  <item>
-    <title>El Consejo de la UE aprueba conclusiones sobre las competencias de la ciudadanía en IA</title>
-    <link>https://diarioiaeducativa.github.io/2026-11-20/consejo-ue-competencias-ia.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-11-20/consejo-ue-competencias-ia.html</guid>
-    <pubDate>Sat, 21 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Instituciones y empresas</category>
-    <description>Los Estados miembros respaldan que las personas de cualquier edad aprendan a usar la inteligencia artificial con criterio y de forma responsable. Son orientaciones políticas, no una norma que obligue a los centros.</description>
-    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-11-20-consejo-ue-competencias-ia.svg" medium="image" type="image/svg+xml"><media:description>Esquema de tres escalones unidos por flechas: un edificio con columnas, «Marco europeo»; una bandera, «Cada Estado»; y un libro abierto, «Aulas». La flecha roja punteada entre los dos últimos lleva el rótulo «Solo orientación».</media:description></media:content>
-  </item>
-  <item>
-    <title>Chicago estudia qué hacer si Google retira su buscador a los distritos que rechazan su IA</title>
-    <link>https://diarioiaeducativa.github.io/2026-11-20/google-distritos-ia-buscador.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-11-20/google-distritos-ia-buscador.html</guid>
-    <pubDate>Sat, 21 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Instituciones y empresas</category>
-    <description>Según el Chicago Sun-Times, Google avisa de que los distritos escolares que no permitan sus herramientas de IA perderán el acceso al buscador el año próximo.</description>
-    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-11-20-google-distritos-ia-buscador.svg" medium="image" type="image/svg+xml"><media:description>Un edificio, «Distrito», con una flecha rotulada «Rechaza la IA» que apunta a una lupa tachada con un círculo rojo, «Buscador», y debajo la pregunta «¿Sin acceso?».</media:description></media:content>
-  </item>
-  <item>
-    <title>Del 9 % al 36 % en física de investigación: la IA aún falla casi dos de cada tres</title>
-    <link>https://diarioiaeducativa.github.io/2026-11-20/critpt-fisica-investigacion-modelos.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-11-20/critpt-fisica-investigacion-modelos.html</guid>
-    <pubDate>Sat, 21 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Hace un año</category>
-    <description>En noviembre de 2025 se estrenaba una evaluación con problemas inéditos de física en la que ningún modelo de IA llegaba al 10 %. Un año después, el mejor resultado roza el 36 %.</description>
-    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-11-20-critpt-fisica-investigacion-modelos.svg" medium="image" type="image/svg+xml"><media:description>Díptico en dos mitades. A la izquierda, rotulada «Nov. 2025», una hoja de tres retos de física con los tres marcados con una cruz y el rótulo «Falla casi todo». A la derecha, rotulada «Hoy», la misma hoja con el primer reto resuelto, con una marca azul, y los otros dos aún con cruz, con el rótulo «Aún falla mucho».</media:description></media:content>
-  </item>
-  <item>
-    <title>Gemini separará el historial de las conversaciones del permiso para entrenar modelos</title>
-    <link>https://diarioiaeducativa.github.io/2026-11-19/gemini-historial-entrenamiento.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-11-19/gemini-historial-entrenamiento.html</guid>
-    <pubDate>Fri, 20 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Instituciones y empresas</category>
-    <description>Google sustituirá el ajuste «Guardar actividad» por dos: uno para el historial y otro, aparte, para que sus modelos usen el contenido de las conversaciones.</description>
-    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-11-19-gemini-historial-entrenamiento.svg" medium="image" type="image/svg+xml"><media:description>Un interruptor rotulado «Guardar actividad» se divide, con dos flechas, en dos ajustes independientes: «Historial», con un calendario y un interruptor, y «Entrenamiento», con un engranaje y otro interruptor.</media:description></media:content>
-  </item>
-  <item>
-    <title>Canadá lanza una iniciativa nacional de alfabetización en IA con tres vías: estudiantes, docentes y ciudadanía</title>
-    <link>https://diarioiaeducativa.github.io/2026-11-19/canada-alfabetizacion-ia.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-11-19/canada-alfabetizacion-ia.html</guid>
-    <pubDate>Fri, 20 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Biblioteca</category>
-    <description>El Gobierno canadiense ha puesto en marcha, con el instituto Amii, una iniciativa nacional de alfabetización en IA con tres vías de formación, una de ellas aún por lanzar. El documento compartido en la biblioteca la presenta y le señala carencias.</description>
-    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-11-19-canada-alfabetizacion-ia.svg" medium="image" type="image/svg+xml"><media:description>Esquema: un recuadro a la izquierda, «Alfabetización IA», de donde salen tres caminos con un icono cada uno: un birrete con el rótulo «Estudiantes», una pizarra con «Docentes» y un grupo de personas con «Ciudadanía»; bajo este último, una línea discontinua con el rótulo «Por lanzar».</media:description></media:content>
   </item>
 </channel>
 </rss>

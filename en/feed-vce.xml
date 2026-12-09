@@ -9,6 +9,32 @@
   <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Educational AI Daily · Vibe Coding Educativo</title><link>https://diarioiaeducativa.github.io/en/</link></image>
   <item>
+    <title>A website gathers, by topic, more than 200 free apps by Juan José de Haro</title>
+    <link>https://diarioiaeducativa.github.io/en/2026-12-08/indice-aplicaciones-bilateria.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-08/indice-aplicaciones-bilateria.html</guid>
+    <pubDate>Wed, 09 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>The “IES Bilateria” page organises its apps by topic. It says it does not collect data from the people who visit it.</description>
+    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-12-08-indice-aplicaciones-bilateria.svg" medium="image" type="image/svg+xml"><media:description>A secondary school drawn in cross-section, with six classrooms, under the label “One topic per classroom”; beside it, a crossed-out eye with the text “Says it collects” and “no data”.</media:description></media:content>
+  </item>
+  <item>
+    <title>Mistral’s terminal coding assistant gave its name to the whole assistant</title>
+    <link>https://diarioiaeducativa.github.io/en/2026-12-08/mistral-vibe-devstral-terminal-asistente.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-08/mistral-vibe-devstral-terminal-asistente.html</guid>
+    <pubDate>Wed, 09 Dec 2026 06:00:00 +0000</pubDate>
+    <category>A year ago</category>
+    <description>In December 2025, the French company Mistral launched an open model for coding and a tool for using it from the terminal. In May 2026, its assistant, Le Chat, was renamed after that tool: Vibe.</description>
+    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-12-08-mistral-vibe-devstral-terminal-asistente.svg" medium="image" type="image/svg+xml"><media:description>Diptych. On the left, labelled “Dec. 2025”, a terminal window labelled “Vibe CLI”. On the right, labelled “Today”, a blue window with two tabs, one for work and one for code, and the label “Vibe”.</media:description></media:content>
+  </item>
+  <item>
+    <title>Felip Sarroca said in the Vibe Coding Educativo group that the map Els viatges de Colom has been renewed,…</title>
+    <link>https://diarioiaeducativa.github.io/en/2026-12-08/breve-4.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-08/breve-4.html</guid>
+    <pubDate>Wed, 09 Dec 2026 06:00:00 +0000</pubDate>
+    <category>In brief</category>
+    <description>Felip Sarroca said in the Vibe Coding Educativo group that the map Els viatges de Colom has been renewed, the only one of their history resources that was still to be improved.</description>
+  </item>
+  <item>
     <title>Cronografía makes timelines with zoom, by hand or with an AI, and needs no account</title>
     <link>https://diarioiaeducativa.github.io/en/2026-12-07/cronografia-lineas-tiempo.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-07/cronografia-lineas-tiempo.html</guid>
@@ -413,33 +439,6 @@
     <category>Vibe coding</category>
     <description>“Informes a viva voz”, by Ernesto Boixader, asks teachers to answer three or seven questions about each student, and AI writes the report from those answers.</description>
     <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-11-22-informes-a-viva-voz.svg" medium="image" type="image/svg+xml"><media:description>A microphone labelled “Voice”, with the label “3 or 7 questions”, an arrow to a robot labelled “AI writes” and another to a document labelled “Report”; below, a person with the label “Teacher reviews”.</media:description></media:content>
-  </item>
-  <item>
-    <title>An editor that turns ABC notation into a score and plays it in the browser</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-11-22/editor-musical-interactivo-con-audio.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-11-22/editor-musical-interactivo-con-audio.html</guid>
-    <pubDate>Mon, 23 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>María Teresa González created a simple music editor: you type the melody as text, the score appears and you can listen to it, with nothing to install.</description>
-    <media:content url="https://diarioiaeducativa.github.io/capturas/2026-11-22-editor-musical-interactivo-con-audio.jpg" medium="image" type="image/png"><media:description>Editor with a text box in ABC notation on the left and, on the right, the audio controls and the score of a C major scale.</media:description></media:content>
-  </item>
-  <item>
-    <title>Google offered Opal for building apps without coding; a year later it has shut it down</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-11-22/opal-google-cierre-skills-gemini.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-11-22/opal-google-cierre-skills-gemini.html</guid>
-    <pubDate>Mon, 23 Nov 2026 06:00:00 +0000</pubDate>
-    <category>A year ago</category>
-    <description>In November 2025, Google offered Opal for free, a tool for building apps with AI without knowing how to code. It shut it down on 17 November 2026, and what people made with it does not move to Gemini on its own.</description>
-    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-11-22-opal-google-cierre-skills-gemini.svg" medium="image" type="image/svg+xml"><media:description>Diptych split by a vertical line. On the left, labelled “Nov. 2025”, an app window labelled “Opal”. On the right, labelled “Today”, the same window crossed out with a red cross and labelled “Closed”, and a blue arrow pointing to a forward-slash icon labelled “Skills”.</media:description></media:content>
-  </item>
-  <item>
-    <title>Android lets you share your own app with up to 50 devices without Google Play</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-11-21/android-distribucion-limitada-50.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-11-21/android-distribucion-limitada-50.html</guid>
-    <pubDate>Sun, 22 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>The limited distribution account is free and is intended for people who build apps for a class or a small group.</description>
-    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-11-21-android-distribucion-limitada-50.svg" medium="image" type="image/svg+xml"><media:description>A QR code, labelled “QR code”, with an arrow towards a grid of phones followed by an ellipsis and the label “Up to 50 devices”; below, a red cross and the label “No Google Play”.</media:description></media:content>
   </item>
 </channel>
 </rss>

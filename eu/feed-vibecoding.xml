@@ -9,6 +9,15 @@
   <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Hezkuntzako AA Egunkaria · Vibe coding</title><link>https://diarioiaeducativa.github.io/eu/</link></image>
   <item>
+    <title>Web batek gaika biltzen ditu Juan José de Haroren 200 aplikazio doako baino gehiago</title>
+    <link>https://diarioiaeducativa.github.io/eu/2026-12-08/indice-aplicaciones-bilateria.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/eu/2026-12-08/indice-aplicaciones-bilateria.html</guid>
+    <pubDate>Wed, 09 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>«IES Bilateria» orriak bere aplikazioak gaika ordenatzen ditu. Dioenez, ez du bisitatzen duten pertsonen daturik biltzen.</description>
+    <media:content url="https://diarioiaeducativa.github.io/eu/ilustraciones/2026-12-08-indice-aplicaciones-bilateria.svg" medium="image" type="image/svg+xml"><media:description>Ebaki batean marraztutako institutu bat, sei gela dituena, «Gai bat gela bakoitzean» errotuluaren azpian; alboan, begi marratu bat, «Dio ez dituela datuak biltzen» testuarekin.</media:description></media:content>
+  </item>
+  <item>
     <title>Cronografía-k zoomarekin denbora-lerroak sortzen ditu, eskuz edo AA batekin, eta ez du konturik eskatzen</title>
     <link>https://diarioiaeducativa.github.io/eu/2026-12-07/cronografia-lineas-tiempo.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/eu/2026-12-07/cronografia-lineas-tiempo.html</guid>
@@ -446,15 +455,6 @@
     <category>Vibe coding</category>
     <description>Luisek instalatzeko modukoa den web-aplikazio bat sortu du, hiru tenporizadore-moduduna, Haur Hezkuntzatik Lanbide Heziketara bitarteko ikasgelan denbora kudeatzeko pentsatua.</description>
     <media:content url="https://diarioiaeducativa.github.io/capturas/2026-11-12-reloj-edumind.jpg" medium="image" type="image/png"><media:description>Reloj EDUmind-en hasierako orria, «Tiempos claros para aprender» izenburuarekin, etapa aukeratzeko botoiekin (Infantil, Primaria, ESO, Bachillerato, FP) eta hiru txartelekin: Aula, Grupos eta Autogestión.</media:description></media:content>
-  </item>
-  <item>
-    <title>Tresna batek Valentziako kontserbatorioetako onarpenean lehentasun-hurrenkera aplikatzen laguntzen du</title>
-    <link>https://diarioiaeducativa.github.io/eu/2026-11-12/prelacion-admision-conservatorios-cv.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/eu/2026-11-12/prelacion-admision-conservatorios-cv.html</guid>
-    <pubDate>Fri, 13 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>José Luis Miralles Bonok eskemak, adin-kalkulagailua eta Excel ereduak dituen web-orri bat sortu du, Valentziako Erkidegoko musika- eta dantza-ikastetxeetan 8/2026 Agindua aplikatzeko.</description>
-    <media:content url="https://diarioiaeducativa.github.io/capturas/2026-11-12-prelacion-admision-conservatorios-cv.jpg" medium="image" type="image/png"><media:description>«Prelación de acceso a conservatorio» izenburua duen orria, fitxa-barra batekin (Esquema, Timeline, Guía paso a paso, Edad, Reorientación, Definiciones, Modelos) eta esleipenen lau bloke zabalgarrirekin.</media:description></media:content>
   </item>
 </channel>
 </rss>

@@ -9,6 +9,15 @@
   <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Diario de IA Educativa · Vibe coding</title><link>https://diarioiaeducativa.github.io/</link></image>
   <item>
+    <title>Una web reúne por temas más de 200 aplicaciones gratuitas de Juan José de Haro</title>
+    <link>https://diarioiaeducativa.github.io/2026-12-08/indice-aplicaciones-bilateria.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-08/indice-aplicaciones-bilateria.html</guid>
+    <pubDate>Wed, 09 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>La página «IES Bilateria» ordena sus aplicaciones por temas. Dice que no recoge datos de las personas que la visitan.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-12-08-indice-aplicaciones-bilateria.svg" medium="image" type="image/svg+xml"><media:description>Un instituto dibujado en corte, con seis aulas, bajo el rótulo «Un tema por aula»; a su lado, un ojo tachado con el texto «Dice no recoger» y «datos».</media:description></media:content>
+  </item>
+  <item>
     <title>Cronografía crea líneas de tiempo con zoom, a mano o con una IA, y no pide cuenta</title>
     <link>https://diarioiaeducativa.github.io/2026-12-07/cronografia-lineas-tiempo.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-07/cronografia-lineas-tiempo.html</guid>
@@ -446,15 +455,6 @@
     <category>Vibe coding</category>
     <description>Luis ha creado una aplicación web instalable con tres modos de temporizador, pensada para gestionar el tiempo en clase de Infantil a Formación Profesional.</description>
     <media:content url="https://diarioiaeducativa.github.io/capturas/2026-11-12-reloj-edumind.jpg" medium="image" type="image/png"><media:description>Portada de Reloj EDUmind con el título «Tiempos claros para aprender», botones para elegir la etapa (Infantil, Primaria, ESO, Bachillerato, FP) y tres tarjetas: Aula, Grupos y Autogestión.</media:description></media:content>
-  </item>
-  <item>
-    <title>Una herramienta ayuda a aplicar el orden de prelación en la admisión a los conservatorios valencianos</title>
-    <link>https://diarioiaeducativa.github.io/2026-11-12/prelacion-admision-conservatorios-cv.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-11-12/prelacion-admision-conservatorios-cv.html</guid>
-    <pubDate>Fri, 13 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>José Luis Miralles Bono ha creado una web con esquemas, calculador de edad y modelos de Excel para aplicar la Orden 8/2026 en los centros de música y danza de la Comunitat Valenciana.</description>
-    <media:content url="https://diarioiaeducativa.github.io/capturas/2026-11-12-prelacion-admision-conservatorios-cv.jpg" medium="image" type="image/png"><media:description>Página con el título «Prelación de acceso a conservatorio», una barra de pestañas (Esquema, Timeline, Guía paso a paso, Edad, Reorientación, Definiciones, Modelos) y cuatro bloques desplegables de adjudicaciones.</media:description></media:content>
   </item>
 </channel>
 </rss>

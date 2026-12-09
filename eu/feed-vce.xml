@@ -9,6 +9,32 @@
   <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Hezkuntzako AA Egunkaria · Vibe Coding Educativo</title><link>https://diarioiaeducativa.github.io/eu/</link></image>
   <item>
+    <title>Web batek gaika biltzen ditu Juan José de Haroren 200 aplikazio doako baino gehiago</title>
+    <link>https://diarioiaeducativa.github.io/eu/2026-12-08/indice-aplicaciones-bilateria.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/eu/2026-12-08/indice-aplicaciones-bilateria.html</guid>
+    <pubDate>Wed, 09 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>«IES Bilateria» orriak bere aplikazioak gaika ordenatzen ditu. Dioenez, ez du bisitatzen duten pertsonen daturik biltzen.</description>
+    <media:content url="https://diarioiaeducativa.github.io/eu/ilustraciones/2026-12-08-indice-aplicaciones-bilateria.svg" medium="image" type="image/svg+xml"><media:description>Ebaki batean marraztutako institutu bat, sei gela dituena, «Gai bat gela bakoitzean» errotuluaren azpian; alboan, begi marratu bat, «Dio ez dituela datuak biltzen» testuarekin.</media:description></media:content>
+  </item>
+  <item>
+    <title>Mistralen terminaleko programazio-laguntzaileak eman dio izena asistente osoari</title>
+    <link>https://diarioiaeducativa.github.io/eu/2026-12-08/mistral-vibe-devstral-terminal-asistente.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/eu/2026-12-08/mistral-vibe-devstral-terminal-asistente.html</guid>
+    <pubDate>Wed, 09 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Duela urtebete</category>
+    <description>2025eko abenduan, Mistral enpresa frantsesak programatzeko eredu ireki bat aurkeztu zuen, eta terminaletik erabiltzeko tresna bat. 2026ko maiatzean, haren asistenteak, Le Chat-ek, tresna horren izena hartu zuen: Vibe.</description>
+    <media:content url="https://diarioiaeducativa.github.io/eu/ilustraciones/2026-12-08-mistral-vibe-devstral-terminal-asistente.svg" medium="image" type="image/svg+xml"><media:description>Diptikoa. Ezkerrean, «2025 abe.» errotuluarekin, terminal-leiho bat, «Vibe CLI» errotuluarekin. Eskuinean, «Gaur» errotuluarekin, bi fitxadun leiho urdin bat, bata lanerako eta bestea kodearentzat, «Vibe» errotuluarekin.</media:description></media:content>
+  </item>
+  <item>
+    <title>Felip Sarrocak Vibe Coding Educativo taldean kontatu zuen berritu duela bere Els viatges de Colom mapa,…</title>
+    <link>https://diarioiaeducativa.github.io/eu/2026-12-08/breve-4.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/eu/2026-12-08/breve-4.html</guid>
+    <pubDate>Wed, 09 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Laburrak</category>
+    <description>Felip Sarrocak Vibe Coding Educativo taldean kontatu zuen berritu duela bere Els viatges de Colom mapa, hobetzeko falta zitzaion historia-baliabide bakarra.</description>
+  </item>
+  <item>
     <title>Cronografía-k zoomarekin denbora-lerroak sortzen ditu, eskuz edo AA batekin, eta ez du konturik eskatzen</title>
     <link>https://diarioiaeducativa.github.io/eu/2026-12-07/cronografia-lineas-tiempo.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/eu/2026-12-07/cronografia-lineas-tiempo.html</guid>
@@ -413,33 +439,6 @@
     <category>Vibe coding</category>
     <description>Ernesto Boixaderren «Informes a viva voz» aplikazioak irakasleari ikasle bakoitzari buruzko hiru edo zazpi galderari erantzuteko eskatzen dio, eta erantzun horiekin AAk txostena idazten du.</description>
     <media:content url="https://diarioiaeducativa.github.io/eu/ilustraciones/2026-11-22-informes-a-viva-voz.svg" medium="image" type="image/svg+xml"><media:description>«Ahotsa» errotulua duen mikrofono bat, «3 edo 7 galdera» errotuluarekin, «AAk idazten du» errotulua duen robot batera doan gezi bat eta «Txostena» errotulua duen dokumentu batera doan beste bat; behean, pertsona bat, «Irakasleak berrikusten du» errotuluarekin.</media:description></media:content>
-  </item>
-  <item>
-    <title>ABC notazioa partitura bihurtzen duen eta nabigatzailean erreproduzitzen duen editore bat</title>
-    <link>https://diarioiaeducativa.github.io/eu/2026-11-22/editor-musical-interactivo-con-audio.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/eu/2026-11-22/editor-musical-interactivo-con-audio.html</guid>
-    <pubDate>Mon, 23 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>María Teresa Gonzálezek editore musikal xume bat sortu du: melodia testu gisa idazten da, partitura agertzen da eta entzun egin daiteke, ezer instalatu gabe.</description>
-    <media:content url="https://diarioiaeducativa.github.io/capturas/2026-11-22-editor-musical-interactivo-con-audio.jpg" medium="image" type="image/png"><media:description>Editorea: ezkerrean ABC notazioko testu-koadro bat eta, eskuinean, audio-kontrolak eta Do maiorreko eskala baten partitura.</media:description></media:content>
-  </item>
-  <item>
-    <title>Googlek Opal eskaintzen zuen aplikazioak programatu gabe sortzeko; urtebete geroago, itxi egin du</title>
-    <link>https://diarioiaeducativa.github.io/eu/2026-11-22/opal-google-cierre-skills-gemini.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/eu/2026-11-22/opal-google-cierre-skills-gemini.html</guid>
-    <pubDate>Mon, 23 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Duela urtebete</category>
-    <description>2025eko azaroan, Googlek doan eskaintzen zuen Opal, programatzen jakin gabe AArekin aplikazioak sortzeko tresna. 2026ko azaroaren 17an itxi zuen, eta harekin egindakoa ez da bere kabuz Geminira pasatzen.</description>
-    <media:content url="https://diarioiaeducativa.github.io/eu/ilustraciones/2026-11-22-opal-google-cierre-skills-gemini.svg" medium="image" type="image/svg+xml"><media:description>Diptikoa lerro bertikal batez erdibituta. Ezkerrean, «2025 aza.» errotuluarekin, aplikazio-leiho bat, «Opal» errotuluarekin. Eskuinean, «Gaur» errotuluarekin, leiho bera, gurutze gorri batekin tatxatuta eta «Itxita» errotuluarekin, eta gezi urdin bat «Skills» errotuludun barra zeiharreko ikono batera.</media:description></media:content>
-  </item>
-  <item>
-    <title>Androidek 50 gailuri arte partekatzen uzten du norberaren aplikazioa, Google Play gabe</title>
-    <link>https://diarioiaeducativa.github.io/eu/2026-11-21/android-distribucion-limitada-50.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/eu/2026-11-21/android-distribucion-limitada-50.html</guid>
-    <pubDate>Sun, 22 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>Banaketa mugatuko kontua doakoa da, eta ikasgelarako edo talde txiki baterako aplikazioak sortzen dituzten pertsonentzat pentsatuta dago.</description>
-    <media:content url="https://diarioiaeducativa.github.io/eu/ilustraciones/2026-11-21-android-distribucion-limitada-50.svg" medium="image" type="image/svg+xml"><media:description>QR kode bat, «QR kodea» errotuluarekin, geziz mugikor-koadrikula baterantz doana, eta ondoren etenpuntuak eta «Gehienez 50 gailu» errotulua; behean, gurutze gorri bat eta «Google Play gabe» errotulua.</media:description></media:content>
   </item>
 </channel>
 </rss>

@@ -9,6 +9,32 @@
   <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Diari d&#x27;IA Educativa · EduMedia-IAG</title><link>https://diarioiaeducativa.github.io/ca/</link></image>
   <item>
+    <title>L&#x27;estrena d&#x27;una pel·lícula feta sencera amb IA reobre el debat sobre premis i crèdits</title>
+    <link>https://diarioiaeducativa.github.io/ca/2026-12-08/cine-ia-premios-transparencia.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-08/cine-ia-premios-transparencia.html</guid>
+    <pubDate>Wed, 09 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Debats</category>
+    <description>L&#x27;Acadèmia de Hollywood ha deixat «Gods Don&#x27;t Give Gifts» fora de l&#x27;Òscar d&#x27;animació. En un fil del grup EduMedia-IAG es va plantejar si el cinema amb IA ha de competir amb la resta i què s&#x27;ha de declarar.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-12-08-cine-ia-premios-transparencia.svg" medium="image" type="image/svg+xml"><media:description>Una balança en equilibri: en un plat, una claqueta de cinema amb el rètol «Pel·lícula»; a l&#x27;altre, un full de crèdits amb dues columnes retolades «La IA» i «L&#x27;equip».</media:description></media:content>
+  </item>
+  <item>
+    <title>Google presenta Nano Banana 3, el seu model d&#x27;imatges pensat per editar pas a pas</title>
+    <link>https://diarioiaeducativa.github.io/ca/2026-12-08/nano-banana-3.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-08/nano-banana-3.html</guid>
+    <pubDate>Wed, 09 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Multimèdia</category>
+    <description>Google DeepMind descriu Nano Banana 3 com el seu model d&#x27;imatges més precís. Es pot provar a Gemini i a Google AI Studio.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-12-08-nano-banana-3.svg" medium="image" type="image/svg+xml"><media:description>Una imatge amb el rètol «Imatge» passa a una pila de tres capes amb el rètol «Capes» i d&#x27;allà a una figura retallada sobre un fons de quadres, amb el rètol «Fons transparent».</media:description></media:content>
+  </item>
+  <item>
+    <title>Suno, un servei que crea cançons amb IA, va publicar el 7 de desembre els seus principis sobre música i…</title>
+    <link>https://diarioiaeducativa.github.io/ca/2026-12-08/breve-1.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-08/breve-1.html</guid>
+    <pubDate>Wed, 09 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Breus</category>
+    <description>Suno, un servei que crea cançons amb IA, va publicar el 7 de desembre els seus principis sobre música i creativitat humana: una insígnia opcional d&#x27;autoria humana i «Liner Notes», enllaços privats que mostren quant d&#x27;esforç humà hi ha en una cançó, per a les properes setmanes. Diu estar d&#x27;acord amb l&#x27;esperit de la decisió de YouTube de no pagar per la música feta íntegrament amb IA, i defensa que cobrar depengui de l&#x27;esforç i la intenció humans, no només de les eines.</description>
+  </item>
+  <item>
     <title>Krea Enhancer amplia imatges de poca resolució amb una versió gratuïta limitada</title>
     <link>https://diarioiaeducativa.github.io/ca/2026-12-07/krea-enhancer-mejorar-resolucion.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-07/krea-enhancer-mejorar-resolucion.html</guid>
@@ -420,31 +446,6 @@
     <pubDate>Fri, 06 Nov 2026 06:00:00 +0000</pubDate>
     <category>Breus</category>
     <description>Raül Torres, autor de la càmera virtual per a Blender que el diari va explicar, va publicar un exemple amb la seva eina VirtuCam i unes ulleres Meta Quest 3: cinc plans gravats en VR van servir de referència de càmera a Seedance 2.5. Segons ell, el model va seguir els talls quasi fotograma a fotograma, tot i que va afegir plans no gravats.</description>
-  </item>
-  <item>
-    <title>Una eina converteix el mòbil i les ulleres de realitat virtual en una càmera virtual per a Blender</title>
-    <link>https://diarioiaeducativa.github.io/ca/2026-11-04/camara-virtual-blender.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-11-04/camara-virtual-blender.html</guid>
-    <pubDate>Thu, 05 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Multimèdia</category>
-    <description>Raül Torres descriu com ha fet, amb l&#x27;ajuda de Claude, un sistema que grava moviments de càmera reals a Blender per guiar després un generador de vídeo amb IA.</description>
-    <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-11-04-camara-virtual-blender.svg" medium="image" type="image/svg+xml"><media:description>Esquema en tres passos d&#x27;esquerra a dreta: un mòbil amb un punt vermell i el rètol REC, sota el rètol «Mòbil o ulleres»; una fletxa cap a un cub 3D amb una càmera al final d&#x27;una trajectòria de punts, sota el rètol «Escena a Blender»; i una altra fletxa cap a un fotograma de vídeo amb un paisatge, sota el rètol «Vídeo amb IA».</media:description></media:content>
-  </item>
-  <item>
-    <title>Raül Torres va compartir a EduMedia-IAG un passeig en mode videojoc per Girona fet amb Claude, amb llocs…</title>
-    <link>https://diarioiaeducativa.github.io/ca/2026-11-04/breve-1.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-11-04/breve-1.html</guid>
-    <pubDate>Thu, 05 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Breus</category>
-    <description>Raül Torres va compartir a EduMedia-IAG un passeig en mode videojoc per Girona fet amb Claude, amb llocs presos del mapa real i viatge en el temps des del Paleolític fins al 2026. S&#x27;executa des del web i no consta enllaç públic.</description>
-  </item>
-  <item>
-    <title>A EduMedia-IAG es va explicar com fer servir les skills de MotionVideo: s&#x27;instal·la la skill a la IA,…</title>
-    <link>https://diarioiaeducativa.github.io/ca/2026-11-03/breve-1.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-11-03/breve-1.html</guid>
-    <pubDate>Wed, 04 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Breus</category>
-    <description>A EduMedia-IAG es va explicar com fer servir les skills de MotionVideo: s&#x27;instal·la la skill a la IA, s&#x27;invoca i se li dona la instrucció amb les dades del vídeo que es vol crear. Cada vídeo d&#x27;exemple del web porta el seu prompt, com explicava la peça del 3 de novembre.</description>
   </item>
 </channel>
 </rss>

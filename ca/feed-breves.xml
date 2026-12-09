@@ -9,6 +9,38 @@
   <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Diari d&#x27;IA Educativa · Breus</title><link>https://diarioiaeducativa.github.io/ca/</link></image>
   <item>
+    <title>Suno, un servei que crea cançons amb IA, va publicar el 7 de desembre els seus principis sobre música i…</title>
+    <link>https://diarioiaeducativa.github.io/ca/2026-12-08/breve-1.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-08/breve-1.html</guid>
+    <pubDate>Wed, 09 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Breus</category>
+    <description>Suno, un servei que crea cançons amb IA, va publicar el 7 de desembre els seus principis sobre música i creativitat humana: una insígnia opcional d&#x27;autoria humana i «Liner Notes», enllaços privats que mostren quant d&#x27;esforç humà hi ha en una cançó, per a les properes setmanes. Diu estar d&#x27;acord amb l&#x27;esperit de la decisió de YouTube de no pagar per la música feta íntegrament amb IA, i defensa que cobrar depengui de l&#x27;esforç i la intenció humans, no només de les eines.</description>
+  </item>
+  <item>
+    <title>Un moderador del fòrum LessWrong va passar per Pangram, un detector de textos generats amb IA, 1.226…</title>
+    <link>https://diarioiaeducativa.github.io/ca/2026-12-08/breve-2.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-08/breve-2.html</guid>
+    <pubDate>Wed, 09 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Breus</category>
+    <description>Un moderador del fòrum LessWrong va passar per Pangram, un detector de textos generats amb IA, 1.226 fragments de textos humans anteriors al 2020 i cap no va sortir marcat com a IA. Adverteix que les traduccions automàtiques sí que es marquen, perquè molts serveis ja fan servir models de llenguatge; sobre els detectors, el diari va recollir abans la «cacera de bruixes».</description>
+  </item>
+  <item>
+    <title>L&#x27;Institut de Seguretat de la IA del Regne Unit resumeix dos anys de recerca: en un experiment de 2025,…</title>
+    <link>https://diarioiaeducativa.github.io/ca/2026-12-08/breve-3.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-08/breve-3.html</guid>
+    <pubDate>Wed, 09 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Breus</category>
+    <description>L&#x27;Institut de Seguretat de la IA del Regne Unit resumeix dos anys de recerca: en un experiment de 2025, una conversa d&#x27;uns deu minuts amb una IA va moure, de mitjana, 9,4 punts sobre 100 les actituds declarades de 42.300 adults britànics sobre temes polítics. Són proves controlades amb participants, que mostren el que la IA pot fer, no el que passa de manera habitual.</description>
+  </item>
+  <item>
+    <title>Felip Sarroca va explicar al grup Vibe Coding Educativo que ha renovat el seu mapa Els viatges de Colom,…</title>
+    <link>https://diarioiaeducativa.github.io/ca/2026-12-08/breve-4.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-08/breve-4.html</guid>
+    <pubDate>Wed, 09 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Breus</category>
+    <description>Felip Sarroca va explicar al grup Vibe Coding Educativo que ha renovat el seu mapa Els viatges de Colom, l&#x27;únic dels seus recursos d&#x27;història que li faltava per millorar.</description>
+  </item>
+  <item>
     <title>Per tenir una adreça del tipus nom-projecte.github.io, a GitHub (el servei on es desa codi i es poden…</title>
     <link>https://diarioiaeducativa.github.io/ca/2026-12-07/breve-1.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-07/breve-1.html</guid>
@@ -375,38 +407,6 @@
     <pubDate>Mon, 09 Nov 2026 06:00:00 +0000</pubDate>
     <category>Breus</category>
     <description>Juan José de Haro ha ampliat el seu article amb la idea que agents diferents (Claude Code, Codex, Antigravity) comparteixin un coneixement comú que tots poden augmentar, com va explicar el diari sobre la memòria en quatre capes. Només funciona amb agents instal·lats a l&#x27;ordinador, no amb les versions web.</description>
-  </item>
-  <item>
-    <title>Luis Vilela Acuña va publicar el codi obert de Liga de Valores, la seva aplicació de lligues escolars…</title>
-    <link>https://diarioiaeducativa.github.io/ca/2026-11-06/breve-1.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-11-06/breve-1.html</guid>
-    <pubDate>Sat, 07 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Breus</category>
-    <description>Luis Vilela Acuña va publicar el codi obert de Liga de Valores, la seva aplicació de lligues escolars d&#x27;Educació Física en què també puntuen el joc net, l&#x27;arbitratge i la grada, amb un instal·lador per fer-la servir a la xarxa del centre sense servidor extern. La presenta en un article de la Revista Española de Educación Física y Deportes.</description>
-  </item>
-  <item>
-    <title>Antigravity, l&#x27;entorn de programació amb agents de Google, executa des de la versió 2.29 (3 de novembre)…</title>
-    <link>https://diarioiaeducativa.github.io/ca/2026-11-06/breve-2.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-11-06/breve-2.html</guid>
-    <pubDate>Sat, 07 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Breus</category>
-    <description>Antigravity, l&#x27;entorn de programació amb agents de Google, executa des de la versió 2.29 (3 de novembre) projectes al núvol que es gestionen des del navegador, en lloc de fer-ho a l&#x27;ordinador mateix; segons el seu registre de canvis, s&#x27;està desplegant per als subscriptors de Google AI Pro i Ultra.</description>
-  </item>
-  <item>
-    <title>La pàgina de l&#x27;XTEC sobre IA enllaça com a document d&#x27;orientacions el de 2024, amb la nota «Actualització…</title>
-    <link>https://diarioiaeducativa.github.io/ca/2026-11-05/breve-1.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-11-05/breve-1.html</guid>
-    <pubDate>Fri, 06 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Breus</category>
-    <description>La pàgina de l&#x27;XTEC sobre IA enllaça com a document d&#x27;orientacions el de 2024, amb la nota «Actualització prevista: des.26», i no recull les 45 orientacions de Catalunya que el diari va explicar.</description>
-  </item>
-  <item>
-    <title>OpenAI va presentar Images 2.6, que segons el seu anunci accelera la generació d&#x27;imatges, permet crear GIF…</title>
-    <link>https://diarioiaeducativa.github.io/ca/2026-11-05/breve-2.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-11-05/breve-2.html</guid>
-    <pubDate>Fri, 06 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Breus</category>
-    <description>OpenAI va presentar Images 2.6, que segons el seu anunci accelera la generació d&#x27;imatges, permet crear GIF a ChatGPT i millora l&#x27;edició. Es va compartir a EduMedia-IAG; la pàgina d&#x27;OpenAI no va carregar i la descripció oficial es va llegir en la seva vista prèvia.</description>
   </item>
 </channel>
 </rss>

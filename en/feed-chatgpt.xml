@@ -9,6 +9,49 @@
   <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Educational AI Daily · ChatGPT-IA-edu</title><link>https://diarioiaeducativa.github.io/en/</link></image>
   <item>
+    <title>Only 10% of the activities in 450 AI-made lesson plans use technology</title>
+    <link>https://diarioiaeducativa.github.io/en/2026-12-08/planes-clase-ia-tecnologia.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-08/planes-clase-ia-tecnologia.html</guid>
+    <pubDate>Wed, 09 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Tools</category>
+    <description>Two teachers at the University of Massachusetts Amherst analysed civics lesson plans written by eight chatbots. Almost always, the technology came down to a video or some slides.</description>
+    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-12-08-planes-clase-ia-tecnologia.svg" medium="image" type="image/svg+xml"><media:description>A document labelled “AI plan” forks: one arrow leads to a slide board and a play symbol, labelled “Video or slides”; the other, in blue, leads to a pencil labelled “Create something”.</media:description></media:content>
+  </item>
+  <item>
+    <title>The Netherlands to firm up its national agreements on AI in schools in early 2027</title>
+    <link>https://diarioiaeducativa.github.io/en/2026-12-08/paises-bajos-ia-escuela-2027.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-08/paises-bajos-ia-escuela-2027.html</guid>
+    <pubDate>Wed, 09 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Institutions &amp; Industry</category>
+    <description>The Dutch government and education organisations presented a digitalisation plan built on one principle: AI must not do the thinking work of students.</description>
+    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-12-08-paises-bajos-ia-escuela-2027.svg" medium="image" type="image/svg+xml"><media:description>A timeline with three milestones: an official building labelled “Plan presented”, a handshake labelled “Agreements in 2027” and an open book labelled “Safe schools”.</media:description></media:content>
+  </item>
+  <item>
+    <title>Teachers compare two ways of querying a school’s documents with AI</title>
+    <link>https://diarioiaeducativa.github.io/en/2026-12-08/asistente-centro-documentos-drive.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-08/asistente-centro-documentos-drive.html</guid>
+    <pubDate>Wed, 09 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Tools</category>
+    <description>Faced with the question of how to build an assistant from a school’s documentation stored in Google Drive, the ChatGPT-IA-edu group received two different answers.</description>
+    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-12-08-asistente-centro-documentos-drive.svg" medium="image" type="image/svg+xml"><media:description>A folder labelled “Drive folder” forks: one path leads to an open book and a group of people, labelled “Shared notebook”; the other, in blue, to a book with a magnifying glass, labelled “Personal library”.</media:description></media:content>
+  </item>
+  <item>
+    <title>A moderator of the LessWrong forum ran 1,226 fragments of human-written texts from before 2020 through…</title>
+    <link>https://diarioiaeducativa.github.io/en/2026-12-08/breve-2.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-08/breve-2.html</guid>
+    <pubDate>Wed, 09 Dec 2026 06:00:00 +0000</pubDate>
+    <category>In brief</category>
+    <description>A moderator of the LessWrong forum ran 1,226 fragments of human-written texts from before 2020 through Pangram, a detector of AI-generated text, and none was flagged as AI. The moderator warns that machine translations are flagged, because many services now use language models; on detectors, the paper previously covered the “witch hunt”.</description>
+  </item>
+  <item>
+    <title>The UK AI Security Institute summarises two years of research: in a 2025 experiment, a conversation of…</title>
+    <link>https://diarioiaeducativa.github.io/en/2026-12-08/breve-3.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-08/breve-3.html</guid>
+    <pubDate>Wed, 09 Dec 2026 06:00:00 +0000</pubDate>
+    <category>In brief</category>
+    <description>The UK AI Security Institute summarises two years of research: in a 2025 experiment, a conversation of about ten minutes with an AI shifted the stated attitudes of 42,300 British adults on political topics by an average of 9.4 points out of 100. These are controlled tests with participants, which show what AI can do, not what happens as a matter of course.</description>
+  </item>
+  <item>
     <title>Memoria expandida becomes a website so that several AI agents can share what they learn</title>
     <link>https://diarioiaeducativa.github.io/en/2026-12-07/memoria-expandida-web.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-07/memoria-expandida-web.html</guid>
@@ -404,51 +447,6 @@
     <pubDate>Sun, 22 Nov 2026 06:00:00 +0000</pubDate>
     <category>In brief</category>
     <description>Google DeepMind offers, in English, an interactive guide that uses its Gemma 4 model to explain how a language model, the kind of program behind ChatGPT, generates from a text the fragment that comes next. It goes through five stages, from splitting the text to the chat format.</description>
-  </item>
-  <item>
-    <title>The Council of the EU approves conclusions on citizens’ AI skills</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-11-20/consejo-ue-competencias-ia.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-11-20/consejo-ue-competencias-ia.html</guid>
-    <pubDate>Sat, 21 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Institutions &amp; Industry</category>
-    <description>Member states back the idea that people of all ages should learn to use artificial intelligence critically and responsibly. These are policy guidelines, not a rule that binds schools.</description>
-    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-11-20-consejo-ue-competencias-ia.svg" medium="image" type="image/svg+xml"><media:description>A diagram of three steps joined by arrows: a building with columns, “European framework”; a flag, “Each state”; and an open book, “Classrooms”. The dotted red arrow between the last two is labelled “Guidance only”.</media:description></media:content>
-  </item>
-  <item>
-    <title>Chicago weighs its options if Google withdraws search from districts that reject its AI</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-11-20/google-distritos-ia-buscador.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-11-20/google-distritos-ia-buscador.html</guid>
-    <pubDate>Sat, 21 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Institutions &amp; Industry</category>
-    <description>According to the Chicago Sun-Times, Google warns that school districts that do not allow its AI tools will lose access to search next year.</description>
-    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-11-20-google-distritos-ia-buscador.svg" medium="image" type="image/svg+xml"><media:description>A building, “District”, with an arrow labelled “Rejects AI” pointing to a magnifying glass crossed out with a red circle, “Search”, and below it the question “No access?”.</media:description></media:content>
-  </item>
-  <item>
-    <title>From 9% to 36% in research-level physics: AI still fails almost two in three</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-11-20/critpt-fisica-investigacion-modelos.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-11-20/critpt-fisica-investigacion-modelos.html</guid>
-    <pubDate>Sat, 21 Nov 2026 06:00:00 +0000</pubDate>
-    <category>A year ago</category>
-    <description>In November 2025 a new evaluation of unseen physics problems was launched, and no AI model reached 10%. A year later, the best result is close to 36%.</description>
-    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-11-20-critpt-fisica-investigacion-modelos.svg" medium="image" type="image/svg+xml"><media:description>Diptych in two halves. On the left, labelled “Nov. 2025”, a sheet with three physics challenges, all three crossed out, and the label “Fails almost everything”. On the right, labelled “Today”, the same sheet with the first challenge solved, with a blue mark, and the other two still crossed out, with the label “Still fails a lot”.</media:description></media:content>
-  </item>
-  <item>
-    <title>Gemini will separate conversation history from permission to train models</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-11-19/gemini-historial-entrenamiento.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-11-19/gemini-historial-entrenamiento.html</guid>
-    <pubDate>Fri, 20 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Institutions &amp; Industry</category>
-    <description>Google will replace the “Keep Activity” setting with two: one for history and, separately, one that lets its models use the content of conversations.</description>
-    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-11-19-gemini-historial-entrenamiento.svg" medium="image" type="image/svg+xml"><media:description>A switch labelled “Keep Activity” splits, with two arrows, into two independent settings: “History”, with a calendar and a switch, and “Training”, with a cogwheel and another switch.</media:description></media:content>
-  </item>
-  <item>
-    <title>Canada launches a national AI literacy initiative with three strands: students, teachers and the public</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-11-19/canada-alfabetizacion-ia.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-11-19/canada-alfabetizacion-ia.html</guid>
-    <pubDate>Fri, 20 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Library</category>
-    <description>The Canadian government has launched, with the Amii institute, a national AI literacy initiative with three training strands, one of them yet to launch. The document shared in the library presents it and points out its shortcomings.</description>
-    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-11-19-canada-alfabetizacion-ia.svg" medium="image" type="image/svg+xml"><media:description>Diagram: a box on the left, “AI literacy”, from which three paths lead, each with an icon: a graduation cap labelled “Students”, a whiteboard labelled “Teachers” and a group of people labelled “Citizens”; beneath the last one, a dashed line labelled “Yet to launch”.</media:description></media:content>
   </item>
 </channel>
 </rss>

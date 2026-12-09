@@ -1,0 +1,18 @@
+<svg class="ilu-d" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 340"><style>svg.ilu-d{background:var(--sec-tinte,#e2f1e8)}.ilu-d .t{stroke: var(--ilu-tinta,#16181d); fill: none; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round;}.ilu-d .a{stroke: var(--ilu-azul,#1d7547); fill: none; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round;}.ilu-d .r{stroke: var(--ilu-rojo,#c8202c); fill: none; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round;}.ilu-d .fa{fill: var(--ilu-relleno,#bfe0cc); stroke: none;}.ilu-d .ft{fill: var(--ilu-tinta,#16181d); stroke: none;}.ilu-d .fz{fill: var(--ilu-azul,#1d7547); stroke: none;}.ilu-d .sr{fill: #e0403a; stroke: none;}.ilu-d .sa{fill: #f2a516; stroke: none;}.ilu-d .sv{fill: #2fa84f; stroke: none;}.ilu-d .lbl{fill: var(--ilu-tinta,#16181d); font-family: 'Newsreader', Georgia, serif; font-style: italic; font-size: 18px;}.ilu-d .num{fill: var(--ilu-tinta,#16181d); font-family: 'Newsreader', Georgia, serif; font-size: 34px; font-weight: 600;}.ilu-d .num-tres{font-size: 38px; font-weight: 700;}.ilu-d .nom-chatgpt{fill: var(--c-herramientas,#1c3faa);}.ilu-d .nom-vce{fill: var(--c-comunidad,#1d7547);}.ilu-d .nom-edumedia{fill: var(--c-multimedia,#a8206f);}.ilu-d .total{fill: var(--ilu-tinta,#16181d); font-family: 'Newsreader', Georgia, serif; font-size: 60px; font-weight: 700;}.ilu-d g.li2{stroke-width: 1.25;}.ilu-d g.li3{stroke-width: 0.8333;}.ilu-d g.li4{stroke-width: 0.625;}</style>
+<path class="t" d="M60 110L240 40L420 110"/>
+<rect class="t" x="80" y="110" width="320" height="170"/>
+<path class="t" d="M187 110V280M293 110V280M80 195H400"/>
+<rect class="fa" x="92" y="122" width="83" height="62"/>
+<rect class="fa" x="305" y="207" width="83" height="62"/>
+<circle class="ft" cx="133" cy="153" r="6"/>
+<path class="a" d="M210 160H270M210 140H250"/>
+<path class="t" d="M322 140H372M322 160H362"/>
+<rect class="t" x="102" y="215" width="63" height="30" rx="3"/>
+<circle class="ft" cx="240" cy="235" r="6"/>
+<path class="t" d="M330 235H370"/>
+<line class="t" x1="40" y1="280" x2="440" y2="280"/>
+<text class="lbl" x="240" y="320" text-anchor="middle">Un tema por aula</text>
+<g class="a li4" transform="translate(468 90) scale(4)"><!-- Lucide: eye-off (ISC) --><path d="M10.733 5.076a10.744 10.744 0 0 1 11.205 6.575 1 1 0 0 1 0 .696 10.747 10.747 0 0 1-1.444 2.49"/><path d="M14.084 14.158a3 3 0 0 1-4.242-4.242"/><path d="M17.479 17.499a10.75 10.75 0 0 1-15.417-5.151 1 1 0 0 1 0-.696 10.75 10.75 0 0 1 4.446-5.143"/><path d="m2 2 20 20"/></g>
+<text class="a lbl" x="516" y="230" text-anchor="middle">Dice no recoger</text>
+<text class="a lbl" x="516" y="256" text-anchor="middle">datos</text>
+</svg>

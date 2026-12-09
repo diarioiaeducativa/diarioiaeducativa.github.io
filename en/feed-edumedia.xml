@@ -9,6 +9,32 @@
   <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Educational AI Daily · EduMedia-IAG</title><link>https://diarioiaeducativa.github.io/en/</link></image>
   <item>
+    <title>The release of a film made entirely with AI reopens the debate over awards and credits</title>
+    <link>https://diarioiaeducativa.github.io/en/2026-12-08/cine-ia-premios-transparencia.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-08/cine-ia-premios-transparencia.html</guid>
+    <pubDate>Wed, 09 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Debates</category>
+    <description>The Hollywood Academy has ruled “Gods Don’t Give Gifts” out of the Oscar for animation. In a thread in the EduMedia-IAG group, people asked whether AI cinema should compete with the rest and what should be disclosed.</description>
+    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-12-08-cine-ia-premios-transparencia.svg" medium="image" type="image/svg+xml"><media:description>A balance in equilibrium: on one pan, a film clapperboard labelled “Film”; on the other, a credits sheet with two columns labelled “The AI” and “The team”.</media:description></media:content>
+  </item>
+  <item>
+    <title>Google unveils Nano Banana 3, its image model designed for editing step by step</title>
+    <link>https://diarioiaeducativa.github.io/en/2026-12-08/nano-banana-3.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-08/nano-banana-3.html</guid>
+    <pubDate>Wed, 09 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Multimedia</category>
+    <description>Google DeepMind describes Nano Banana 3 as its most precise image model. It can be tried in Gemini and in Google AI Studio.</description>
+    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-12-08-nano-banana-3.svg" medium="image" type="image/svg+xml"><media:description>An image labelled “Image” passes to a stack of three layers labelled “Layers” and from there to a cut-out figure on a chequered background, labelled “Transparent background”.</media:description></media:content>
+  </item>
+  <item>
+    <title>Suno, a service that creates songs with AI, published its principles on music and human creativity on 7…</title>
+    <link>https://diarioiaeducativa.github.io/en/2026-12-08/breve-1.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-08/breve-1.html</guid>
+    <pubDate>Wed, 09 Dec 2026 06:00:00 +0000</pubDate>
+    <category>In brief</category>
+    <description>Suno, a service that creates songs with AI, published its principles on music and human creativity on 7 December: an optional human-authorship badge and “Liner Notes”, private links showing how much human effort went into a song, due in the coming weeks. It says it agrees with the spirit of YouTube’s decision not to pay for music made entirely with AI, and argues that getting paid should depend on human effort and intention, not just on the tools.</description>
+  </item>
+  <item>
     <title>Krea Enhancer upscales low-resolution images, with a limited free version</title>
     <link>https://diarioiaeducativa.github.io/en/2026-12-07/krea-enhancer-mejorar-resolucion.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-07/krea-enhancer-mejorar-resolucion.html</guid>
@@ -420,31 +446,6 @@
     <pubDate>Fri, 06 Nov 2026 06:00:00 +0000</pubDate>
     <category>In brief</category>
     <description>Raül Torres, author of the virtual camera for Blender that the paper reported, posted an example made with his VirtuCam tool and a Meta Quest 3 headset: five shots recorded in VR served as the camera reference for Seedance 2.5. According to him, the model followed the cuts almost frame by frame, although it added shots that were never recorded.</description>
-  </item>
-  <item>
-    <title>A tool turns a mobile phone and VR headset into a virtual camera for Blender</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-11-04/camara-virtual-blender.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-11-04/camara-virtual-blender.html</guid>
-    <pubDate>Thu, 05 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Multimedia</category>
-    <description>Raül Torres describes how, with help from Claude, he built a system that records real camera movements in Blender to then guide an AI video generator.</description>
-    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-11-04-camara-virtual-blender.svg" medium="image" type="image/svg+xml"><media:description>Three-step diagram from left to right: a phone with a red dot and the label REC, under the caption “Phone or headset”; an arrow to a 3D cube with a camera at the end of a dotted path, under the caption “Blender scene”; and another arrow to a video frame with a landscape, under the caption “AI video”.</media:description></media:content>
-  </item>
-  <item>
-    <title>Raül Torres shared in EduMedia-IAG a video-game-style walk through Girona made with Claude, with places…</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-11-04/breve-1.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-11-04/breve-1.html</guid>
-    <pubDate>Thu, 05 Nov 2026 06:00:00 +0000</pubDate>
-    <category>In brief</category>
-    <description>Raül Torres shared in EduMedia-IAG a video-game-style walk through Girona made with Claude, with places taken from the real map and time travel from the Palaeolithic to 2026. It runs from the web and no public link is available.</description>
-  </item>
-  <item>
-    <title>In EduMedia-IAG, members explained how to use MotionVideo’s skills: you install the skill in the AI,…</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-11-03/breve-1.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-11-03/breve-1.html</guid>
-    <pubDate>Wed, 04 Nov 2026 06:00:00 +0000</pubDate>
-    <category>In brief</category>
-    <description>In EduMedia-IAG, members explained how to use MotionVideo’s skills: you install the skill in the AI, invoke it and give it the instruction with the details of the video you want to create. Each example video on the site comes with its prompt, as the piece of 3 November reported.</description>
   </item>
 </channel>
 </rss>
