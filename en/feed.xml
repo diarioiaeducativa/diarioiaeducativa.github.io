@@ -9,6 +9,93 @@
   <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Educational AI Daily</title><link>https://diarioiaeducativa.github.io/en/</link></image>
   <item>
+    <title>The Vibe Coding Educativo app repository launches a 3D campus</title>
+    <link>https://diarioiaeducativa.github.io/en/2026-12-09/campus-vce-3d.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-09/campus-vce-3d.html</guid>
+    <pubDate>Thu, 10 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>Each building at the campus is a topic and each room a section, with teachers’ apps hung like paintings. The classic version of the repository is still available.</description>
+    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-12-09-campus-vce-3d.svg" medium="image" type="image/svg+xml"><media:description>A diagram in three steps: a building labelled “Building: topic”, a room with two paintings labelled “Room: section”, and a hanging painting labelled “Painting: app”. Below, three faceless figures in a street, labelled “Nameless visitors”.</media:description></media:content>
+  </item>
+  <item>
+    <title>An app guides students through argumentative writing in six steps and doesn’t write for them</title>
+    <link>https://diarioiaeducativa.github.io/en/2026-12-09/taller-texto-argumentativo.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-09/taller-texto-argumentativo.html</guid>
+    <pubDate>Thu, 10 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>The Taller del texto argumentativo takes Bachillerato students from a question to a text of 200 to 250 words. Its AI tutor asks questions but does not write.</description>
+    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-12-09-taller-texto-argumentativo.svg" medium="image" type="image/svg+xml"><media:description>A staircase of six steps rising to a text document labelled “200 to 250 words”. Above it, a speech bubble with a question mark labelled “The tutor asks”; under the staircase, “Six steps”. On the right, a pencil crossed out in red labelled “Doesn’t write”.</media:description></media:content>
+  </item>
+  <item>
+    <title>An RMIT typeface promises to hide text from machines, but it can be decoded</title>
+    <link>https://diarioiaeducativa.github.io/en/2026-12-09/sans-ai-tipografia.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-09/sans-ai-tipografia.html</guid>
+    <pubDate>Thu, 10 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Tools</category>
+    <description>Sans AI changes the code behind each letter to throw off programs that copy web pages. An independent test of the extension recovered the text without using AI.</description>
+    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-12-09-sans-ai-tipografia.svg" medium="image" type="image/svg+xml"><media:description>An eye labelled “A person reads” and an arrow to a page of text; another arrow leads to a box of wavy lines labelled “Meaningless symbols”. A red arrow returns from the box to the page with the label “Decoded without AI”.</media:description></media:content>
+  </item>
+  <item>
+    <title>HappyWan, Alibaba’s video model, makes 45-second clips with audio in Dreamina</title>
+    <link>https://diarioiaeducativa.github.io/en/2026-12-09/happywan-dreamina-video.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-09/happywan-dreamina-video.html</guid>
+    <pubDate>Thu, 10 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Multimedia</category>
+    <description>According to Dreamina’s page, it accepts up to 70 reference images, videos and audio files and creates synchronised dialogue. Dreamina offers free daily credits, though the page gives no pricing details.</description>
+    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-12-09-happywan-dreamina-video.svg" medium="image" type="image/svg+xml"><media:description>On the left, image, video and audio icons labelled “Up to 70 references”; a blue arrow leads to a video camera and sound waves labelled “45-second clip with audio”.</media:description></media:content>
+  </item>
+  <item>
+    <title>Aula TIC offers a game for learning to read in five languages and a guide to using AI</title>
+    <link>https://diarioiaeducativa.github.io/en/2026-12-09/leo-paso-a-paso-aula-tic.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-09/leo-paso-a-paso-aula-tic.html</guid>
+    <pubDate>Thu, 10 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>Leo paso a paso goes from vowels to sentences in three kinds of lettering. Another page on the same site offers prompts that let students use AI to learn rather than to copy.</description>
+    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-12-09-leo-paso-a-paso-aula-tic.svg" medium="image" type="image/svg+xml"><media:description>On the left, four cards that get longer, from a single vowel to several lines of text, with an arrow and the label “From vowels to sentences”; below, the languages icon labelled “In five languages”. On the right, a pencil labelled “First, no AI”, an arrow and a speech bubble labelled “Then, with AI”.</media:description></media:content>
+  </item>
+  <item>
+    <title>APDCAT updates its free app for carrying out data protection impact assessments</title>
+    <link>https://diarioiaeducativa.github.io/en/2026-12-09/apdcat-aplicacion-aipd.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-09/apdcat-aplicacion-aipd.html</guid>
+    <pubDate>Thu, 10 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Institutions &amp; Industry</category>
+    <description>The Catalan data protection authority’s app helps prepare the impact assessment, which is mandatory when data processing poses a high risk. It works offline, on your own computer.</description>
+    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-12-09-apdcat-aplicacion-aipd.svg" medium="image" type="image/svg+xml"><media:description>Three icons joined by plus signs: a laptop labelled “On your computer”, a crossed-out wifi signal labelled “No data sent” and a document with a tick labelled “Assesses the risk”.</media:description></media:content>
+  </item>
+  <item>
+    <title>Adobe came to ChatGPT with three apps; a year later it offers more than 70 tools</title>
+    <link>https://diarioiaeducativa.github.io/en/2026-12-09/adobe-chatgpt-tres-aplicaciones-70-herramientas.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-09/adobe-chatgpt-tres-aplicaciones-70-herramientas.html</guid>
+    <pubDate>Thu, 10 Dec 2026 06:00:00 +0000</pubDate>
+    <category>A year ago</category>
+    <description>In December 2025, Photoshop, Express and Acrobat were being tried out inside ChatGPT, with no clear idea of what could be done with them. Since August 2026, a single Adobe extension has brought together more than 70 tools, including video, illustration and layout.</description>
+    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-12-09-adobe-chatgpt-tres-aplicaciones-70-herramientas.svg" medium="image" type="image/svg+xml"><media:description>Diptych. On the left, “Dec. 2025”: a window with three icons, an image, a grid and a document, and the label “3 apps”. On the right, “Today”: the same window in blue with fifteen small squares and the label “70+ tools”.</media:description></media:content>
+  </item>
+  <item>
+    <title>UNICEF invites children and teenagers to answer an anonymous four-question survey for its Manifesto on…</title>
+    <link>https://diarioiaeducativa.github.io/en/2026-12-09/breve-1.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-09/breve-1.html</guid>
+    <pubDate>Thu, 10 Dec 2026 06:00:00 +0000</pubDate>
+    <category>In brief</category>
+    <description>UNICEF invites children and teenagers to answer an anonymous four-question survey for its Manifesto on children’s rights and AI, which will go to governments and companies; the page gives no deadline.</description>
+  </item>
+  <item>
+    <title>TrazO, created by FiQuiPedia, is an optics simulator that traces rays through lenses and mirrors, and lets…</title>
+    <link>https://diarioiaeducativa.github.io/en/2026-12-09/breve-2.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-09/breve-2.html</guid>
+    <pubDate>Thu, 10 Dec 2026 06:00:00 +0000</pubDate>
+    <category>In brief</category>
+    <description>TrazO, created by FiQuiPedia, is an optics simulator that traces rays through lenses and mirrors, and lets you export the diagram as SVG, a drawing format.</description>
+  </item>
+  <item>
+    <title>A Bachillerato physics app simulates a wave passing from one string to a denser one, and students measure…</title>
+    <link>https://diarioiaeducativa.github.io/en/2026-12-09/breve-3.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-09/breve-3.html</guid>
+    <pubDate>Thu, 10 Dec 2026 06:00:00 +0000</pubDate>
+    <category>In brief</category>
+    <description>A Bachillerato physics app simulates a wave passing from one string to a denser one, and students measure the period in both and check that the frequency does not change.</description>
+  </item>
+  <item>
     <title>The release of a film made entirely with AI reopens the debate over awards and credits</title>
     <link>https://diarioiaeducativa.github.io/en/2026-12-08/cine-ia-premios-transparencia.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-08/cine-ia-premios-transparencia.html</guid>
@@ -791,95 +878,6 @@
     <category>Tools</category>
     <description>In September Anthropic announced a redesign of Claude’s projects, in beta and for Claude Code: users describe what they need and Claude divides it into tasks that run in the cloud.</description>
     <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-11-26-claude-proyectos-hilos.svg" medium="image" type="image/svg+xml"><media:description>Diagram: on the left, a conversation called “Coordinator” splits the work into three threads, each with its own branch, inside a box labelled “In the cloud”; the threads return their results to a shared “Memory”. Labels: Coordinator, In the cloud, Threads, Memory.</media:description></media:content>
-  </item>
-  <item>
-    <title>A train travel agency is used to practise basic maths in secondary school</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-11-26/estacion-tren-agencia-viajes.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-11-26/estacion-tren-agencia-viajes.html</guid>
-    <pubDate>Fri, 27 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>Felip Sarroca has used Claude Code to create a game-style activity for mixed-ability groups in secondary school (ESO) and shares the code and a guide for adapting it.</description>
-    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-11-26-estacion-tren-agencia-viajes.svg" medium="image" type="image/svg+xml"><media:description>A train follows a track; a ticket points to “Timetables and prices”. The track is closed (“Track closed”, marked with a red cross) and a blue detour, “Another route”, leads to the “Destination”. Labels: Timetables and prices, Another route, Track closed, Destination.</media:description></media:content>
-  </item>
-  <item>
-    <title>Elemental Cómics presents the periodic table with a comic for each element, according to its author</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-11-26/comic-elements-v-2-aprendiendo-la-estruc.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-11-26/comic-elements-v-2-aprendiendo-la-estruc.html</guid>
-    <pubDate>Fri, 27 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>An interactive periodic table that, according to its author, opens each element as a comic followed by comprehension activities. It was created by Ernest Boixader and is shared under an open licence.</description>
-    <media:content url="https://diarioiaeducativa.github.io/capturas/2026-11-26-comic-elements-v-2-aprendiendo-la-estruc.jpg" medium="image" type="image/png"><media:description>A colourful periodic table on a dark background, with the title “Elemental Cómics”, filter buttons for the families and the first rows of elements.</media:description></media:content>
-  </item>
-  <item>
-    <title>A Coursera report measures demand for AI and human-skills courses</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-11-26/coursera-udemy-habilidades-2026.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-11-26/coursera-udemy-habilidades-2026.html</guid>
-    <pubDate>Fri, 27 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Institutions &amp; Industry</category>
-    <description>The Global Skills Report 2026, published in September, uses data from the Coursera and Udemy platforms and presents an index combining learning activity with each country’s readiness for AI.</description>
-    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-11-26-coursera-udemy-habilidades-2026.svg" medium="image" type="image/svg+xml"><media:description>Two overlapping circles, “AI courses” and “Human skills”; the shared area is the “New index”. A globe accompanies the label “98 countries”. Labels: AI courses, Human skills, New index, 98 countries.</media:description></media:content>
-  </item>
-  <item>
-    <title>HeyGen clones a voice for avatar videos, and its free plan allows three a month</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-11-26/heygen-clonar-voz-avatar.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-11-26/heygen-clonar-voz-avatar.html</guid>
-    <pubDate>Fri, 27 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Multimedia</category>
-    <description>The tool turns a text into audio or into a video with a presenter, using a voice cloned from a short recording. Only an adult can use it, and only with the consent of the person whose voice it is.</description>
-    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-11-26-heygen-clonar-voz-avatar.svg" medium="image" type="image/svg+xml"><media:description>A microphone with a sound wave, labelled “Own voice”, leads by an arrow to a simply drawn presenter with sound waves coming from the mouth, labelled “Avatar”; on the right, a paper script, labelled “Script”, with an arrow towards the presenter; below, in red, “With consent”.</media:description></media:content>
-  </item>
-  <item>
-    <title>DigComp 3.0 arrived and the teachers’ framework was expected; a year later it is still a draft</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-11-26/digcomp-digcompedu-espera.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-11-26/digcomp-digcompedu-espera.html</guid>
-    <pubDate>Fri, 27 Nov 2026 06:00:00 +0000</pubDate>
-    <category>A year ago</category>
-    <description>In November 2025, the European Commission put AI into the digital competence framework for citizens, and teachers asked when theirs would follow. The final version is not expected until spring 2027.</description>
-    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-11-26-digcomp-digcompedu-espera.svg" medium="image" type="image/svg+xml"><media:description>Diptych. On the left, “Nov. 2025”: the “DigComp” document with a tick and the “DigCompEdu” document with a question mark. On the right, “Today”: the first still has its tick and the second, “Draft”, is a document with a dashed border and a pencil.</media:description></media:content>
-  </item>
-  <item>
-    <title>The conversation continued in Vibe Coding Educativo about whether it is better to program with AI agents…</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-11-26/breve-1.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-11-26/breve-1.html</guid>
-    <pubDate>Fri, 27 Nov 2026 06:00:00 +0000</pubDate>
-    <category>In brief</category>
-    <description>The conversation continued in Vibe Coding Educativo about whether it is better to program with AI agents from the console or from the desktop app. One view held that the power is the same and the difference lies in autonomy: tasks that run on their own, without anyone requesting them; another replied that you can also automate from the app, in the cloud or with a computer left on, although it was admitted that for more advanced use of agents the console seems the better option. It was covered in the article Console or app: teachers compare how to work with a programming agent.</description>
-  </item>
-  <item>
-    <title>Vibe Coding Responsable 4.0: anything published openly must be reusable</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-11-25/vibe-responsable-4.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-11-25/vibe-responsable-4.html</guid>
-    <pubDate>Thu, 26 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>Version 4.0 of Juan José de Haro’s guide explains that the educational exception in copyright law does not cover what is published on an open website.</description>
-    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-11-25-vibe-responsable-4.svg" medium="image" type="image/svg+xml"><media:description>Two shelves of images. On the left, a closed shelf with a padlock labelled “Closed classroom”. On the right, an open shelf with a verification badge labelled “Known licence”. Between them, an arrow labelled “Open”.</media:description></media:content>
-  </item>
-  <item>
-    <title>OECD and EU set out four areas of AI literacy for primary and secondary schools</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-11-25/ailit-ocde-ue-marco.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-11-25/ailit-ocde-ue-marco.html</guid>
-    <pubDate>Thu, 26 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Library</category>
-    <description>The non-binding AILit framework describes in 19 competences, with three levels of progression and classroom examples, what students should know, do and value when it comes to artificial intelligence.</description>
-    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-11-25-ailit-ocde-ue-marco.svg" medium="image" type="image/svg+xml"><media:description>Staircase of four ascending steps labelled “Engage”, “Create”, “Manage” and “Design”; above each step there is one dot per competence: seven on the first and four on each of the others. On the right, a card with three lines of increasing length and the label “3 levels”.</media:description></media:content>
-  </item>
-  <item>
-    <title>Eight EU criteria for choosing and evaluating digital educational content in the classroom</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-11-25/ue-contenidos-educativos-digitales.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-11-25/ue-contenidos-educativos-digitales.html</guid>
-    <pubDate>Thu, 26 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Library</category>
-    <description>A non-binding European Commission guide supports teachers and school leadership teams from selecting a resource to evaluating its effect.</description>
-    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-11-25-ue-contenidos-educativos-digitales.svg" medium="image" type="image/svg+xml"><media:description>An octagon with eight vertices and spokes from the centre, labelled “Eight criteria”. Inside, an irregular blue line joins points at varying distances from each vertex, marking a resource&#x27;s strengths and weaknesses. A red magnifying glass points at one of the vertices, labelled “Legal compliance”.</media:description></media:content>
-  </item>
-  <item>
-    <title>Transcribe audio and video and create subtitles without the file leaving your computer</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-11-25/transcribe-herramienta-local-de-transcri.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-11-25/transcribe-herramienta-local-de-transcri.html</guid>
-    <pubDate>Thu, 26 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>Transcribe turns recordings into text and subtitles with the Whisper model, inside the browser and without sending anything to third parties. It was created by Juan José de Haro.</description>
-    <media:content url="https://diarioiaeducativa.github.io/capturas/2026-11-25-transcribe-herramienta-local-de-transcri.jpg" medium="image" type="image/png"><media:description>The Transcribe page with buttons to select audio or video and to import SRT or VTT files, the Whisper model selector, the transcription status and the box for the extracted text.</media:description></media:content>
   </item>
 </channel>
 </rss>

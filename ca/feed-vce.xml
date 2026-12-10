@@ -9,6 +9,49 @@
   <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Diari d&#x27;IA Educativa · Vibe Coding Educativo</title><link>https://diarioiaeducativa.github.io/ca/</link></image>
   <item>
+    <title>El repositori d&#x27;aplicacions de Vibe Coding Educativo estrena un campus en 3D</title>
+    <link>https://diarioiaeducativa.github.io/ca/2026-12-09/campus-vce-3d.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-09/campus-vce-3d.html</guid>
+    <pubDate>Thu, 10 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>Cada edifici del campus és un tema i cada aula un apartat, amb les aplicacions de docents penjades com a quadres. La versió clàssica del repositori continua disponible.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-12-09-campus-vce-3d.svg" medium="image" type="image/svg+xml"><media:description>Esquema en tres passos: un edifici amb el rètol «Edifici: tema», una sala amb dos quadres i el rètol «Aula: apartat», i un quadre penjat amb el rètol «Quadre: aplicació». A sota, tres figures sense cara en un carrer, amb el rètol «Visitants sense nom».</media:description></media:content>
+  </item>
+  <item>
+    <title>Una aplicació guia en sis passos el text argumentatiu i no escriu per l&#x27;alumnat</title>
+    <link>https://diarioiaeducativa.github.io/ca/2026-12-09/taller-texto-argumentativo.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-09/taller-texto-argumentativo.html</guid>
+    <pubDate>Thu, 10 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>El Taller del texto argumentativo porta l&#x27;alumnat de batxillerat des de la pregunta fins a un text de 200 a 250 paraules. El seu tutor d&#x27;IA fa preguntes, però no redacta.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-12-09-taller-texto-argumentativo.svg" medium="image" type="image/svg+xml"><media:description>Una escala de sis graons que puja fins a un document de text amb el rètol «200 a 250 paraules». Sobre la escala, un globus de conversa amb un interrogant i el rètol «El tutor pregunta»; sota la escala, «Sis passos». A la dreta, un llapis ratllat en vermell amb el rètol «No redacta».</media:description></media:content>
+  </item>
+  <item>
+    <title>Aula TIC ofereix un joc per aprendre a llegir en cinc llengües i una guia d&#x27;ús de la IA</title>
+    <link>https://diarioiaeducativa.github.io/ca/2026-12-09/leo-paso-a-paso-aula-tic.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-09/leo-paso-a-paso-aula-tic.html</guid>
+    <pubDate>Thu, 10 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>Leo paso a paso va de les vocals a les frases en tres tipus de lletra. Una altra pàgina del mateix web proposa indicacions (prompts) perquè l&#x27;alumnat faci servir la IA per aprendre i no per copiar.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-12-09-leo-paso-a-paso-aula-tic.svg" medium="image" type="image/svg+xml"><media:description>A l&#x27;esquerra, quatre targetes cada cop més llargues, d&#x27;una vocal a diverses línies de text, amb una fletxa i el rètol «De vocals a frases»; a sota, la icona d&#x27;idiomes amb el rètol «En cinc llengües». A la dreta, un llapis amb el rètol «Primer, sense IA», una fletxa i un globus de conversa amb el rètol «Després, amb IA».</media:description></media:content>
+  </item>
+  <item>
+    <title>TrazO, creada per FiQuiPedia, és un simulador d&#x27;òptica que traça els raigs en lents i miralls, i permet…</title>
+    <link>https://diarioiaeducativa.github.io/ca/2026-12-09/breve-2.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-09/breve-2.html</guid>
+    <pubDate>Thu, 10 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Breus</category>
+    <description>TrazO, creada per FiQuiPedia, és un simulador d&#x27;òptica que traça els raigs en lents i miralls, i permet exportar el diagrama en SVG, un format de dibuix.</description>
+  </item>
+  <item>
+    <title>Una aplicació de física de batxillerat simula una ona que passa d&#x27;una corda a una altra més densa, i…</title>
+    <link>https://diarioiaeducativa.github.io/ca/2026-12-09/breve-3.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-09/breve-3.html</guid>
+    <pubDate>Thu, 10 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Breus</category>
+    <description>Una aplicació de física de batxillerat simula una ona que passa d&#x27;una corda a una altra més densa, i l&#x27;alumnat mesura en totes dues el període i comprova que la freqüència no canvia.</description>
+  </item>
+  <item>
     <title>Un web reuneix per temes més de 200 aplicacions gratuïtes de Juan José de Haro</title>
     <link>https://diarioiaeducativa.github.io/ca/2026-12-08/indice-aplicaciones-bilateria.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-08/indice-aplicaciones-bilateria.html</guid>
@@ -395,50 +438,6 @@
     <pubDate>Thu, 26 Nov 2026 06:00:00 +0000</pubDate>
     <category>Breus</category>
     <description>L&#x27;escurçador d&#x27;enllaços ja.cat no carregava el dimecres 25 al matí i, segons es va comentar al grup, la causa era una incidència del seu proveïdor de DNS, Dinahosting. Al grup es va proposar una solució provisional que només val per a l&#x27;ordinador on s&#x27;aplica.</description>
-  </item>
-  <item>
-    <title>Mis Gastos anota despeses per categories i les mostra en gràfiques; s&#x27;usa a història</title>
-    <link>https://diarioiaeducativa.github.io/ca/2026-11-24/gestor-personal-de-gastos-mensuales.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-11-24/gestor-personal-de-gastos-mensuales.html</guid>
-    <pubDate>Wed, 25 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>Luis Villanueva Aizcorbe va crear «Mis Gastos», una aplicació web en castellà per anotar despeses per categories i veure&#x27;n els totals diaris, mensuals i anuals. Segons el seu autor, la fa servir a les classes d&#x27;història.</description>
-    <media:content url="https://diarioiaeducativa.github.io/capturas/2026-11-24-gestor-personal-de-gastos-mensuales.jpg" medium="image" type="image/png"><media:description>Aplicació «Mis Gastos»: capçalera blava i verda amb el lema «Controla tu dinero y vivirás mejor», quatre totals a zero euros i el formulari amb data, categoria, quantitat i descripció.</media:description></media:content>
-  </item>
-  <item>
-    <title>Segons es va explicar al grup Vibe Coding Educativo, la guia de privadesa que classifica amb un semàfor…</title>
-    <link>https://diarioiaeducativa.github.io/ca/2026-11-24/breve-2.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-11-24/breve-2.html</guid>
-    <pubDate>Wed, 25 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Breus</category>
-    <description>Segons es va explicar al grup Vibe Coding Educativo, la guia de privadesa que classifica amb un semàfor les eines analitzades per l&#x27;INTEF (Instituto Nacional de Tecnologías Educativas y de Formación del Profesorado) ja no mostra les aplicacions del repositori del grup, perquè aquesta informació és ara al mateix repositori. Antecedent: la guia, publicada com a web amb cercador.</description>
-  </item>
-  <item>
-    <title>Les orientacions de privacitat de l&#x27;INTEF passen del PDF a una web amb cercador i filtres</title>
-    <link>https://diarioiaeducativa.github.io/ca/2026-11-23/guia-privacidad-herramientas-intef.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-11-23/guia-privacidad-herramientas-intef.html</guid>
-    <pubDate>Tue, 24 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>La guia classifica amb un semàfor les 1.144 eines analitzades per l&#x27;INTEF.</description>
-    <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-11-23-guia-privacidad-herramientas-intef.svg" medium="image" type="image/svg+xml"><media:description>Un semàfor amb tres llums: la vermella, amb el rètol «No utilitzar»; l&#x27;ambre, amb «Amb permís del centre»; i la verda, amb «Es pot utilitzar». A la dreta, una llista amb una lupa i el rètol «1.144 eines».</media:description></media:content>
-  </item>
-  <item>
-    <title>Un comparador permet triar quin bot de conversa gratuït convé segons el que es necessiti</title>
-    <link>https://diarioiaeducativa.github.io/ca/2026-11-23/comparador-interactivo-de-chatbots-gratu.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-11-23/comparador-interactivo-de-chatbots-gratu.html</guid>
-    <pubDate>Tue, 24 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>Juan José de Haro va crear una aplicació web en què es marca la importància de cada característica i s&#x27;obté una classificació personalitzada de bots de conversa gratuïts.</description>
-    <media:content url="https://diarioiaeducativa.github.io/capturas/2026-11-23-comparador-interactivo-de-chatbots-gratu.jpg" medium="image" type="image/png"><media:description>Dues columnes: a l&#x27;esquerra, lliscadors d&#x27;importància de cada característica; a la dreta, la classificació de bots de conversa amb percentatges, encapçalada per Qwen amb el 91 %.</media:description></media:content>
-  </item>
-  <item>
-    <title>Una aplicació converteix respostes parlades en informes d&#x27;avaluació per a les famílies</title>
-    <link>https://diarioiaeducativa.github.io/ca/2026-11-22/informes-a-viva-voz.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-11-22/informes-a-viva-voz.html</guid>
-    <pubDate>Mon, 23 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>«Informes a viva voz», d&#x27;Ernesto Boixader, demana al docent que respongui tres o set preguntes sobre cada estudiant, i amb aquestes respostes la IA redacta l&#x27;informe.</description>
-    <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-11-22-informes-a-viva-voz.svg" medium="image" type="image/svg+xml"><media:description>Un micròfon amb el rètol «Veu», amb el rètol «3 o 7 preguntes», una fletxa cap a un robot amb el rètol «La IA redacta» i una altra cap a un document amb el rètol «Informe»; a sota, una persona amb el rètol «El docent revisa».</media:description></media:content>
   </item>
 </channel>
 </rss>

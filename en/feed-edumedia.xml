@@ -9,6 +9,15 @@
   <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Educational AI Daily · EduMedia-IAG</title><link>https://diarioiaeducativa.github.io/en/</link></image>
   <item>
+    <title>HappyWan, Alibaba’s video model, makes 45-second clips with audio in Dreamina</title>
+    <link>https://diarioiaeducativa.github.io/en/2026-12-09/happywan-dreamina-video.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-09/happywan-dreamina-video.html</guid>
+    <pubDate>Thu, 10 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Multimedia</category>
+    <description>According to Dreamina’s page, it accepts up to 70 reference images, videos and audio files and creates synchronised dialogue. Dreamina offers free daily credits, though the page gives no pricing details.</description>
+    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-12-09-happywan-dreamina-video.svg" medium="image" type="image/svg+xml"><media:description>On the left, image, video and audio icons labelled “Up to 70 references”; a blue arrow leads to a video camera and sound waves labelled “45-second clip with audio”.</media:description></media:content>
+  </item>
+  <item>
     <title>The release of a film made entirely with AI reopens the debate over awards and credits</title>
     <link>https://diarioiaeducativa.github.io/en/2026-12-08/cine-ia-premios-transparencia.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-08/cine-ia-premios-transparencia.html</guid>
@@ -438,14 +447,6 @@
     <pubDate>Fri, 06 Nov 2026 06:00:00 +0000</pubDate>
     <category>In brief</category>
     <description>OpenAI unveiled Images 2.6, which, according to its announcement, speeds up image generation, allows GIFs to be created in ChatGPT and improves editing. It was shared in EduMedia-IAG; OpenAI’s page would not load, so the official description was read from its preview.</description>
-  </item>
-  <item>
-    <title>Raül Torres, author of the virtual camera for Blender that the paper reported, posted an example made with…</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-11-05/breve-3.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-11-05/breve-3.html</guid>
-    <pubDate>Fri, 06 Nov 2026 06:00:00 +0000</pubDate>
-    <category>In brief</category>
-    <description>Raül Torres, author of the virtual camera for Blender that the paper reported, posted an example made with his VirtuCam tool and a Meta Quest 3 headset: five shots recorded in VR served as the camera reference for Seedance 2.5. According to him, the model followed the cuts almost frame by frame, although it added shots that were never recorded.</description>
   </item>
 </channel>
 </rss>

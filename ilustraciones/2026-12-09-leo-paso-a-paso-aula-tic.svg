@@ -1,0 +1,19 @@
+<svg class="ilu-d" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 340"><style>svg.ilu-d{background:var(--sec-tinte,#e2f1e8)}.ilu-d .t{stroke: var(--ilu-tinta,#16181d); fill: none; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round;}.ilu-d .a{stroke: var(--ilu-azul,#1d7547); fill: none; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round;}.ilu-d .r{stroke: var(--ilu-rojo,#c8202c); fill: none; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round;}.ilu-d .fa{fill: var(--ilu-relleno,#bfe0cc); stroke: none;}.ilu-d .ft{fill: var(--ilu-tinta,#16181d); stroke: none;}.ilu-d .fz{fill: var(--ilu-azul,#1d7547); stroke: none;}.ilu-d .sr{fill: #e0403a; stroke: none;}.ilu-d .sa{fill: #f2a516; stroke: none;}.ilu-d .sv{fill: #2fa84f; stroke: none;}.ilu-d .lbl{fill: var(--ilu-tinta,#16181d); font-family: 'Newsreader', Georgia, serif; font-style: italic; font-size: 18px;}.ilu-d .num{fill: var(--ilu-tinta,#16181d); font-family: 'Newsreader', Georgia, serif; font-size: 34px; font-weight: 600;}.ilu-d .num-tres{font-size: 38px; font-weight: 700;}.ilu-d .nom-chatgpt{fill: var(--c-herramientas,#1c3faa);}.ilu-d .nom-vce{fill: var(--c-comunidad,#1d7547);}.ilu-d .nom-edumedia{fill: var(--c-multimedia,#a8206f);}.ilu-d .total{fill: var(--ilu-tinta,#16181d); font-family: 'Newsreader', Georgia, serif; font-size: 60px; font-weight: 700;}.ilu-d g.li2{stroke-width: 1.25;}.ilu-d g.li3{stroke-width: 0.8333;}.ilu-d g.li4{stroke-width: 0.625;}</style>
+<rect class="fa t" x="30" y="70" width="36" height="60"/>
+<circle class="ft" cx="48" cy="100" r="6"/>
+<rect class="fa t" x="80" y="70" width="52" height="60"/>
+<path class="t" d="M92 90H120M92 110H120"/>
+<rect class="fa t" x="146" y="70" width="70" height="60"/>
+<path class="t" d="M158 85H204M158 100H204M158 115H190"/>
+<rect class="fa t" x="230" y="70" width="90" height="60"/>
+<path class="a" d="M242 82H308M242 94H308M242 106H308M242 118H290"/>
+<path class="a" d="M30 165H320M312 157L320 165L312 173"/>
+<text class="lbl" x="175" y="205" text-anchor="middle">De vocales a frases</text>
+<g class="t li2" transform="translate(40 225) scale(2)"><!-- Lucide: languages (ISC) --><path d="m5 8 6 6"/><path d="m4 14 6-6 2-3"/><path d="M2 5h12"/><path d="M7 2h1"/><path d="m22 22-5-10-5 10"/><path d="M14 18h6"/></g>
+<text class="lbl" x="105" y="258">En cinco lenguas</text>
+<g class="t li3" transform="translate(390 90) scale(3)"><!-- Lucide: pen-line (ISC) --><path d="M13 21h8"/><path d="M21.174 6.812a1 1 0 0 0-3.986-3.987L3.842 16.174a2 2 0 0 0-.5.83l-1.321 4.352a.5.5 0 0 0 .623.622l4.353-1.32a2 2 0 0 0 .83-.497z"/></g>
+<path class="t" d="M466 126H494M487 119L494 126L487 133"/>
+<g class="a li3" transform="translate(498 90) scale(3)"><!-- Lucide: message-circle (ISC) --><path d="M2.992 16.342a2 2 0 0 1 .094 1.167l-1.065 3.29a1 1 0 0 0 1.236 1.168l3.413-.998a2 2 0 0 1 1.099.092 10 10 0 1 0-4.777-4.719"/></g>
+<text class="lbl" x="426" y="200" text-anchor="middle">Primero, sin IA</text>
+<text class="a lbl" x="534" y="236" text-anchor="middle">Luego, con IA</text>
+</svg>

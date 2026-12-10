@@ -9,6 +9,41 @@
   <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Educational AI Daily · ChatGPT-IA-edu</title><link>https://diarioiaeducativa.github.io/en/</link></image>
   <item>
+    <title>An RMIT typeface promises to hide text from machines, but it can be decoded</title>
+    <link>https://diarioiaeducativa.github.io/en/2026-12-09/sans-ai-tipografia.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-09/sans-ai-tipografia.html</guid>
+    <pubDate>Thu, 10 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Tools</category>
+    <description>Sans AI changes the code behind each letter to throw off programs that copy web pages. An independent test of the extension recovered the text without using AI.</description>
+    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-12-09-sans-ai-tipografia.svg" medium="image" type="image/svg+xml"><media:description>An eye labelled “A person reads” and an arrow to a page of text; another arrow leads to a box of wavy lines labelled “Meaningless symbols”. A red arrow returns from the box to the page with the label “Decoded without AI”.</media:description></media:content>
+  </item>
+  <item>
+    <title>APDCAT updates its free app for carrying out data protection impact assessments</title>
+    <link>https://diarioiaeducativa.github.io/en/2026-12-09/apdcat-aplicacion-aipd.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-09/apdcat-aplicacion-aipd.html</guid>
+    <pubDate>Thu, 10 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Institutions &amp; Industry</category>
+    <description>The Catalan data protection authority’s app helps prepare the impact assessment, which is mandatory when data processing poses a high risk. It works offline, on your own computer.</description>
+    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-12-09-apdcat-aplicacion-aipd.svg" medium="image" type="image/svg+xml"><media:description>Three icons joined by plus signs: a laptop labelled “On your computer”, a crossed-out wifi signal labelled “No data sent” and a document with a tick labelled “Assesses the risk”.</media:description></media:content>
+  </item>
+  <item>
+    <title>Adobe came to ChatGPT with three apps; a year later it offers more than 70 tools</title>
+    <link>https://diarioiaeducativa.github.io/en/2026-12-09/adobe-chatgpt-tres-aplicaciones-70-herramientas.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-09/adobe-chatgpt-tres-aplicaciones-70-herramientas.html</guid>
+    <pubDate>Thu, 10 Dec 2026 06:00:00 +0000</pubDate>
+    <category>A year ago</category>
+    <description>In December 2025, Photoshop, Express and Acrobat were being tried out inside ChatGPT, with no clear idea of what could be done with them. Since August 2026, a single Adobe extension has brought together more than 70 tools, including video, illustration and layout.</description>
+    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-12-09-adobe-chatgpt-tres-aplicaciones-70-herramientas.svg" medium="image" type="image/svg+xml"><media:description>Diptych. On the left, “Dec. 2025”: a window with three icons, an image, a grid and a document, and the label “3 apps”. On the right, “Today”: the same window in blue with fifteen small squares and the label “70+ tools”.</media:description></media:content>
+  </item>
+  <item>
+    <title>UNICEF invites children and teenagers to answer an anonymous four-question survey for its Manifesto on…</title>
+    <link>https://diarioiaeducativa.github.io/en/2026-12-09/breve-1.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-09/breve-1.html</guid>
+    <pubDate>Thu, 10 Dec 2026 06:00:00 +0000</pubDate>
+    <category>In brief</category>
+    <description>UNICEF invites children and teenagers to answer an anonymous four-question survey for its Manifesto on children’s rights and AI, which will go to governments and companies; the page gives no deadline.</description>
+  </item>
+  <item>
     <title>Only 10% of the activities in 450 AI-made lesson plans use technology</title>
     <link>https://diarioiaeducativa.github.io/en/2026-12-08/planes-clase-ia-tecnologia.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-08/planes-clase-ia-tecnologia.html</guid>
@@ -412,41 +447,6 @@
     <category>The Sunday feature</category>
     <description>A review by Stanford University now brings together 52 studies measuring the effect of AI on learning: using it to understand new material fares better than using it to produce the work, although no use improves results consistently. This report explains how to read those studies, why a tutor that asks questions is not enough on its own and what a teacher can do so that AI does not do the students’ work.</description>
     <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-11-21-ia-aprender-entender-o-entregar.svg" medium="image" type="image/svg+xml"><media:description>Infographic: a student facing an AI assistant with two paths. At the top, “Hand in”: the AI does the work and, without the tool, the result falls: “Without the tool: −17%”. Below, “Understand”: the assistant asks questions and the student corrects their own errors: “64% self-corrected”. Underneath, four recommendations: “Try it first”, “Tutor asks”, “Split the tasks” and “Check without AI”.</media:description></media:content>
-  </item>
-  <item>
-    <title>Gemini Notebook now has an official API, though limited and in preview</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-11-21/gemini-notebook-api-oficial.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-11-21/gemini-notebook-api-oficial.html</guid>
-    <pubDate>Sun, 22 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Tools</category>
-    <description>It lets other programs create notebooks and add sources to them, but only with personal accounts. An unofficial code library does more, although it may stop working without warning.</description>
-    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-11-21-gemini-notebook-api-oficial.svg" medium="image" type="image/svg+xml"><media:description>A diagram of two paths to the same notebook: the upper one, labelled “Official API”, passes through a padlock and carries the label “Personal only”; the lower one, labelled “Unofficial”, is a dashed red line with the label “May break”. On the right, the notebook, labelled “Notebook”.</media:description></media:content>
-  </item>
-  <item>
-    <title>An Argentine handbook brings the environmental, labour and social costs of AI into the classroom</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-11-21/manual-ia-aula-abya-yala.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-11-21/manual-ia-aula-abya-yala.html</guid>
-    <pubDate>Sun, 22 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Library</category>
-    <description>Two researchers propose that secondary school teachers ask what for, from where and with what consequences artificial intelligence is used, before deciding how. The 2026 handbook takes a Latin American and feminist perspective.</description>
-    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-11-21-manual-ia-aula-abya-yala.svg" medium="image" type="image/svg+xml"><media:description>Layered diagram: a screen labelled “AI assistant” rests on three stacked layers, “Decisions”, “Data centres” and “Labelling”, while a magnifying glass descends through them beside a red arrow and the question “With what consequences?”.</media:description></media:content>
-  </item>
-  <item>
-    <title>The image model that drew a nine-sided shape with eleven sides has been replaced in Gemini</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-11-21/nano-banana-pro-poligonos-precio.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-11-21/nano-banana-pro-poligonos-precio.html</guid>
-    <pubDate>Sun, 22 Nov 2026 06:00:00 +0000</pubDate>
-    <category>A year ago</category>
-    <description>In November 2025, Google’s new image model got some polygons right and others wrong. In February 2026 Nano Banana 2 replaced it in Gemini, and for developers there is another that costs a quarter as much per 1K image.</description>
-    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-11-21-nano-banana-pro-poligonos-precio.svg" medium="image" type="image/svg+xml"><media:description>Diptych split by a vertical line. On the left, “Nov. 2025”: four ink-coloured banknotes and below them “$0.134”. On the right, “Today”: a single blue banknote, a quarter as many, and below it “$0.0336”.</media:description></media:content>
-  </item>
-  <item>
-    <title>Google DeepMind offers, in English, an interactive guide that uses its Gemma 4 model to explain how a…</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-11-21/breve-1.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-11-21/breve-1.html</guid>
-    <pubDate>Sun, 22 Nov 2026 06:00:00 +0000</pubDate>
-    <category>In brief</category>
-    <description>Google DeepMind offers, in English, an interactive guide that uses its Gemma 4 model to explain how a language model, the kind of program behind ChatGPT, generates from a text the fragment that comes next. It goes through five stages, from splitting the text to the chat format.</description>
   </item>
 </channel>
 </rss>

@@ -9,6 +9,33 @@
   <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Educational AI Daily · Vibe coding</title><link>https://diarioiaeducativa.github.io/en/</link></image>
   <item>
+    <title>The Vibe Coding Educativo app repository launches a 3D campus</title>
+    <link>https://diarioiaeducativa.github.io/en/2026-12-09/campus-vce-3d.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-09/campus-vce-3d.html</guid>
+    <pubDate>Thu, 10 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>Each building at the campus is a topic and each room a section, with teachers’ apps hung like paintings. The classic version of the repository is still available.</description>
+    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-12-09-campus-vce-3d.svg" medium="image" type="image/svg+xml"><media:description>A diagram in three steps: a building labelled “Building: topic”, a room with two paintings labelled “Room: section”, and a hanging painting labelled “Painting: app”. Below, three faceless figures in a street, labelled “Nameless visitors”.</media:description></media:content>
+  </item>
+  <item>
+    <title>An app guides students through argumentative writing in six steps and doesn’t write for them</title>
+    <link>https://diarioiaeducativa.github.io/en/2026-12-09/taller-texto-argumentativo.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-09/taller-texto-argumentativo.html</guid>
+    <pubDate>Thu, 10 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>The Taller del texto argumentativo takes Bachillerato students from a question to a text of 200 to 250 words. Its AI tutor asks questions but does not write.</description>
+    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-12-09-taller-texto-argumentativo.svg" medium="image" type="image/svg+xml"><media:description>A staircase of six steps rising to a text document labelled “200 to 250 words”. Above it, a speech bubble with a question mark labelled “The tutor asks”; under the staircase, “Six steps”. On the right, a pencil crossed out in red labelled “Doesn’t write”.</media:description></media:content>
+  </item>
+  <item>
+    <title>Aula TIC offers a game for learning to read in five languages and a guide to using AI</title>
+    <link>https://diarioiaeducativa.github.io/en/2026-12-09/leo-paso-a-paso-aula-tic.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-09/leo-paso-a-paso-aula-tic.html</guid>
+    <pubDate>Thu, 10 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>Leo paso a paso goes from vowels to sentences in three kinds of lettering. Another page on the same site offers prompts that let students use AI to learn rather than to copy.</description>
+    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-12-09-leo-paso-a-paso-aula-tic.svg" medium="image" type="image/svg+xml"><media:description>On the left, four cards that get longer, from a single vowel to several lines of text, with an arrow and the label “From vowels to sentences”; below, the languages icon labelled “In five languages”. On the right, a pencil labelled “First, no AI”, an arrow and a speech bubble labelled “Then, with AI”.</media:description></media:content>
+  </item>
+  <item>
     <title>A website gathers, by topic, more than 200 free apps by Juan José de Haro</title>
     <link>https://diarioiaeducativa.github.io/en/2026-12-08/indice-aplicaciones-bilateria.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-08/indice-aplicaciones-bilateria.html</guid>
@@ -428,33 +455,6 @@
     <category>Vibe coding</category>
     <description>The Vibe Coding Educativo resource repository adds 25 resources this week: 13 are presented here and 12 have already had their own article.</description>
     <media:content url="https://diarioiaeducativa.github.io/capturas/2026-11-13-legis-cpmdem.jpg" medium="image" type="image/png"><media:description>Home page of the Legis CPMDEM catalogue with a search box, filters for validity and categories of regulation, and the first entries for decrees and orders.</media:description></media:content>
-  </item>
-  <item>
-    <title>Atlas en xogo, a map game in Galician, joins EDUmind’s apps</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-11-13/atlas-en-xogo.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-11-13/atlas-en-xogo.html</guid>
-    <pubDate>Sat, 14 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>A new interactive geography app in Galician has been shared in Vibe Coding Educativo. A full description of its game modes could not be checked.</description>
-    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-11-13-atlas-en-xogo.svg" medium="image" type="image/svg+xml"><media:description>A browser window with a map and the label “Atlas en xogo”; to its left, a magnifying glass with a plus sign, labelled “Zoom”; to its right, a globe labelled “3D view”.</media:description></media:content>
-  </item>
-  <item>
-    <title>Relleu Obert turns a piece of real map into a 3D model that can be printed for the classroom</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-11-12/relleu-obert.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-11-12/relleu-obert.html</guid>
-    <pubDate>Fri, 13 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>A free, open-source project lets you pick a place, generate its relief in the browser and export it for 3D printing.</description>
-    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-11-12-relleu-obert.svg" medium="image" type="image/svg+xml"><media:description>Three steps joined by arrows: a map labelled “Map”, a mountain labelled “Relief” and a printer labelled “Model”.</media:description></media:content>
-  </item>
-  <item>
-    <title>Reloj EDUmind brings together timers for the classroom, group work and independent study</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-11-12/reloj-edumind.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-11-12/reloj-edumind.html</guid>
-    <pubDate>Fri, 13 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>Luis has created an installable web app with three timer modes, designed for managing time in class from nursery to vocational training.</description>
-    <media:content url="https://diarioiaeducativa.github.io/capturas/2026-11-12-reloj-edumind.jpg" medium="image" type="image/png"><media:description>Reloj EDUmind home page with the title “Tiempos claros para aprender”, buttons to choose the stage (Infantil, Primaria, ESO, Bachillerato, FP) and three cards: Classroom, Groups and Self-management.</media:description></media:content>
   </item>
 </channel>
 </rss>

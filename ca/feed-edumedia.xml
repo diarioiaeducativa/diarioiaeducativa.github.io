@@ -9,6 +9,15 @@
   <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Diari d&#x27;IA Educativa · EduMedia-IAG</title><link>https://diarioiaeducativa.github.io/ca/</link></image>
   <item>
+    <title>HappyWan, model de vídeo d&#x27;Alibaba, fa clips de 45 segons amb àudio a Dreamina</title>
+    <link>https://diarioiaeducativa.github.io/ca/2026-12-09/happywan-dreamina-video.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-09/happywan-dreamina-video.html</guid>
+    <pubDate>Thu, 10 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Multimèdia</category>
+    <description>Segons la pàgina de Dreamina, accepta fins a 70 imatges, vídeos i àudios de referència i crea diàlegs sincronitzats. Dreamina ofereix crèdits gratuïts diaris, tot i que la pàgina no detalla preus.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-12-09-happywan-dreamina-video.svg" medium="image" type="image/svg+xml"><media:description>A l&#x27;esquerra, icones d&#x27;imatge, vídeo i àudio amb el rètol «Fins a 70 referències»; una fletxa blava porta a una càmera de vídeo i unes ones de so amb el rètol «Clip de 45 s amb àudio».</media:description></media:content>
+  </item>
+  <item>
     <title>L&#x27;estrena d&#x27;una pel·lícula feta sencera amb IA reobre el debat sobre premis i crèdits</title>
     <link>https://diarioiaeducativa.github.io/ca/2026-12-08/cine-ia-premios-transparencia.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-08/cine-ia-premios-transparencia.html</guid>
@@ -438,14 +447,6 @@
     <pubDate>Fri, 06 Nov 2026 06:00:00 +0000</pubDate>
     <category>Breus</category>
     <description>OpenAI va presentar Images 2.6, que segons el seu anunci accelera la generació d&#x27;imatges, permet crear GIF a ChatGPT i millora l&#x27;edició. Es va compartir a EduMedia-IAG; la pàgina d&#x27;OpenAI no va carregar i la descripció oficial es va llegir en la seva vista prèvia.</description>
-  </item>
-  <item>
-    <title>Raül Torres, autor de la càmera virtual per a Blender que el diari va explicar, va publicar un exemple amb…</title>
-    <link>https://diarioiaeducativa.github.io/ca/2026-11-05/breve-3.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-11-05/breve-3.html</guid>
-    <pubDate>Fri, 06 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Breus</category>
-    <description>Raül Torres, autor de la càmera virtual per a Blender que el diari va explicar, va publicar un exemple amb la seva eina VirtuCam i unes ulleres Meta Quest 3: cinc plans gravats en VR van servir de referència de càmera a Seedance 2.5. Segons ell, el model va seguir els talls quasi fotograma a fotograma, tot i que va afegir plans no gravats.</description>
   </item>
 </channel>
 </rss>

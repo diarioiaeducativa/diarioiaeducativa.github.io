@@ -9,6 +9,49 @@
   <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Diario de IA Educativa · Vibe Coding Educativo</title><link>https://diarioiaeducativa.github.io/</link></image>
   <item>
+    <title>El repositorio de aplicaciones de Vibe Coding Educativo estrena un campus en 3D</title>
+    <link>https://diarioiaeducativa.github.io/2026-12-09/campus-vce-3d.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-09/campus-vce-3d.html</guid>
+    <pubDate>Thu, 10 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>Cada edificio del campus es un tema y cada aula un apartado, con las aplicaciones de docentes colgadas como cuadros. La versión clásica del repositorio sigue disponible.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-12-09-campus-vce-3d.svg" medium="image" type="image/svg+xml"><media:description>Esquema en tres pasos: un edificio con el rótulo «Edificio: tema», una sala con dos cuadros y el rótulo «Aula: apartado», y un cuadro colgado con el rótulo «Cuadro: aplicación». Debajo, tres figuras sin cara en una calle, con el rótulo «Visitantes sin nombre».</media:description></media:content>
+  </item>
+  <item>
+    <title>Una aplicación guía en seis pasos el texto argumentativo y no escribe por el alumnado</title>
+    <link>https://diarioiaeducativa.github.io/2026-12-09/taller-texto-argumentativo.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-09/taller-texto-argumentativo.html</guid>
+    <pubDate>Thu, 10 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>El Taller del texto argumentativo lleva al alumnado de Bachillerato desde la pregunta hasta un texto de 200 a 250 palabras. Su tutor de IA hace preguntas, pero no redacta.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-12-09-taller-texto-argumentativo.svg" medium="image" type="image/svg+xml"><media:description>Una escalera de seis peldaños que sube hasta un documento de texto con el rótulo «200 a 250 palabras». Sobre ella, una burbuja de conversación con una interrogación y el rótulo «El tutor pregunta»; bajo la escalera, «Seis pasos». A la derecha, un lápiz tachado en rojo con el rótulo «No redacta».</media:description></media:content>
+  </item>
+  <item>
+    <title>Aula TIC ofrece un juego para aprender a leer en cinco lenguas y una guía de uso de la IA</title>
+    <link>https://diarioiaeducativa.github.io/2026-12-09/leo-paso-a-paso-aula-tic.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-09/leo-paso-a-paso-aula-tic.html</guid>
+    <pubDate>Thu, 10 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>Leo paso a paso va de las vocales a las frases en tres tipos de letra. Otra página de la misma web propone instrucciones para la IA (prompts) con las que el alumnado la use para aprender y no para copiar.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-12-09-leo-paso-a-paso-aula-tic.svg" medium="image" type="image/svg+xml"><media:description>A la izquierda, cuatro tarjetas cada vez más largas, de una vocal a varias líneas de texto, con una flecha y el rótulo «De vocales a frases»; debajo, el icono de idiomas con el rótulo «En cinco lenguas». A la derecha, un lápiz con el rótulo «Primero, sin IA», una flecha y una burbuja de conversación con el rótulo «Luego, con IA».</media:description></media:content>
+  </item>
+  <item>
+    <title>TrazO, creada por FiQuiPedia, es un simulador de óptica que traza los rayos en lentes y espejos, y permite…</title>
+    <link>https://diarioiaeducativa.github.io/2026-12-09/breve-2.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-09/breve-2.html</guid>
+    <pubDate>Thu, 10 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Breves</category>
+    <description>TrazO, creada por FiQuiPedia, es un simulador de óptica que traza los rayos en lentes y espejos, y permite exportar el diagrama en SVG, un formato de dibujo.</description>
+  </item>
+  <item>
+    <title>Una aplicación de física de Bachillerato simula una onda que pasa de una cuerda a otra más densa, y el…</title>
+    <link>https://diarioiaeducativa.github.io/2026-12-09/breve-3.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-09/breve-3.html</guid>
+    <pubDate>Thu, 10 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Breves</category>
+    <description>Una aplicación de física de Bachillerato simula una onda que pasa de una cuerda a otra más densa, y el alumnado mide en ambas el período y comprueba que la frecuencia no cambia.</description>
+  </item>
+  <item>
     <title>Una web reúne por temas más de 200 aplicaciones gratuitas de Juan José de Haro</title>
     <link>https://diarioiaeducativa.github.io/2026-12-08/indice-aplicaciones-bilateria.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-08/indice-aplicaciones-bilateria.html</guid>
@@ -395,50 +438,6 @@
     <pubDate>Thu, 26 Nov 2026 06:00:00 +0000</pubDate>
     <category>Breves</category>
     <description>El acortador de enlaces ja.cat no cargaba el miércoles 25 por la mañana y, según se comentó en el grupo, la causa era una incidencia de su proveedor de DNS, Dinahosting. En el grupo se propuso una solución provisional que solo vale para el ordenador en que se aplica.</description>
-  </item>
-  <item>
-    <title>Mis Gastos anota gastos por categorías y los muestra en gráficas; se usa en Historia</title>
-    <link>https://diarioiaeducativa.github.io/2026-11-24/gestor-personal-de-gastos-mensuales.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-11-24/gestor-personal-de-gastos-mensuales.html</guid>
-    <pubDate>Wed, 25 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>Luis Villanueva Aizcorbe creó «Mis Gastos», una aplicación web en español para anotar gastos por categorías y ver totales diarios, mensuales y anuales. Según su autor, la usa en sus clases de Historia.</description>
-    <media:content url="https://diarioiaeducativa.github.io/capturas/2026-11-24-gestor-personal-de-gastos-mensuales.jpg" medium="image" type="image/png"><media:description>Aplicación «Mis Gastos»: cabecera azul y verde con el lema «Controla tu dinero y vivirás mejor», cuatro totales a cero euros y el formulario con fecha, categoría, cantidad y descripción.</media:description></media:content>
-  </item>
-  <item>
-    <title>Según se explicó en el grupo Vibe Coding Educativo, la guía de privacidad que clasifica con un semáforo…</title>
-    <link>https://diarioiaeducativa.github.io/2026-11-24/breve-2.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-11-24/breve-2.html</guid>
-    <pubDate>Wed, 25 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Breves</category>
-    <description>Según se explicó en el grupo Vibe Coding Educativo, la guía de privacidad que clasifica con un semáforo las herramientas analizadas por el INTEF (Instituto Nacional de Tecnologías Educativas y de Formación del Profesorado) ya no muestra las aplicaciones del repositorio del grupo, porque esa información está ahora en el propio repositorio. Antecedente: la guía, publicada como web con buscador.</description>
-  </item>
-  <item>
-    <title>Las orientaciones de privacidad del INTEF pasan del PDF a una web con buscador y filtros</title>
-    <link>https://diarioiaeducativa.github.io/2026-11-23/guia-privacidad-herramientas-intef.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-11-23/guia-privacidad-herramientas-intef.html</guid>
-    <pubDate>Tue, 24 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>La guía clasifica con un semáforo las 1.144 herramientas analizadas por el INTEF.</description>
-    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-11-23-guia-privacidad-herramientas-intef.svg" medium="image" type="image/svg+xml"><media:description>Un semáforo con tres luces: la roja, con el rótulo «No usar»; la ámbar, con «Con permiso del centro»; y la verde, con «Se puede usar». A la derecha, una lista con una lupa y el rótulo «1.144 herramientas».</media:description></media:content>
-  </item>
-  <item>
-    <title>Un comparador permite elegir qué chatbot gratuito conviene según lo que se necesite</title>
-    <link>https://diarioiaeducativa.github.io/2026-11-23/comparador-interactivo-de-chatbots-gratu.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-11-23/comparador-interactivo-de-chatbots-gratu.html</guid>
-    <pubDate>Tue, 24 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>Juan José de Haro creó una aplicación web en la que se marca la importancia de cada característica y se obtiene una clasificación personalizada de chatbots gratuitos.</description>
-    <media:content url="https://diarioiaeducativa.github.io/capturas/2026-11-23-comparador-interactivo-de-chatbots-gratu.jpg" medium="image" type="image/png"><media:description>Dos columnas: a la izquierda, deslizadores de importancia de cada característica; a la derecha, la clasificación de chatbots con porcentajes, encabezada por Qwen con el 91 %.</media:description></media:content>
-  </item>
-  <item>
-    <title>Una aplicación convierte respuestas habladas en informes de evaluación para las familias</title>
-    <link>https://diarioiaeducativa.github.io/2026-11-22/informes-a-viva-voz.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-11-22/informes-a-viva-voz.html</guid>
-    <pubDate>Mon, 23 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>«Informes a viva voz», de Ernesto Boixader, pide al docente que responda a tres o a siete preguntas sobre cada estudiante, y con esas respuestas la IA redacta el informe.</description>
-    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-11-22-informes-a-viva-voz.svg" medium="image" type="image/svg+xml"><media:description>Un micrófono rotulado «Voz», con el rótulo «3 o 7 preguntas», una flecha hacia un robot rotulado «IA redacta» y otra hacia un documento rotulado «Informe»; debajo, una persona con el rótulo «Docente revisa».</media:description></media:content>
   </item>
 </channel>
 </rss>

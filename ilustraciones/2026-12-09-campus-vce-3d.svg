@@ -1,0 +1,31 @@
+<svg class="ilu-d" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 340"><style>svg.ilu-d{background:var(--sec-tinte,#e2f1e8)}.ilu-d .t{stroke: var(--ilu-tinta,#16181d); fill: none; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round;}.ilu-d .a{stroke: var(--ilu-azul,#1d7547); fill: none; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round;}.ilu-d .r{stroke: var(--ilu-rojo,#c8202c); fill: none; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round;}.ilu-d .fa{fill: var(--ilu-relleno,#bfe0cc); stroke: none;}.ilu-d .ft{fill: var(--ilu-tinta,#16181d); stroke: none;}.ilu-d .fz{fill: var(--ilu-azul,#1d7547); stroke: none;}.ilu-d .sr{fill: #e0403a; stroke: none;}.ilu-d .sa{fill: #f2a516; stroke: none;}.ilu-d .sv{fill: #2fa84f; stroke: none;}.ilu-d .lbl{fill: var(--ilu-tinta,#16181d); font-family: 'Newsreader', Georgia, serif; font-style: italic; font-size: 18px;}.ilu-d .num{fill: var(--ilu-tinta,#16181d); font-family: 'Newsreader', Georgia, serif; font-size: 34px; font-weight: 600;}.ilu-d .num-tres{font-size: 38px; font-weight: 700;}.ilu-d .nom-chatgpt{fill: var(--c-herramientas,#1c3faa);}.ilu-d .nom-vce{fill: var(--c-comunidad,#1d7547);}.ilu-d .nom-edumedia{fill: var(--c-multimedia,#a8206f);}.ilu-d .total{fill: var(--ilu-tinta,#16181d); font-family: 'Newsreader', Georgia, serif; font-size: 60px; font-weight: 700;}.ilu-d g.li2{stroke-width: 1.25;}.ilu-d g.li3{stroke-width: 0.8333;}.ilu-d g.li4{stroke-width: 0.625;}</style>
+<path class="t" d="M40 125L100 85L160 125"/>
+<rect class="t" x="50" y="125" width="100" height="95"/>
+<rect class="t" x="85" y="170" width="30" height="50"/>
+<rect class="fa" x="60" y="138" width="22" height="22"/>
+<rect class="fa" x="118" y="138" width="22" height="22"/>
+<text class="lbl" x="100" y="250" text-anchor="middle">Edificio: tema</text>
+<path class="a" d="M170 160H210M202 152L210 160L202 168"/>
+<rect class="t" x="230" y="100" width="140" height="120"/>
+<rect class="fa t" x="245" y="118" width="50" height="40"/>
+<rect class="fa t" x="305" y="118" width="50" height="40"/>
+<circle class="ft" cx="270" cy="138" r="5"/>
+<path class="t" d="M318 148H342M318 136H334"/>
+<path class="t" d="M230 190H370"/>
+<text class="lbl" x="300" y="250" text-anchor="middle">Aula: apartado</text>
+<path class="a" d="M380 160H420M412 152L420 160L412 168"/>
+<path class="t" d="M500 105L485 85M500 105L515 85"/>
+<circle class="ft" cx="500" cy="80" r="5"/>
+<rect class="t" x="450" y="105" width="100" height="80"/>
+<rect class="fa" x="462" y="117" width="76" height="56"/>
+<path class="a" d="M475 135H525M475 150H505"/>
+<text class="a lbl" x="500" y="250" text-anchor="middle">Cuadro: aplicación</text>
+<line class="t" x1="40" y1="300" x2="560" y2="300"/>
+<circle class="fz t" cx="230" cy="276" r="7"/>
+<path class="t" d="M223 300Q223 285 230 285Q237 285 237 300"/>
+<circle class="fz t" cx="300" cy="276" r="7"/>
+<path class="t" d="M293 300Q293 285 300 285Q307 285 307 300"/>
+<circle class="fz t" cx="370" cy="276" r="7"/>
+<path class="t" d="M363 300Q363 285 370 285Q377 285 377 300"/>
+<text class="lbl" x="300" y="330" text-anchor="middle">Visitantes sin nombre</text>
+</svg>

@@ -1,0 +1,13 @@
+<svg class="ilu-d" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 340"><style>svg.ilu-d{background:var(--sec-tinte,#e6ebf8)}.ilu-d .t{stroke: var(--ilu-tinta,#16181d); fill: none; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round;}.ilu-d .a{stroke: var(--ilu-azul,#1c3faa); fill: none; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round;}.ilu-d .r{stroke: var(--ilu-rojo,#c8202c); fill: none; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round;}.ilu-d .fa{fill: var(--ilu-relleno,#c9d4f2); stroke: none;}.ilu-d .ft{fill: var(--ilu-tinta,#16181d); stroke: none;}.ilu-d .fz{fill: var(--ilu-azul,#1c3faa); stroke: none;}.ilu-d .sr{fill: #e0403a; stroke: none;}.ilu-d .sa{fill: #f2a516; stroke: none;}.ilu-d .sv{fill: #2fa84f; stroke: none;}.ilu-d .lbl{fill: var(--ilu-tinta,#16181d); font-family: 'Newsreader', Georgia, serif; font-style: italic; font-size: 18px;}.ilu-d .num{fill: var(--ilu-tinta,#16181d); font-family: 'Newsreader', Georgia, serif; font-size: 34px; font-weight: 600;}.ilu-d .num-tres{font-size: 38px; font-weight: 700;}.ilu-d .nom-chatgpt{fill: var(--c-herramientas,#1c3faa);}.ilu-d .nom-vce{fill: var(--c-comunidad,#1d7547);}.ilu-d .nom-edumedia{fill: var(--c-multimedia,#a8206f);}.ilu-d .total{fill: var(--ilu-tinta,#16181d); font-family: 'Newsreader', Georgia, serif; font-size: 60px; font-weight: 700;}.ilu-d g.li2{stroke-width: 1.25;}.ilu-d g.li3{stroke-width: 0.8333;}.ilu-d g.li4{stroke-width: 0.625;}</style>
+<g class="a li3" transform="translate(40 90) scale(3)"><!-- Lucide: eye (ISC) --><path d="M2.062 12.348a1 1 0 0 1 0-.696 10.75 10.75 0 0 1 19.876 0 1 1 0 0 1 0 .696 10.75 10.75 0 0 1-19.876 0"/><circle cx="12" cy="12" r="3"/></g>
+<text class="lbl" x="76" y="200" text-anchor="middle">La persona lee</text>
+<path class="t" d="M120 126H225M217 119L225 126L217 133"/>
+<rect class="fa t" x="240" y="60" width="120" height="150"/>
+<path class="t" d="M258 90H342M258 112H342M258 134H342M258 156H342M258 178H310"/>
+<path class="t" d="M375 126H455M447 119L455 126L447 133"/>
+<rect class="t" x="470" y="86" width="100" height="80"/>
+<path class="a" d="M485 106Q492 96 499 106T513 106T527 106T541 106T555 106M485 126Q492 116 499 126T513 126T527 126T541 126T555 126M485 146Q492 136 499 146T513 146T527 146"/>
+<text class="lbl" x="520" y="196" text-anchor="middle">Signos sin sentido</text>
+<path class="r" d="M520 215C520 270 300 275 300 224M293 234L300 224L307 234"/>
+<text class="r lbl" x="410" y="315" text-anchor="middle">Se descifra sin IA</text>
+</svg>

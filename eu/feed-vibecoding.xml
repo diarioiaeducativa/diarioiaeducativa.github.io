@@ -9,6 +9,33 @@
   <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Hezkuntzako AA Egunkaria · Vibe coding</title><link>https://diarioiaeducativa.github.io/eu/</link></image>
   <item>
+    <title>Vibe Coding Educativoren aplikazio-biltegiak 3D campus bat estreinatu du</title>
+    <link>https://diarioiaeducativa.github.io/eu/2026-12-09/campus-vce-3d.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/eu/2026-12-09/campus-vce-3d.html</guid>
+    <pubDate>Thu, 10 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>Campuseko eraikin bakoitza gai bat da eta gela bakoitza atal bat, irakasleen aplikazioak koadro gisa zintzilik daudela. Biltegiaren bertsio klasikoak erabilgarri jarraitzen du.</description>
+    <media:content url="https://diarioiaeducativa.github.io/eu/ilustraciones/2026-12-09-campus-vce-3d.svg" medium="image" type="image/svg+xml"><media:description>Hiru urratsetako eskema: eraikin bat «Eraikina: gaia» etiketarekin, bi koadro dituen gela bat «Gela: atala» etiketarekin, eta zintzilik dagoen koadro bat «Koadroa: aplikazioa» etiketarekin. Azpian, aurpegirik gabeko hiru irudi kale batean, «Izenik gabeko bisitariak» etiketarekin.</media:description></media:content>
+  </item>
+  <item>
+    <title>Aplikazio batek testu argumentatiboa sei urratsetan gidatzen du, eta ez du ikasleen ordez idazten</title>
+    <link>https://diarioiaeducativa.github.io/eu/2026-12-09/taller-texto-argumentativo.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/eu/2026-12-09/taller-texto-argumentativo.html</guid>
+    <pubDate>Thu, 10 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>Taller del texto argumentativo-k Batxilergoko ikasleak galderatik 200 eta 250 hitz arteko testu batera eramaten ditu. Bere AA tutoreak galderak egiten ditu, baina ez du idazten.</description>
+    <media:content url="https://diarioiaeducativa.github.io/eu/ilustraciones/2026-12-09-taller-texto-argumentativo.svg" medium="image" type="image/svg+xml"><media:description>Sei mailako eskailera bat, «200-250 hitz» etiketa duen testu-dokumentu batera igotzen dena. Gainean, galdera-ikurra duen elkarrizketa-globo bat, «Tutoreak galdetzen du» etiketarekin; eskaileraren azpian, «Sei urrats». Eskuinean, gorriz ezeztatutako arkatz bat, «Ez du idazten» etiketarekin.</media:description></media:content>
+  </item>
+  <item>
+    <title>Aula TIC-ek irakurtzen ikasteko joko bat eskaintzen du bost hizkuntzatan, eta AA erabiltzeko gida bat</title>
+    <link>https://diarioiaeducativa.github.io/eu/2026-12-09/leo-paso-a-paso-aula-tic.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/eu/2026-12-09/leo-paso-a-paso-aula-tic.html</guid>
+    <pubDate>Thu, 10 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>Leo paso a paso bokaletatik esaldietara doa, hiru letra-motatan. Webgune bereko beste orri batek AArentzako jarraibideak (prompts) proposatzen ditu, ikasleek AA ikasteko erabil dezaten eta ez kopiatzeko.</description>
+    <media:content url="https://diarioiaeducativa.github.io/eu/ilustraciones/2026-12-09-leo-paso-a-paso-aula-tic.svg" medium="image" type="image/svg+xml"><media:description>Ezkerrean, lau txartel, bakoitza aurrekoa baino luzeagoa, bokal batetik testu-lerro batzuetara, gezi batekin eta «Bokaletatik esaldietara» etiketarekin; azpian, hizkuntzen ikonoa, «Bost hizkuntzatan» etiketarekin. Eskuinean, arkatz bat «Lehenik, AArik gabe» etiketarekin, gezi bat eta elkarrizketa-globo bat «Gero, AArekin» etiketarekin.</media:description></media:content>
+  </item>
+  <item>
     <title>Web batek gaika biltzen ditu Juan José de Haroren 200 aplikazio doako baino gehiago</title>
     <link>https://diarioiaeducativa.github.io/eu/2026-12-08/indice-aplicaciones-bilateria.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/eu/2026-12-08/indice-aplicaciones-bilateria.html</guid>
@@ -428,33 +455,6 @@
     <category>Vibe coding</category>
     <description>Vibe Coding Educativoren Baliabideen biltegiak 25 baliabide gehitu ditu aste honetan: 13 hemen aurkezten dira eta beste 12k artikulua izan zuten jada.</description>
     <media:content url="https://diarioiaeducativa.github.io/capturas/2026-11-13-legis-cpmdem.jpg" medium="image" type="image/png"><media:description>Legis CPMDEM katalogoaren hasierako orria, bilatzaile batekin, indarraldi-iragazkiekin eta araudi-kategoriekin, eta dekretu eta aginduen lehen fitxekin.</media:description></media:content>
-  </item>
-  <item>
-    <title>Atlas en xogo, galegoz egindako mapa-jolas bat, EDUminden aplikazioetara gehitu da</title>
-    <link>https://diarioiaeducativa.github.io/eu/2026-11-13/atlas-en-xogo.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/eu/2026-11-13/atlas-en-xogo.html</guid>
-    <pubDate>Sat, 14 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>Galegoz egindako geografia interaktiboko aplikazio berri bat partekatu da Vibe Coding Educativo taldean. Jolas-moduen deskribapen osoa ezin izan da egiaztatu.</description>
-    <media:content url="https://diarioiaeducativa.github.io/eu/ilustraciones/2026-11-13-atlas-en-xogo.svg" medium="image" type="image/svg+xml"><media:description>Nabigatzaile-leiho bat mapa batekin eta «Atlas en xogo» errotuluarekin; haren ezkerrean, gehiago ikurra duen lupa bat, «Zooma» errotulukoa; eskuinean, «3D ikuspegia» errotuluko lurra-bola bat.</media:description></media:content>
-  </item>
-  <item>
-    <title>Relleu Obertek benetako mapa-zati bat ikasgelarako maketa 3D inprimagarri bihurtzen du</title>
-    <link>https://diarioiaeducativa.github.io/eu/2026-11-12/relleu-obert.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/eu/2026-11-12/relleu-obert.html</guid>
-    <pubDate>Fri, 13 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>Doako kode irekiko proiektu batek leku bat aukeratzeko, haren erliebea nabigatzailean sortzeko eta 3Dn inprimatzeko esportatzeko aukera ematen du.</description>
-    <media:content url="https://diarioiaeducativa.github.io/eu/ilustraciones/2026-11-12-relleu-obert.svg" medium="image" type="image/svg+xml"><media:description>Gezien bidez lotutako hiru urrats: «Mapa» errotuluko mapa bat, «Erliebea» errotuluko mendi bat eta «Maketa» errotuluko inprimagailu bat.</media:description></media:content>
-  </item>
-  <item>
-    <title>Reloj EDUmind-ek gelarako, taldeetarako eta ikasketa autonomorako tenporizadoreak biltzen ditu</title>
-    <link>https://diarioiaeducativa.github.io/eu/2026-11-12/reloj-edumind.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/eu/2026-11-12/reloj-edumind.html</guid>
-    <pubDate>Fri, 13 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>Luisek instalatzeko modukoa den web-aplikazio bat sortu du, hiru tenporizadore-moduduna, Haur Hezkuntzatik Lanbide Heziketara bitarteko ikasgelan denbora kudeatzeko pentsatua.</description>
-    <media:content url="https://diarioiaeducativa.github.io/capturas/2026-11-12-reloj-edumind.jpg" medium="image" type="image/png"><media:description>Reloj EDUmind-en hasierako orria, «Tiempos claros para aprender» izenburuarekin, etapa aukeratzeko botoiekin (Infantil, Primaria, ESO, Bachillerato, FP) eta hiru txartelekin: Aula, Grupos eta Autogestión.</media:description></media:content>
   </item>
 </channel>
 </rss>

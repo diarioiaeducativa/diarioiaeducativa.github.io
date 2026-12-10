@@ -9,6 +9,33 @@
   <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Diari d&#x27;IA Educativa · Vibe coding</title><link>https://diarioiaeducativa.github.io/ca/</link></image>
   <item>
+    <title>El repositori d&#x27;aplicacions de Vibe Coding Educativo estrena un campus en 3D</title>
+    <link>https://diarioiaeducativa.github.io/ca/2026-12-09/campus-vce-3d.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-09/campus-vce-3d.html</guid>
+    <pubDate>Thu, 10 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>Cada edifici del campus és un tema i cada aula un apartat, amb les aplicacions de docents penjades com a quadres. La versió clàssica del repositori continua disponible.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-12-09-campus-vce-3d.svg" medium="image" type="image/svg+xml"><media:description>Esquema en tres passos: un edifici amb el rètol «Edifici: tema», una sala amb dos quadres i el rètol «Aula: apartat», i un quadre penjat amb el rètol «Quadre: aplicació». A sota, tres figures sense cara en un carrer, amb el rètol «Visitants sense nom».</media:description></media:content>
+  </item>
+  <item>
+    <title>Una aplicació guia en sis passos el text argumentatiu i no escriu per l&#x27;alumnat</title>
+    <link>https://diarioiaeducativa.github.io/ca/2026-12-09/taller-texto-argumentativo.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-09/taller-texto-argumentativo.html</guid>
+    <pubDate>Thu, 10 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>El Taller del texto argumentativo porta l&#x27;alumnat de batxillerat des de la pregunta fins a un text de 200 a 250 paraules. El seu tutor d&#x27;IA fa preguntes, però no redacta.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-12-09-taller-texto-argumentativo.svg" medium="image" type="image/svg+xml"><media:description>Una escala de sis graons que puja fins a un document de text amb el rètol «200 a 250 paraules». Sobre la escala, un globus de conversa amb un interrogant i el rètol «El tutor pregunta»; sota la escala, «Sis passos». A la dreta, un llapis ratllat en vermell amb el rètol «No redacta».</media:description></media:content>
+  </item>
+  <item>
+    <title>Aula TIC ofereix un joc per aprendre a llegir en cinc llengües i una guia d&#x27;ús de la IA</title>
+    <link>https://diarioiaeducativa.github.io/ca/2026-12-09/leo-paso-a-paso-aula-tic.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-09/leo-paso-a-paso-aula-tic.html</guid>
+    <pubDate>Thu, 10 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>Leo paso a paso va de les vocals a les frases en tres tipus de lletra. Una altra pàgina del mateix web proposa indicacions (prompts) perquè l&#x27;alumnat faci servir la IA per aprendre i no per copiar.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-12-09-leo-paso-a-paso-aula-tic.svg" medium="image" type="image/svg+xml"><media:description>A l&#x27;esquerra, quatre targetes cada cop més llargues, d&#x27;una vocal a diverses línies de text, amb una fletxa i el rètol «De vocals a frases»; a sota, la icona d&#x27;idiomes amb el rètol «En cinc llengües». A la dreta, un llapis amb el rètol «Primer, sense IA», una fletxa i un globus de conversa amb el rètol «Després, amb IA».</media:description></media:content>
+  </item>
+  <item>
     <title>Un web reuneix per temes més de 200 aplicacions gratuïtes de Juan José de Haro</title>
     <link>https://diarioiaeducativa.github.io/ca/2026-12-08/indice-aplicaciones-bilateria.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-08/indice-aplicaciones-bilateria.html</guid>
@@ -428,33 +455,6 @@
     <category>Vibe coding</category>
     <description>El Repositori de recursos de Vibe Coding Educativo suma aquesta setmana 25 recursos: 13 es presenten aquí i 12 ja van tenir el seu article.</description>
     <media:content url="https://diarioiaeducativa.github.io/capturas/2026-11-13-legis-cpmdem.jpg" medium="image" type="image/png"><media:description>Portada del catàleg Legis CPMDEM amb un cercador, filtres de vigència i categories de normativa, i les primeres fitxes de decrets i ordres.</media:description></media:content>
-  </item>
-  <item>
-    <title>Atlas en xogo, un joc de mapes en gallec, se suma a les aplicacions d&#x27;EDUmind</title>
-    <link>https://diarioiaeducativa.github.io/ca/2026-11-13/atlas-en-xogo.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-11-13/atlas-en-xogo.html</guid>
-    <pubDate>Sat, 14 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>Una nova aplicació de geografia interactiva en gallec s&#x27;ha compartit a Vibe Coding Educativo. La descripció completa dels seus modes de joc no s&#x27;ha pogut comprovar.</description>
-    <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-11-13-atlas-en-xogo.svg" medium="image" type="image/svg+xml"><media:description>Una finestra de navegador amb un mapa i el rètol «Atlas en xogo»; a l&#x27;esquerra, una lupa amb un més, rotulada «Zoom»; a la dreta, un globus terraqüi amb el rètol «Vista 3D».</media:description></media:content>
-  </item>
-  <item>
-    <title>Relleu Obert converteix un tros de mapa real en una maqueta 3D imprimible per a l&#x27;aula</title>
-    <link>https://diarioiaeducativa.github.io/ca/2026-11-12/relleu-obert.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-11-12/relleu-obert.html</guid>
-    <pubDate>Fri, 13 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>Un projecte gratuït i de codi obert permet triar un lloc, generar-ne el relleu al navegador i exportar-lo per imprimir-lo en 3D.</description>
-    <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-11-12-relleu-obert.svg" medium="image" type="image/svg+xml"><media:description>Tres passos units per fletxes: un mapa rotulat «Mapa», una muntanya rotulada «Relleu» i una impressora rotulada «Maqueta».</media:description></media:content>
-  </item>
-  <item>
-    <title>Reloj EDUmind reuneix temporitzadors per a l&#x27;aula, els grups i l&#x27;estudi autònom</title>
-    <link>https://diarioiaeducativa.github.io/ca/2026-11-12/reloj-edumind.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-11-12/reloj-edumind.html</guid>
-    <pubDate>Fri, 13 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>Luis ha creat una aplicació web instal·lable amb tres modes de temporitzador, pensada per gestionar el temps a classe, d&#x27;Infantil a Formació Professional.</description>
-    <media:content url="https://diarioiaeducativa.github.io/capturas/2026-11-12-reloj-edumind.jpg" medium="image" type="image/png"><media:description>Portada de Reloj EDUmind amb el títol «Tiempos claros para aprender», botons per triar l&#x27;etapa (Infantil, Primaria, ESO, Bachillerato, FP) i tres targetes: Aula, Grupos i Autogestión.</media:description></media:content>
   </item>
 </channel>
 </rss>

@@ -1,31 +1,31 @@
 {
- "numero": 38,
- "sale": "2026-12-09",
+ "numero": 39,
+ "sale": "2026-12-10",
  "idiomas": {
   "es": {
    "url": "https://diarioiaeducativa.github.io/",
    "titulo": "Diario de IA Educativa",
-   "titular": "El estreno de una película hecha entera con IA reabre el debate sobre premios y créditos"
+   "titular": "El repositorio de aplicaciones de Vibe Coding Educativo estrena un campus en 3D"
   },
   "ca": {
    "url": "https://diarioiaeducativa.github.io/ca/",
    "titulo": "Diari d'IA Educativa",
-   "titular": "L'estrena d'una pel·lícula feta sencera amb IA reobre el debat sobre premis i crèdits"
+   "titular": "El repositori d'aplicacions de Vibe Coding Educativo estrena un campus en 3D"
   },
   "gl": {
    "url": "https://diarioiaeducativa.github.io/gl/",
    "titulo": "Diario de IA Educativa",
-   "titular": "A estrea dunha película feita enteira con IA reabre o debate sobre premios e créditos"
+   "titular": "O repositorio de aplicacións de Vibe Coding Educativo estrea un campus en 3D"
   },
   "eu": {
    "url": "https://diarioiaeducativa.github.io/eu/",
    "titulo": "Hezkuntzako AA Egunkaria",
-   "titular": "AArekin osorik egindako film baten estreinaldiak sarien eta kredituen eztabaida berriro piztu du"
+   "titular": "Vibe Coding Educativoren aplikazio-biltegiak 3D campus bat estreinatu du"
   },
   "en": {
    "url": "https://diarioiaeducativa.github.io/en/",
    "titulo": "Educational AI Daily",
-   "titular": "The release of a film made entirely with AI reopens the debate over awards and credits"
+   "titular": "The Vibe Coding Educativo app repository launches a 3D campus"
   }
  }
 }
