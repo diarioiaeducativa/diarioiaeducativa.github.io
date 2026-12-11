@@ -9,6 +9,15 @@
   <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Educational AI Daily · EduMedia-IAG</title><link>https://diarioiaeducativa.github.io/en/</link></image>
   <item>
+    <title>Canva introduces Cora, a single AI assistant for creating editable designs</title>
+    <link>https://diarioiaeducativa.github.io/en/2026-12-10/canva-cora-asistente.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-10/canva-cora-asistente.html</guid>
+    <pubDate>Fri, 11 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Multimedia</category>
+    <description>Canva, the online design platform, is replacing several AI tools with a single assistant. It has not been confirmed whether it will come to the education version.</description>
+    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-12-10-canva-cora-asistente.svg" medium="image" type="image/svg+xml"><media:description>Several loose shapes lead to some AI sparkles, and these to a design template. Labels: “Several tools”, “One assistant: Cora” and “Editable designs”.</media:description></media:content>
+  </item>
+  <item>
     <title>HappyWan, Alibaba’s video model, makes 45-second clips with audio in Dreamina</title>
     <link>https://diarioiaeducativa.github.io/en/2026-12-09/happywan-dreamina-video.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-09/happywan-dreamina-video.html</guid>
@@ -439,14 +448,6 @@
     <category>Multimedia</category>
     <description>The new version of Google’s video model extends clip length and allows clips to be refined over several turns. The announcement was shared in EduMedia-IAG.</description>
     <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-11-05-gemini-omni-1-2-flash.svg" medium="image" type="image/svg+xml"><media:description>Two bars compare duration: “Omni 1.1: 10 s” and, longer, “Omni 1.2: 15 s”. Below, three video cameras joined by arrows labelled “Turn by turn” show the clip being refined step by step, and a tag labelled “SynthID” marks the output.</media:description></media:content>
-  </item>
-  <item>
-    <title>OpenAI unveiled Images 2.6, which, according to its announcement, speeds up image generation, allows GIFs…</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-11-05/breve-2.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-11-05/breve-2.html</guid>
-    <pubDate>Fri, 06 Nov 2026 06:00:00 +0000</pubDate>
-    <category>In brief</category>
-    <description>OpenAI unveiled Images 2.6, which, according to its announcement, speeds up image generation, allows GIFs to be created in ChatGPT and improves editing. It was shared in EduMedia-IAG; OpenAI’s page would not load, so the official description was read from its preview.</description>
   </item>
 </channel>
 </rss>

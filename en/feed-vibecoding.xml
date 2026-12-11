@@ -9,6 +9,15 @@
   <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Educational AI Daily · Vibe coding</title><link>https://diarioiaeducativa.github.io/en/</link></image>
   <item>
+    <title>Roblox begins rolling out Build, which creates games from text, in the United States</title>
+    <link>https://diarioiaeducativa.github.io/en/2026-12-10/roblox-build-ia-juegos.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-10/roblox-build-ia-juegos.html</guid>
+    <pubDate>Fri, 11 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>The Roblox platform’s tool generates simple games from a phone without any programming knowledge. In the Vibe Coding Educativo group, people pointed out that it reaches primary-school pupils.</description>
+    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-12-10-roblox-build-ia-juegos.svg" medium="image" type="image/svg+xml"><media:description>A speech bubble, some AI sparkles and a game controller, joined by arrows. Labels: “Describe your idea”, “Build creates it” and “A game to share”.</media:description></media:content>
+  </item>
+  <item>
     <title>The Vibe Coding Educativo app repository launches a 3D campus</title>
     <link>https://diarioiaeducativa.github.io/en/2026-12-09/campus-vce-3d.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-09/campus-vce-3d.html</guid>
@@ -446,15 +455,6 @@
     <category>Vibe coding</category>
     <description>The Eco-Duel Card Generator, created by David Cordones, offers a form for composing cards with data on animals and plants, with one collection per school year, from the first year of primary to the second year of Bachillerato.</description>
     <media:content url="https://diarioiaeducativa.github.io/capturas/2026-11-14-generador-de-cromos-para-gamificacion-ed.jpg" medium="image" type="image/png"><media:description>Card editor with the form on the left and, on the right, a fauna card called Senglar with size 7, level 3 and speed 5, and the buttons Descarregar and Copiar above it.</media:description></media:content>
-  </item>
-  <item>
-    <title>Conservatoire regulations, indicators and classroom games, new in the repository</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-11-13/semana-del-repositorio.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-11-13/semana-del-repositorio.html</guid>
-    <pubDate>Sat, 14 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>The Vibe Coding Educativo resource repository adds 25 resources this week: 13 are presented here and 12 have already had their own article.</description>
-    <media:content url="https://diarioiaeducativa.github.io/capturas/2026-11-13-legis-cpmdem.jpg" medium="image" type="image/png"><media:description>Home page of the Legis CPMDEM catalogue with a search box, filters for validity and categories of regulation, and the first entries for decrees and orders.</media:description></media:content>
   </item>
 </channel>
 </rss>

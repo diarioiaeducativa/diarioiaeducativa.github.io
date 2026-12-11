@@ -9,6 +9,15 @@
   <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Diari d&#x27;IA Educativa · EduMedia-IAG</title><link>https://diarioiaeducativa.github.io/ca/</link></image>
   <item>
+    <title>Canva presenta Cora, un sol assistent d&#x27;IA per crear dissenys editables</title>
+    <link>https://diarioiaeducativa.github.io/ca/2026-12-10/canva-cora-asistente.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-10/canva-cora-asistente.html</guid>
+    <pubDate>Fri, 11 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Multimèdia</category>
+    <description>Canva, la plataforma de disseny en línia, substitueix diverses eines d&#x27;IA per un sol assistent. No s&#x27;ha confirmat si arriba a la versió per a centres educatius.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-12-10-canva-cora-asistente.svg" medium="image" type="image/svg+xml"><media:description>Diverses formes soltes porten a unes guspires d&#x27;IA i aquestes a una plantilla de disseny. Rètols: «Diverses eines», «Un assistent: Cora» i «Dissenys editables».</media:description></media:content>
+  </item>
+  <item>
     <title>HappyWan, model de vídeo d&#x27;Alibaba, fa clips de 45 segons amb àudio a Dreamina</title>
     <link>https://diarioiaeducativa.github.io/ca/2026-12-09/happywan-dreamina-video.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-09/happywan-dreamina-video.html</guid>
@@ -439,14 +448,6 @@
     <category>Multimèdia</category>
     <description>La nova versió del model de vídeo de Google amplia la durada dels clips i permet refinar-los en diversos torns. A EduMedia-IAG es va compartir l&#x27;anunci.</description>
     <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-11-05-gemini-omni-1-2-flash.svg" medium="image" type="image/svg+xml"><media:description>Dues barres comparen la durada: «Omni 1.1: 10 s» i, més llarga, «Omni 1.2: 15 s». A sota, tres càmeres de vídeo unides per fletxes amb el rètol «Torn a torn» mostren el clip refinat pas a pas, i una etiqueta amb el rètol «SynthID» marca la sortida.</media:description></media:content>
-  </item>
-  <item>
-    <title>OpenAI va presentar Images 2.6, que segons el seu anunci accelera la generació d&#x27;imatges, permet crear GIF…</title>
-    <link>https://diarioiaeducativa.github.io/ca/2026-11-05/breve-2.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-11-05/breve-2.html</guid>
-    <pubDate>Fri, 06 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Breus</category>
-    <description>OpenAI va presentar Images 2.6, que segons el seu anunci accelera la generació d&#x27;imatges, permet crear GIF a ChatGPT i millora l&#x27;edició. Es va compartir a EduMedia-IAG; la pàgina d&#x27;OpenAI no va carregar i la descripció oficial es va llegir en la seva vista prèvia.</description>
   </item>
 </channel>
 </rss>

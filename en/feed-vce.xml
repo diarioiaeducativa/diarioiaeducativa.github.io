@@ -9,6 +9,15 @@
   <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Educational AI Daily · Vibe Coding Educativo</title><link>https://diarioiaeducativa.github.io/en/</link></image>
   <item>
+    <title>Roblox begins rolling out Build, which creates games from text, in the United States</title>
+    <link>https://diarioiaeducativa.github.io/en/2026-12-10/roblox-build-ia-juegos.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-10/roblox-build-ia-juegos.html</guid>
+    <pubDate>Fri, 11 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>The Roblox platform’s tool generates simple games from a phone without any programming knowledge. In the Vibe Coding Educativo group, people pointed out that it reaches primary-school pupils.</description>
+    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-12-10-roblox-build-ia-juegos.svg" medium="image" type="image/svg+xml"><media:description>A speech bubble, some AI sparkles and a game controller, joined by arrows. Labels: “Describe your idea”, “Build creates it” and “A game to share”.</media:description></media:content>
+  </item>
+  <item>
     <title>The Vibe Coding Educativo app repository launches a 3D campus</title>
     <link>https://diarioiaeducativa.github.io/en/2026-12-09/campus-vce-3d.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-09/campus-vce-3d.html</guid>
@@ -430,14 +439,6 @@
     <category>Vibe coding</category>
     <description>Transcribe turns recordings into text and subtitles with the Whisper model, inside the browser and without sending anything to third parties. It was created by Juan José de Haro.</description>
     <media:content url="https://diarioiaeducativa.github.io/capturas/2026-11-25-transcribe-herramienta-local-de-transcri.jpg" medium="image" type="image/png"><media:description>The Transcribe page with buttons to select audio or video and to import SRT or VTT files, the Whisper model selector, the transcription status and the box for the extracted text.</media:description></media:content>
-  </item>
-  <item>
-    <title>The ja.cat link shortener failed to load on the morning of Wednesday 25th and, according to a comment in…</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-11-25/breve-1.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-11-25/breve-1.html</guid>
-    <pubDate>Thu, 26 Nov 2026 06:00:00 +0000</pubDate>
-    <category>In brief</category>
-    <description>The ja.cat link shortener failed to load on the morning of Wednesday 25th and, according to a comment in the group, the cause was an incident at its DNS provider, Dinahosting. A temporary workaround was suggested in the group, but it only works on the computer where it is applied.</description>
   </item>
 </channel>
 </rss>

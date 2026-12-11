@@ -9,6 +9,15 @@
   <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Hezkuntzako AA Egunkaria · Vibe Coding Educativo</title><link>https://diarioiaeducativa.github.io/eu/</link></image>
   <item>
+    <title>Robloxek Estatu Batuetan eskaintzen hasi da Build, testu batetik jokoak sortzen dituena</title>
+    <link>https://diarioiaeducativa.github.io/eu/2026-12-10/roblox-build-ia-juegos.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/eu/2026-12-10/roblox-build-ia-juegos.html</guid>
+    <pubDate>Fri, 11 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>Roblox plataformaren tresnak joko errazak sortzen ditu mugikorretik, programatzen jakin gabe. Vibe Coding Educativo taldean lehen hezkuntzako ikasleengana iristen dela adierazi zen.</description>
+    <media:content url="https://diarioiaeducativa.github.io/eu/ilustraciones/2026-12-10-roblox-build-ia-juegos.svg" medium="image" type="image/svg+xml"><media:description>Testu-globo bat, AA txinpartak eta joko-mando bat, geziz lotuak. Etiketak: «Ideia azaltzen duzu», «Buildek sortzen du» eta «Partekatzeko jokoa».</media:description></media:content>
+  </item>
+  <item>
     <title>Vibe Coding Educativoren aplikazio-biltegiak 3D campus bat estreinatu du</title>
     <link>https://diarioiaeducativa.github.io/eu/2026-12-09/campus-vce-3d.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/eu/2026-12-09/campus-vce-3d.html</guid>
@@ -430,14 +439,6 @@
     <category>Vibe coding</category>
     <description>Transcribe-k grabazioak testu eta azpititulu bihurtzen ditu Whisper ereduarekin, nabigatzailearen barruan eta hirugarrenei ezer bidali gabe. Juan José de Harok sortu du.</description>
     <media:content url="https://diarioiaeducativa.github.io/capturas/2026-11-25-transcribe-herramienta-local-de-transcri.jpg" medium="image" type="image/png"><media:description>Transcribe orria: audioa edo bideoa hautatzeko eta SRT edo VTT inportatzeko botoiak, Whisper ereduaren hautatzailea, transkripzioaren egoera eta ateratako testuaren koadroa.</media:description></media:content>
-  </item>
-  <item>
-    <title>ja.cat lotura-laburtzailea ez zen kargatzen azaroaren 25eko asteazkenean goizean, eta, taldean komentatu…</title>
-    <link>https://diarioiaeducativa.github.io/eu/2026-11-25/breve-1.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/eu/2026-11-25/breve-1.html</guid>
-    <pubDate>Thu, 26 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Laburrak</category>
-    <description>ja.cat lotura-laburtzailea ez zen kargatzen azaroaren 25eko asteazkenean goizean, eta, taldean komentatu zenez, arrazoia bere DNS hornitzaileak, Dinahostingek, izandako gorabehera bat zen. Taldean behin-behineko konponbide bat proposatu zen, aplikatzen den ordenagailuan soilik balio duena.</description>
   </item>
 </channel>
 </rss>

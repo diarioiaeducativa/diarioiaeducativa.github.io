@@ -1,31 +1,31 @@
 {
- "numero": 39,
- "sale": "2026-12-10",
+ "numero": 40,
+ "sale": "2026-12-11",
  "idiomas": {
   "es": {
    "url": "https://diarioiaeducativa.github.io/",
    "titulo": "Diario de IA Educativa",
-   "titular": "El repositorio de aplicaciones de Vibe Coding Educativo estrena un campus en 3D"
+   "titular": "Nueva York publica la encuesta que influyó en vetar la IA al alumnado hasta 8.º curso"
   },
   "ca": {
    "url": "https://diarioiaeducativa.github.io/ca/",
    "titulo": "Diari d'IA Educativa",
-   "titular": "El repositori d'aplicacions de Vibe Coding Educativo estrena un campus en 3D"
+   "titular": "Nova York publica l'enquesta que va influir a vetar la IA a l'alumnat fins a 8è curs"
   },
   "gl": {
    "url": "https://diarioiaeducativa.github.io/gl/",
    "titulo": "Diario de IA Educativa",
-   "titular": "O repositorio de aplicacións de Vibe Coding Educativo estrea un campus en 3D"
+   "titular": "Nova York publica a enquisa que influíu en vetar a IA ao alumnado ata 8.º curso"
   },
   "eu": {
    "url": "https://diarioiaeducativa.github.io/eu/",
    "titulo": "Hezkuntzako AA Egunkaria",
-   "titular": "Vibe Coding Educativoren aplikazio-biltegiak 3D campus bat estreinatu du"
+   "titular": "New Yorkek AA ikasleei 8. mailara arte debekatzeko erabakian eragin zuen inkesta argitaratu du"
   },
   "en": {
    "url": "https://diarioiaeducativa.github.io/en/",
    "titulo": "Educational AI Daily",
-   "titular": "The Vibe Coding Educativo app repository launches a 3D campus"
+   "titular": "New York publishes the survey that helped shape its ban on AI for students up to 8th grade"
   }
  }
 }
