@@ -9,6 +9,15 @@
   <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Educational AI Daily · Vibe Coding Educativo</title><link>https://diarioiaeducativa.github.io/en/</link></image>
   <item>
+    <title>Google Drive now shows HTML files as web pages, without opening the code</title>
+    <link>https://diarioiaeducativa.github.io/en/2026-12-11/drive-previsualiza-html.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-11/drive-previsualiza-html.html</guid>
+    <pubDate>Sat, 12 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>Teachers who store AI-made web pages in Drive can see them running with one click. Google began rolling it out on 8 December and it takes up to 15 days to reach all accounts.</description>
+    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-12-11-drive-previsualiza-html.svg" medium="image" type="image/svg+xml"><media:description>A document with code labelled “HTML file”, a blue arrow labelled “One click” and a browser window labelled “Page up and running”.</media:description></media:content>
+  </item>
+  <item>
     <title>Roblox begins rolling out Build, which creates games from text, in the United States</title>
     <link>https://diarioiaeducativa.github.io/en/2026-12-10/roblox-build-ia-juegos.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-10/roblox-build-ia-juegos.html</guid>
@@ -430,15 +439,6 @@
     <category>Vibe coding</category>
     <description>Version 4.0 of Juan José de Haro’s guide explains that the educational exception in copyright law does not cover what is published on an open website.</description>
     <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-11-25-vibe-responsable-4.svg" medium="image" type="image/svg+xml"><media:description>Two shelves of images. On the left, a closed shelf with a padlock labelled “Closed classroom”. On the right, an open shelf with a verification badge labelled “Known licence”. Between them, an arrow labelled “Open”.</media:description></media:content>
-  </item>
-  <item>
-    <title>Transcribe audio and video and create subtitles without the file leaving your computer</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-11-25/transcribe-herramienta-local-de-transcri.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-11-25/transcribe-herramienta-local-de-transcri.html</guid>
-    <pubDate>Thu, 26 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>Transcribe turns recordings into text and subtitles with the Whisper model, inside the browser and without sending anything to third parties. It was created by Juan José de Haro.</description>
-    <media:content url="https://diarioiaeducativa.github.io/capturas/2026-11-25-transcribe-herramienta-local-de-transcri.jpg" medium="image" type="image/png"><media:description>The Transcribe page with buttons to select audio or video and to import SRT or VTT files, the Whisper model selector, the transcription status and the box for the extracted text.</media:description></media:content>
   </item>
 </channel>
 </rss>

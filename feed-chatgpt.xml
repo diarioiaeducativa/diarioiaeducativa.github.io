@@ -9,6 +9,51 @@
   <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Diario de IA Educativa · ChatGPT-IA-edu</title><link>https://diarioiaeducativa.github.io/</link></image>
   <item>
+    <title>OpenAI ha retirado los GPT personalizados y los sustituye por plugins</title>
+    <link>https://diarioiaeducativa.github.io/2026-12-11/gpt-personalizados-retirada.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-11/gpt-personalizados-retirada.html</guid>
+    <pubDate>Sat, 12 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Herramientas</category>
+    <description>Los asistentes que el profesorado creó dentro de ChatGPT ya no se pueden usar desde el 11 de diciembre, salvo en algunos espacios de empresa. OpenAI ofrece migrarlos a plugins, pero parte de su configuración no se traslada.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-12-11-gpt-personalizados-retirada.svg" medium="image" type="image/svg+xml"><media:description>Esquema: a la izquierda un asistente con el rótulo «GPT personalizado»; una flecha azul lleva a la derecha, a un icono de capas con el rótulo «Plugin»; bajo la flecha, tres formas rojas con el rótulo «Se quedan atrás».</media:description></media:content>
+  </item>
+  <item>
+    <title>Jisc compara las funciones de ChatGPT, Copilot, Claude, Gemini y Grok y su uso educativo</title>
+    <link>https://diarioiaeducativa.github.io/2026-12-11/jisc-comparativa-asistentes.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-11/jisc-comparativa-asistentes.html</guid>
+    <pubDate>Sat, 12 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Herramientas</category>
+    <description>El centro británico de IA de Jisc, una organización de tecnología para la educación, concluye que los cinco asistentes se parecen cada vez más y han pasado de ser chatbots a plataformas de trabajo.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-12-11-jisc-comparativa-asistentes.svg" medium="image" type="image/svg+xml"><media:description>Cinco círculos en columna con el rótulo «Cinco asistentes» y una flecha que lleva a una ventana de aplicación con el rótulo «Suite de trabajo».</media:description></media:content>
+  </item>
+  <item>
+    <title>Cataluña explica cómo acompañar el Trabajo de Investigación de bachillerato con IA: cuaderno, declaración de uso y defensa oral</title>
+    <link>https://diarioiaeducativa.github.io/2026-12-11/cat-treball-recerca-ia.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-11/cat-treball-recerca-ia.html</guid>
+    <pubDate>Sat, 12 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Biblioteca</category>
+    <description>El Departament d’Educació i Formació Professional publica en octubre de 2026 orientaciones para tutores y centros. Piden que el uso de la IA quede documentado y que la evaluación se desplace del texto final al proceso y a la defensa.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-12-11-cat-treball-recerca-ia.svg" medium="image" type="image/svg+xml"><media:description>Una escalera de cinco peldaños con una flecha ascendente, rotulada «Cinco etapas»; a su derecha un cuaderno, «Cuaderno de uso», una flecha y un grupo de personas, «Defensa oral».</media:description></media:content>
+  </item>
+  <item>
+    <title>La UNESCO ordena en doce bloques lo que el alumnado debería aprender sobre IA, de comprender a crear</title>
+    <link>https://diarioiaeducativa.github.io/2026-12-11/unesco-marco-competencias-estudiantes-ia.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-11/unesco-marco-competencias-estudiantes-ia.html</guid>
+    <pubDate>Sat, 12 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Biblioteca</category>
+    <description>El marco de competencias para estudiantes cruza cuatro ámbitos con tres niveles de dominio y propone cómo adaptarlo a un currículo, un centro o un grupo. La edición en castellano es de 2025.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-12-11-unesco-marco-competencias-estudiantes-ia.svg" medium="image" type="image/svg+xml"><media:description>Una cuadrícula de doce casillas, cuatro filas bajo la llave «4 ámbitos» y tres columnas, con una casilla central resaltada y una flecha de izquierda a derecha debajo; las columnas se rotulan «Comprender», «Aplicar» y «Crear».</media:description></media:content>
+  </item>
+  <item>
+    <title>Euria, la IA suiza que se decía ética, suma Apertus, un modelo abierto suizo</title>
+    <link>https://diarioiaeducativa.github.io/2026-12-11/euria-ia-suiza-apertus.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-11/euria-ia-suiza-apertus.html</guid>
+    <pubDate>Sat, 12 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Hace un año</category>
+    <description>En diciembre de 2025, una empresa suiza estrenaba un asistente gratuito que prometía privacidad y calentar viviendas, y se dudaba de que una IA ética pudiera competir. Un año después, el asistente deja elegir un modelo abierto de universidades suizas.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-12-11-euria-ia-suiza-apertus.svg" medium="image" type="image/svg+xml"><media:description>Díptico. A la izquierda, «Dic. 2025»: el asistente «Euria», un robot de charla, solo. A la derecha, «Hoy»: el mismo asistente «Euria» con una flecha azul hacia un chip, «Apertus», el modelo abierto suizo que ahora se puede elegir.</media:description></media:content>
+  </item>
+  <item>
     <title>Nueva York publica la encuesta que influyó en vetar la IA al alumnado hasta 8.º curso</title>
     <link>https://diarioiaeducativa.github.io/2026-12-10/nueva-york-encuesta-ia.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-10/nueva-york-encuesta-ia.html</guid>
@@ -404,49 +449,6 @@
     <category>Hace un año</category>
     <description>En noviembre de 2025 sorprendía que Google dejara quitar a algunos suscriptores la marca que señala sus imágenes como generadas con IA. Desde agosto de 2026, casi cualquier usuario puede apagarla; la marca invisible se queda.</description>
     <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-11-25-gemini-marca-agua-visible-ajuste.svg" medium="image" type="image/svg+xml"><media:description>Díptico de dos imágenes iguales. A la izquierda, «Nov. 2025»: una imagen con una estrella visible en la esquina y un candado, con el rótulo «Solo Ultra». A la derecha, «Hoy»: la misma imagen con la estrella tachada en azul y un interruptor activado, con el rótulo «Un ajuste».</media:description></media:content>
-  </item>
-  <item>
-    <title>Microsoft lleva a España Elevate for Educators, formación en IA para docentes</title>
-    <link>https://diarioiaeducativa.github.io/2026-11-24/microsoft-elevate-educators.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-11-24/microsoft-elevate-educators.html</guid>
-    <pubDate>Wed, 25 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Instituciones y empresas</category>
-    <description>La plataforma reúne cursos, seminarios en directo y una comunidad de docentes, con tres niveles de reconocimiento para el profesorado y otros tres para los centros.</description>
-    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-11-24-microsoft-elevate-educators.svg" medium="image" type="image/svg+xml"><media:description>Dos escaleras de tres peldaños, una rotulada «Profesorado» y otra «Centros», cuyas flechas llevan a un grupo de personas rotulado «Comunidad docente».</media:description></media:content>
-  </item>
-  <item>
-    <title>Navarra prevé usar IA en la inspección educativa sin precisar qué programas ni qué datos</title>
-    <link>https://diarioiaeducativa.github.io/2026-11-24/navarra-inspeccion-ia.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-11-24/navarra-inspeccion-ia.html</guid>
-    <pubDate>Wed, 25 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Instituciones y empresas</category>
-    <description>El plan de actuación de la inspección para el curso 2026-2027 incluye la IA como apoyo, pero no concreta herramientas ni garantías sobre los datos, según OKDIARIO.</description>
-    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-11-24-navarra-inspeccion-ia.svg" medium="image" type="image/svg+xml"><media:description>Un documento con lupa rotulado «Inspección» apunta a una caja cerrada con un interrogante, rotulada «IA como apoyo» y «Sin precisar», y de ella sale una flecha hacia una lupa con una marca de verificación, rotulada «Revisión humana».</media:description></media:content>
-  </item>
-  <item>
-    <title>FLUX.2 solo hacía imágenes; un año después, su sucesor genera también vídeo con sonido</title>
-    <link>https://diarioiaeducativa.github.io/2026-11-24/flux-2-flux-3-video-sonido.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-11-24/flux-2-flux-3-video-sonido.html</guid>
-    <pubDate>Wed, 25 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Hace un año</category>
-    <description>En noviembre de 2025, Black Forest Labs estrenaba FLUX.2, un modelo de imágenes que se podía descargar. En julio de 2026 presentó FLUX 3, que aprende a la vez de imágenes, vídeo y audio.</description>
-    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-11-24-flux-2-flux-3-video-sonido.svg" medium="image" type="image/svg+xml"><media:description>Díptico partido por una línea vertical. A la izquierda, con el rótulo «Nov. 2025», un icono de imagen con el rótulo «Imagen». A la derecha, con el rótulo «Hoy», el mismo icono de imagen y, destacados en azul, un icono de cámara de vídeo con el rótulo «Vídeo» y un icono de altavoz con el rótulo «Sonido».</media:description></media:content>
-  </item>
-  <item>
-    <title>Gemini ya muestra a un usuario la opción para desactivar el uso de sus conversaciones para entrenar los…</title>
-    <link>https://diarioiaeducativa.github.io/2026-11-24/breve-3.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-11-24/breve-3.html</guid>
-    <pubDate>Wed, 25 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Breves</category>
-    <description>Gemini ya muestra a un usuario la opción para desactivar el uso de sus conversaciones para entrenar los modelos de Google, según una captura compartida en ChatGPT-IA-edu. Contexto: el cambio anunciado.</description>
-  </item>
-  <item>
-    <title>Según el cartel compartido en ChatGPT-IA-edu, el INTEF mantiene abierta hasta el 27 de noviembre la…</title>
-    <link>https://diarioiaeducativa.github.io/2026-11-24/breve-4.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-11-24/breve-4.html</guid>
-    <pubDate>Wed, 25 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Breves</category>
-    <description>Según el cartel compartido en ChatGPT-IA-edu, el INTEF mantiene abierta hasta el 27 de noviembre la inscripción al NOOC (un curso en línea abierto y muy breve) «IA en las aulas: normativa, riesgos y oportunidades».</description>
   </item>
 </channel>
 </rss>

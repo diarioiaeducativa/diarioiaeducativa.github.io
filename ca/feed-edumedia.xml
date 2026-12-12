@@ -9,6 +9,15 @@
   <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Diari d&#x27;IA Educativa · EduMedia-IAG</title><link>https://diarioiaeducativa.github.io/ca/</link></image>
   <item>
+    <title>Astrocade, que crea videojocs a partir d&#x27;una descripció, es queda una llicència sobre ells</title>
+    <link>https://diarioiaeducativa.github.io/ca/2026-12-11/astrocade-licencia-juegos.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-11/astrocade-licencia-juegos.html</guid>
+    <pubDate>Sat, 12 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>La plataforma diu tenir 15 milions d&#x27;usuaris al mes. Segons TechCrunch, la persona que publica un joc continua sent-ne la propietària, però no pot retirar a l&#x27;empresa el permís per fer-lo servir.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-12-11-astrocade-licencia-juegos.svg" medium="image" type="image/svg+xml"><media:description>Un comandament de videojocs amb el rètol «El teu joc», una balança blava amb el rètol «Llicència perpètua» i una finestra d&#x27;aplicació amb el rètol «Astrocade ho fa servir».</media:description></media:content>
+  </item>
+  <item>
     <title>Canva presenta Cora, un sol assistent d&#x27;IA per crear dissenys editables</title>
     <link>https://diarioiaeducativa.github.io/ca/2026-12-10/canva-cora-asistente.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-10/canva-cora-asistente.html</guid>
@@ -439,15 +448,6 @@
     <category>Multimèdia</category>
     <description>L&#x27;ajuda oficial de Flow detalla el cost de generar i editar clips amb el model, que ja es pot triar a l&#x27;aplicació segons van comentar al grup.</description>
     <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-11-06-omni-1-2-flash-creditos-flow.svg" medium="image" type="image/svg+xml"><media:description>Gràfic de dues barres: la baixa, amb el rètol «360p», porta a sobre «1 crèdit/s» i l&#x27;alta, amb el rètol «720p», porta «3 crèdits/s». A la dreta, una claqueta de cinema i, sota unes monedes, el rètol «50 al dia».</media:description></media:content>
-  </item>
-  <item>
-    <title>Google presenta Gemini Omni 1.2 Flash, que genera i edita vídeos de fins a 15 segons</title>
-    <link>https://diarioiaeducativa.github.io/ca/2026-11-05/gemini-omni-1-2-flash.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-11-05/gemini-omni-1-2-flash.html</guid>
-    <pubDate>Fri, 06 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Multimèdia</category>
-    <description>La nova versió del model de vídeo de Google amplia la durada dels clips i permet refinar-los en diversos torns. A EduMedia-IAG es va compartir l&#x27;anunci.</description>
-    <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-11-05-gemini-omni-1-2-flash.svg" medium="image" type="image/svg+xml"><media:description>Dues barres comparen la durada: «Omni 1.1: 10 s» i, més llarga, «Omni 1.2: 15 s». A sota, tres càmeres de vídeo unides per fletxes amb el rètol «Torn a torn» mostren el clip refinat pas a pas, i una etiqueta amb el rètol «SynthID» marca la sortida.</media:description></media:content>
   </item>
 </channel>
 </rss>

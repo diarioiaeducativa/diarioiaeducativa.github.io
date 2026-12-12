@@ -9,6 +9,15 @@
   <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Hezkuntzako AA Egunkaria · Vibe Coding Educativo</title><link>https://diarioiaeducativa.github.io/eu/</link></image>
   <item>
+    <title>Google Drive-k HTML fitxategiak orri gisa erakusten ditu jada, kodea ireki gabe</title>
+    <link>https://diarioiaeducativa.github.io/eu/2026-12-11/drive-previsualiza-html.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/eu/2026-12-11/drive-previsualiza-html.html</guid>
+    <pubDate>Sat, 12 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>AArekin egindako web-orriak Drive-n gordetzen dituzten irakasleek klik batekin ikus ditzakete funtzionatzen. Googlek abenduaren 8an hasi da zabaltzen eta kontu guztietara iristeko 15 egun arte behar ditu.</description>
+    <media:content url="https://diarioiaeducativa.github.io/eu/ilustraciones/2026-12-11-drive-previsualiza-html.svg" medium="image" type="image/svg+xml"><media:description>Kodea duen dokumentu bat, «HTML fitxategia» etiketarekin, gezi urdin bat «Klik bat» etiketarekin eta nabigatzaile-leiho bat «Orria funtzionatzen» etiketarekin.</media:description></media:content>
+  </item>
+  <item>
     <title>Robloxek Estatu Batuetan eskaintzen hasi da Build, testu batetik jokoak sortzen dituena</title>
     <link>https://diarioiaeducativa.github.io/eu/2026-12-10/roblox-build-ia-juegos.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/eu/2026-12-10/roblox-build-ia-juegos.html</guid>
@@ -430,15 +439,6 @@
     <category>Vibe coding</category>
     <description>Juan José de Haroren gidaren 4.0 bertsioak azaltzen du egile-eskubideen salbuespen hezitzaileak ez duela babesten web ireki batean argitaratzen dena.</description>
     <media:content url="https://diarioiaeducativa.github.io/eu/ilustraciones/2026-11-25-vibe-responsable-4.svg" medium="image" type="image/svg+xml"><media:description>Irudiz betetako bi apal. Ezkerrean, apal itxi bat kandado batekin eta «Ikasgela itxia» etiketarekin. Eskuinean, apal ireki bat egiaztapen-intsignia batekin eta «Lizentzia ezaguna» etiketarekin. Biren artean, gezi bat «Irekia» etiketarekin.</media:description></media:content>
-  </item>
-  <item>
-    <title>Audioa eta bideoa transkribatu, azpitituluak sortu, fitxategia ordenagailutik atera gabe</title>
-    <link>https://diarioiaeducativa.github.io/eu/2026-11-25/transcribe-herramienta-local-de-transcri.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/eu/2026-11-25/transcribe-herramienta-local-de-transcri.html</guid>
-    <pubDate>Thu, 26 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>Transcribe-k grabazioak testu eta azpititulu bihurtzen ditu Whisper ereduarekin, nabigatzailearen barruan eta hirugarrenei ezer bidali gabe. Juan José de Harok sortu du.</description>
-    <media:content url="https://diarioiaeducativa.github.io/capturas/2026-11-25-transcribe-herramienta-local-de-transcri.jpg" medium="image" type="image/png"><media:description>Transcribe orria: audioa edo bideoa hautatzeko eta SRT edo VTT inportatzeko botoiak, Whisper ereduaren hautatzailea, transkripzioaren egoera eta ateratako testuaren koadroa.</media:description></media:content>
   </item>
 </channel>
 </rss>

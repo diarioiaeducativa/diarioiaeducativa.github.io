@@ -9,6 +9,24 @@
   <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Diario de IA Educativa · Herramientas</title><link>https://diarioiaeducativa.github.io/</link></image>
   <item>
+    <title>OpenAI ha retirado los GPT personalizados y los sustituye por plugins</title>
+    <link>https://diarioiaeducativa.github.io/2026-12-11/gpt-personalizados-retirada.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-11/gpt-personalizados-retirada.html</guid>
+    <pubDate>Sat, 12 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Herramientas</category>
+    <description>Los asistentes que el profesorado creó dentro de ChatGPT ya no se pueden usar desde el 11 de diciembre, salvo en algunos espacios de empresa. OpenAI ofrece migrarlos a plugins, pero parte de su configuración no se traslada.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-12-11-gpt-personalizados-retirada.svg" medium="image" type="image/svg+xml"><media:description>Esquema: a la izquierda un asistente con el rótulo «GPT personalizado»; una flecha azul lleva a la derecha, a un icono de capas con el rótulo «Plugin»; bajo la flecha, tres formas rojas con el rótulo «Se quedan atrás».</media:description></media:content>
+  </item>
+  <item>
+    <title>Jisc compara las funciones de ChatGPT, Copilot, Claude, Gemini y Grok y su uso educativo</title>
+    <link>https://diarioiaeducativa.github.io/2026-12-11/jisc-comparativa-asistentes.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-11/jisc-comparativa-asistentes.html</guid>
+    <pubDate>Sat, 12 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Herramientas</category>
+    <description>El centro británico de IA de Jisc, una organización de tecnología para la educación, concluye que los cinco asistentes se parecen cada vez más y han pasado de ser chatbots a plataformas de trabajo.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-12-11-jisc-comparativa-asistentes.svg" medium="image" type="image/svg+xml"><media:description>Cinco círculos en columna con el rótulo «Cinco asistentes» y una flecha que lleva a una ventana de aplicación con el rótulo «Suite de trabajo».</media:description></media:content>
+  </item>
+  <item>
     <title>Una tipografía de RMIT promete ocultar el texto a las máquinas, pero se descifra</title>
     <link>https://diarioiaeducativa.github.io/2026-12-09/sans-ai-tipografia.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-09/sans-ai-tipografia.html</guid>

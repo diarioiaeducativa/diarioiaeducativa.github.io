@@ -9,6 +9,69 @@
   <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Educational AI Daily</title><link>https://diarioiaeducativa.github.io/en/</link></image>
   <item>
+    <title>OpenAI has withdrawn custom GPTs and is replacing them with plugins</title>
+    <link>https://diarioiaeducativa.github.io/en/2026-12-11/gpt-personalizados-retirada.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-11/gpt-personalizados-retirada.html</guid>
+    <pubDate>Sat, 12 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Tools</category>
+    <description>Since 11 December, the assistants that teachers built inside ChatGPT can no longer be used, except in some enterprise workspaces. OpenAI offers to migrate them to plugins, but part of their configuration does not carry over.</description>
+    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-12-11-gpt-personalizados-retirada.svg" medium="image" type="image/svg+xml"><media:description>Diagram: on the left an assistant labelled “Custom GPT”; a blue arrow leads right to a layers icon labelled “Plugin”; beneath the arrow, three red shapes labelled “Left behind”.</media:description></media:content>
+  </item>
+  <item>
+    <title>Jisc compares the features of ChatGPT, Copilot, Claude, Gemini and Grok and their educational use</title>
+    <link>https://diarioiaeducativa.github.io/en/2026-12-11/jisc-comparativa-asistentes.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-11/jisc-comparativa-asistentes.html</guid>
+    <pubDate>Sat, 12 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Tools</category>
+    <description>Jisc’s National Centre for AI in the UK, an education technology organisation, concludes that the five assistants are increasingly alike and have gone from being chatbots to work platforms.</description>
+    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-12-11-jisc-comparativa-asistentes.svg" medium="image" type="image/svg+xml"><media:description>Five circles in a column labelled “Five assistants” and an arrow leading to an app window labelled “Work suite”.</media:description></media:content>
+  </item>
+  <item>
+    <title>Google Drive now shows HTML files as web pages, without opening the code</title>
+    <link>https://diarioiaeducativa.github.io/en/2026-12-11/drive-previsualiza-html.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-11/drive-previsualiza-html.html</guid>
+    <pubDate>Sat, 12 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>Teachers who store AI-made web pages in Drive can see them running with one click. Google began rolling it out on 8 December and it takes up to 15 days to reach all accounts.</description>
+    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-12-11-drive-previsualiza-html.svg" medium="image" type="image/svg+xml"><media:description>A document with code labelled “HTML file”, a blue arrow labelled “One click” and a browser window labelled “Page up and running”.</media:description></media:content>
+  </item>
+  <item>
+    <title>Astrocade, which creates video games from a description, keeps a licence over them</title>
+    <link>https://diarioiaeducativa.github.io/en/2026-12-11/astrocade-licencia-juegos.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-11/astrocade-licencia-juegos.html</guid>
+    <pubDate>Sat, 12 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>The platform says it has 15 million monthly users. According to TechCrunch, whoever publishes a game remains its owner, but cannot withdraw the company’s permission to use it.</description>
+    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-12-11-astrocade-licencia-juegos.svg" medium="image" type="image/svg+xml"><media:description>A game controller labelled “Your game”, a blue pair of scales labelled “Perpetual licence” and an app window labelled “Astrocade uses it”.</media:description></media:content>
+  </item>
+  <item>
+    <title>Catalonia explains how to support the Bachillerato Research Project with AI: a log, a declaration of use and an oral defence</title>
+    <link>https://diarioiaeducativa.github.io/en/2026-12-11/cat-treball-recerca-ia.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-11/cat-treball-recerca-ia.html</guid>
+    <pubDate>Sat, 12 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Library</category>
+    <description>In October 2026 the Catalan Department of Education and Vocational Training publishes guidance for tutors and schools. It asks that the use of AI be documented and that assessment shift from the final text to the process and the defence.</description>
+    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-12-11-cat-treball-recerca-ia.svg" medium="image" type="image/svg+xml"><media:description>A staircase of five steps with an ascending arrow, labelled “Five stages”; to its right a notebook, “Use log”, an arrow and a group of people, “Oral defence”.</media:description></media:content>
+  </item>
+  <item>
+    <title>UNESCO sets out in twelve blocks what students should learn about AI, from understanding to creating</title>
+    <link>https://diarioiaeducativa.github.io/en/2026-12-11/unesco-marco-competencias-estudiantes-ia.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-11/unesco-marco-competencias-estudiantes-ia.html</guid>
+    <pubDate>Sat, 12 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Library</category>
+    <description>The competency framework for students crosses four domains with three levels of mastery and proposes how to adapt it to a curriculum, a school or a class. The Spanish edition dates from 2025.</description>
+    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-12-11-unesco-marco-competencias-estudiantes-ia.svg" medium="image" type="image/svg+xml"><media:description>A grid of twelve cells, four rows under the brace “4 domains” and three columns, with one central cell highlighted and a left-to-right arrow beneath; the columns are labelled “Understand”, “Apply” and “Create”.</media:description></media:content>
+  </item>
+  <item>
+    <title>Euria, the Swiss AI billed as ethical, adds Apertus, a Swiss open model</title>
+    <link>https://diarioiaeducativa.github.io/en/2026-12-11/euria-ia-suiza-apertus.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-11/euria-ia-suiza-apertus.html</guid>
+    <pubDate>Sat, 12 Dec 2026 06:00:00 +0000</pubDate>
+    <category>A year ago</category>
+    <description>In December 2025, a Swiss company launched a free assistant that promised privacy and heating for homes, and people doubted that an ethical AI could compete. A year later, the assistant lets users choose an open model from Swiss universities.</description>
+    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-12-11-euria-ia-suiza-apertus.svg" medium="image" type="image/svg+xml"><media:description>Diptych. On the left, “Dec. 2025”: the assistant “Euria”, a chatbot robot, on its own. On the right, “Today”: the same assistant “Euria” with a blue arrow towards a chip, “Apertus”, the Swiss open model that can now be chosen.</media:description></media:content>
+  </item>
+  <item>
     <title>New York publishes the survey that helped shape its ban on AI for students up to 8th grade</title>
     <link>https://diarioiaeducativa.github.io/en/2026-12-10/nueva-york-encuesta-ia.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-10/nueva-york-encuesta-ia.html</guid>
@@ -819,69 +882,6 @@
     <category>Vibe coding</category>
     <description>A vocational training teacher shares an app for studying joint types and welding positions, designed to be projected on the interactive whiteboard.</description>
     <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-11-28-posiciones-soldeo-3d.svg" medium="image" type="image/svg+xml"><media:description>A screen showing a T-joint of two welded plates and a cube for rotating it in 3D, labelled T-joint, with the label 3D viewer beneath; an arrow leads to a pair of virtual reality glasses labelled VR headset.</media:description></media:content>
-  </item>
-  <item>
-    <title>Forxa lets you design parts in real millimetres and make them with a 3D printer or laser cutter</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-11-28/forxa.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-11-28/forxa.html</guid>
-    <pubDate>Sun, 29 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>Luis Vilela Acuña has created a web app for classroom design from the third year of primary school (ages 8 to 9), exporting the result as STL or SVG; according to its author, it works without accounts or a server.</description>
-    <media:content url="https://diarioiaeducativa.github.io/capturas/2026-11-28-forxa.jpg" medium="image" type="image/png"><media:description>Forxa editor with a millimetre grid, a shape bar on the left (Rectangle, Circle, Polygon, Star, Heart, Text, More shapes, Draw, Import drawing), the 3D printer and Laser cutter tabs at the top and the “This is how it will look” panel with a 3D view on the right.</media:description></media:content>
-  </item>
-  <item>
-    <title>Vheer generates images and video in the browser with a free plan and no watermark</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-11-28/vheer-imagenes-y-video-gratis.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-11-28/vheer-imagenes-y-video-gratis.html</guid>
-    <pubDate>Sun, 29 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Multimedia</category>
-    <description>This website brings image and video generators and several editing tools together in one place. It is worth reading its terms of use first.</description>
-    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-11-28-vheer-imagenes-y-video-gratis.svg" medium="image" type="image/svg+xml"><media:description>A card with a written sentence, labelled “Sentence”, leads with an arrow to two results of the same scene, “Image” and “Video”; a hand labelled “Teacher” chooses between them and ticks the image.</media:description></media:content>
-  </item>
-  <item>
-    <title>From a half-solved Erdős problem to a 1946 conjecture disproved by AI</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-11-28/problemas-erdos-ia.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-11-28/problemas-erdos-ia.html</guid>
-    <pubDate>Sun, 29 Nov 2026 06:00:00 +0000</pubDate>
-    <category>A year ago</category>
-    <description>In November 2025, people celebrated an AI system having single-handedly proved a mathematical problem that had been open for some 30 years. It turned out to be partial progress; in 2026, AI is producing results that mathematicians accept as sound.</description>
-    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-11-28-problemas-erdos-ia.svg" medium="image" type="image/svg+xml"><media:description>Diptych split by a vertical line. On the left, “Nov. 2025”: a document labelled “Problem 124” and a half-filled circle labelled “Partial”. On the right, “May 2026”: the same document, labelled “1946 conjecture”, and a blue verification seal labelled “Disproved”.</media:description></media:content>
-  </item>
-  <item>
-    <title>From February 2027, Google will require AI agents to use its own tools</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-11-27/google-workspace-agentes-mcp.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-11-27/google-workspace-agentes-mcp.html</guid>
-    <pubDate>Sat, 28 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Institutions &amp; Industry</category>
-    <description>Agents that read or write in Gmail, Drive or Docs will have to go through Google’s own tools, which ask for confirmation before sending emails or changing permissions.</description>
-    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-11-27-google-workspace-agentes-mcp.svg" medium="image" type="image/svg+xml"><media:description>Diagram from left to right: a robot icon labelled “Agent” moves towards an open door labelled “MCP / CLI”, above which a person with a tick confirms; lines run from the door to three icons labelled “Gmail”, “Drive” and “Docs”.</media:description></media:content>
-  </item>
-  <item>
-    <title>AI use among US teachers stalls at 62%, one point up on 2025</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-11-27/edweek-uso-ia-docentes-62.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-11-27/edweek-uso-ia-docentes-62.html</guid>
-    <pubDate>Sat, 28 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Institutions &amp; Industry</category>
-    <description>An EdWeek survey of 590 teachers, carried out from August to October 2026, shows that use, which almost doubled between 2023 and 2025, has barely grown this school year.</description>
-    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-11-27-edweek-uso-ia-docentes-62.svg" medium="image" type="image/svg+xml"><media:description>A staircase of three sections: it climbs sharply between “2023” and “2025”, labelled “Almost doubles”, and between “2025” and “2026” it is almost flat, labelled “One point up”, above a group of people representing teachers.</media:description></media:content>
-  </item>
-  <item>
-    <title>Sentit gathers Catalan listening exercises with synthetic voices and printable worksheets</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-11-27/sentit-comprension-oral-catalan.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-11-27/sentit-comprension-oral-catalan.html</guid>
-    <pubDate>Sat, 28 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>Aarón Fortuño has created, with Codex, an open repository of listening activities that students answer on paper.</description>
-    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-11-27-sentit-comprension-oral-catalan.svg" medium="image" type="image/svg+xml"><media:description>Under the heading “Listening comprehension in Catalan”, three steps joined by arrows: sound waves labelled “Synthetic voice”, a code labelled “QR code” and a sheet of paper labelled “Paper worksheet”.</media:description></media:content>
-  </item>
-  <item>
-    <title>Polycam turns objects and spaces into 3D models with a phone camera</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-11-27/polycam-escaneo-3d.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-11-27/polycam-escaneo-3d.html</guid>
-    <pubDate>Sat, 28 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Multimedia</category>
-    <description>The app scans what is in front of it and produces a model that can be rotated, measured and shared. Its free plan has clear limits.</description>
-    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-11-27-polycam-escaneo-3d.svg" medium="image" type="image/svg+xml"><media:description>Before and after: on the left, a sculpture on a table surrounded by a dotted line followed by a phone, labelled “Scan”; on the right, the same figure as a mesh of points and lines on a screen, with a rotation arrow and a red measuring line, labelled “3D model” and “Measurement”.</media:description></media:content>
   </item>
 </channel>
 </rss>

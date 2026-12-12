@@ -9,6 +9,24 @@
   <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Educational AI Daily · Tools</title><link>https://diarioiaeducativa.github.io/en/</link></image>
   <item>
+    <title>OpenAI has withdrawn custom GPTs and is replacing them with plugins</title>
+    <link>https://diarioiaeducativa.github.io/en/2026-12-11/gpt-personalizados-retirada.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-11/gpt-personalizados-retirada.html</guid>
+    <pubDate>Sat, 12 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Tools</category>
+    <description>Since 11 December, the assistants that teachers built inside ChatGPT can no longer be used, except in some enterprise workspaces. OpenAI offers to migrate them to plugins, but part of their configuration does not carry over.</description>
+    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-12-11-gpt-personalizados-retirada.svg" medium="image" type="image/svg+xml"><media:description>Diagram: on the left an assistant labelled “Custom GPT”; a blue arrow leads right to a layers icon labelled “Plugin”; beneath the arrow, three red shapes labelled “Left behind”.</media:description></media:content>
+  </item>
+  <item>
+    <title>Jisc compares the features of ChatGPT, Copilot, Claude, Gemini and Grok and their educational use</title>
+    <link>https://diarioiaeducativa.github.io/en/2026-12-11/jisc-comparativa-asistentes.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-11/jisc-comparativa-asistentes.html</guid>
+    <pubDate>Sat, 12 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Tools</category>
+    <description>Jisc’s National Centre for AI in the UK, an education technology organisation, concludes that the five assistants are increasingly alike and have gone from being chatbots to work platforms.</description>
+    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-12-11-jisc-comparativa-asistentes.svg" medium="image" type="image/svg+xml"><media:description>Five circles in a column labelled “Five assistants” and an arrow leading to an app window labelled “Work suite”.</media:description></media:content>
+  </item>
+  <item>
     <title>An RMIT typeface promises to hide text from machines, but it can be decoded</title>
     <link>https://diarioiaeducativa.github.io/en/2026-12-09/sans-ai-tipografia.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-09/sans-ai-tipografia.html</guid>

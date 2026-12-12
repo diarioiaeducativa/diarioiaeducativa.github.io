@@ -1,31 +1,31 @@
 {
- "numero": 40,
- "sale": "2026-12-11",
+ "numero": 41,
+ "sale": "2026-12-12",
  "idiomas": {
   "es": {
    "url": "https://diarioiaeducativa.github.io/",
    "titulo": "Diario de IA Educativa",
-   "titular": "Nueva York publica la encuesta que influyó en vetar la IA al alumnado hasta 8.º curso"
+   "titular": "OpenAI ha retirado los GPT personalizados y los sustituye por plugins"
   },
   "ca": {
    "url": "https://diarioiaeducativa.github.io/ca/",
    "titulo": "Diari d'IA Educativa",
-   "titular": "Nova York publica l'enquesta que va influir a vetar la IA a l'alumnat fins a 8è curs"
+   "titular": "OpenAI ha retirat els GPT personalitzats i els substitueix per plugins"
   },
   "gl": {
    "url": "https://diarioiaeducativa.github.io/gl/",
    "titulo": "Diario de IA Educativa",
-   "titular": "Nova York publica a enquisa que influíu en vetar a IA ao alumnado ata 8.º curso"
+   "titular": "OpenAI retirou os GPT personalizados e substitúeos por plugins"
   },
   "eu": {
    "url": "https://diarioiaeducativa.github.io/eu/",
    "titulo": "Hezkuntzako AA Egunkaria",
-   "titular": "New Yorkek AA ikasleei 8. mailara arte debekatzeko erabakian eragin zuen inkesta argitaratu du"
+   "titular": "OpenAIk GPT pertsonalizatuak kendu ditu eta pluginekin ordezkatzen ditu"
   },
   "en": {
    "url": "https://diarioiaeducativa.github.io/en/",
    "titulo": "Educational AI Daily",
-   "titular": "New York publishes the survey that helped shape its ban on AI for students up to 8th grade"
+   "titular": "OpenAI has withdrawn custom GPTs and is replacing them with plugins"
   }
  }
 }

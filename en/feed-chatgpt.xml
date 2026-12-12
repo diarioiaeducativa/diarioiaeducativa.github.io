@@ -9,6 +9,51 @@
   <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Educational AI Daily · ChatGPT-IA-edu</title><link>https://diarioiaeducativa.github.io/en/</link></image>
   <item>
+    <title>OpenAI has withdrawn custom GPTs and is replacing them with plugins</title>
+    <link>https://diarioiaeducativa.github.io/en/2026-12-11/gpt-personalizados-retirada.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-11/gpt-personalizados-retirada.html</guid>
+    <pubDate>Sat, 12 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Tools</category>
+    <description>Since 11 December, the assistants that teachers built inside ChatGPT can no longer be used, except in some enterprise workspaces. OpenAI offers to migrate them to plugins, but part of their configuration does not carry over.</description>
+    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-12-11-gpt-personalizados-retirada.svg" medium="image" type="image/svg+xml"><media:description>Diagram: on the left an assistant labelled “Custom GPT”; a blue arrow leads right to a layers icon labelled “Plugin”; beneath the arrow, three red shapes labelled “Left behind”.</media:description></media:content>
+  </item>
+  <item>
+    <title>Jisc compares the features of ChatGPT, Copilot, Claude, Gemini and Grok and their educational use</title>
+    <link>https://diarioiaeducativa.github.io/en/2026-12-11/jisc-comparativa-asistentes.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-11/jisc-comparativa-asistentes.html</guid>
+    <pubDate>Sat, 12 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Tools</category>
+    <description>Jisc’s National Centre for AI in the UK, an education technology organisation, concludes that the five assistants are increasingly alike and have gone from being chatbots to work platforms.</description>
+    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-12-11-jisc-comparativa-asistentes.svg" medium="image" type="image/svg+xml"><media:description>Five circles in a column labelled “Five assistants” and an arrow leading to an app window labelled “Work suite”.</media:description></media:content>
+  </item>
+  <item>
+    <title>Catalonia explains how to support the Bachillerato Research Project with AI: a log, a declaration of use and an oral defence</title>
+    <link>https://diarioiaeducativa.github.io/en/2026-12-11/cat-treball-recerca-ia.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-11/cat-treball-recerca-ia.html</guid>
+    <pubDate>Sat, 12 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Library</category>
+    <description>In October 2026 the Catalan Department of Education and Vocational Training publishes guidance for tutors and schools. It asks that the use of AI be documented and that assessment shift from the final text to the process and the defence.</description>
+    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-12-11-cat-treball-recerca-ia.svg" medium="image" type="image/svg+xml"><media:description>A staircase of five steps with an ascending arrow, labelled “Five stages”; to its right a notebook, “Use log”, an arrow and a group of people, “Oral defence”.</media:description></media:content>
+  </item>
+  <item>
+    <title>UNESCO sets out in twelve blocks what students should learn about AI, from understanding to creating</title>
+    <link>https://diarioiaeducativa.github.io/en/2026-12-11/unesco-marco-competencias-estudiantes-ia.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-11/unesco-marco-competencias-estudiantes-ia.html</guid>
+    <pubDate>Sat, 12 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Library</category>
+    <description>The competency framework for students crosses four domains with three levels of mastery and proposes how to adapt it to a curriculum, a school or a class. The Spanish edition dates from 2025.</description>
+    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-12-11-unesco-marco-competencias-estudiantes-ia.svg" medium="image" type="image/svg+xml"><media:description>A grid of twelve cells, four rows under the brace “4 domains” and three columns, with one central cell highlighted and a left-to-right arrow beneath; the columns are labelled “Understand”, “Apply” and “Create”.</media:description></media:content>
+  </item>
+  <item>
+    <title>Euria, the Swiss AI billed as ethical, adds Apertus, a Swiss open model</title>
+    <link>https://diarioiaeducativa.github.io/en/2026-12-11/euria-ia-suiza-apertus.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-11/euria-ia-suiza-apertus.html</guid>
+    <pubDate>Sat, 12 Dec 2026 06:00:00 +0000</pubDate>
+    <category>A year ago</category>
+    <description>In December 2025, a Swiss company launched a free assistant that promised privacy and heating for homes, and people doubted that an ethical AI could compete. A year later, the assistant lets users choose an open model from Swiss universities.</description>
+    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-12-11-euria-ia-suiza-apertus.svg" medium="image" type="image/svg+xml"><media:description>Diptych. On the left, “Dec. 2025”: the assistant “Euria”, a chatbot robot, on its own. On the right, “Today”: the same assistant “Euria” with a blue arrow towards a chip, “Apertus”, the Swiss open model that can now be chosen.</media:description></media:content>
+  </item>
+  <item>
     <title>New York publishes the survey that helped shape its ban on AI for students up to 8th grade</title>
     <link>https://diarioiaeducativa.github.io/en/2026-12-10/nueva-york-encuesta-ia.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-10/nueva-york-encuesta-ia.html</guid>
@@ -404,49 +449,6 @@
     <category>A year ago</category>
     <description>In November 2025 it was surprising that Google let some subscribers remove the mark that flags their images as AI-generated. Since August 2026, almost any user can switch it off; the invisible mark stays.</description>
     <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-11-25-gemini-marca-agua-visible-ajuste.svg" medium="image" type="image/svg+xml"><media:description>Diptych of two identical images. On the left, “Nov. 2025”: an image with a visible star in the corner and a padlock, labelled “Ultra only”. On the right, “Today”: the same image with the star crossed out in blue and a switched-on toggle, labelled “One setting”.</media:description></media:content>
-  </item>
-  <item>
-    <title>Microsoft brings Elevate for Educators, AI training for teachers, to Spain</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-11-24/microsoft-elevate-educators.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-11-24/microsoft-elevate-educators.html</guid>
-    <pubDate>Wed, 25 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Institutions &amp; Industry</category>
-    <description>The platform brings together courses, live seminars and a community of teachers, with three levels of recognition for teachers and another three for schools.</description>
-    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-11-24-microsoft-elevate-educators.svg" medium="image" type="image/svg+xml"><media:description>Two staircases of three steps, one labelled “Teachers” and the other “Schools”, whose arrows lead to a group of people labelled “Teacher community”.</media:description></media:content>
-  </item>
-  <item>
-    <title>Navarre plans to use AI in school inspection without saying which programs or what data</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-11-24/navarra-inspeccion-ia.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-11-24/navarra-inspeccion-ia.html</guid>
-    <pubDate>Wed, 25 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Institutions &amp; Industry</category>
-    <description>The inspectorate’s action plan for the 2026-2027 school year includes AI as a support tool but does not specify tools or data safeguards, according to OKDIARIO.</description>
-    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-11-24-navarra-inspeccion-ia.svg" medium="image" type="image/svg+xml"><media:description>A document with a magnifying glass labelled “Inspection” points to a closed box with a question mark, labelled “AI as support” and “Unspecified”, and from it an arrow leads to a magnifying glass with a tick, labelled “Human review”.</media:description></media:content>
-  </item>
-  <item>
-    <title>FLUX.2 only made images; a year on, its successor also generates video with sound</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-11-24/flux-2-flux-3-video-sonido.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-11-24/flux-2-flux-3-video-sonido.html</guid>
-    <pubDate>Wed, 25 Nov 2026 06:00:00 +0000</pubDate>
-    <category>A year ago</category>
-    <description>In November 2025, Black Forest Labs launched FLUX.2, an image model that could be downloaded. In July 2026 it unveiled FLUX 3, which learns from images, video and audio at the same time.</description>
-    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-11-24-flux-2-flux-3-video-sonido.svg" medium="image" type="image/svg+xml"><media:description>Diptych split by a vertical line. On the left, labelled “Nov. 2025”, an image icon labelled “Image”. On the right, labelled “Today”, the same image icon and, highlighted in blue, a video camera icon labelled “Video” and a speaker icon labelled “Sound”.</media:description></media:content>
-  </item>
-  <item>
-    <title>Gemini now shows one user the option to switch off the use of their conversations to train Google’s…</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-11-24/breve-3.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-11-24/breve-3.html</guid>
-    <pubDate>Wed, 25 Nov 2026 06:00:00 +0000</pubDate>
-    <category>In brief</category>
-    <description>Gemini now shows one user the option to switch off the use of their conversations to train Google’s models, according to a screenshot shared in ChatGPT-IA-edu. Background: the announced change.</description>
-  </item>
-  <item>
-    <title>According to the poster shared in ChatGPT-IA-edu, the INTEF is keeping enrolment open until 27 November…</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-11-24/breve-4.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-11-24/breve-4.html</guid>
-    <pubDate>Wed, 25 Nov 2026 06:00:00 +0000</pubDate>
-    <category>In brief</category>
-    <description>According to the poster shared in ChatGPT-IA-edu, the INTEF is keeping enrolment open until 27 November for the NOOC (a very short open online course) “IA en las aulas: normativa, riesgos y oportunidades” (AI in the classroom: regulation, risks and opportunities).</description>
   </item>
 </channel>
 </rss>

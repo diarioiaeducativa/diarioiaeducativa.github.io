@@ -9,6 +9,24 @@
   <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Diari d&#x27;IA Educativa · Vibe coding</title><link>https://diarioiaeducativa.github.io/ca/</link></image>
   <item>
+    <title>Google Drive mostra ja els fitxers HTML com a pàgines, sense obrir el codi</title>
+    <link>https://diarioiaeducativa.github.io/ca/2026-12-11/drive-previsualiza-html.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-11/drive-previsualiza-html.html</guid>
+    <pubDate>Sat, 12 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>El professorat que desa a Drive pàgines web fetes amb IA les pot veure funcionant amb un clic. Google ho desplega des del 8 de desembre i triga fins a 15 dies a arribar a tots els comptes.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-12-11-drive-previsualiza-html.svg" medium="image" type="image/svg+xml"><media:description>Un document amb codi i el rètol «Fitxer HTML», una fletxa blava amb el rètol «Un clic» i una finestra de navegador amb el rètol «Pàgina funcionant».</media:description></media:content>
+  </item>
+  <item>
+    <title>Astrocade, que crea videojocs a partir d&#x27;una descripció, es queda una llicència sobre ells</title>
+    <link>https://diarioiaeducativa.github.io/ca/2026-12-11/astrocade-licencia-juegos.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-11/astrocade-licencia-juegos.html</guid>
+    <pubDate>Sat, 12 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>La plataforma diu tenir 15 milions d&#x27;usuaris al mes. Segons TechCrunch, la persona que publica un joc continua sent-ne la propietària, però no pot retirar a l&#x27;empresa el permís per fer-lo servir.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-12-11-astrocade-licencia-juegos.svg" medium="image" type="image/svg+xml"><media:description>Un comandament de videojocs amb el rètol «El teu joc», una balança blava amb el rètol «Llicència perpètua» i una finestra d&#x27;aplicació amb el rètol «Astrocade ho fa servir».</media:description></media:content>
+  </item>
+  <item>
     <title>Roblox comença a oferir als Estats Units Build, que crea jocs a partir d&#x27;un text</title>
     <link>https://diarioiaeducativa.github.io/ca/2026-12-10/roblox-build-ia-juegos.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-10/roblox-build-ia-juegos.html</guid>
@@ -437,24 +455,6 @@
     <category>Vibe coding</category>
     <description>Felip Sarroca i Gil explica que el seu ordinador no obre Blender, però que Codex sí que el maneja i li ha generat models 3D per a la seva web de 4t d&#x27;ESO.</description>
     <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-11-14-revolucion-industrial-blender-codex.svg" medium="image" type="image/svg+xml"><media:description>Esquema d&#x27;esquerra a dreta: un globus de diàleg rotulat «Petició» porta a un engranatge rotulat «Codex + Blender», que porta a un cub amb tres punts rotulat «Model 3D»; una fletxa vermella corba, rotulada «Més realisme», torna del model a la petició.</media:description></media:content>
-  </item>
-  <item>
-    <title>GeoBreath guia exercicis de respiració amb figures geomètriques i ritme ajustable</title>
-    <link>https://diarioiaeducativa.github.io/ca/2026-11-14/breath-ejercicio-de-respiracion-guiada-p.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-11-14/breath-ejercicio-de-respiracion-guiada-p.html</guid>
-    <pubDate>Sun, 15 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>L&#x27;aplicació de Luis Vilela Acuña marca amb una figura animada quan inspirar, aguantar i exhalar. S&#x27;obre al navegador, sense instal·lar res, i està en sis llengües.</description>
-    <media:content url="https://diarioiaeducativa.github.io/capturas/2026-11-14-breath-ejercicio-de-respiracion-guiada-p.jpg" medium="image" type="image/png"><media:description>Pantalla de GeoBreath amb un quadrat en què un punt en recorre els costats, la indicació «Inspira» al centre, els comptadors de sessió i cicles i el selector de figura i segons per costat.</media:description></media:content>
-  </item>
-  <item>
-    <title>Un editor web permet dissenyar cromos col·leccionables de fauna i flora per a l&#x27;aula</title>
-    <link>https://diarioiaeducativa.github.io/ca/2026-11-14/generador-de-cromos-para-gamificacion-ed.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-11-14/generador-de-cromos-para-gamificacion-ed.html</guid>
-    <pubDate>Sun, 15 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>El Generador de Cromos Eco-Duel, creat per David Cordones, ofereix un formulari per compondre targetes amb dades d&#x27;animals i plantes, amb una col·lecció per curs, des d&#x27;1r de Primària fins a 2n de Batxillerat.</description>
-    <media:content url="https://diarioiaeducativa.github.io/capturas/2026-11-14-generador-de-cromos-para-gamificacion-ed.jpg" medium="image" type="image/png"><media:description>Editor de cromos amb el formulari a l&#x27;esquerra i, a la dreta, un cromo de fauna anomenat Senglar amb mida 7, nivell 3 i velocitat 5, i els botons Descarregar i Copiar a sobre.</media:description></media:content>
   </item>
 </channel>
 </rss>

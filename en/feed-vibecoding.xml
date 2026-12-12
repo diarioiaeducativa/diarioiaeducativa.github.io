@@ -9,6 +9,24 @@
   <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Educational AI Daily · Vibe coding</title><link>https://diarioiaeducativa.github.io/en/</link></image>
   <item>
+    <title>Google Drive now shows HTML files as web pages, without opening the code</title>
+    <link>https://diarioiaeducativa.github.io/en/2026-12-11/drive-previsualiza-html.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-11/drive-previsualiza-html.html</guid>
+    <pubDate>Sat, 12 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>Teachers who store AI-made web pages in Drive can see them running with one click. Google began rolling it out on 8 December and it takes up to 15 days to reach all accounts.</description>
+    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-12-11-drive-previsualiza-html.svg" medium="image" type="image/svg+xml"><media:description>A document with code labelled “HTML file”, a blue arrow labelled “One click” and a browser window labelled “Page up and running”.</media:description></media:content>
+  </item>
+  <item>
+    <title>Astrocade, which creates video games from a description, keeps a licence over them</title>
+    <link>https://diarioiaeducativa.github.io/en/2026-12-11/astrocade-licencia-juegos.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-11/astrocade-licencia-juegos.html</guid>
+    <pubDate>Sat, 12 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>The platform says it has 15 million monthly users. According to TechCrunch, whoever publishes a game remains its owner, but cannot withdraw the company’s permission to use it.</description>
+    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-12-11-astrocade-licencia-juegos.svg" medium="image" type="image/svg+xml"><media:description>A game controller labelled “Your game”, a blue pair of scales labelled “Perpetual licence” and an app window labelled “Astrocade uses it”.</media:description></media:content>
+  </item>
+  <item>
     <title>Roblox begins rolling out Build, which creates games from text, in the United States</title>
     <link>https://diarioiaeducativa.github.io/en/2026-12-10/roblox-build-ia-juegos.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-10/roblox-build-ia-juegos.html</guid>
@@ -437,24 +455,6 @@
     <category>Vibe coding</category>
     <description>Felip Sarroca i Gil says his computer cannot open Blender, but Codex can operate it, and it has generated 3D models for his website for fourth-year ESO students.</description>
     <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-11-14-revolucion-industrial-blender-codex.svg" medium="image" type="image/svg+xml"><media:description>A diagram from left to right: a speech bubble labelled “Request” leads to a cog labelled “Codex + Blender”, which leads to a cube with three dots labelled “3D model”; a curved red arrow, labelled “More realism”, returns from the model to the request.</media:description></media:content>
-  </item>
-  <item>
-    <title>GeoBreath guides breathing exercises with geometric shapes and an adjustable rhythm</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-11-14/breath-ejercicio-de-respiracion-guiada-p.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-11-14/breath-ejercicio-de-respiracion-guiada-p.html</guid>
-    <pubDate>Sun, 15 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>Luis Vilela Acuña&#x27;s app uses an animated shape to show when to breathe in, hold and breathe out. It opens in the browser, with nothing to install, and is available in six languages.</description>
-    <media:content url="https://diarioiaeducativa.github.io/capturas/2026-11-14-breath-ejercicio-de-respiracion-guiada-p.jpg" medium="image" type="image/png"><media:description>GeoBreath screen with a square along whose sides a dot travels, the prompt “Inspira” in the centre, the session and cycle counters and the selector for shape and seconds per side.</media:description></media:content>
-  </item>
-  <item>
-    <title>A web editor lets teachers design collectable fauna and flora cards for the classroom</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-11-14/generador-de-cromos-para-gamificacion-ed.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-11-14/generador-de-cromos-para-gamificacion-ed.html</guid>
-    <pubDate>Sun, 15 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>The Eco-Duel Card Generator, created by David Cordones, offers a form for composing cards with data on animals and plants, with one collection per school year, from the first year of primary to the second year of Bachillerato.</description>
-    <media:content url="https://diarioiaeducativa.github.io/capturas/2026-11-14-generador-de-cromos-para-gamificacion-ed.jpg" medium="image" type="image/png"><media:description>Card editor with the form on the left and, on the right, a fauna card called Senglar with size 7, level 3 and speed 5, and the buttons Descarregar and Copiar above it.</media:description></media:content>
   </item>
 </channel>
 </rss>

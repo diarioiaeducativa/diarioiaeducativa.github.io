@@ -9,6 +9,69 @@
   <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Diario de IA Educativa</title><link>https://diarioiaeducativa.github.io/</link></image>
   <item>
+    <title>OpenAI ha retirado los GPT personalizados y los sustituye por plugins</title>
+    <link>https://diarioiaeducativa.github.io/2026-12-11/gpt-personalizados-retirada.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-11/gpt-personalizados-retirada.html</guid>
+    <pubDate>Sat, 12 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Herramientas</category>
+    <description>Los asistentes que el profesorado creó dentro de ChatGPT ya no se pueden usar desde el 11 de diciembre, salvo en algunos espacios de empresa. OpenAI ofrece migrarlos a plugins, pero parte de su configuración no se traslada.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-12-11-gpt-personalizados-retirada.svg" medium="image" type="image/svg+xml"><media:description>Esquema: a la izquierda un asistente con el rótulo «GPT personalizado»; una flecha azul lleva a la derecha, a un icono de capas con el rótulo «Plugin»; bajo la flecha, tres formas rojas con el rótulo «Se quedan atrás».</media:description></media:content>
+  </item>
+  <item>
+    <title>Jisc compara las funciones de ChatGPT, Copilot, Claude, Gemini y Grok y su uso educativo</title>
+    <link>https://diarioiaeducativa.github.io/2026-12-11/jisc-comparativa-asistentes.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-11/jisc-comparativa-asistentes.html</guid>
+    <pubDate>Sat, 12 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Herramientas</category>
+    <description>El centro británico de IA de Jisc, una organización de tecnología para la educación, concluye que los cinco asistentes se parecen cada vez más y han pasado de ser chatbots a plataformas de trabajo.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-12-11-jisc-comparativa-asistentes.svg" medium="image" type="image/svg+xml"><media:description>Cinco círculos en columna con el rótulo «Cinco asistentes» y una flecha que lleva a una ventana de aplicación con el rótulo «Suite de trabajo».</media:description></media:content>
+  </item>
+  <item>
+    <title>Google Drive muestra ya los archivos HTML como páginas, sin abrir el código</title>
+    <link>https://diarioiaeducativa.github.io/2026-12-11/drive-previsualiza-html.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-11/drive-previsualiza-html.html</guid>
+    <pubDate>Sat, 12 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>El profesorado que guarda en Drive páginas web hechas con IA puede verlas funcionando con un clic. Google lo despliega desde el 8 de diciembre y tarda hasta 15 días en llegar a todas las cuentas.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-12-11-drive-previsualiza-html.svg" medium="image" type="image/svg+xml"><media:description>Un documento con código y el rótulo «Archivo HTML», una flecha azul con el rótulo «Un clic» y una ventana de navegador con el rótulo «Página funcionando».</media:description></media:content>
+  </item>
+  <item>
+    <title>Astrocade, que crea videojuegos con una descripción, se queda una licencia sobre ellos</title>
+    <link>https://diarioiaeducativa.github.io/2026-12-11/astrocade-licencia-juegos.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-11/astrocade-licencia-juegos.html</guid>
+    <pubDate>Sat, 12 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>La plataforma dice tener 15 millones de usuarios al mes. Según TechCrunch, la persona que publica un juego sigue siendo su dueña, pero no puede retirarle a la empresa el permiso de usarlo.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-12-11-astrocade-licencia-juegos.svg" medium="image" type="image/svg+xml"><media:description>Un mando de videojuegos con el rótulo «Tu juego», una balanza azul con el rótulo «Licencia perpetua» y una ventana de aplicación con el rótulo «Astrocade lo usa».</media:description></media:content>
+  </item>
+  <item>
+    <title>Cataluña explica cómo acompañar el Trabajo de Investigación de bachillerato con IA: cuaderno, declaración de uso y defensa oral</title>
+    <link>https://diarioiaeducativa.github.io/2026-12-11/cat-treball-recerca-ia.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-11/cat-treball-recerca-ia.html</guid>
+    <pubDate>Sat, 12 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Biblioteca</category>
+    <description>El Departament d’Educació i Formació Professional publica en octubre de 2026 orientaciones para tutores y centros. Piden que el uso de la IA quede documentado y que la evaluación se desplace del texto final al proceso y a la defensa.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-12-11-cat-treball-recerca-ia.svg" medium="image" type="image/svg+xml"><media:description>Una escalera de cinco peldaños con una flecha ascendente, rotulada «Cinco etapas»; a su derecha un cuaderno, «Cuaderno de uso», una flecha y un grupo de personas, «Defensa oral».</media:description></media:content>
+  </item>
+  <item>
+    <title>La UNESCO ordena en doce bloques lo que el alumnado debería aprender sobre IA, de comprender a crear</title>
+    <link>https://diarioiaeducativa.github.io/2026-12-11/unesco-marco-competencias-estudiantes-ia.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-11/unesco-marco-competencias-estudiantes-ia.html</guid>
+    <pubDate>Sat, 12 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Biblioteca</category>
+    <description>El marco de competencias para estudiantes cruza cuatro ámbitos con tres niveles de dominio y propone cómo adaptarlo a un currículo, un centro o un grupo. La edición en castellano es de 2025.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-12-11-unesco-marco-competencias-estudiantes-ia.svg" medium="image" type="image/svg+xml"><media:description>Una cuadrícula de doce casillas, cuatro filas bajo la llave «4 ámbitos» y tres columnas, con una casilla central resaltada y una flecha de izquierda a derecha debajo; las columnas se rotulan «Comprender», «Aplicar» y «Crear».</media:description></media:content>
+  </item>
+  <item>
+    <title>Euria, la IA suiza que se decía ética, suma Apertus, un modelo abierto suizo</title>
+    <link>https://diarioiaeducativa.github.io/2026-12-11/euria-ia-suiza-apertus.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-11/euria-ia-suiza-apertus.html</guid>
+    <pubDate>Sat, 12 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Hace un año</category>
+    <description>En diciembre de 2025, una empresa suiza estrenaba un asistente gratuito que prometía privacidad y calentar viviendas, y se dudaba de que una IA ética pudiera competir. Un año después, el asistente deja elegir un modelo abierto de universidades suizas.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-12-11-euria-ia-suiza-apertus.svg" medium="image" type="image/svg+xml"><media:description>Díptico. A la izquierda, «Dic. 2025»: el asistente «Euria», un robot de charla, solo. A la derecha, «Hoy»: el mismo asistente «Euria» con una flecha azul hacia un chip, «Apertus», el modelo abierto suizo que ahora se puede elegir.</media:description></media:content>
+  </item>
+  <item>
     <title>Nueva York publica la encuesta que influyó en vetar la IA al alumnado hasta 8.º curso</title>
     <link>https://diarioiaeducativa.github.io/2026-12-10/nueva-york-encuesta-ia.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-10/nueva-york-encuesta-ia.html</guid>
@@ -819,69 +882,6 @@
     <category>Vibe coding</category>
     <description>Un docente de Formación Profesional comparte una aplicación para estudiar tipos de junta y posiciones de soldeo, pensada para proyectar en la pizarra digital.</description>
     <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-11-28-posiciones-soldeo-3d.svg" medium="image" type="image/svg+xml"><media:description>Una pantalla con una junta en T de dos chapas soldadas y un cubo para girarla en 3D, rotulada Junta en T, con el rótulo Visor 3D debajo; una flecha lleva a unas gafas de realidad virtual rotuladas Gafas VR.</media:description></media:content>
-  </item>
-  <item>
-    <title>Forxa permite diseñar piezas en milímetros reales y fabricarlas con impresora 3D o cortadora láser</title>
-    <link>https://diarioiaeducativa.github.io/2026-11-28/forxa.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-11-28/forxa.html</guid>
-    <pubDate>Sun, 29 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>Luis Vilela Acuña ha creado una aplicación web para diseñar en el aula desde 3.º de Primaria y exportar el resultado como STL o SVG, que según su autor funciona sin cuentas ni servidor.</description>
-    <media:content url="https://diarioiaeducativa.github.io/capturas/2026-11-28-forxa.jpg" medium="image" type="image/png"><media:description>Editor de Forxa con una cuadrícula en milímetros, una barra de figuras a la izquierda (Rectángulo, Círculo, Polígono, Estrella, Corazón, Texto, Más formas, Dibujar, Traer dibujo), las pestañas Impresora 3D y Cortadora láser arriba y el panel «Así quedará» con una vista en 3D a la derecha.</media:description></media:content>
-  </item>
-  <item>
-    <title>Vheer genera imágenes y vídeo desde el navegador con un plan gratuito sin marca de agua</title>
-    <link>https://diarioiaeducativa.github.io/2026-11-28/vheer-imagenes-y-video-gratis.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-11-28/vheer-imagenes-y-video-gratis.html</guid>
-    <pubDate>Sun, 29 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Multimedia</category>
-    <description>Esta web reúne en un solo sitio generadores de imagen y de vídeo y varias herramientas de retoque. Conviene leer antes sus condiciones de uso.</description>
-    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-11-28-vheer-imagenes-y-video-gratis.svg" medium="image" type="image/svg+xml"><media:description>Una tarjeta con una frase escrita, rotulada «Frase», lleva con una flecha a dos resultados de la misma escena, «Imagen» y «Vídeo»; una mano rotulada «Docente» elige entre ambos y marca con un visto el de la imagen.</media:description></media:content>
-  </item>
-  <item>
-    <title>De un problema de Erdős resuelto a medias a una conjetura de 1946 refutada por la IA</title>
-    <link>https://diarioiaeducativa.github.io/2026-11-28/problemas-erdos-ia.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-11-28/problemas-erdos-ia.html</guid>
-    <pubDate>Sun, 29 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Hace un año</category>
-    <description>En noviembre de 2025 se celebraba que un sistema de IA había demostrado por sí solo un problema matemático abierto desde hacía unos 30 años. Resultó un avance parcial; en 2026, la IA ya aporta resultados que los matemáticos dan por buenos.</description>
-    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-11-28-problemas-erdos-ia.svg" medium="image" type="image/svg+xml"><media:description>Díptico partido por una línea vertical. A la izquierda, «Nov. 2025»: un documento rotulado «Problema 124» y un círculo medio relleno rotulado «Parcial». A la derecha, «Mayo 2026»: el mismo documento, rotulado «Conjetura de 1946», y un sello azul de verificación rotulado «Refutada».</media:description></media:content>
-  </item>
-  <item>
-    <title>Google exigirá desde febrero de 2027 que los agentes de IA usen sus propias herramientas</title>
-    <link>https://diarioiaeducativa.github.io/2026-11-27/google-workspace-agentes-mcp.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-11-27/google-workspace-agentes-mcp.html</guid>
-    <pubDate>Sat, 28 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Instituciones y empresas</category>
-    <description>Los agentes que lean o escriban en Gmail, Drive o Docs tendrán que pasar por herramientas propias de Google, que piden confirmación antes de enviar correos o cambiar permisos.</description>
-    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-11-27-google-workspace-agentes-mcp.svg" medium="image" type="image/svg+xml"><media:description>Esquema de izquierda a derecha: un icono de robot con el rótulo «Agente» avanza hacia una puerta abierta con el rótulo «MCP / CLI», sobre la que hay una persona con una marca de verificación que confirma; de la puerta salen líneas hacia tres iconos rotulados «Gmail», «Drive» y «Docs».</media:description></media:content>
-  </item>
-  <item>
-    <title>El uso de IA entre docentes de EE. UU. se estanca en el 62 %, un punto más que en 2025</title>
-    <link>https://diarioiaeducativa.github.io/2026-11-27/edweek-uso-ia-docentes-62.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-11-27/edweek-uso-ia-docentes-62.html</guid>
-    <pubDate>Sat, 28 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Instituciones y empresas</category>
-    <description>Una encuesta de EdWeek a 590 docentes, hecha de agosto a octubre de 2026, muestra que el uso, que casi se duplicó entre 2023 y 2025, apenas ha crecido este curso.</description>
-    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-11-27-edweek-uso-ia-docentes-62.svg" medium="image" type="image/svg+xml"><media:description>Una escalera de tres tramos: sube con fuerza entre «2023» y «2025», con el rótulo «Casi se duplica», y entre «2025» y «2026» queda casi plana, con el rótulo «Un punto más», sobre un grupo de personas que representa al profesorado.</media:description></media:content>
-  </item>
-  <item>
-    <title>Sentit reúne comprensiones orales en catalán con voces sintéticas y fichas para imprimir</title>
-    <link>https://diarioiaeducativa.github.io/2026-11-27/sentit-comprension-oral-catalan.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-11-27/sentit-comprension-oral-catalan.html</guid>
-    <pubDate>Sat, 28 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>Aarón Fortuño ha creado, con Codex, un repositorio abierto de actividades de escucha que el alumnado responde en papel.</description>
-    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-11-27-sentit-comprension-oral-catalan.svg" medium="image" type="image/svg+xml"><media:description>Bajo el rótulo «Comprensión oral en catalán», tres pasos unidos por flechas: ondas de sonido con el rótulo «Voz sintética», un código con el rótulo «Código QR» y una hoja de papel con el rótulo «Ficha en papel».</media:description></media:content>
-  </item>
-  <item>
-    <title>Polycam convierte objetos y espacios en modelos 3D con la cámara del móvil</title>
-    <link>https://diarioiaeducativa.github.io/2026-11-27/polycam-escaneo-3d.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-11-27/polycam-escaneo-3d.html</guid>
-    <pubDate>Sat, 28 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Multimedia</category>
-    <description>La aplicación escanea lo que hay delante y genera un modelo que se puede girar, medir y compartir. Su plan gratuito tiene límites claros.</description>
-    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-11-27-polycam-escaneo-3d.svg" medium="image" type="image/svg+xml"><media:description>Antes y después: a la izquierda, una escultura sobre una mesa rodeada por una línea de puntos que recorre un móvil, con el rótulo «Escaneo»; a la derecha, la misma figura como malla de puntos y líneas en una pantalla, con una flecha de giro y una línea de medida en rojo, con los rótulos «Modelo 3D» y «Medida».</media:description></media:content>
   </item>
 </channel>
 </rss>

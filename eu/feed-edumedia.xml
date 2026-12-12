@@ -9,6 +9,15 @@
   <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Hezkuntzako AA Egunkaria · EduMedia-IAG</title><link>https://diarioiaeducativa.github.io/eu/</link></image>
   <item>
+    <title>Astrocade-k, deskribapen batekin bideojokoak sortzen dituenak, horiei buruzko lizentzia bat gordetzen du</title>
+    <link>https://diarioiaeducativa.github.io/eu/2026-12-11/astrocade-licencia-juegos.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/eu/2026-12-11/astrocade-licencia-juegos.html</guid>
+    <pubDate>Sat, 12 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>Plataformak hilean 15 milioi erabiltzaile dituela dio. TechCrunch-en arabera, joko bat argitaratzen duena jabe izaten jarraitzen du, baina ezin dio enpresari erabiltzeko baimena kendu.</description>
+    <media:content url="https://diarioiaeducativa.github.io/eu/ilustraciones/2026-12-11-astrocade-licencia-juegos.svg" medium="image" type="image/svg+xml"><media:description>Bideojoko-agintea «Zure jokoa» etiketarekin, balantza urdin bat «Lizentzia betierekoa» etiketarekin eta aplikazio-leiho bat «Astrocade-k erabiltzen du» etiketarekin.</media:description></media:content>
+  </item>
+  <item>
     <title>Canvak Cora aurkeztu du, diseinu editagarriak sortzeko AA laguntzaile bakarra</title>
     <link>https://diarioiaeducativa.github.io/eu/2026-12-10/canva-cora-asistente.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/eu/2026-12-10/canva-cora-asistente.html</guid>
@@ -439,15 +448,6 @@
     <category>Multimedia</category>
     <description>Flow-ren laguntza ofizialak xehetasunez azaltzen du ereduarekin klipak sortu eta editatzeak zenbat balio duen; taldean komentatu zutenez, aplikazioan aukeratzeko moduan dago dagoeneko.</description>
     <media:content url="https://diarioiaeducativa.github.io/eu/ilustraciones/2026-11-06-omni-1-2-flash-creditos-flow.svg" medium="image" type="image/svg+xml"><media:description>Bi barrako grafikoa: baxuak, «360p» errotuluarekin, «kreditu 1/s» darama gainean, eta altuak, «720p» errotuluarekin, «3 kreditu/s». Eskuinean, zinema-klaketa bat eta, txanpon batzuen azpian, «egunean 50» errotulua.</media:description></media:content>
-  </item>
-  <item>
-    <title>Googlek Gemini Omni 1.2 Flash aurkeztu du, 15 segundora arteko bideoak sortu eta editatzen dituena</title>
-    <link>https://diarioiaeducativa.github.io/eu/2026-11-05/gemini-omni-1-2-flash.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/eu/2026-11-05/gemini-omni-1-2-flash.html</guid>
-    <pubDate>Fri, 06 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Multimedia</category>
-    <description>Googleren bideo-ereduaren bertsio berriak klipen iraupena luzatzen du eta txandaka fintzeko aukera ematen du. EduMedia-IAG taldean iragarpena partekatu zen.</description>
-    <media:content url="https://diarioiaeducativa.github.io/eu/ilustraciones/2026-11-05-gemini-omni-1-2-flash.svg" medium="image" type="image/svg+xml"><media:description>Bi barrak iraupena alderatzen dute: «Omni 1.1: 10 s» eta, luzeagoa, «Omni 1.2: 15 s». Azpian, «Txandaz txanda» errotuluko geziez lotutako hiru bideo-kamerak klipa urratsez urrats fintzen dutela erakusten dute, eta «SynthID» errotuluko etiketa batek irteera markatzen du.</media:description></media:content>
   </item>
 </channel>
 </rss>

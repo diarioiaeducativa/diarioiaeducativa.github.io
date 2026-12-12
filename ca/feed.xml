@@ -9,6 +9,69 @@
   <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Diari d&#x27;IA Educativa</title><link>https://diarioiaeducativa.github.io/ca/</link></image>
   <item>
+    <title>OpenAI ha retirat els GPT personalitzats i els substitueix per plugins</title>
+    <link>https://diarioiaeducativa.github.io/ca/2026-12-11/gpt-personalizados-retirada.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-11/gpt-personalizados-retirada.html</guid>
+    <pubDate>Sat, 12 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Eines</category>
+    <description>Els assistents que el professorat va crear dins de ChatGPT ja no es poden fer servir des de l&#x27;11 de desembre, tret d&#x27;alguns espais d&#x27;empresa. OpenAI ofereix migrar-los a plugins, però part de la configuració no es trasllada.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-12-11-gpt-personalizados-retirada.svg" medium="image" type="image/svg+xml"><media:description>Esquema: a l&#x27;esquerra un assistent amb el rètol «GPT personalitzat»; una fletxa blava porta a la dreta, a una icona de capes amb el rètol «Plugin»; sota la fletxa, tres formes vermelles amb el rètol «Es queden enrere».</media:description></media:content>
+  </item>
+  <item>
+    <title>Jisc compara les funcions de ChatGPT, Copilot, Claude, Gemini i Grok i el seu ús educatiu</title>
+    <link>https://diarioiaeducativa.github.io/ca/2026-12-11/jisc-comparativa-asistentes.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-11/jisc-comparativa-asistentes.html</guid>
+    <pubDate>Sat, 12 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Eines</category>
+    <description>El centre britànic d&#x27;IA de Jisc, una organització de tecnologia per a l&#x27;educació, conclou que els cinc assistents s&#x27;assemblen cada cop més i han passat de ser bots de conversa a plataformes de treball.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-12-11-jisc-comparativa-asistentes.svg" medium="image" type="image/svg+xml"><media:description>Cinc cercles en columna amb el rètol «Cinc assistents» i una fletxa que porta a una finestra d&#x27;aplicació amb el rètol «Suite de treball».</media:description></media:content>
+  </item>
+  <item>
+    <title>Google Drive mostra ja els fitxers HTML com a pàgines, sense obrir el codi</title>
+    <link>https://diarioiaeducativa.github.io/ca/2026-12-11/drive-previsualiza-html.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-11/drive-previsualiza-html.html</guid>
+    <pubDate>Sat, 12 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>El professorat que desa a Drive pàgines web fetes amb IA les pot veure funcionant amb un clic. Google ho desplega des del 8 de desembre i triga fins a 15 dies a arribar a tots els comptes.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-12-11-drive-previsualiza-html.svg" medium="image" type="image/svg+xml"><media:description>Un document amb codi i el rètol «Fitxer HTML», una fletxa blava amb el rètol «Un clic» i una finestra de navegador amb el rètol «Pàgina funcionant».</media:description></media:content>
+  </item>
+  <item>
+    <title>Astrocade, que crea videojocs a partir d&#x27;una descripció, es queda una llicència sobre ells</title>
+    <link>https://diarioiaeducativa.github.io/ca/2026-12-11/astrocade-licencia-juegos.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-11/astrocade-licencia-juegos.html</guid>
+    <pubDate>Sat, 12 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>La plataforma diu tenir 15 milions d&#x27;usuaris al mes. Segons TechCrunch, la persona que publica un joc continua sent-ne la propietària, però no pot retirar a l&#x27;empresa el permís per fer-lo servir.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-12-11-astrocade-licencia-juegos.svg" medium="image" type="image/svg+xml"><media:description>Un comandament de videojocs amb el rètol «El teu joc», una balança blava amb el rètol «Llicència perpètua» i una finestra d&#x27;aplicació amb el rètol «Astrocade ho fa servir».</media:description></media:content>
+  </item>
+  <item>
+    <title>Catalunya explica com acompanyar el Treball de Recerca de batxillerat amb IA: quadern, declaració d&#x27;ús i defensa oral</title>
+    <link>https://diarioiaeducativa.github.io/ca/2026-12-11/cat-treball-recerca-ia.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-11/cat-treball-recerca-ia.html</guid>
+    <pubDate>Sat, 12 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Biblioteca</category>
+    <description>El Departament d’Educació i Formació Professional publica a l&#x27;octubre del 2026 orientacions per a tutors i centres. Demanen que l&#x27;ús de la IA quedi documentat i que l&#x27;avaluació es desplaci del text final al procés i a la defensa.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-12-11-cat-treball-recerca-ia.svg" medium="image" type="image/svg+xml"><media:description>Una escala de cinc graons amb una fletxa ascendent, retolada «Cinc etapes»; a la dreta un quadern, «Quadern d&#x27;ús», una fletxa i un grup de persones, «Defensa oral».</media:description></media:content>
+  </item>
+  <item>
+    <title>La UNESCO ordena en dotze blocs el que l&#x27;alumnat hauria d&#x27;aprendre sobre IA, de comprendre a crear</title>
+    <link>https://diarioiaeducativa.github.io/ca/2026-12-11/unesco-marco-competencias-estudiantes-ia.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-11/unesco-marco-competencias-estudiantes-ia.html</guid>
+    <pubDate>Sat, 12 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Biblioteca</category>
+    <description>El marc de competències per a estudiants creua quatre àmbits amb tres nivells de domini i proposa com adaptar-lo a un currículum, un centre o un grup. L&#x27;edició en castellà és del 2025.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-12-11-unesco-marco-competencias-estudiantes-ia.svg" medium="image" type="image/svg+xml"><media:description>Una quadrícula de dotze caselles, quatre files sota la clau «4 àmbits» i tres columnes, amb una casella central ressaltada i una fletxa d&#x27;esquerra a dreta a sota; les columnes es rotulen «Comprendre», «Aplicar» i «Crear».</media:description></media:content>
+  </item>
+  <item>
+    <title>Euria, la IA suïssa que es deia ètica, suma Apertus, un model obert suís</title>
+    <link>https://diarioiaeducativa.github.io/ca/2026-12-11/euria-ia-suiza-apertus.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-11/euria-ia-suiza-apertus.html</guid>
+    <pubDate>Sat, 12 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Fa un any</category>
+    <description>Al desembre de 2025, una empresa suïssa estrenava un assistent gratuït que prometia privadesa i escalfar habitatges, i es dubtava que una IA ètica pogués competir. Un any després, l&#x27;assistent deixa triar un model obert d&#x27;universitats suïsses.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-12-11-euria-ia-suiza-apertus.svg" medium="image" type="image/svg+xml"><media:description>Díptic. A l&#x27;esquerra, «Des. 2025»: l&#x27;assistent «Euria», un robot de conversa, sol. A la dreta, «Avui»: el mateix assistent «Euria» amb una fletxa blava cap a un xip, «Apertus», el model obert suís que ara es pot triar.</media:description></media:content>
+  </item>
+  <item>
     <title>Nova York publica l&#x27;enquesta que va influir a vetar la IA a l&#x27;alumnat fins a 8è curs</title>
     <link>https://diarioiaeducativa.github.io/ca/2026-12-10/nueva-york-encuesta-ia.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-10/nueva-york-encuesta-ia.html</guid>
@@ -819,69 +882,6 @@
     <category>Vibe coding</category>
     <description>Un docent de Formació Professional comparteix una aplicació per estudiar tipus d&#x27;unió i posicions de soldadura, pensada per projectar a la pissarra digital.</description>
     <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-11-28-posiciones-soldeo-3d.svg" medium="image" type="image/svg+xml"><media:description>Una pantalla amb una unió en T de dues xapes soldades i un cub per girar-la en 3D, rotulada Unió en T, amb el rètol Visor 3D a sota; una fletxa porta a unes ulleres de realitat virtual rotulades Ulleres VR.</media:description></media:content>
-  </item>
-  <item>
-    <title>Forxa permet dissenyar peces en mil·límetres reals i fabricar-les amb impressora 3D o talladora làser</title>
-    <link>https://diarioiaeducativa.github.io/ca/2026-11-28/forxa.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-11-28/forxa.html</guid>
-    <pubDate>Sun, 29 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>Luis Vilela Acuña ha creat una aplicació web per dissenyar a l&#x27;aula des de 3r de primària i exportar el resultat com a STL o SVG, que segons el seu autor funciona sense comptes ni servidor.</description>
-    <media:content url="https://diarioiaeducativa.github.io/capturas/2026-11-28-forxa.jpg" medium="image" type="image/png"><media:description>Editor de Forxa amb una quadrícula en mil·límetres, una barra de figures a l&#x27;esquerra (Rectángulo, Círculo, Polígono, Estrella, Corazón, Texto, Más formas, Dibujar, Traer dibujo), les pestanyes Impresora 3D i Cortadora láser a dalt i el plafó «Así quedará» amb una vista en 3D a la dreta.</media:description></media:content>
-  </item>
-  <item>
-    <title>Vheer genera imatges i vídeo des del navegador amb un pla gratuït sense marca d&#x27;aigua</title>
-    <link>https://diarioiaeducativa.github.io/ca/2026-11-28/vheer-imagenes-y-video-gratis.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-11-28/vheer-imagenes-y-video-gratis.html</guid>
-    <pubDate>Sun, 29 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Multimèdia</category>
-    <description>Aquesta web reuneix en un sol lloc generadors d&#x27;imatge i de vídeo i diverses eines de retoc. Convé llegir abans les seves condicions d&#x27;ús.</description>
-    <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-11-28-vheer-imagenes-y-video-gratis.svg" medium="image" type="image/svg+xml"><media:description>Una targeta amb una frase escrita, rotulada «Frase», porta amb una fletxa a dos resultats de la mateixa escena, «Imatge» i «Vídeo»; una mà rotulada «Docent» tria entre tots dos i marca amb una marca de verificació el de la imatge.</media:description></media:content>
-  </item>
-  <item>
-    <title>D&#x27;un problema d&#x27;Erdős resolt a mitges a una conjectura de 1946 refutada per la IA</title>
-    <link>https://diarioiaeducativa.github.io/ca/2026-11-28/problemas-erdos-ia.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-11-28/problemas-erdos-ia.html</guid>
-    <pubDate>Sun, 29 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Fa un any</category>
-    <description>Al novembre de 2025 es celebrava que un sistema d&#x27;IA havia demostrat per si sol un problema matemàtic obert des de feia uns 30 anys. Va resultar un avenç parcial; el 2026, la IA ja aporta resultats que els matemàtics donen per bons.</description>
-    <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-11-28-problemas-erdos-ia.svg" medium="image" type="image/svg+xml"><media:description>Díptic partit per una línia vertical. A l&#x27;esquerra, «Nov. 2025»: un document rotulat «Problema 124» i un cercle mig ple rotulat «Parcial». A la dreta, «Maig 2026»: el mateix document, rotulat «Conjectura de 1946», i un segell blau de verificació rotulat «Refutada».</media:description></media:content>
-  </item>
-  <item>
-    <title>Google exigirà a partir del febrer del 2027 que els agents d&#x27;IA facin servir les seves eines pròpies</title>
-    <link>https://diarioiaeducativa.github.io/ca/2026-11-27/google-workspace-agentes-mcp.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-11-27/google-workspace-agentes-mcp.html</guid>
-    <pubDate>Sat, 28 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Institucions i empreses</category>
-    <description>Els agents que llegeixin o escriguin a Gmail, Drive o Docs hauran de passar per eines pròpies de Google, que demanen confirmació abans d&#x27;enviar correus o canviar permisos.</description>
-    <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-11-27-google-workspace-agentes-mcp.svg" medium="image" type="image/svg+xml"><media:description>Esquema d&#x27;esquerra a dreta: una icona de robot amb el rètol «Agent» avança cap a una porta oberta amb el rètol «MCP / CLI», sobre la qual hi ha una persona amb una marca de verificació que confirma; de la porta surten línies cap a tres icones amb els rètols «Gmail», «Drive» i «Docs».</media:description></media:content>
-  </item>
-  <item>
-    <title>L&#x27;ús d&#x27;IA entre els docents dels EUA s&#x27;estanca en el 62 %, un punt més que el 2025</title>
-    <link>https://diarioiaeducativa.github.io/ca/2026-11-27/edweek-uso-ia-docentes-62.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-11-27/edweek-uso-ia-docentes-62.html</guid>
-    <pubDate>Sat, 28 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Institucions i empreses</category>
-    <description>Una enquesta d&#x27;EdWeek a 590 docents, feta d&#x27;agost a octubre del 2026, mostra que l&#x27;ús, que gairebé es va duplicar entre el 2023 i el 2025, amb prou feines ha crescut aquest curs.</description>
-    <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-11-27-edweek-uso-ia-docentes-62.svg" medium="image" type="image/svg+xml"><media:description>Una escala de tres trams: puja amb força entre «2023» i «2025», amb el rètol «Gairebé es duplica», i entre «2025» i «2026» queda gairebé plana, amb el rètol «Un punt més», sobre un grup de persones que representa el professorat.</media:description></media:content>
-  </item>
-  <item>
-    <title>Sentit reuneix comprensions orals en català amb veus sintètiques i fitxes per imprimir</title>
-    <link>https://diarioiaeducativa.github.io/ca/2026-11-27/sentit-comprension-oral-catalan.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-11-27/sentit-comprension-oral-catalan.html</guid>
-    <pubDate>Sat, 28 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>Aarón Fortuño ha creat, amb Codex, un repositori obert d&#x27;activitats d&#x27;escolta que l&#x27;alumnat respon en paper.</description>
-    <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-11-27-sentit-comprension-oral-catalan.svg" medium="image" type="image/svg+xml"><media:description>Sota el rètol «Comprensió oral en català», tres passos units per fletxes: ones de so amb el rètol «Veu sintètica», un codi amb el rètol «Codi QR» i un full de paper amb el rètol «Fitxa en paper».</media:description></media:content>
-  </item>
-  <item>
-    <title>Polycam converteix objectes i espais en models 3D amb la càmera del mòbil</title>
-    <link>https://diarioiaeducativa.github.io/ca/2026-11-27/polycam-escaneo-3d.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-11-27/polycam-escaneo-3d.html</guid>
-    <pubDate>Sat, 28 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Multimèdia</category>
-    <description>L&#x27;aplicació escaneja el que hi ha al davant i genera un model que es pot girar, mesurar i compartir. El seu pla gratuït té límits clars.</description>
-    <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-11-27-polycam-escaneo-3d.svg" medium="image" type="image/svg+xml"><media:description>Abans i després: a l&#x27;esquerra, una escultura sobre una taula envoltada per una línia de punts que recorre un mòbil, amb el rètol «Escaneig»; a la dreta, la mateixa figura com a malla de punts i línies en una pantalla, amb una fletxa de gir i una línia de mesura en vermell, amb els rètols «Model 3D» i «Mesura».</media:description></media:content>
   </item>
 </channel>
 </rss>
