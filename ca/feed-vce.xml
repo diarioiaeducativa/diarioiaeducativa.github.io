@@ -9,6 +9,15 @@
   <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Diari d&#x27;IA Educativa · Vibe Coding Educativo</title><link>https://diarioiaeducativa.github.io/ca/</link></image>
   <item>
+    <title>Joaquín Mesa publica dos scripts que passen qüestionaris de Google Forms a Moodle</title>
+    <link>https://diarioiaeducativa.github.io/ca/2026-12-12/mesa-forms-moodle.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-12/mesa-forms-moodle.html</guid>
+    <pubDate>Sun, 13 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>Eviten refer a mà a Moodle les preguntes ja escrites en un formulari de Google. Un exporta un qüestionari i l&#x27;altre diversos alhora.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-12-12-mesa-forms-moodle.svg" medium="image" type="image/svg+xml"><media:description>Un formulari amb el rètol «Google Forms» passa, amb una fletxa retolada «Script», a un document amb el rètol «Arxiu GIFT» i, amb una altra fletxa retolada «Importar», a una base de dades amb el rètol «Moodle».</media:description></media:content>
+  </item>
+  <item>
     <title>Google Drive mostra ja els fitxers HTML com a pàgines, sense obrir el codi</title>
     <link>https://diarioiaeducativa.github.io/ca/2026-12-11/drive-previsualiza-html.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-11/drive-previsualiza-html.html</guid>
@@ -430,15 +439,6 @@
     <pubDate>Fri, 27 Nov 2026 06:00:00 +0000</pubDate>
     <category>Breus</category>
     <description>Va continuar a Vibe Coding Educativo la conversa sobre si és millor programar amb agents d&#x27;IA des de la consola o des de l&#x27;aplicació d&#x27;escriptori. Una postura va sostenir que la potència és la mateixa i que la diferència és l&#x27;autonomia: tasques que s&#x27;executen soles, sense que ningú les demani; una altra va respondre que també es pot automatitzar des de l&#x27;aplicació, al núvol o amb un ordinador encès, tot i que es va admetre que per a un ús més avançat dels agents la consola sembla millor opció. Es va tractar a l&#x27;article Consola o aplicació: docents comparen com treballar amb un agent de programació.</description>
-  </item>
-  <item>
-    <title>Vibe Coding Responsable 4.0: el que es publica en obert ha de poder reutilitzar-se</title>
-    <link>https://diarioiaeducativa.github.io/ca/2026-11-25/vibe-responsable-4.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-11-25/vibe-responsable-4.html</guid>
-    <pubDate>Thu, 26 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>La versió 4.0 de la guia de Juan José de Haro explica que l&#x27;excepció educativa dels drets d&#x27;autor no empara el que es publica en una web oberta.</description>
-    <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-11-25-vibe-responsable-4.svg" medium="image" type="image/svg+xml"><media:description>Dues prestatgeries amb imatges. A l&#x27;esquerra, una prestatgeria tancada amb un cadenat i el rètol «Aula tancada». A la dreta, una prestatgeria oberta amb una insígnia de verificació i el rètol «Llicència coneguda». Entre totes dues, una fletxa amb el rètol «Oberta».</media:description></media:content>
   </item>
 </channel>
 </rss>

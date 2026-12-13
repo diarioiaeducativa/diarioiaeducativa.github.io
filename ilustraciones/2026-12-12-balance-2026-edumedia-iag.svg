@@ -1,0 +1,41 @@
+<svg class="ilu-d" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400"><style>svg.ilu-d{background:var(--sec-tinte,#eef1fa)}.ilu-d .t{stroke: var(--ilu-tinta,#16181d); fill: none; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round;}.ilu-d .a{stroke: var(--ilu-azul,#1c3faa); fill: none; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round;}.ilu-d .r{stroke: var(--ilu-rojo,#c8202c); fill: none; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round;}.ilu-d .fa{fill: var(--ilu-relleno,#dfe5f7); stroke: none;}.ilu-d .ft{fill: var(--ilu-tinta,#16181d); stroke: none;}.ilu-d .fz{fill: var(--ilu-azul,#1c3faa); stroke: none;}.ilu-d .sr{fill: #e0403a; stroke: none;}.ilu-d .sa{fill: #f2a516; stroke: none;}.ilu-d .sv{fill: #2fa84f; stroke: none;}.ilu-d .lbl{fill: var(--ilu-tinta,#16181d); font-family: 'Newsreader', Georgia, serif; font-style: italic; font-size: 18px;}.ilu-d .num{fill: var(--ilu-tinta,#16181d); font-family: 'Newsreader', Georgia, serif; font-size: 34px; font-weight: 600;}.ilu-d .num-tres{font-size: 38px; font-weight: 700;}.ilu-d .nom-chatgpt{fill: var(--c-herramientas,#1c3faa);}.ilu-d .nom-vce{fill: var(--c-comunidad,#1d7547);}.ilu-d .nom-edumedia{fill: var(--c-multimedia,#a8206f);}.ilu-d .total{fill: var(--ilu-tinta,#16181d); font-family: 'Newsreader', Georgia, serif; font-size: 60px; font-weight: 700;}.ilu-d g.li2{stroke-width: 1.25;}.ilu-d g.li3{stroke-width: 0.8333;}.ilu-d g.li4{stroke-width: 0.625;}</style>
+<rect class="t fa" x="20" y="50" width="55" height="65" rx="4"/>
+<circle class="t" cx="47.5" cy="82" r="14"/>
+<circle class="ft" cx="42" cy="79" r="2"/><circle class="ft" cx="53" cy="79" r="2"/>
+<path class="t" d="M42 88Q47.5 92 53 88"/>
+<rect class="t fa" x="85" y="50" width="55" height="65" rx="4"/>
+<rect class="t" x="98" y="68" width="29" height="28" rx="3"/>
+<circle class="ft" cx="106" cy="79" r="2"/><circle class="ft" cx="119" cy="79" r="2"/>
+<path class="t" d="M106 89H119"/>
+<rect class="t fa" x="150" y="50" width="55" height="65" rx="4"/>
+<path class="t" d="M177 66L193 98H161Z"/>
+<circle class="ft" cx="172" cy="87" r="2"/><circle class="ft" cx="183" cy="87" r="2"/>
+<text class="lbl" x="112" y="190" text-anchor="middle">Enero: la cara cambia</text>
+<path class="t" d="M270 40V200"/>
+<rect class="a fa" x="300" y="50" width="50" height="65" rx="4"/>
+<circle class="a" cx="325" cy="82" r="14"/>
+<circle class="ft" cx="320" cy="79" r="2"/><circle class="ft" cx="330" cy="79" r="2"/>
+<path class="a" d="M320 88Q325 92 330 88"/>
+<rect class="a fa" x="360" y="50" width="50" height="65" rx="4"/>
+<circle class="a" cx="385" cy="82" r="14"/>
+<circle class="ft" cx="380" cy="79" r="2"/><circle class="ft" cx="390" cy="79" r="2"/>
+<path class="a" d="M380 88Q385 92 390 88"/>
+<rect class="a fa" x="420" y="50" width="50" height="65" rx="4"/>
+<circle class="a" cx="445" cy="82" r="14"/>
+<circle class="ft" cx="440" cy="79" r="2"/><circle class="ft" cx="450" cy="79" r="2"/>
+<path class="a" d="M440 88Q445 92 450 88"/>
+<g class="t li3" transform="translate(504 60) scale(3)"><!-- Lucide: file-user (ISC) --><path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z"/><path d="M14 2v5a1 1 0 0 0 1 1h5"/><path d="M16 22a4 4 0 0 0-8 0"/><circle cx="12" cy="15" r="3"/></g>
+<text class="lbl" x="592" y="160" text-anchor="end">Ficha de personaje</text>
+<text class="a lbl" x="395" y="190" text-anchor="middle">Junio: resuelto</text>
+<path class="t" d="M20 218H575"/>
+<path class="t" d="M563 206L575 218L563 230"/>
+<g class="a li3" transform="translate(310 245) scale(3)"><!-- Lucide: coins (ISC) --><path d="M13.744 17.736a6 6 0 1 1-7.48-7.48"/><path d="M15 6h1v4"/><path d="m6.134 14.768.866-.5 2 3.464"/><circle cx="16" cy="8" r="6"/></g>
+<text class="lbl" x="346" y="350" text-anchor="middle">Precio</text>
+<g class="a li3" transform="translate(410 245) scale(3)"><!-- Lucide: user-lock (ISC) --><path d="M19 16v-2a2 2 0 0 0-4 0v2"/><path d="M9.5 15H7a4 4 0 0 0-4 4v2"/><circle cx="10" cy="7" r="4"/><rect x="13" y="16" width="8" height="5" rx=".899"/></g>
+<text class="lbl" x="446" y="350" text-anchor="middle">Permiso</text>
+<g class="a li3" transform="translate(510 245) scale(3)"><!-- Lucide: clapperboard (ISC) --><path d="m12.296 3.464 3.02 3.956"/><path d="M20.2 6 3 11l-.9-2.4c-.3-1.1.3-2.2 1.3-2.5l13.5-4c1.1-.3 2.2.3 2.5 1.3z"/><path d="M3 11h18v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><path d="m6.18 5.276 3.1 3.899"/></g>
+<text class="lbl" x="546" y="350" text-anchor="middle">¿Es cine?</text>
+<g class="t li3" transform="translate(90 245) scale(3)"><!-- Lucide: message-square (ISC) --><path d="M22 17a2 2 0 0 1-2 2H6.828a2 2 0 0 0-1.414.586l-2.202 2.202A.71.71 0 0 1 2 21.286V5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2z"/></g>
+<path class="r" d="M100 300L146 258"/>
+<text class="lbl" x="126" y="350" text-anchor="middle">La voz, pendiente</text>
+</svg>

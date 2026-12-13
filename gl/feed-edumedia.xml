@@ -9,6 +9,41 @@
   <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Diario de IA Educativa · EduMedia-IAG</title><link>https://diarioiaeducativa.github.io/gl/</link></image>
   <item>
+    <title>A técnica deixou de frear o vídeo con IA; agora frénano o prezo e os permisos</title>
+    <link>https://diarioiaeducativa.github.io/gl/2026-12-12/balance-2026-edumedia-iag.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/gl/2026-12-12/balance-2026-edumedia-iag.html</guid>
+    <pubDate>Sun, 13 Dec 2026 06:00:00 +0000</pubDate>
+    <category>A reportaxe do domingo</category>
+    <description>EduMedia-IAG, o grupo de Telegram de docentes que crean imaxe, vídeo e son con intelixencia artificial, comezou 2026 loitando con personaxes que cambiaban de cara dun plano a outro e remátao dando ese problema por resolto. No seu lugar quedaron outras preguntas: canto custa xerar un vídeo, que permiso fai falta para usar unha cara e se o feito con IA cabe nun festival de cinema.</description>
+    <media:content url="https://diarioiaeducativa.github.io/gl/ilustraciones/2026-12-12-balance-2026-edumedia-iag.svg" medium="image" type="image/svg+xml"><media:description>Infografía cunha liña do tempo. Á esquerda, tres fotogramas dun personaxe cuxa cara cambia de forma en cada un, co rótulo «Xaneiro: a cara cambia». Á dereita, tres fotogramas coa mesma cara e unha ficha de personaxe, cos rótulos «Xuño: resolto» e «Ficha de personaxe». Debaixo, tres obstáculos novos: unha moeda co rótulo «Prezo», unha persoa con cadeado co rótulo «Permiso» e unha claqueta co rótulo «É cinema?». Á esquerda, un bocadillo de diálogo riscado a medias co rótulo «A voz, pendente».</media:description></media:content>
+  </item>
+  <item>
+    <title>O detector SynthID de Google xa le tamén as credenciais C2PA dos arquivos</title>
+    <link>https://diarioiaeducativa.github.io/gl/2026-12-12/synthid-detector-c2pa.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/gl/2026-12-12/synthid-detector-c2pa.html</guid>
+    <pubDate>Sun, 13 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Multimedia</category>
+    <description>Google ampliou a súa ferramenta para comprobar se unha imaxe, un vídeo ou un audio vén dunha IA. Agora busca dous tipos de marca, e só serve cando o arquivo as leva.</description>
+    <media:content url="https://diarioiaeducativa.github.io/gl/ilustraciones/2026-12-12-synthid-detector-c2pa.svg" medium="image" type="image/svg+xml"><media:description>Unha imaxe co rótulo «Arquivo» pasa por unha lupa de detección co rótulo «SynthID e C2PA» e chega a un documento cunha marca de verificación e o rótulo «Marca: evidencia». Debaixo, en vermello, o rótulo «Ausente: non proba».</media:description></media:content>
+  </item>
+  <item>
+    <title>FLUX 3.1 Video combina imaxes, clips e audio nunha petición e xera vídeo con son</title>
+    <link>https://diarioiaeducativa.github.io/gl/2026-12-12/flux-3-1-video.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/gl/2026-12-12/flux-3-1-video.html</guid>
+    <pubDate>Sun, 13 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Multimedia</category>
+    <description>Black Forest Labs, a empresa dos modelos de imaxe FLUX, presentou a nova versión do seu modelo de vídeo, que parte de varias referencias á vez.</description>
+    <media:content url="https://diarioiaeducativa.github.io/gl/ilustraciones/2026-12-12-flux-3-1-video.svg" medium="image" type="image/svg+xml"><media:description>Tres iconas apiladas (unha imaxe, un clip e un audio) co rótulo «Referencias» van cunha frecha, rotulada «Unha petición», a unha claqueta cun altofalante e o rótulo «Vídeo con son».</media:description></media:content>
+  </item>
+  <item>
+    <title>Tether publicou TranscribePsy2, dous modelos de transcrición de voz que se executan no propio dispositivo:…</title>
+    <link>https://diarioiaeducativa.github.io/gl/2026-12-12/breve-4.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/gl/2026-12-12/breve-4.html</guid>
+    <pubDate>Sun, 13 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Breves</category>
+    <description>Tether publicou TranscribePsy2, dous modelos de transcrición de voz que se executan no propio dispositivo: un cobre 25 idiomas europeos e outro oito, co castelán en ambos os dous e sen catalán.</description>
+  </item>
+  <item>
     <title>Astrocade, que crea videoxogos a partir dunha descrición, queda cunha licenza sobre eles</title>
     <link>https://diarioiaeducativa.github.io/gl/2026-12-11/astrocade-licencia-juegos.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/gl/2026-12-11/astrocade-licencia-juegos.html</guid>
@@ -412,41 +447,6 @@
     <category>Multimedia</category>
     <description>Raül Torres comparte un adianto de «Buzz», un curtametraxe cuxos planos dirixe con uns lentes de realidade virtual sobre decorados creados en Blender.</description>
     <media:content url="https://diarioiaeducativa.github.io/gl/ilustraciones/2026-11-08-buzz-cortometraje-vr.svg" medium="image" type="image/svg+xml"><media:description>Esquema en tres pasos unidos por frechas: un decorado en 3D co rótulo «Decorado en Blender», uns lentes de realidade virtual co rótulo «Cámara en VR» e unha claqueta co rótulo «Final con IA». Debaixo, nun recadro de trazos, o que falta: «Cor, son, montaxe».</media:description></media:content>
-  </item>
-  <item>
-    <title>Do personaxe que se desfiguraba en oito segundos aos modelos que o conservan de escena en escena</title>
-    <link>https://diarioiaeducativa.github.io/gl/2026-11-07/veo-consistencia-personajes.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/gl/2026-11-07/veo-consistencia-personajes.html</guid>
-    <pubDate>Sun, 08 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Hai un ano</category>
-    <description>En novembro de 2025, animar un personaxe con Veo 3 obrigaba a cortar o clip antes de que deixase de parecerse a si mesmo. Hoxe Google promete conservalo de escena en escena.</description>
-    <media:content url="https://diarioiaeducativa.github.io/gl/ilustraciones/2026-11-07-veo-consistencia-personajes.svg" medium="image" type="image/svg+xml"><media:description>Díptico partido por unha liña vertical. Á esquerda, «Nov. 2025»: unha barra de «8 s» cun personaxe ao principio e, tras o corte, outro debuxado deformado e a trazos. Á dereita, «Hoxe»: unha barra máis longa de «15 s» co mesmo personaxe repetido tres veces, idéntico, en azul.</media:description></media:content>
-  </item>
-  <item>
-    <title>Google Flow cobra en créditos por segundo os vídeos de Gemini Omni 1.2 Flash</title>
-    <link>https://diarioiaeducativa.github.io/gl/2026-11-06/omni-1-2-flash-creditos-flow.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/gl/2026-11-06/omni-1-2-flash-creditos-flow.html</guid>
-    <pubDate>Sat, 07 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Multimedia</category>
-    <description>A axuda oficial de Flow detalla o custo de xerar e editar clips co modelo, que xa se pode elixir na aplicación segundo comentaron no grupo.</description>
-    <media:content url="https://diarioiaeducativa.github.io/gl/ilustraciones/2026-11-06-omni-1-2-flash-creditos-flow.svg" medium="image" type="image/svg+xml"><media:description>Gráfico de dúas barras: a baixa, co rótulo «360p», leva enriba «1 crédito/s» e a alta, co rótulo «720p», leva «3 créditos/s». Á dereita, unha claqueta de cinema e, baixo unhas moedas, o rótulo «50 ao día».</media:description></media:content>
-  </item>
-  <item>
-    <title>Google presenta Gemini Omni 1.2 Flash, que xera e edita vídeos de ata 15 segundos</title>
-    <link>https://diarioiaeducativa.github.io/gl/2026-11-05/gemini-omni-1-2-flash.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/gl/2026-11-05/gemini-omni-1-2-flash.html</guid>
-    <pubDate>Fri, 06 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Multimedia</category>
-    <description>A nova versión do modelo de vídeo de Google amplía a duración dos clips e permite refinalos en varios turnos. En EduMedia-IAG compartiuse o anuncio.</description>
-    <media:content url="https://diarioiaeducativa.github.io/gl/ilustraciones/2026-11-05-gemini-omni-1-2-flash.svg" medium="image" type="image/svg+xml"><media:description>Dúas barras comparan a duración: «Omni 1.1: 10 s» e, máis longa, «Omni 1.2: 15 s». Debaixo, tres cámaras de vídeo unidas por frechas co rótulo «Turno a turno» mostran o clip refinado paso a paso, e unha etiqueta co rótulo «SynthID» marca a saída.</media:description></media:content>
-  </item>
-  <item>
-    <title>OpenAI presentou Images 2.6, que segundo o seu anuncio acelera a xeración de imaxes, permite crear GIF en…</title>
-    <link>https://diarioiaeducativa.github.io/gl/2026-11-05/breve-2.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/gl/2026-11-05/breve-2.html</guid>
-    <pubDate>Fri, 06 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Breves</category>
-    <description>OpenAI presentou Images 2.6, que segundo o seu anuncio acelera a xeración de imaxes, permite crear GIF en ChatGPT e mellora a edición. Compartiuse en EduMedia-IAG; a páxina de OpenAI non cargou e a descrición oficial lese na súa vista previa.</description>
   </item>
 </channel>
 </rss>

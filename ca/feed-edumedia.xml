@@ -9,6 +9,41 @@
   <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Diari d&#x27;IA Educativa · EduMedia-IAG</title><link>https://diarioiaeducativa.github.io/ca/</link></image>
   <item>
+    <title>La tècnica ha deixat de frenar el vídeo amb IA; ara el frenen el preu i els permisos</title>
+    <link>https://diarioiaeducativa.github.io/ca/2026-12-12/balance-2026-edumedia-iag.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-12/balance-2026-edumedia-iag.html</guid>
+    <pubDate>Sun, 13 Dec 2026 06:00:00 +0000</pubDate>
+    <category>El reportatge del diumenge</category>
+    <description>EduMedia-IAG, el grup de Telegram de docents que creen imatge, vídeo i so amb intel·ligència artificial, va començar el 2026 barallant-se amb personatges que canviaven de cara d&#x27;un pla a un altre i l&#x27;acaba donant aquest problema per resolt. En lloc seu han quedat altres preguntes: quant costa generar un vídeo, quin permís cal per usar una cara i si el que s&#x27;ha fet amb IA cap en un festival de cinema.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-12-12-balance-2026-edumedia-iag.svg" medium="image" type="image/svg+xml"><media:description>Infografia amb una línia de temps. A l&#x27;esquerra, tres fotogrames d&#x27;un personatge la cara del qual canvia de forma en cadascun, amb el rètol «Gener: la cara canvia». A la dreta, tres fotogrames amb la mateixa cara i una fitxa de personatge, amb els rètols «Juny: resolt» i «Fitxa de personatge». A sota, tres obstacles nous: una moneda amb el rètol «Preu», una persona amb un cadenat amb el rètol «Permís» i una claqueta amb el rètol «És cinema?». A l&#x27;esquerra, una bafarada de diàleg ratllada a mitges amb el rètol «La veu, pendent».</media:description></media:content>
+  </item>
+  <item>
+    <title>El detector SynthID de Google ja llegeix també les credencials C2PA dels arxius</title>
+    <link>https://diarioiaeducativa.github.io/ca/2026-12-12/synthid-detector-c2pa.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-12/synthid-detector-c2pa.html</guid>
+    <pubDate>Sun, 13 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Multimèdia</category>
+    <description>Google ha ampliat la seva eina per comprovar si una imatge, un vídeo o un àudio ve d&#x27;una IA. Ara busca dos tipus de marca, i només serveix quan l&#x27;arxiu les porta.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-12-12-synthid-detector-c2pa.svg" medium="image" type="image/svg+xml"><media:description>Una imatge amb el rètol «Arxiu» passa per una lupa de detecció amb el rètol «SynthID i C2PA» i arriba a un document amb una marca de verificació i el rètol «Marca: evidència». A sota, en vermell, el rètol «Absent: no prova».</media:description></media:content>
+  </item>
+  <item>
+    <title>FLUX 3.1 Video combina imatges, clips i àudio en una petició i genera vídeo amb so</title>
+    <link>https://diarioiaeducativa.github.io/ca/2026-12-12/flux-3-1-video.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-12/flux-3-1-video.html</guid>
+    <pubDate>Sun, 13 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Multimèdia</category>
+    <description>Black Forest Labs, l&#x27;empresa dels models d&#x27;imatge FLUX, ha presentat la nova versió del seu model de vídeo, que parteix de diverses referències alhora.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-12-12-flux-3-1-video.svg" medium="image" type="image/svg+xml"><media:description>Tres icones apilades (una imatge, un clip i un àudio) amb el rètol «Referències» van amb una fletxa, retolada «Una petició», a una claqueta amb un altaveu i el rètol «Vídeo amb so».</media:description></media:content>
+  </item>
+  <item>
+    <title>Tether ha publicat TranscribePsy2, dos models de transcripció de veu que s&#x27;executen al mateix dispositiu:…</title>
+    <link>https://diarioiaeducativa.github.io/ca/2026-12-12/breve-4.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-12/breve-4.html</guid>
+    <pubDate>Sun, 13 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Breus</category>
+    <description>Tether ha publicat TranscribePsy2, dos models de transcripció de veu que s&#x27;executen al mateix dispositiu: un cobreix 25 idiomes europeus i l&#x27;altre vuit, amb el castellà en tots dos i sense català.</description>
+  </item>
+  <item>
     <title>Astrocade, que crea videojocs a partir d&#x27;una descripció, es queda una llicència sobre ells</title>
     <link>https://diarioiaeducativa.github.io/ca/2026-12-11/astrocade-licencia-juegos.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-11/astrocade-licencia-juegos.html</guid>
@@ -413,41 +448,6 @@
     <category>Multimèdia</category>
     <description>El seu director detalla el procés del curtmetratge que el diari va explicar ahir, i avisa que és car en crèdits.</description>
     <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-11-09-buzz-flujo-claude-blender.svg" medium="image" type="image/svg+xml"><media:description>Quatre passos en fila units per fletxes: un document de codi amb el rètol «App amb Claude», un cub 3D amb «Blender i MCP», unes ulleres amb «Rodatge en RV» i una claqueta amb «Seedance»; una fletxa vermella assenyala aquest últim amb el rètol «Car en crèdits».</media:description></media:content>
-  </item>
-  <item>
-    <title>Google AI Studio permet ara crear aplicacions amb mapes, dades de llocs i rutes de Google Maps Platform…</title>
-    <link>https://diarioiaeducativa.github.io/ca/2026-11-09/breve-2.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-11-09/breve-2.html</guid>
-    <pubDate>Tue, 10 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Breus</category>
-    <description>Google AI Studio permet ara crear aplicacions amb mapes, dades de llocs i rutes de Google Maps Platform sense sortir de l&#x27;eina; amb la clau de demostració, gratuïta i sense facturació, el límit és de 100 crides diàries per API.</description>
-  </item>
-  <item>
-    <title>Un curtmetratge es roda dins de la realitat virtual i s&#x27;acaba amb IA</title>
-    <link>https://diarioiaeducativa.github.io/ca/2026-11-08/buzz-cortometraje-vr.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-11-08/buzz-cortometraje-vr.html</guid>
-    <pubDate>Mon, 09 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Multimèdia</category>
-    <description>Raül Torres comparteix un avanç de «Buzz», un curtmetratge els plans del qual dirigeix amb unes ulleres de realitat virtual sobre decorats creats amb Blender.</description>
-    <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-11-08-buzz-cortometraje-vr.svg" medium="image" type="image/svg+xml"><media:description>Esquema en tres passos units per fletxes: un decorat en 3D amb el rètol «Decorat en Blender», unes ulleres de realitat virtual amb el rètol «Càmera en VR» i una claqueta amb el rètol «Final amb IA». A sota, en un requadre de traços, el que falta: «Color, so, muntatge».</media:description></media:content>
-  </item>
-  <item>
-    <title>Del personatge que es desfigurava en vuit segons als models que el conserven d&#x27;escena en escena</title>
-    <link>https://diarioiaeducativa.github.io/ca/2026-11-07/veo-consistencia-personajes.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-11-07/veo-consistencia-personajes.html</guid>
-    <pubDate>Sun, 08 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Fa un any</category>
-    <description>El novembre de 2025, animar un personatge amb Veo 3 obligava a tallar el clip abans que deixés de semblar-se a si mateix. Avui Google promet conservar-lo d&#x27;escena en escena.</description>
-    <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-11-07-veo-consistencia-personajes.svg" medium="image" type="image/svg+xml"><media:description>Díptic partit per una línia vertical. A l&#x27;esquerra, «Nov. 2025»: una barra de «8 s» amb un personatge al principi i, després del tall, un altre dibuixat deformat i a traços. A la dreta, «Avui»: una barra més llarga de «15 s» amb el mateix personatge repetit tres vegades, idèntic, en blau.</media:description></media:content>
-  </item>
-  <item>
-    <title>Google Flow cobra en crèdits per segon els vídeos de Gemini Omni 1.2 Flash</title>
-    <link>https://diarioiaeducativa.github.io/ca/2026-11-06/omni-1-2-flash-creditos-flow.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-11-06/omni-1-2-flash-creditos-flow.html</guid>
-    <pubDate>Sat, 07 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Multimèdia</category>
-    <description>L&#x27;ajuda oficial de Flow detalla el cost de generar i editar clips amb el model, que ja es pot triar a l&#x27;aplicació segons van comentar al grup.</description>
-    <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-11-06-omni-1-2-flash-creditos-flow.svg" medium="image" type="image/svg+xml"><media:description>Gràfic de dues barres: la baixa, amb el rètol «360p», porta a sobre «1 crèdit/s» i l&#x27;alta, amb el rètol «720p», porta «3 crèdits/s». A la dreta, una claqueta de cinema i, sota unes monedes, el rètol «50 al dia».</media:description></media:content>
   </item>
 </channel>
 </rss>

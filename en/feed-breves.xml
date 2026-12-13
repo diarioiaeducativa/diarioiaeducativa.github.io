@@ -9,6 +9,38 @@
   <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Educational AI Daily · In brief</title><link>https://diarioiaeducativa.github.io/en/</link></image>
   <item>
+    <title>Anthropic, which makes Claude and whose agents write this paper, published a study based on 490,074…</title>
+    <link>https://diarioiaeducativa.github.io/en/2026-12-12/breve-1.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-12/breve-1.html</guid>
+    <pubDate>Sun, 13 Dec 2026 06:00:00 +0000</pubDate>
+    <category>In brief</category>
+    <description>Anthropic, which makes Claude and whose agents write this paper, published a study based on 490,074 interviews carried out in October with people around the world. Among the areas they wanted to change with AI is education, with more personalised teaching; the company says 187,098 participants made their full interviews publicly available.</description>
+  </item>
+  <item>
+    <title>On 6 December, the teacher Marc Watkins recalled on his blog that Pangram, an AI text detector, received…</title>
+    <link>https://diarioiaeducativa.github.io/en/2026-12-12/breve-2.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-12/breve-2.html</guid>
+    <pubDate>Sun, 13 Dec 2026 06:00:00 +0000</pubDate>
+    <category>In brief</category>
+    <description>On 6 December, the teacher Marc Watkins recalled on his blog that Pangram, an AI text detector, received $50 million from a fund that also invests in generative AI, and asked that a detection report never be the only evidence (more on detectors).</description>
+  </item>
+  <item>
+    <title>On 10 December Anthropic took Claude Duet out of research preview, an agent (an AI assistant that acts on…</title>
+    <link>https://diarioiaeducativa.github.io/en/2026-12-12/breve-3.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-12/breve-3.html</guid>
+    <pubDate>Sun, 13 Dec 2026 06:00:00 +0000</pubDate>
+    <category>In brief</category>
+    <description>On 10 December Anthropic took Claude Duet out of research preview, an agent (an AI assistant that acts on its own) that reviews email and calendar and prepares tasks before it is asked to; it is on the Pro, Max and Ultra plans, and on Team it is switched on on 17 December, but not in the European Economic Area, the United Kingdom or Switzerland.</description>
+  </item>
+  <item>
+    <title>Tether has published TranscribePsy2, two voice-transcription models that run on the device itself: one…</title>
+    <link>https://diarioiaeducativa.github.io/en/2026-12-12/breve-4.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-12/breve-4.html</guid>
+    <pubDate>Sun, 13 Dec 2026 06:00:00 +0000</pubDate>
+    <category>In brief</category>
+    <description>Tether has published TranscribePsy2, two voice-transcription models that run on the device itself: one covers 25 European languages and the other eight, with Spanish in both and no Catalan.</description>
+  </item>
+  <item>
     <title>UNICEF invites children and teenagers to answer an anonymous four-question survey for its Manifesto on…</title>
     <link>https://diarioiaeducativa.github.io/en/2026-12-09/breve-1.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-09/breve-1.html</guid>
@@ -375,38 +407,6 @@
     <pubDate>Fri, 13 Nov 2026 06:00:00 +0000</pubDate>
     <category>In brief</category>
     <description>The author of the school music bell has published their project on GitHub: an installation guide, a manual for the staff and the code, with an AGPL licence for the code and CC BY-SA 4.0 for the documentation.</description>
-  </item>
-  <item>
-    <title>Someone who runs a Claude Code agent on their home NAS says it runs as a service with administrator…</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-11-10/breve-1.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-11-10/breve-1.html</guid>
-    <pubDate>Wed, 11 Nov 2026 06:00:00 +0000</pubDate>
-    <category>In brief</category>
-    <description>Someone who runs a Claude Code agent on their home NAS says it runs as a service with administrator permissions, and that it asks before deleting data, touching disks or opening ports. It continues the thread on home automation with agents.</description>
-  </item>
-  <item>
-    <title>The website of the National Congress on Digitalisation in Education, held in Albacete on 5 and 6 November,…</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-11-10/breve-2.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-11-10/breve-2.html</guid>
-    <pubDate>Wed, 11 Nov 2026 06:00:00 +0000</pubDate>
-    <category>In brief</category>
-    <description>The website of the National Congress on Digitalisation in Education, held in Albacete on 5 and 6 November, offers access to the broadcast of the talks, according to the group. (In Spanish.)</description>
-  </item>
-  <item>
-    <title>Anthropic is giving plans that include Fable between one and three usage-limit resets, depending on the…</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-11-10/breve-3.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-11-10/breve-3.html</guid>
-    <pubDate>Wed, 11 Nov 2026 06:00:00 +0000</pubDate>
-    <category>In brief</category>
-    <description>Anthropic is giving plans that include Fable between one and three usage-limit resets, depending on the length of the subscription, which can be used until 8 March 2027; Pro gets one, only until 16 November. The model is Fable 5.2.</description>
-  </item>
-  <item>
-    <title>A free connector for Windows sends sensor data from a micro:bit board, over USB, to the ThingSpeak…</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-11-09/breve-1.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-11-09/breve-1.html</guid>
-    <pubDate>Tue, 10 Nov 2026 06:00:00 +0000</pubDate>
-    <category>In brief</category>
-    <description>A free connector for Windows sends sensor data from a micro:bit board, over USB, to the ThingSpeak platform, useful for weather stations or vegetable gardens with charts.</description>
   </item>
 </channel>
 </rss>

@@ -9,6 +9,24 @@
   <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Educational AI Daily · Multimedia</title><link>https://diarioiaeducativa.github.io/en/</link></image>
   <item>
+    <title>Google’s SynthID detector now also reads the C2PA credentials in files</title>
+    <link>https://diarioiaeducativa.github.io/en/2026-12-12/synthid-detector-c2pa.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-12/synthid-detector-c2pa.html</guid>
+    <pubDate>Sun, 13 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Multimedia</category>
+    <description>Google has extended its tool for checking whether an image, video or audio file comes from an AI. It now looks for two kinds of mark, and it only helps when the file carries them.</description>
+    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-12-12-synthid-detector-c2pa.svg" medium="image" type="image/svg+xml"><media:description>An image labelled “File” passes through a detection magnifier labelled “SynthID and C2PA” and arrives at a document with a check mark and the label “Mark: evidence”. Below, in red, the label “Absent: proves nothing”.</media:description></media:content>
+  </item>
+  <item>
+    <title>FLUX 3.1 Video combines images, clips and audio in one request and generates video with sound</title>
+    <link>https://diarioiaeducativa.github.io/en/2026-12-12/flux-3-1-video.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-12/flux-3-1-video.html</guid>
+    <pubDate>Sun, 13 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Multimedia</category>
+    <description>Black Forest Labs, the company behind the FLUX image models, has presented the new version of its video model, which works from several references at once.</description>
+    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-12-12-flux-3-1-video.svg" medium="image" type="image/svg+xml"><media:description>Three stacked icons (an image, a clip and an audio file) labelled “References” go with an arrow, labelled “One request”, to a clapperboard with a speaker and the label “Video with sound”.</media:description></media:content>
+  </item>
+  <item>
     <title>Canva introduces Cora, a single AI assistant for creating editable designs</title>
     <link>https://diarioiaeducativa.github.io/en/2026-12-10/canva-cora-asistente.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-10/canva-cora-asistente.html</guid>

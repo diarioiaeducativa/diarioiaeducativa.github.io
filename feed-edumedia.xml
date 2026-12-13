@@ -9,6 +9,41 @@
   <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Diario de IA Educativa · EduMedia-IAG</title><link>https://diarioiaeducativa.github.io/</link></image>
   <item>
+    <title>La técnica dejó de frenar el vídeo con IA; ahora lo frenan el precio y los permisos</title>
+    <link>https://diarioiaeducativa.github.io/2026-12-12/balance-2026-edumedia-iag.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-12/balance-2026-edumedia-iag.html</guid>
+    <pubDate>Sun, 13 Dec 2026 06:00:00 +0000</pubDate>
+    <category>El reportaje del domingo</category>
+    <description>EduMedia-IAG, el grupo de Telegram de docentes que crean imagen, vídeo y sonido con inteligencia artificial, empezó 2026 peleándose con personajes que cambiaban de cara de un plano a otro y lo acaba dando ese problema por resuelto. En su lugar han quedado otras preguntas: cuánto cuesta generar un vídeo, qué permiso hace falta para usar una cara y si lo hecho con IA cabe en un festival de cine.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-12-12-balance-2026-edumedia-iag.svg" medium="image" type="image/svg+xml"><media:description>Infografía con una línea del tiempo. A la izquierda, tres fotogramas de un personaje cuya cara cambia de forma en cada uno, con el rótulo «Enero: la cara cambia». A la derecha, tres fotogramas con la misma cara y una ficha de personaje, con los rótulos «Junio: resuelto» y «Ficha de personaje». Debajo, tres obstáculos nuevos: una moneda con el rótulo «Precio», una persona con candado con el rótulo «Permiso» y una claqueta con el rótulo «¿Es cine?». A la izquierda, un bocadillo de diálogo tachado a medias con el rótulo «La voz, pendiente».</media:description></media:content>
+  </item>
+  <item>
+    <title>El detector SynthID de Google ya lee también las credenciales C2PA de los archivos</title>
+    <link>https://diarioiaeducativa.github.io/2026-12-12/synthid-detector-c2pa.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-12/synthid-detector-c2pa.html</guid>
+    <pubDate>Sun, 13 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Multimedia</category>
+    <description>Google ha ampliado su herramienta para comprobar si una imagen, un vídeo o un audio viene de una IA. Ahora busca dos tipos de marca, y solo sirve cuando el archivo las lleva.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-12-12-synthid-detector-c2pa.svg" medium="image" type="image/svg+xml"><media:description>Una imagen con el rótulo «Archivo» pasa por una lupa de detección con el rótulo «SynthID y C2PA» y llega a un documento con una marca de verificación y el rótulo «Marca: evidencia». Debajo, en rojo, el rótulo «Ausente: no prueba».</media:description></media:content>
+  </item>
+  <item>
+    <title>FLUX 3.1 Video combina imágenes, clips y audio en una petición y genera vídeo con sonido</title>
+    <link>https://diarioiaeducativa.github.io/2026-12-12/flux-3-1-video.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-12/flux-3-1-video.html</guid>
+    <pubDate>Sun, 13 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Multimedia</category>
+    <description>Black Forest Labs, la empresa de los modelos de imagen FLUX, ha presentado la nueva versión de su modelo de vídeo, que parte de varias referencias a la vez.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-12-12-flux-3-1-video.svg" medium="image" type="image/svg+xml"><media:description>Tres iconos apilados (una imagen, un clip y un audio) con el rótulo «Referencias» van con una flecha, rotulada «Una petición», a una claqueta con un altavoz y el rótulo «Vídeo con sonido».</media:description></media:content>
+  </item>
+  <item>
+    <title>Tether ha publicado TranscribePsy2, dos modelos de transcripción de voz que se ejecutan en el propio…</title>
+    <link>https://diarioiaeducativa.github.io/2026-12-12/breve-4.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-12/breve-4.html</guid>
+    <pubDate>Sun, 13 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Breves</category>
+    <description>Tether ha publicado TranscribePsy2, dos modelos de transcripción de voz que se ejecutan en el propio dispositivo: uno cubre 25 idiomas europeos y otro ocho, con el castellano en ambos y sin catalán.</description>
+  </item>
+  <item>
     <title>Astrocade, que crea videojuegos con una descripción, se queda una licencia sobre ellos</title>
     <link>https://diarioiaeducativa.github.io/2026-12-11/astrocade-licencia-juegos.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-11/astrocade-licencia-juegos.html</guid>
@@ -413,41 +448,6 @@
     <category>Multimedia</category>
     <description>Su director detalla el proceso del cortometraje que el diario contó ayer, y avisa de que es caro en créditos.</description>
     <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-11-09-buzz-flujo-claude-blender.svg" medium="image" type="image/svg+xml"><media:description>Cuatro pasos en fila unidos por flechas: un documento de código con el rótulo «App con Claude», un cubo 3D con «Blender y MCP», unas gafas con «Rodaje en VR» y una claqueta con «Seedance»; una flecha roja señala este último con el rótulo «Caro en créditos».</media:description></media:content>
-  </item>
-  <item>
-    <title>Google AI Studio permite ahora crear aplicaciones con mapas, datos de lugares y rutas de Google Maps…</title>
-    <link>https://diarioiaeducativa.github.io/2026-11-09/breve-2.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-11-09/breve-2.html</guid>
-    <pubDate>Tue, 10 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Breves</category>
-    <description>Google AI Studio permite ahora crear aplicaciones con mapas, datos de lugares y rutas de Google Maps Platform sin salir de la herramienta; con la clave de demostración, gratuita y sin facturación, el límite es de 100 llamadas diarias por API.</description>
-  </item>
-  <item>
-    <title>Un cortometraje se rueda dentro de la realidad virtual y se termina con IA</title>
-    <link>https://diarioiaeducativa.github.io/2026-11-08/buzz-cortometraje-vr.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-11-08/buzz-cortometraje-vr.html</guid>
-    <pubDate>Mon, 09 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Multimedia</category>
-    <description>Raül Torres comparte un adelanto de «Buzz», un cortometraje cuyos planos dirige con unas gafas de realidad virtual sobre decorados creados en Blender.</description>
-    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-11-08-buzz-cortometraje-vr.svg" medium="image" type="image/svg+xml"><media:description>Esquema en tres pasos unidos por flechas: un decorado en 3D con el rótulo «Decorado en Blender», unas gafas de realidad virtual con el rótulo «Cámara en VR» y una claqueta con el rótulo «Final con IA». Debajo, en un recuadro de trazos, lo que falta: «Color, sonido, montaje».</media:description></media:content>
-  </item>
-  <item>
-    <title>Del personaje que se desfiguraba en ocho segundos a los modelos que lo conservan de escena en escena</title>
-    <link>https://diarioiaeducativa.github.io/2026-11-07/veo-consistencia-personajes.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-11-07/veo-consistencia-personajes.html</guid>
-    <pubDate>Sun, 08 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Hace un año</category>
-    <description>En noviembre de 2025, animar un personaje con Veo 3 obligaba a cortar el clip antes de que dejara de parecerse a sí mismo. Hoy Google promete conservarlo de escena en escena.</description>
-    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-11-07-veo-consistencia-personajes.svg" medium="image" type="image/svg+xml"><media:description>Díptico partido por una línea vertical. A la izquierda, «Nov. 2025»: una barra de «8 s» con un personaje al principio y, tras el corte, otro dibujado deformado y a trazos. A la derecha, «Hoy»: una barra más larga de «15 s» con el mismo personaje repetido tres veces, idéntico, en azul.</media:description></media:content>
-  </item>
-  <item>
-    <title>Google Flow cobra en créditos por segundo los vídeos de Gemini Omni 1.2 Flash</title>
-    <link>https://diarioiaeducativa.github.io/2026-11-06/omni-1-2-flash-creditos-flow.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-11-06/omni-1-2-flash-creditos-flow.html</guid>
-    <pubDate>Sat, 07 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Multimedia</category>
-    <description>La ayuda oficial de Flow detalla el coste de generar y editar clips con el modelo, que ya se puede elegir en la aplicación según comentaron en el grupo.</description>
-    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-11-06-omni-1-2-flash-creditos-flow.svg" medium="image" type="image/svg+xml"><media:description>Gráfico de dos barras: la baja, con el rótulo «360p», lleva encima «1 crédito/s» y la alta, con el rótulo «720p», lleva «3 créditos/s». A la derecha, una claqueta de cine y, bajo unas monedas, el rótulo «50 al día».</media:description></media:content>
   </item>
 </channel>
 </rss>

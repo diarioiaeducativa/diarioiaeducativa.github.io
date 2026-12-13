@@ -9,6 +9,24 @@
   <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Diari d&#x27;IA Educativa · Multimèdia</title><link>https://diarioiaeducativa.github.io/ca/</link></image>
   <item>
+    <title>El detector SynthID de Google ja llegeix també les credencials C2PA dels arxius</title>
+    <link>https://diarioiaeducativa.github.io/ca/2026-12-12/synthid-detector-c2pa.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-12/synthid-detector-c2pa.html</guid>
+    <pubDate>Sun, 13 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Multimèdia</category>
+    <description>Google ha ampliat la seva eina per comprovar si una imatge, un vídeo o un àudio ve d&#x27;una IA. Ara busca dos tipus de marca, i només serveix quan l&#x27;arxiu les porta.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-12-12-synthid-detector-c2pa.svg" medium="image" type="image/svg+xml"><media:description>Una imatge amb el rètol «Arxiu» passa per una lupa de detecció amb el rètol «SynthID i C2PA» i arriba a un document amb una marca de verificació i el rètol «Marca: evidència». A sota, en vermell, el rètol «Absent: no prova».</media:description></media:content>
+  </item>
+  <item>
+    <title>FLUX 3.1 Video combina imatges, clips i àudio en una petició i genera vídeo amb so</title>
+    <link>https://diarioiaeducativa.github.io/ca/2026-12-12/flux-3-1-video.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-12/flux-3-1-video.html</guid>
+    <pubDate>Sun, 13 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Multimèdia</category>
+    <description>Black Forest Labs, l&#x27;empresa dels models d&#x27;imatge FLUX, ha presentat la nova versió del seu model de vídeo, que parteix de diverses referències alhora.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-12-12-flux-3-1-video.svg" medium="image" type="image/svg+xml"><media:description>Tres icones apilades (una imatge, un clip i un àudio) amb el rètol «Referències» van amb una fletxa, retolada «Una petició», a una claqueta amb un altaveu i el rètol «Vídeo amb so».</media:description></media:content>
+  </item>
+  <item>
     <title>Canva presenta Cora, un sol assistent d&#x27;IA per crear dissenys editables</title>
     <link>https://diarioiaeducativa.github.io/ca/2026-12-10/canva-cora-asistente.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-10/canva-cora-asistente.html</guid>

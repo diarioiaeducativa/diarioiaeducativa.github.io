@@ -9,6 +9,15 @@
   <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Diario de IA Educativa · Vibe Coding Educativo</title><link>https://diarioiaeducativa.github.io/</link></image>
   <item>
+    <title>Joaquín Mesa publica dos scripts que pasan cuestionarios de Google Forms a Moodle</title>
+    <link>https://diarioiaeducativa.github.io/2026-12-12/mesa-forms-moodle.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-12/mesa-forms-moodle.html</guid>
+    <pubDate>Sun, 13 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>Evitan rehacer a mano en Moodle las preguntas ya escritas en un formulario de Google. Uno exporta un cuestionario y el otro varios a la vez.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-12-12-mesa-forms-moodle.svg" medium="image" type="image/svg+xml"><media:description>Un formulario con el rótulo «Google Forms» pasa, con una flecha rotulada «Script», a un documento con el rótulo «Archivo GIFT» y, con otra flecha rotulada «Importar», a una base de datos con el rótulo «Moodle».</media:description></media:content>
+  </item>
+  <item>
     <title>Google Drive muestra ya los archivos HTML como páginas, sin abrir el código</title>
     <link>https://diarioiaeducativa.github.io/2026-12-11/drive-previsualiza-html.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-11/drive-previsualiza-html.html</guid>
@@ -430,15 +439,6 @@
     <pubDate>Fri, 27 Nov 2026 06:00:00 +0000</pubDate>
     <category>Breves</category>
     <description>Continuó en Vibe Coding Educativo la conversación sobre si es mejor programar con agentes de IA desde la consola o desde la aplicación de escritorio. Una postura sostuvo que la potencia es la misma y que la diferencia está en la autonomía: tareas que se ejecutan solas, sin que nadie las pida; otra respondió que también se puede automatizar desde la aplicación, en la nube o con un ordenador encendido, aunque se admitió que para un uso más avanzado de los agentes la consola parece mejor opción. Se trató en el artículo Consola o aplicación: docentes comparan cómo trabajar con un agente de programación.</description>
-  </item>
-  <item>
-    <title>Vibe Coding Responsable 4.0: lo publicado en abierto debe poder reutilizarse</title>
-    <link>https://diarioiaeducativa.github.io/2026-11-25/vibe-responsable-4.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-11-25/vibe-responsable-4.html</guid>
-    <pubDate>Thu, 26 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>La versión 4.0 de la guía de Juan José de Haro explica que la excepción educativa de los derechos de autor no ampara lo que se publica en una web abierta.</description>
-    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-11-25-vibe-responsable-4.svg" medium="image" type="image/svg+xml"><media:description>Dos estanterías con imágenes. A la izquierda, una estantería cerrada con un candado y el rótulo «Aula cerrada». A la derecha, una estantería abierta con una insignia de verificación y el rótulo «Licencia conocida». Entre ambas, una flecha con el rótulo «Abierta».</media:description></media:content>
   </item>
 </channel>
 </rss>

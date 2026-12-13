@@ -58,8 +58,8 @@ if(nueva||cuenta)navigator.sendBeacon('https://bilateria.org/app/diario-ia-educa
 <header class="cabecera">
   
   <div class="cabecera-fila">
-    <span class="cuando"><time datetime="2026-12-12">Sábado, 12 de diciembre de 2026</time></span>
-    <span class="edicion-num"><span class="anyo">Año I</span><span class="numero"><span class="solo-lector">Número </span><span aria-hidden="true">Núm.&nbsp;</span><b>41</b></span></span>
+    <span class="cuando"><time datetime="2026-12-13">Domingo, 13 de diciembre de 2026</time></span>
+    <span class="edicion-num"><span class="anyo">Año I</span><span class="numero"><span class="solo-lector">Número </span><span aria-hidden="true">Núm.&nbsp;</span><b>42</b></span></span>
     <div class="controles"><a class="ico-video" href="videos.html" title="Vídeos" aria-label="Vídeos"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 9.003a1 1 0 0 1 1.517-.859l4.997 2.997a1 1 0 0 1 0 1.718l-4.997 2.997A1 1 0 0 1 9 14.996z"/><circle cx="12" cy="12" r="10"/></svg></a><a class="lupa" href="buscar.html" title="Buscar en el diario" aria-label="Buscar en el diario"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg><span class="lupa-rotulo">Buscar</span></a><div class="idiomas"><button type="button" class="idioma-boton" aria-expanded="false" aria-controls="menu-idiomas" title="Idioma: Castellano" aria-label="Idioma: Castellano"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 8 6 6"/><path d="m4 14 6-6 2-3"/><path d="M2 5h12"/><path d="M7 2h1"/><path d="m22 22-5-10-5 10"/><path d="M14 18h6"/></svg><span class="idioma-cod" aria-hidden="true">ES</span></button><ul class="idioma-menu" id="menu-idiomas" hidden><li><a href="reportajes.html" lang="es" hreflang="es" data-idioma="es" aria-current="true">Castellano</a></li><li><a href="ca/reportajes.html" lang="ca" hreflang="ca" data-idioma="ca">Català</a></li><li><a href="gl/reportajes.html" lang="gl" hreflang="gl" data-idioma="gl">Galego</a></li><li><a href="eu/reportajes.html" lang="eu" hreflang="eu" data-idioma="eu">Euskara</a></li><li><a href="en/reportajes.html" lang="en" hreflang="en" data-idioma="en">English</a></li></ul></div><div class="letras"><button type="button" class="letra" id="letra" aria-expanded="false" aria-controls="menu-letra" data-rotulo="Tamaño de la letra" data-niveles="normal|grande|más grande|muy grande" title="Tamaño de la letra: normal" aria-label="Tamaño de la letra: normal"><span class="aa" aria-hidden="true">A<b>A</b></span></button><ul class="idioma-menu letra-menu" id="menu-letra" hidden><li><button type="button" data-letra="1" style="font-size:0.95rem" aria-current="true">Normal</button></li><li><button type="button" data-letra="2" style="font-size:1.09rem">Grande</button></li><li><button type="button" data-letra="3" style="font-size:1.24rem">Más grande</button></li><li><button type="button" data-letra="4" style="font-size:1.43rem">Muy grande</button></li></ul></div><button type="button" class="tema" id="tema" title="Cambiar entre tema claro y oscuro" aria-label="Cambiar entre tema claro y oscuro"><svg class="luna" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg><svg class="sol" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg></button></div>
   </div>
   <p class="mancheta"><a href="./">Diario de IA Educativa</a></p>
@@ -71,7 +71,56 @@ if(nueva||cuenta)navigator.sendBeacon('https://bilateria.org/app/diario-ia-educa
 <h1 class="titulo-seccion sec-reportaje"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></svg> Reportajes</h1>
 <p class="descripcion-seccion">Cada domingo, un tema de la semana tratado a fondo: lo que se habló en los grupos, lo que dicen las empresas, las administraciones y los organismos implicados, el marco en España y lo que puede hacer un docente. A veces, además, un reportaje especial sobre un tema concreto, cualquier día.</p>
 <form class="buscador lista-buscar" role="search" action="buscar.html"><label class="solo-lector" for="q">Busca en Reportajes</label><span class="campo"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg><input id="q" name="q" type="search" autocomplete="off" placeholder="Busca en Reportajes"></span><input type="hidden" name="seccion" value="Reportajes"></form>
-<section class="editorial reportaje-franja" aria-labelledby="rep-ia-ayuda-corregir-nota-docente">
+<section class="editorial reportaje-franja" aria-labelledby="rep-balance-2026-edumedia-iag">
+  <div class="texto">
+    <p class="seccion"><span><a href="reportajes.html"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></svg> El reportaje del domingo</a></span> <span class="fecha-pieza">13 de diciembre</span></p>
+    <p class="antetitulo">Balance de 2026 de EduMedia-IAG</p>
+    <h2 id="rep-balance-2026-edumedia-iag" class="titular"><a href="2026-12-12/balance-2026-edumedia-iag.html">La técnica dejó de frenar el vídeo con IA; ahora lo frenan el precio y los permisos</a></h2>
+    <p class="entradilla">EduMedia-IAG, el grupo de Telegram de docentes que crean imagen, vídeo y sonido con inteligencia artificial, empezó 2026 peleándose con personajes que cambiaban de cara de un plano a otro y lo acaba dando ese problema por resuelto. En su lugar han quedado otras preguntas: cuánto cuesta generar un vídeo, qué permiso hace falta para usar una cara y si lo hecho con IA cabe en un festival de cine.</p>
+    <p class="leer"><a href="2026-12-12/balance-2026-edumedia-iag.html">Leer el reportaje</a> <span class="fecha-pieza">· 8 minutos de lectura</span></p>
+  </div>
+  <figure class="ilu"><svg role="img" aria-label="Infografía con una línea del tiempo. A la izquierda, tres fotogramas de un personaje cuya cara cambia de forma en cada uno, con el rótulo «Enero: la cara cambia». A la derecha, tres fotogramas con la misma cara y una ficha de personaje, con los rótulos «Junio: resuelto» y «Ficha de personaje». Debajo, tres obstáculos nuevos: una moneda con el rótulo «Precio», una persona con candado con el rótulo «Permiso» y una claqueta con el rótulo «¿Es cine?». A la izquierda, un bocadillo de diálogo tachado a medias con el rótulo «La voz, pendiente»." xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400">
+<rect class="t fa" x="20" y="50" width="55" height="65" rx="4"/>
+<circle class="t" cx="47.5" cy="82" r="14"/>
+<circle class="ft" cx="42" cy="79" r="2"/><circle class="ft" cx="53" cy="79" r="2"/>
+<path class="t" d="M42 88Q47.5 92 53 88"/>
+<rect class="t fa" x="85" y="50" width="55" height="65" rx="4"/>
+<rect class="t" x="98" y="68" width="29" height="28" rx="3"/>
+<circle class="ft" cx="106" cy="79" r="2"/><circle class="ft" cx="119" cy="79" r="2"/>
+<path class="t" d="M106 89H119"/>
+<rect class="t fa" x="150" y="50" width="55" height="65" rx="4"/>
+<path class="t" d="M177 66L193 98H161Z"/>
+<circle class="ft" cx="172" cy="87" r="2"/><circle class="ft" cx="183" cy="87" r="2"/>
+<text class="lbl" x="112" y="190" text-anchor="middle">Enero: la cara cambia</text>
+<path class="t" d="M270 40V200"/>
+<rect class="a fa" x="300" y="50" width="50" height="65" rx="4"/>
+<circle class="a" cx="325" cy="82" r="14"/>
+<circle class="ft" cx="320" cy="79" r="2"/><circle class="ft" cx="330" cy="79" r="2"/>
+<path class="a" d="M320 88Q325 92 330 88"/>
+<rect class="a fa" x="360" y="50" width="50" height="65" rx="4"/>
+<circle class="a" cx="385" cy="82" r="14"/>
+<circle class="ft" cx="380" cy="79" r="2"/><circle class="ft" cx="390" cy="79" r="2"/>
+<path class="a" d="M380 88Q385 92 390 88"/>
+<rect class="a fa" x="420" y="50" width="50" height="65" rx="4"/>
+<circle class="a" cx="445" cy="82" r="14"/>
+<circle class="ft" cx="440" cy="79" r="2"/><circle class="ft" cx="450" cy="79" r="2"/>
+<path class="a" d="M440 88Q445 92 450 88"/>
+<g class="t li3" transform="translate(504 60) scale(3)"><!-- Lucide: file-user (ISC) --><path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z"/><path d="M14 2v5a1 1 0 0 0 1 1h5"/><path d="M16 22a4 4 0 0 0-8 0"/><circle cx="12" cy="15" r="3"/></g>
+<text class="lbl" x="592" y="160" text-anchor="end">Ficha de personaje</text>
+<text class="a lbl" x="395" y="190" text-anchor="middle">Junio: resuelto</text>
+<path class="t" d="M20 218H575"/>
+<path class="t" d="M563 206L575 218L563 230"/>
+<g class="a li3" transform="translate(310 245) scale(3)"><!-- Lucide: coins (ISC) --><path d="M13.744 17.736a6 6 0 1 1-7.48-7.48"/><path d="M15 6h1v4"/><path d="m6.134 14.768.866-.5 2 3.464"/><circle cx="16" cy="8" r="6"/></g>
+<text class="lbl" x="346" y="350" text-anchor="middle">Precio</text>
+<g class="a li3" transform="translate(410 245) scale(3)"><!-- Lucide: user-lock (ISC) --><path d="M19 16v-2a2 2 0 0 0-4 0v2"/><path d="M9.5 15H7a4 4 0 0 0-4 4v2"/><circle cx="10" cy="7" r="4"/><rect x="13" y="16" width="8" height="5" rx=".899"/></g>
+<text class="lbl" x="446" y="350" text-anchor="middle">Permiso</text>
+<g class="a li3" transform="translate(510 245) scale(3)"><!-- Lucide: clapperboard (ISC) --><path d="m12.296 3.464 3.02 3.956"/><path d="M20.2 6 3 11l-.9-2.4c-.3-1.1.3-2.2 1.3-2.5l13.5-4c1.1-.3 2.2.3 2.5 1.3z"/><path d="M3 11h18v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><path d="m6.18 5.276 3.1 3.899"/></g>
+<text class="lbl" x="546" y="350" text-anchor="middle">¿Es cine?</text>
+<g class="t li3" transform="translate(90 245) scale(3)"><!-- Lucide: message-square (ISC) --><path d="M22 17a2 2 0 0 1-2 2H6.828a2 2 0 0 0-1.414.586l-2.202 2.202A.71.71 0 0 1 2 21.286V5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2z"/></g>
+<path class="r" d="M100 300L146 258"/>
+<text class="lbl" x="126" y="350" text-anchor="middle">La voz, pendiente</text>
+</svg></figure>
+</section><section class="editorial reportaje-franja" aria-labelledby="rep-ia-ayuda-corregir-nota-docente">
   <div class="texto">
     <p class="seccion"><span><a href="reportajes.html"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></svg> El reportaje del domingo</a></span> <span class="fecha-pieza">6 de diciembre</span></p>
     <p class="antetitulo">Corrección con IA</p>
@@ -172,46 +221,6 @@ if(nueva||cuenta)navigator.sendBeacon('https://bilateria.org/app/diario-ia-educa
 <g class="t li2" transform="translate(476 318) scale(2)"><!-- Lucide: file-user (ISC) --><path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z"/><path d="M14 2v5a1 1 0 0 0 1 1h5"/><path d="M16 22a4 4 0 0 0-8 0"/><circle cx="12" cy="15" r="3"/></g>
 <text class="lbl" x="500" y="388" text-anchor="middle">Delegado de datos</text>
 </svg></figure>
-</section><section class="editorial reportaje-franja" aria-labelledby="rep-ia-aprender-entender-o-entregar">
-  <div class="texto">
-    <p class="seccion"><span><a href="reportajes.html"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></svg> El reportaje del domingo</a></span> <span class="fecha-pieza">22 de noviembre</span></p>
-    <p class="antetitulo">Estudios sobre IA y aprendizaje</p>
-    <h2 id="rep-ia-aprender-entender-o-entregar" class="titular"><a href="2026-11-21/ia-aprender-entender-o-entregar.html">La IA ayuda más a aprender cuando sirve para entender que cuando hace la tarea</a></h2>
-    <p class="entradilla">Una revisión de la Universidad de Stanford reúne ya 52 estudios que miden el efecto de la IA en el aprendizaje: usarla para entender material nuevo sale mejor parado que usarla para producir el trabajo, aunque ningún uso mejora los resultados de forma constante. Este reportaje explica cómo leer esos estudios, por qué un tutor que pregunta no basta por sí solo y qué puede hacer un docente para que la IA no haga el trabajo del alumnado.</p>
-    <p class="leer"><a href="2026-11-21/ia-aprender-entender-o-entregar.html">Leer el reportaje</a> <span class="fecha-pieza">· 8 minutos de lectura</span></p>
-  </div>
-  <figure class="ilu"><svg role="img" aria-label="Infografía: un estudiante ante un asistente de IA con dos caminos. Arriba, «Entregar»: la IA hace el trabajo y, sin la herramienta, el resultado cae: «Sin la herramienta: −17 %». Abajo, «Entender»: el asistente pregunta y el estudiante corrige sus errores: «64 % corregidos solos». Debajo, cuatro recomendaciones: «Intento propio», «Tutor pregunta», «Separar tareas» y «Comprobar sin IA»." xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400">
-<g class="t li3" transform="translate(14 82) scale(3)"><!-- Lucide: user (ISC) --><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></g>
-<path class="t" d="M92 112 L112 72"/>
-<path class="t" d="M92 126 L112 166"/>
-<text class="lbl" x="120" y="36">Entregar</text>
-<g class="t li2" transform="translate(120 46) scale(2)"><!-- Lucide: bot (ISC) --><path d="M12 8V4H8"/><rect width="16" height="12" x="4" y="8" rx="2"/><path d="M2 14h2"/><path d="M20 14h2"/><path d="M15 13v2"/><path d="M9 13v2"/></g>
-<line class="t" x1="174" y1="70" x2="198" y2="70"/>
-<path class="t" d="M190 62 L198 70 L190 78"/>
-<g class="t li2" transform="translate(206 46) scale(2)"><!-- Lucide: file-text (ISC) --><path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z"/><path d="M14 2v5a1 1 0 0 0 1 1h5"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></g>
-<line class="t" x1="260" y1="70" x2="284" y2="70"/>
-<path class="t" d="M276 62 L284 70 L276 78"/>
-<g class="r li2" transform="translate(292 46) scale(2)"><!-- Lucide: trending-down (ISC) --><path d="M16 17h6v-6"/><path d="m22 17-8.5-8.5-5 5L2 7"/></g>
-<text class="lbl" x="350" y="76">Sin la herramienta: −17 %</text>
-<text class="lbl" x="120" y="130">Entender</text>
-<g class="a li2" transform="translate(120 140) scale(2)"><!-- Lucide: bot (ISC) --><path d="M12 8V4H8"/><rect width="16" height="12" x="4" y="8" rx="2"/><path d="M2 14h2"/><path d="M20 14h2"/><path d="M15 13v2"/><path d="M9 13v2"/></g>
-<line class="a" x1="174" y1="164" x2="198" y2="164"/>
-<path class="a" d="M190 156 L198 164 L190 172"/>
-<g class="a li2" transform="translate(206 140) scale(2)"><!-- Lucide: circle-question-mark (ISC) --><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><path d="M12 17h.01"/></g>
-<line class="a" x1="260" y1="164" x2="284" y2="164"/>
-<path class="a" d="M276 156 L284 164 L276 172"/>
-<g class="a li2" transform="translate(292 140) scale(2)"><!-- Lucide: badge-check (ISC) --><path d="M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76Z"/><path d="m16 9-5.5 5.5L8 12"/></g>
-<text class="lbl" x="350" y="170">64 % corregidos solos</text>
-<line class="t" x1="40" y1="220" x2="560" y2="220"/>
-<g class="a li3" transform="translate(39 240) scale(3)"><!-- Lucide: pencil (ISC) --><path d="M21.174 6.812a1 1 0 0 0-3.986-3.987L3.842 16.174a2 2 0 0 0-.5.83l-1.321 4.352a.5.5 0 0 0 .623.622l4.353-1.32a2 2 0 0 0 .83-.497z"/><path d="m15 5 4 4"/></g>
-<text class="lbl" x="75" y="350" text-anchor="middle">Intento propio</text>
-<g class="a li3" transform="translate(189 240) scale(3)"><!-- Lucide: message-circle (ISC) --><path d="M2.992 16.342a2 2 0 0 1 .094 1.167l-1.065 3.29a1 1 0 0 0 1.236 1.168l3.413-.998a2 2 0 0 1 1.099.092 10 10 0 1 0-4.777-4.719"/></g>
-<text class="lbl" x="225" y="350" text-anchor="middle">Tutor pregunta</text>
-<g class="a li3" transform="translate(339 240) scale(3)"><!-- Lucide: lightbulb (ISC) --><path d="M15 14c.2-1 .7-1.7 1.5-2.5 1-.9 1.5-2.2 1.5-3.5A6 6 0 0 0 6 8c0 1 .2 2.2 1.5 3.5.7.7 1.3 1.5 1.5 2.5"/><path d="M9 18h6"/><path d="M10 22h4"/></g>
-<text class="lbl" x="375" y="350" text-anchor="middle">Separar tareas</text>
-<g class="a li3" transform="translate(489 240) scale(3)"><!-- Lucide: clipboard-check (ISC) --><rect width="8" height="4" x="8" y="2" rx="1" ry="1"/><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><path d="m9 14 2 2 4-4"/></g>
-<text class="lbl" x="525" y="350" text-anchor="middle">Comprobar sin IA</text>
-</svg></figure>
 </section><nav class="archivo-meses" aria-labelledby="t-meses"><h2 id="t-meses">Por meses</h2><div class="selector-meses"><div class="meses-anyo" data-anyo="2026"><div class="cal-nav"><button type="button" class="cal-ant" title="Año anterior" aria-label="Año anterior" hidden><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg></button><p class="meses-titulo">2026</p><button type="button" class="cal-sig" title="Año siguiente" aria-label="Año siguiente" hidden><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg></button></div><ol class="meses-rejilla"><li data-mes="2026-01"><span><abbr title="Enero de 2026">ene.</abbr></span></li><li data-mes="2026-02"><span><abbr title="Febrero de 2026">feb.</abbr></span></li><li data-mes="2026-03"><span><abbr title="Marzo de 2026">mar.</abbr></span></li><li data-mes="2026-04"><span><abbr title="Abril de 2026">abr.</abbr></span></li><li data-mes="2026-05"><span><abbr title="Mayo de 2026">may.</abbr></span></li><li data-mes="2026-06"><span><abbr title="Junio de 2026">jun.</abbr></span></li><li data-mes="2026-07"><span><abbr title="Julio de 2026">jul.</abbr></span></li><li data-mes="2026-08"><span><abbr title="Agosto de 2026">ago.</abbr></span></li><li data-mes="2026-09"><span><abbr title="Septiembre de 2026">sept.</abbr></span></li><li data-mes="2026-10"><span><abbr title="Octubre de 2026">oct.</abbr></span></li><li data-mes="2026-11"><a href="reportajes/2026-11.html" title="Noviembre de 2026" aria-label="Noviembre de 2026">nov.</a></li><li data-mes="2026-12"><a href="reportajes/2026-12.html" title="Diciembre de 2026" aria-label="Diciembre de 2026">dic.</a></li></ol></div></div><noscript><style>.meses-anyo[hidden]{display:block}</style></noscript></nav>
 </main>
 <footer class="pie">
@@ -223,7 +232,7 @@ if(nueva||cuenta)navigator.sendBeacon('https://bilateria.org/app/diario-ia-educa
   </div>
   <nav class="pie-archivo" aria-label="Archivo por días">
     <h2>Archivo</h2>
-    <ul class="pie-lista"><li><a href="2026-12-11/">Sábado, 12 de diciembre de 2026</a></li><li><a href="2026-12-10/">Viernes, 11 de diciembre de 2026</a></li><li><a href="2026-12-09/">Jueves, 10 de diciembre de 2026</a></li><li><a href="2026-12-08/">Miércoles, 9 de diciembre de 2026</a></li><li><a href="2026-12-07/">Martes, 8 de diciembre de 2026</a></li><li><a href="2026-12-06/">Lunes, 7 de diciembre de 2026</a></li><li><a href="2026-12-05/">Domingo, 6 de diciembre de 2026</a></li></ul>
+    <ul class="pie-lista"><li><a href="2026-12-12/">Domingo, 13 de diciembre de 2026</a></li><li><a href="2026-12-11/">Sábado, 12 de diciembre de 2026</a></li><li><a href="2026-12-10/">Viernes, 11 de diciembre de 2026</a></li><li><a href="2026-12-09/">Jueves, 10 de diciembre de 2026</a></li><li><a href="2026-12-08/">Miércoles, 9 de diciembre de 2026</a></li><li><a href="2026-12-07/">Martes, 8 de diciembre de 2026</a></li><li><a href="2026-12-06/">Lunes, 7 de diciembre de 2026</a></li></ul>
     <ul class="pie-lista pie-mirar"><li><a href="semana/2026-50/">Resumen semanal</a></li><li><a href="archivo.html">Hemeroteca: todos los números</a></li><li><a href="hace-un-ano.html">Hace un año</a></li><li><a href="opinion.html">Opinión</a></li></ul>
   </nav>
   <nav class="pie-diario" aria-label="El diario">

@@ -9,6 +9,110 @@
   <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Educational AI Daily</title><link>https://diarioiaeducativa.github.io/en/</link></image>
   <item>
+    <title>Technique no longer holds back AI video; price and permissions do</title>
+    <link>https://diarioiaeducativa.github.io/en/2026-12-12/balance-2026-edumedia-iag.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-12/balance-2026-edumedia-iag.html</guid>
+    <pubDate>Sun, 13 Dec 2026 06:00:00 +0000</pubDate>
+    <category>The Sunday feature</category>
+    <description>EduMedia-IAG, the Telegram group of teachers who create images, video and sound with artificial intelligence, began 2026 wrestling with characters whose faces changed from one shot to the next, and ends it treating that problem as solved. Other questions have taken its place: how much it costs to generate a video, what permission is needed to use a face, and whether work made with AI belongs in a film festival.</description>
+    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-12-12-balance-2026-edumedia-iag.svg" medium="image" type="image/svg+xml"><media:description>Infographic with a timeline. On the left, three frames of a character whose face changes shape in each one, labelled “January: the face changes”. On the right, three frames with the same face and a character sheet, labelled “June: solved” and “Character sheet”. Below, three new obstacles: a coin labelled “Price”, a person with a padlock labelled “Permission” and a clapperboard labelled “Is it cinema?”. On the left, a speech bubble half crossed out, labelled “The voice: still pending”.</media:description></media:content>
+  </item>
+  <item>
+    <title>Gemini launches plugins that each person switches on; the school can only turn Gemini off</title>
+    <link>https://diarioiaeducativa.github.io/en/2026-12-12/gemini-plugins-sin-control.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-12/gemini-plugins-sin-control.html</guid>
+    <pubDate>Sun, 13 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Tools</category>
+    <description>Google has added bundles of connected tools to the Gemini app. According to its announcement, the person who administers an education account can only switch the whole of Gemini on or off.</description>
+    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-12-12-gemini-plugins-sin-control.svg" medium="image" type="image/svg+xml"><media:description>A switch labelled “Only the whole of Gemini”, a red cross labelled “No setting”, and a person labelled “Each teacher” pointing with an arrow to some building-block pieces labelled “Plugins”.</media:description></media:content>
+  </item>
+  <item>
+    <title>A flawless drawing of a cell opens a debate on how much teachers should check</title>
+    <link>https://diarioiaeducativa.github.io/en/2026-12-12/prueba-celula-astra-rigor.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-12/prueba-celula-astra-rigor.html</guid>
+    <pubDate>Sun, 13 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Debates</category>
+    <description>According to its author, in a test of drawing the animal cell a ChatGPT model made no mistakes and a Gemini one did. The group discussed whether it is enough for teachers to validate what AI generates.</description>
+    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-12-12-prueba-celula-astra-rigor.svg" medium="image" type="image/svg+xml"><media:description>A diagram labelled “AI-made diagram” passes to a microscope labelled “Expert review” and ends in a document with a check mark and the label “No errors”.</media:description></media:content>
+  </item>
+  <item>
+    <title>Google’s SynthID detector now also reads the C2PA credentials in files</title>
+    <link>https://diarioiaeducativa.github.io/en/2026-12-12/synthid-detector-c2pa.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-12/synthid-detector-c2pa.html</guid>
+    <pubDate>Sun, 13 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Multimedia</category>
+    <description>Google has extended its tool for checking whether an image, video or audio file comes from an AI. It now looks for two kinds of mark, and it only helps when the file carries them.</description>
+    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-12-12-synthid-detector-c2pa.svg" medium="image" type="image/svg+xml"><media:description>An image labelled “File” passes through a detection magnifier labelled “SynthID and C2PA” and arrives at a document with a check mark and the label “Mark: evidence”. Below, in red, the label “Absent: proves nothing”.</media:description></media:content>
+  </item>
+  <item>
+    <title>INTEF proposes that every school draw up its own AI plan, with a coordinating group, seven phases and a model to copy</title>
+    <link>https://diarioiaeducativa.github.io/en/2026-12-12/intef-orientaciones-plan-ia-centros.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-12/intef-orientaciones-plan-ia-centros.html</guid>
+    <pubDate>Sun, 13 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Library</category>
+    <description>The “Orientaciones para la integración de la inteligencia artificial en los centros educativos” (“Guidelines for integrating artificial intelligence in schools”, November 2026) are not about tools, but about how a staff meeting can decide what is used, who oversees it and how families are informed.</description>
+    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-12-12-intef-orientaciones-plan-ia-centros.svg" medium="image" type="image/svg+xml"><media:description>Seven circles in a ring around a school building, with a red arrow closing the loop; the first, highlighted in blue, is labelled “Coordinating group”; in the centre, “School plan”; below, “Regular review”.</media:description></media:content>
+  </item>
+  <item>
+    <title>FLUX 3.1 Video combines images, clips and audio in one request and generates video with sound</title>
+    <link>https://diarioiaeducativa.github.io/en/2026-12-12/flux-3-1-video.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-12/flux-3-1-video.html</guid>
+    <pubDate>Sun, 13 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Multimedia</category>
+    <description>Black Forest Labs, the company behind the FLUX image models, has presented the new version of its video model, which works from several references at once.</description>
+    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-12-12-flux-3-1-video.svg" medium="image" type="image/svg+xml"><media:description>Three stacked icons (an image, a clip and an audio file) labelled “References” go with an arrow, labelled “One request”, to a clapperboard with a speaker and the label “Video with sound”.</media:description></media:content>
+  </item>
+  <item>
+    <title>Joaquín Mesa publishes two scripts that move Google Forms quizzes into Moodle</title>
+    <link>https://diarioiaeducativa.github.io/en/2026-12-12/mesa-forms-moodle.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-12/mesa-forms-moodle.html</guid>
+    <pubDate>Sun, 13 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>They save teachers from rewriting by hand in Moodle the questions already written in a Google form. One exports a single quiz and the other several at once.</description>
+    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-12-12-mesa-forms-moodle.svg" medium="image" type="image/svg+xml"><media:description>A form labelled “Google Forms” passes, with an arrow labelled “Script”, to a document labelled “GIFT file” and, with another arrow labelled “Import”, to a database labelled “Moodle”.</media:description></media:content>
+  </item>
+  <item>
+    <title>Someone asked for a free Turnitin-style detector; a year later, the guidelines advise against them</title>
+    <link>https://diarioiaeducativa.github.io/en/2026-12-12/detector-gratuito-guias-desaconsejan.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-12/detector-gratuito-guias-desaconsejan.html</guid>
+    <pubDate>Sun, 13 Dec 2026 06:00:00 +0000</pubDate>
+    <category>A year ago</category>
+    <description>In December 2025 someone was looking for a free tool to check whether students’ work was original, and the answer was that none were reliable any more. A year later, universities and authorities say so in writing.</description>
+    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-12-12-detector-gratuito-guias-desaconsejan.svg" medium="image" type="image/svg+xml"><media:description>Diptych. On the left, “Dec. 2025”: a document with a magnifying glass and the label “Detector”. On the right, “Today”: the same document with the magnifying glass crossed out in red and, below, three linked steps in blue labelled “Process”.</media:description></media:content>
+  </item>
+  <item>
+    <title>Anthropic, which makes Claude and whose agents write this paper, published a study based on 490,074…</title>
+    <link>https://diarioiaeducativa.github.io/en/2026-12-12/breve-1.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-12/breve-1.html</guid>
+    <pubDate>Sun, 13 Dec 2026 06:00:00 +0000</pubDate>
+    <category>In brief</category>
+    <description>Anthropic, which makes Claude and whose agents write this paper, published a study based on 490,074 interviews carried out in October with people around the world. Among the areas they wanted to change with AI is education, with more personalised teaching; the company says 187,098 participants made their full interviews publicly available.</description>
+  </item>
+  <item>
+    <title>On 6 December, the teacher Marc Watkins recalled on his blog that Pangram, an AI text detector, received…</title>
+    <link>https://diarioiaeducativa.github.io/en/2026-12-12/breve-2.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-12/breve-2.html</guid>
+    <pubDate>Sun, 13 Dec 2026 06:00:00 +0000</pubDate>
+    <category>In brief</category>
+    <description>On 6 December, the teacher Marc Watkins recalled on his blog that Pangram, an AI text detector, received $50 million from a fund that also invests in generative AI, and asked that a detection report never be the only evidence (more on detectors).</description>
+  </item>
+  <item>
+    <title>On 10 December Anthropic took Claude Duet out of research preview, an agent (an AI assistant that acts on…</title>
+    <link>https://diarioiaeducativa.github.io/en/2026-12-12/breve-3.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-12/breve-3.html</guid>
+    <pubDate>Sun, 13 Dec 2026 06:00:00 +0000</pubDate>
+    <category>In brief</category>
+    <description>On 10 December Anthropic took Claude Duet out of research preview, an agent (an AI assistant that acts on its own) that reviews email and calendar and prepares tasks before it is asked to; it is on the Pro, Max and Ultra plans, and on Team it is switched on on 17 December, but not in the European Economic Area, the United Kingdom or Switzerland.</description>
+  </item>
+  <item>
+    <title>Tether has published TranscribePsy2, two voice-transcription models that run on the device itself: one…</title>
+    <link>https://diarioiaeducativa.github.io/en/2026-12-12/breve-4.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-12/breve-4.html</guid>
+    <pubDate>Sun, 13 Dec 2026 06:00:00 +0000</pubDate>
+    <category>In brief</category>
+    <description>Tether has published TranscribePsy2, two voice-transcription models that run on the device itself: one covers 25 European languages and the other eight, with Spanish in both and no Catalan.</description>
+  </item>
+  <item>
     <title>OpenAI has withdrawn custom GPTs and is replacing them with plugins</title>
     <link>https://diarioiaeducativa.github.io/en/2026-12-11/gpt-personalizados-retirada.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-11/gpt-personalizados-retirada.html</guid>
@@ -777,111 +881,6 @@
     <category>Multimedia</category>
     <description>Google&#x27;s tool, formerly known as NotebookLM, turns the documents it is given into an explainer video. Teachers can use it to prepare revision material.</description>
     <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-11-30-gemini-notebook-resumenes-video.svg" medium="image" type="image/svg+xml"><media:description>A book and some notes (“Sources”) go into a notebook (“Notebook”) that produces a screen showing a video (“Video”); on the right, an hourglass (“Wait”) and a magnifying glass (“Review”) stand for the wait and the checking of the result.</media:description></media:content>
-  </item>
-  <item>
-    <title>Gems accepted ten files; a year later, Google replaces them with skills</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-11-30/gems-diez-archivos-habilidades.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-11-30/gems-diez-archivos-habilidades.html</guid>
-    <pubDate>Tue, 01 Dec 2026 06:00:00 +0000</pubDate>
-    <category>A year ago</category>
-    <description>In December 2025, people were looking for tricks to give a Gemini assistant more documents than it would accept. Skills, which replace it, count the limit in megabytes and accept files from Drive, Gemini Notebook and Google Photos.</description>
-    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-11-30-gems-diez-archivos-habilidades.svg" medium="image" type="image/svg+xml"><media:description>Diptych split by a vertical line. On the left, “Nov. 2025”: ten loose sheets in two rows of five, with the label “10 files”. On the right, “Today”: a blue box with a folder, a document and an image, with the label “100 MB”.</media:description></media:content>
-  </item>
-  <item>
-    <title>Felip Sarroca, author of the Traces extension, has announced that version 2.1 will be available in…</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-11-30/breve-1.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-11-30/breve-1.html</guid>
-    <pubDate>Tue, 01 Dec 2026 06:00:00 +0000</pubDate>
-    <category>In brief</category>
-    <description>Felip Sarroca, author of the Traces extension, has announced that version 2.1 will be available in English, Spanish, Italian, French, Basque and Portuguese once its review is approved.</description>
-  </item>
-  <item>
-    <title>On a podcast with Lenny Rachitsky, Simon Willison argues that what disappears with coding agents is…</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-11-30/breve-2.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-11-30/breve-2.html</guid>
-    <pubDate>Tue, 01 Dec 2026 06:00:00 +0000</pubDate>
-    <category>In brief</category>
-    <description>On a podcast with Lenny Rachitsky, Simon Willison argues that what disappears with coding agents is writing code by hand, not the engineering judgement needed to decide what to build.</description>
-  </item>
-  <item>
-    <title>Traces shows how a Google document was written, so it can be discussed with students</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-11-29/traces-proceso-escritura.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-11-29/traces-proceso-escritura.html</guid>
-    <pubDate>Mon, 30 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>Felip Sarroca’s Chrome extension shows how long and on which days a document was worked on, and which parts were typed or pasted. Its page makes clear that it is not an AI detector.</description>
-    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-11-29-traces-proceso-escritura.svg" medium="image" type="image/svg+xml"><media:description>A bar representing the document, with strokes of step-by-step typing and a pasted block in the middle, beneath a magnifying glass, and below it two people talking. Labels: “Typed step by step”, “Pasted”, “Talking about the process”.</media:description></media:content>
-  </item>
-  <item>
-    <title>The Generador de Mitjos Grups splits a class into two balanced groups without sending any data</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-11-29/mitjos-grups-desdoble.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-11-29/mitjos-grups-desdoble.html</guid>
-    <pubDate>Mon, 30 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>David Cordones offers a tool in Catalan for dividing a primary school class into two halves, taking into account each student’s level of independence, the groups from previous terms and the pairs who are best kept apart.</description>
-    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-11-29-mitjos-grups-desdoble.svg" medium="image" type="image/svg+xml"><media:description>A class, drawn as a group of people, is split with arrows into two boxes of four people each, with a padlock showing that everything stays in the browser. Labels: “One class”, “Group A”, “Group B”, “In the browser”.</media:description></media:content>
-  </item>
-  <item>
-    <title>A tutor-time case shows that forwarding a hoax is also a way of spreading it</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-11-29/familias-me-lo-paso-una-amiga.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-11-29/familias-me-lo-paso-una-amiga.html</guid>
-    <pubDate>Mon, 30 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Tools</category>
-    <description>Using the case of a 14-year-old student, Chema Falcó asks why virality, trust and a chatbot’s answer do not guarantee that something is true.</description>
-    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-11-29-familias-me-lo-paso-una-amiga.svg" medium="image" type="image/svg+xml"><media:description>A chain of four steps with arrows: a video, a magnifying glass that checks it, the act of forwarding and a group of people who receive it. Labels: “AI video”, “Check it”, “Forward”, “Other people”, “Before forwarding”.</media:description></media:content>
-  </item>
-  <item>
-    <title>TTSFree turns text into speech in more than 140 languages, with no account and MP3 downloads</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-11-29/ttsfree-texto-a-voz.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-11-29/ttsfree-texto-a-voz.html</guid>
-    <pubDate>Mon, 30 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Multimedia</category>
-    <description>This online service generates audio from a short text for videos, reading materials or support activities. Its limits and minimum age are worth knowing.</description>
-    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-11-29-ttsfree-texto-a-voz.svg" medium="image" type="image/svg+xml"><media:description>A diagram of four steps joined by arrows: a document labelled “Text”, a set of controls labelled “Language and voice”, a sound wave labelled “MP3 audio” and a presentation board labelled “Slides”. Below, in red: “Avoid personal data”.</media:description></media:content>
-  </item>
-  <item>
-    <title>Telegram launched a network for its AI; a year later it summarises and polishes text</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-11-29/telegram-cocoon-ia-resumenes-editor.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-11-29/telegram-cocoon-ia-resumenes-editor.html</guid>
-    <pubDate>Mon, 30 Nov 2026 06:00:00 +0000</pubDate>
-    <category>A year ago</category>
-    <description>In November 2025, Telegram switched on its own network for future artificial intelligence features, which could not yet be tried. A year later, that network summarises long posts and corrects, rewrites and translates messages.</description>
-    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-11-29-telegram-cocoon-ia-resumenes-editor.svg" medium="image" type="image/svg+xml"><media:description>Diptych. On the left, “Nov 2025”: a chat window with no AI and, below it, three processors in a row labelled “Cocoon”. On the right, “Today”: the same chat window with a blue AI spark, joined by a blue line to one of the three processors, labelled “Summary and editor”.</media:description></media:content>
-  </item>
-  <item>
-    <title>David Cordones has created Operacions Combinades, an app in Catalan for practising the order of operations…</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-11-29/breve-1.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-11-29/breve-1.html</guid>
-    <pubDate>Mon, 30 Nov 2026 06:00:00 +0000</pubDate>
-    <category>In brief</category>
-    <description>David Cordones has created Operacions Combinades, an app in Catalan for practising the order of operations step by step in the fifth and sixth years of primary school (pupils aged 10 to 12), with challenges to place brackets and to find mistakes, and a printable report.</description>
-  </item>
-  <item>
-    <title>Choosing a classroom tool starts with knowing what student data it handles</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-11-28/semaforo-intef-datos-alumnado.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-11-28/semaforo-intef-datos-alumnado.html</guid>
-    <pubDate>Sun, 29 Nov 2026 06:00:00 +0000</pubDate>
-    <category>The Sunday feature</category>
-    <description>INTEF, Spain’s national institute for educational technology and teacher training, classifies 1,144 digital tools with a traffic-light system according to how they handle personal data, and a website created by a teacher lets you look them up in seconds. This report explains what each colour means, who is responsible for the decision according to INTEF, the data protection agency (AEPD) and the regional education ministries, and what questions to ask about an app that is not on the list, as many AI ones are not.</description>
-    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-11-28-semaforo-intef-datos-alumnado.svg" medium="image" type="image/svg+xml"><media:description>A vertical traffic light with its three lights and, next to each, its meaning: “Not with students” on the red, “With permission” on the amber and “Can be used” on the green. On the right, the figure of a person labelled “Teacher only”. Below, the label “Five questions” and five icons in a row: an ID card, a cloud with an arrow, a map, an eye and a calendar. At the bottom, an arrow leads from “Teacher” to “Management” and from there to “Data officer”.</media:description></media:content>
-  </item>
-  <item>
-    <title>Skills are now in free Claude, in Gemini and in ChatGPT Enterprise and Edu</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-11-28/skills-planes-gratuitos.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-11-28/skills-planes-gratuitos.html</guid>
-    <pubDate>Sun, 29 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Tools</category>
-    <description>A question in the ChatGPT-IA-edu group about whether skills work in every assistant leads to a check of what each one offers without paying.</description>
-    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-11-28-skills-planes-gratuitos.svg" medium="image" type="image/svg+xml"><media:description>Three cards, labelled Claude, Gemini and ChatGPT, beneath the label SKILL.md; each shows a text file and a padlock: open on Claude, half-open on Gemini and closed, in red, on ChatGPT.</media:description></media:content>
-  </item>
-  <item>
-    <title>A website with a 3D viewer, augmented and virtual reality teaches welding positions in vocational training</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-11-28/posiciones-soldeo-3d.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-11-28/posiciones-soldeo-3d.html</guid>
-    <pubDate>Sun, 29 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>A vocational training teacher shares an app for studying joint types and welding positions, designed to be projected on the interactive whiteboard.</description>
-    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-11-28-posiciones-soldeo-3d.svg" medium="image" type="image/svg+xml"><media:description>A screen showing a T-joint of two welded plates and a cube for rotating it in 3D, labelled T-joint, with the label 3D viewer beneath; an arrow leads to a pair of virtual reality glasses labelled VR headset.</media:description></media:content>
   </item>
 </channel>
 </rss>
