@@ -9,6 +9,58 @@
   <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Diario de IA Educativa</title><link>https://diarioiaeducativa.github.io/gl/</link></image>
   <item>
+    <title>Un caso inventado serve para explicar que o que se lle escribe a un chatbot non é privado</title>
+    <link>https://diarioiaeducativa.github.io/gl/2026-12-13/familias-solo-pregunte-chatgpt.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/gl/2026-12-13/familias-solo-pregunte-chatgpt.html</guid>
+    <pubDate>Mon, 14 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Debates</category>
+    <description>Chema Falcó expón o caso dun adolescente que lle conta a ChatGPT a enfermidade do seu pai. O texto propón regras sinxelas para decidir que datos se comparten cunha IA.</description>
+    <media:content url="https://diarioiaeducativa.github.io/gl/ilustraciones/2026-12-13-familias-solo-pregunte-chatgpt.svg" medium="image" type="image/svg+xml"><media:description>Un teléfono, un cadeado e unha nube unidos por frechas, con tres preguntas debaixo antes de escribirlle a unha IA. Rótulos: «É necesario?», «Identifica a alguén?» e «Podo compartilo?».</media:description></media:content>
+  </item>
+  <item>
+    <title>Un xerador prepara en PDF carnés de biblioteca cun código QR para cada persoa</title>
+    <link>https://diarioiaeducativa.github.io/gl/2026-12-13/generador-de-carnets-de-biblioteca-con-q.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/gl/2026-12-13/generador-de-carnets-de-biblioteca-con-q.html</guid>
+    <pubDate>Mon, 14 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>Àngel AC propón unha web que coloca un código QR numerado sobre as plantillas do carné e devolve follas A4 listas para imprimir e dobrar.</description>
+    <media:content url="https://diarioiaeducativa.github.io/capturas/2026-12-13-generador-de-carnets-de-biblioteca-con-q.jpg" medium="image" type="image/png"><media:description>Páxina do xerador coa barra de idiomas CA, ES e EN e, debaixo, as plantillas de anverso e reverso dun carné de exemplo.</media:description></media:content>
+  </item>
+  <item>
+    <title>Nano Banana crea e edita imaxes en Gemini cunha versión gratuíta limitada</title>
+    <link>https://diarioiaeducativa.github.io/gl/2026-12-13/nano-banana-gemini-imagenes.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/gl/2026-12-13/nano-banana-gemini-imagenes.html</guid>
+    <pubDate>Mon, 14 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Multimedia</category>
+    <description>Nano Banana é o xerador de imaxes da aplicación Gemini, de Google. Con el créase unha imaxe a partir dun texto e retócase unha foto pedíndoo con palabras.</description>
+    <media:content url="https://diarioiaeducativa.github.io/gl/ilustraciones/2026-12-13-nano-banana-gemini-imagenes.svg" medium="image" type="image/svg+xml"><media:description>Esquema de esquerda a dereita: unha foto dunha persoa con fondo gris, co rótulo «Foto con fondo gris»; un pincel, co rótulo «Pídeslo con palabras»; e a mesma foto con montañas e un sol detrás, co rótulo «Cunha paisaxe detrás».</media:description></media:content>
+  </item>
+  <item>
+    <title>As voces de Gemini admitían 24 idiomas; un ano despois pasan do centenar</title>
+    <link>https://diarioiaeducativa.github.io/gl/2026-12-13/voces-gemini-tts-24-idiomas-100.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/gl/2026-12-13/voces-gemini-tts-24-idiomas-100.html</guid>
+    <pubDate>Mon, 14 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Hai un ano</category>
+    <description>En decembro de 2025 Google tiña en versión preliminar novos modelos de voz, e nos grupos compartíase unha aplicación para ler textos en voz alta. Un ano despois, os seus sucesores admiten máis de cen idiomas e crean voces a partir dunha descrición.</description>
+    <media:content url="https://diarioiaeducativa.github.io/gl/ilustraciones/2026-12-13-voces-gemini-tts-24-idiomas-100.svg" medium="image" type="image/svg+xml"><media:description>Díptico partido por unha liña vertical. Á esquerda, «dec. 2025»: un documento de texto cunha frecha cara a unha onda de son e o rótulo «24 idiomas». Á dereita, «Hoxe», en azul: un globo de texto cunha frecha cara a unha onda de son, os rótulos «Voz por descrición» e «Máis de 100 idiomas».</media:description></media:content>
+  </item>
+  <item>
+    <title>Tras a retirada dos GPT personalizados, Juan José de Haro contou en ChatGPT-IA-edu que pasou moitos dos…</title>
+    <link>https://diarioiaeducativa.github.io/gl/2026-12-13/breve-1.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/gl/2026-12-13/breve-1.html</guid>
+    <pubDate>Mon, 14 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Breves</category>
+    <description>Tras a retirada dos GPT personalizados, Juan José de Haro contou en ChatGPT-IA-edu que pasou moitos dos seus a cadernos de Gemini Notebook, o asistente de Google que responde a partir das fontes que se lle dan. Segundo a súa experiencia, eses cadernos permiten pegar texto e facer consultas, pero non subir ficheiros para traballar con eles un anaco.</description>
+  </item>
+  <item>
+    <title>Ante a pregunta de como manter sincronizadas unha aplicación de tableta e a súa versión web sen gastar…</title>
+    <link>https://diarioiaeducativa.github.io/gl/2026-12-13/breve-2.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/gl/2026-12-13/breve-2.html</guid>
+    <pubDate>Mon, 14 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Breves</category>
+    <description>Ante a pregunta de como manter sincronizadas unha aplicación de tableta e a súa versión web sen gastar moitos tokens (as unidades coas que se mide o uso dun modelo de IA), o autor de EDUmind MiClase respondeu en Vibe Coding Educativo que, sen servidor propio, hai que pasar os datos dun dispositivo a outro. A súa aplicación resólveo así: cun código QR entre dispositivos da mesma rede wifi.</description>
+  </item>
+  <item>
     <title>A técnica deixou de frear o vídeo con IA; agora frénano o prezo e os permisos</title>
     <link>https://diarioiaeducativa.github.io/gl/2026-12-12/balance-2026-edumedia-iag.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/gl/2026-12-12/balance-2026-edumedia-iag.html</guid>
@@ -829,59 +881,6 @@
     <category>Vibe coding</category>
     <description>A extensión de Chrome de Felip Sarroca ensina canto tempo e en que días se traballou un documento e que partes se escribiron ou se pegaron. A súa páxina aclara que non é un detector de IA.</description>
     <media:content url="https://diarioiaeducativa.github.io/gl/ilustraciones/2026-11-29-traces-proceso-escritura.svg" medium="image" type="image/svg+xml"><media:description>Unha barra que representa o documento, con trazos de escritura paso a paso e un bloque pegado no medio, baixo unha lupa, e debaixo dúas persoas conversando. Rótulos: «Escrito paso a paso», «Pegado», «Conversar sobre o proceso».</media:description></media:content>
-  </item>
-  <item>
-    <title>O Generador de Mitjos Grups reparte unha clase en dous grupos equilibrados sen enviar datos</title>
-    <link>https://diarioiaeducativa.github.io/gl/2026-11-29/mitjos-grups-desdoble.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/gl/2026-11-29/mitjos-grups-desdoble.html</guid>
-    <pubDate>Mon, 30 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>David Cordones propón unha ferramenta en catalán para dividir unha clase de primaria en dúas metades tendo en conta a autonomía de cada estudante, os grupos de trimestres anteriores e as parellas que convén separar.</description>
-    <media:content url="https://diarioiaeducativa.github.io/gl/ilustraciones/2026-11-29-mitjos-grups-desdoble.svg" medium="image" type="image/svg+xml"><media:description>Unha clase, debuxada como un grupo de persoas, repártese con frechas en dous recadros de catro persoas cada un, cun cadeado que indica que todo queda no navegador. Rótulos: «Unha clase», «Grupo A», «Grupo B», «No navegador».</media:description></media:content>
-  </item>
-  <item>
-    <title>Un caso para titoría amosa que reenviar un bulo tamén é participar na súa difusión</title>
-    <link>https://diarioiaeducativa.github.io/gl/2026-11-29/familias-me-lo-paso-una-amiga.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/gl/2026-11-29/familias-me-lo-paso-una-amiga.html</guid>
-    <pubDate>Mon, 30 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Ferramentas</category>
-    <description>Chema Falcó plantexa, co caso dunha alumna de 14 anos, por que a viralidade, a confianza e a resposta dun chatbot non garanten que algo sexa certo.</description>
-    <media:content url="https://diarioiaeducativa.github.io/gl/ilustraciones/2026-11-29-familias-me-lo-paso-una-amiga.svg" medium="image" type="image/svg+xml"><media:description>Cadea de catro pasos con frechas: un vídeo, unha lupa que o contrasta, o xesto de reenviar e un grupo de persoas que o recibe. Rótulos: «Vídeo con IA», «Contrastar», «Reenviar», «Outras persoas», «Antes de reenviar».</media:description></media:content>
-  </item>
-  <item>
-    <title>TTSFree converte texto en voz en máis de 140 idiomas, sen conta e con descarga en MP3</title>
-    <link>https://diarioiaeducativa.github.io/gl/2026-11-29/ttsfree-texto-a-voz.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/gl/2026-11-29/ttsfree-texto-a-voz.html</guid>
-    <pubDate>Mon, 30 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Multimedia</category>
-    <description>Este servizo en liña xera audio a partir dun texto breve para vídeos, materiais de lectura ou actividades de apoio. Convén coñecer os seus límites e a idade mínima.</description>
-    <media:content url="https://diarioiaeducativa.github.io/gl/ilustraciones/2026-11-29-ttsfree-texto-a-voz.svg" medium="image" type="image/svg+xml"><media:description>Esquema de catro pasos unidos por frechas: un documento co rótulo «Texto», uns controis con «Idioma e voz», unha onda de son con «Audio MP3» e un encerado de presentación con «Diapositivas». Abaixo, en vermello: «Sen datos persoais».</media:description></media:content>
-  </item>
-  <item>
-    <title>Telegram estreaba unha rede para a súa IA; un ano despois resume e retoca textos</title>
-    <link>https://diarioiaeducativa.github.io/gl/2026-11-29/telegram-cocoon-ia-resumenes-editor.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/gl/2026-11-29/telegram-cocoon-ia-resumenes-editor.html</guid>
-    <pubDate>Mon, 30 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Hai un ano</category>
-    <description>En novembro de 2025, Telegram poñía en marcha unha rede propia para as súas futuras funcións de intelixencia artificial, que aínda non se podían probar. Un ano despois, esa rede resume publicacións longas e corrixe, reescribe e traduce mensaxes.</description>
-    <media:content url="https://diarioiaeducativa.github.io/gl/ilustraciones/2026-11-29-telegram-cocoon-ia-resumenes-editor.svg" medium="image" type="image/svg+xml"><media:description>Díptico. Á esquerda, «Nov. 2025»: unha xanela de chat sen nada de IA e, debaixo, tres procesadores en fila co rótulo «Cocoon». Á dereita, «Hoxe»: a mesma xanela de chat cunha chispa azul de IA, unida por unha liña azul a un dos tres procesadores, co rótulo «Resumo e editor».</media:description></media:content>
-  </item>
-  <item>
-    <title>David Cordones creou Operacions Combinades, unha aplicación en catalán para practicar en 5.º e 6.º de…</title>
-    <link>https://diarioiaeducativa.github.io/gl/2026-11-29/breve-1.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/gl/2026-11-29/breve-1.html</guid>
-    <pubDate>Mon, 30 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Breves</category>
-    <description>David Cordones creou Operacions Combinades, unha aplicación en catalán para practicar en 5.º e 6.º de primaria a orde das operacións paso a paso, con retos de colocar parénteses e de atopar erros, e un informe imprimible.</description>
-  </item>
-  <item>
-    <title>Escoller unha ferramenta para a aula empeza por saber que datos do alumnado trata</title>
-    <link>https://diarioiaeducativa.github.io/gl/2026-11-28/semaforo-intef-datos-alumnado.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/gl/2026-11-28/semaforo-intef-datos-alumnado.html</guid>
-    <pubDate>Sun, 29 Nov 2026 06:00:00 +0000</pubDate>
-    <category>A reportaxe do domingo</category>
-    <description>O INTEF clasifica 1144 ferramentas dixitais cun semáforo segundo como tratan os datos persoais, e unha web creada por un docente permite consultalo en segundos. Este reportaxe explica que significa cada cor, quen responde da decisión segundo o INTEF, a AEPD e as consellarías, e que preguntas facerse ante unha aplicación que non está na lista, como moitas das de intelixencia artificial.</description>
-    <media:content url="https://diarioiaeducativa.github.io/gl/ilustraciones/2026-11-28-semaforo-intef-datos-alumnado.svg" medium="image" type="image/svg+xml"><media:description>Un semáforo vertical coas súas tres luces e, xunto a cada unha, o seu significado: «Non co alumnado» na vermella, «Con permiso» na ámbar e «Pódese usar» na verde. Á dereita, a figura dunha persoa co rótulo «Só o docente». Debaixo, o rótulo «Cinco preguntas» e cinco iconas en fila: unha tarxeta de identidade, unha nube con frecha, un mapa, un ollo e un calendario. Ao pé, unha frecha leva de «Docente» a «Dirección» e de aí a «Delegado de datos».</media:description></media:content>
   </item>
 </channel>
 </rss>

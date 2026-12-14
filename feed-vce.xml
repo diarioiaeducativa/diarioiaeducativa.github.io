@@ -9,6 +9,32 @@
   <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Diario de IA Educativa · Vibe Coding Educativo</title><link>https://diarioiaeducativa.github.io/</link></image>
   <item>
+    <title>Un generador prepara en PDF carnets de biblioteca con un código QR para cada persona</title>
+    <link>https://diarioiaeducativa.github.io/2026-12-13/generador-de-carnets-de-biblioteca-con-q.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-13/generador-de-carnets-de-biblioteca-con-q.html</guid>
+    <pubDate>Mon, 14 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>Àngel AC propone una web que coloca un código QR numerado sobre las plantillas del carnet y devuelve hojas A4 listas para imprimir y doblar.</description>
+    <media:content url="https://diarioiaeducativa.github.io/capturas/2026-12-13-generador-de-carnets-de-biblioteca-con-q.jpg" medium="image" type="image/png"><media:description>Página del generador con la barra de idiomas CA, ES y EN y, debajo, las plantillas de anverso y reverso de un carnet de ejemplo.</media:description></media:content>
+  </item>
+  <item>
+    <title>Las voces de Gemini admitían 24 idiomas; un año después pasan del centenar</title>
+    <link>https://diarioiaeducativa.github.io/2026-12-13/voces-gemini-tts-24-idiomas-100.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-13/voces-gemini-tts-24-idiomas-100.html</guid>
+    <pubDate>Mon, 14 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Hace un año</category>
+    <description>En diciembre de 2025 Google tenía en versión preliminar nuevos modelos de voz, y en los grupos se compartía una aplicación para leer textos en voz alta. Un año después, sus sucesores admiten más de cien idiomas y crean voces a partir de una descripción.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-12-13-voces-gemini-tts-24-idiomas-100.svg" medium="image" type="image/svg+xml"><media:description>Díptico partido por una línea vertical. A la izquierda, «Dic. 2025»: un documento de texto con una flecha hacia una onda de sonido y el rótulo «24 idiomas». A la derecha, «Hoy», en azul: una burbuja de texto con una flecha hacia una onda de sonido, los rótulos «Voz por descripción» y «Más de 100 idiomas».</media:description></media:content>
+  </item>
+  <item>
+    <title>Ante la pregunta de cómo mantener sincronizadas una aplicación de tableta y su versión web sin gastar…</title>
+    <link>https://diarioiaeducativa.github.io/2026-12-13/breve-2.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-13/breve-2.html</guid>
+    <pubDate>Mon, 14 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Breves</category>
+    <description>Ante la pregunta de cómo mantener sincronizadas una aplicación de tableta y su versión web sin gastar muchos tokens (las unidades con que se mide el uso de un modelo de IA), el autor de EDUmind MiClase respondió en Vibe Coding Educativo que, sin servidor propio, hay que pasar los datos de un dispositivo a otro. Su aplicación lo resuelve así: con un código QR entre dispositivos de la misma red wifi.</description>
+  </item>
+  <item>
     <title>Joaquín Mesa publica dos scripts que pasan cuestionarios de Google Forms a Moodle</title>
     <link>https://diarioiaeducativa.github.io/2026-12-12/mesa-forms-moodle.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-12/mesa-forms-moodle.html</guid>
@@ -413,32 +439,6 @@
     <pubDate>Sat, 28 Nov 2026 06:00:00 +0000</pubDate>
     <category>Breves</category>
     <description>Tras el debate sobre si usar Claude desde la consola, escribiendo órdenes, o desde la aplicación de escritorio, Juan José de Haro ha rehecho su infografía con los pasos del vibe coding educativo (crear aplicaciones pidiéndoselas a una IA en lenguaje corriente) y ahora separa el nivel «avanzado» del «experto», porque la consola añade autonomía.</description>
-  </item>
-  <item>
-    <title>Una agencia de viajes en tren sirve para practicar matemáticas básicas en ESO</title>
-    <link>https://diarioiaeducativa.github.io/2026-11-26/estacion-tren-agencia-viajes.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-11-26/estacion-tren-agencia-viajes.html</guid>
-    <pubDate>Fri, 27 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>Felip Sarroca ha creado con Claude Code una actividad en forma de juego para grupos mixtos de ESO y comparte el código y una guía para adaptarla.</description>
-    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-11-26-estacion-tren-agencia-viajes.svg" medium="image" type="image/svg+xml"><media:description>Un tren sigue una vía; un billete señala los «Horarios y precios». La vía queda cortada («Vía cortada», marcada con una cruz roja) y un desvío azul, «Otra ruta», lleva al «Destino». Rótulos: Horarios y precios, Otra ruta, Vía cortada, Destino.</media:description></media:content>
-  </item>
-  <item>
-    <title>Elemental Cómics presenta la tabla periódica con un cómic por elemento, según su autor</title>
-    <link>https://diarioiaeducativa.github.io/2026-11-26/comic-elements-v-2-aprendiendo-la-estruc.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-11-26/comic-elements-v-2-aprendiendo-la-estruc.html</guid>
-    <pubDate>Fri, 27 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>Una tabla periódica interactiva que, según su autor, abre cada elemento como un cómic seguido de actividades de comprensión. La creó Ernest Boixader y se comparte con licencia abierta.</description>
-    <media:content url="https://diarioiaeducativa.github.io/capturas/2026-11-26-comic-elements-v-2-aprendiendo-la-estruc.jpg" medium="image" type="image/png"><media:description>Tabla periódica de colores sobre fondo oscuro, con el título «Elemental Cómics», botones de filtro por familias y las primeras filas de elementos.</media:description></media:content>
-  </item>
-  <item>
-    <title>Continuó en Vibe Coding Educativo la conversación sobre si es mejor programar con agentes de IA desde la…</title>
-    <link>https://diarioiaeducativa.github.io/2026-11-26/breve-1.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-11-26/breve-1.html</guid>
-    <pubDate>Fri, 27 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Breves</category>
-    <description>Continuó en Vibe Coding Educativo la conversación sobre si es mejor programar con agentes de IA desde la consola o desde la aplicación de escritorio. Una postura sostuvo que la potencia es la misma y que la diferencia está en la autonomía: tareas que se ejecutan solas, sin que nadie las pida; otra respondió que también se puede automatizar desde la aplicación, en la nube o con un ordenador encendido, aunque se admitió que para un uso más avanzado de los agentes la consola parece mejor opción. Se trató en el artículo Consola o aplicación: docentes comparan cómo trabajar con un agente de programación.</description>
   </item>
 </channel>
 </rss>

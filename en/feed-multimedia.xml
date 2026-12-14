@@ -9,6 +9,15 @@
   <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Educational AI Daily · Multimedia</title><link>https://diarioiaeducativa.github.io/en/</link></image>
   <item>
+    <title>Nano Banana creates and edits images in Gemini, with a limited free version</title>
+    <link>https://diarioiaeducativa.github.io/en/2026-12-13/nano-banana-gemini-imagenes.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-13/nano-banana-gemini-imagenes.html</guid>
+    <pubDate>Mon, 14 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Multimedia</category>
+    <description>Nano Banana is the image generator in Google’s Gemini app. It creates an image from a text prompt and retouches a photo when you ask for changes in words.</description>
+    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-12-13-nano-banana-gemini-imagenes.svg" medium="image" type="image/svg+xml"><media:description>Diagram from left to right: a photo of a person against a grey background, labelled “Photo with grey background”; a brush, labelled “You ask in words”; and the same photo with mountains and a sun behind the person, labelled “With a landscape behind”.</media:description></media:content>
+  </item>
+  <item>
     <title>Google’s SynthID detector now also reads the C2PA credentials in files</title>
     <link>https://diarioiaeducativa.github.io/en/2026-12-12/synthid-detector-c2pa.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-12/synthid-detector-c2pa.html</guid>

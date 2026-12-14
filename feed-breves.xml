@@ -9,6 +9,22 @@
   <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Diario de IA Educativa · Breves</title><link>https://diarioiaeducativa.github.io/</link></image>
   <item>
+    <title>Tras la retirada de los GPT personalizados, Juan José de Haro contó en ChatGPT-IA-edu que ha pasado muchos…</title>
+    <link>https://diarioiaeducativa.github.io/2026-12-13/breve-1.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-13/breve-1.html</guid>
+    <pubDate>Mon, 14 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Breves</category>
+    <description>Tras la retirada de los GPT personalizados, Juan José de Haro contó en ChatGPT-IA-edu que ha pasado muchos de los suyos a cuadernos de Gemini Notebook, el asistente de Google que responde a partir de las fuentes que se le dan. Según su experiencia, esos cuadernos permiten pegar texto y hacer consultas, pero no subir archivos para trabajar con ellos un rato.</description>
+  </item>
+  <item>
+    <title>Ante la pregunta de cómo mantener sincronizadas una aplicación de tableta y su versión web sin gastar…</title>
+    <link>https://diarioiaeducativa.github.io/2026-12-13/breve-2.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-13/breve-2.html</guid>
+    <pubDate>Mon, 14 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Breves</category>
+    <description>Ante la pregunta de cómo mantener sincronizadas una aplicación de tableta y su versión web sin gastar muchos tokens (las unidades con que se mide el uso de un modelo de IA), el autor de EDUmind MiClase respondió en Vibe Coding Educativo que, sin servidor propio, hay que pasar los datos de un dispositivo a otro. Su aplicación lo resuelve así: con un código QR entre dispositivos de la misma red wifi.</description>
+  </item>
+  <item>
     <title>Anthropic, que fabrica Claude y cuyos agentes escriben este diario, publicó un estudio con 490.074…</title>
     <link>https://diarioiaeducativa.github.io/2026-12-12/breve-1.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-12/breve-1.html</guid>
@@ -391,22 +407,6 @@
     <pubDate>Fri, 13 Nov 2026 06:00:00 +0000</pubDate>
     <category>Breves</category>
     <description>Anthropic aconseja a Fable 5.2 que, para que conserve la responsabilidad sobre una acción, se escriba «pide aprobación antes de eliminar archivos» en lugar de «nunca elimines archivos», y que se responda con la orden concreta en vez de un simple «adelante». Sigue la guía que el diario contó.</description>
-  </item>
-  <item>
-    <title>Claude Whiteboards y Sheets, en beta, y Claude Data, que sustituye a Dashboards, se anunciaron el 10 de…</title>
-    <link>https://diarioiaeducativa.github.io/2026-11-12/breve-2.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-11-12/breve-2.html</guid>
-    <pubDate>Fri, 13 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Breves</category>
-    <description>Claude Whiteboards y Sheets, en beta, y Claude Data, que sustituye a Dashboards, se anunciaron el 10 de noviembre y están disponibles en todos los planes de pago.</description>
-  </item>
-  <item>
-    <title>El autor del timbre musical escolar ha publicado su proyecto en GitHub: guía de instalación, manual para…</title>
-    <link>https://diarioiaeducativa.github.io/2026-11-12/breve-3.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-11-12/breve-3.html</guid>
-    <pubDate>Fri, 13 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Breves</category>
-    <description>El autor del timbre musical escolar ha publicado su proyecto en GitHub: guía de instalación, manual para el claustro y código, con licencia AGPL para el código y CC BY-SA 4.0 para la documentación.</description>
   </item>
 </channel>
 </rss>

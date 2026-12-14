@@ -9,6 +9,15 @@
   <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Diario de IA Educativa · EduMedia-IAG</title><link>https://diarioiaeducativa.github.io/</link></image>
   <item>
+    <title>Nano Banana crea y edita imágenes en Gemini con una versión gratuita limitada</title>
+    <link>https://diarioiaeducativa.github.io/2026-12-13/nano-banana-gemini-imagenes.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-13/nano-banana-gemini-imagenes.html</guid>
+    <pubDate>Mon, 14 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Multimedia</category>
+    <description>Nano Banana es el generador de imágenes de la aplicación Gemini, de Google. Con él se crea una imagen desde un texto y se retoca una foto pidiéndolo con palabras.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-12-13-nano-banana-gemini-imagenes.svg" medium="image" type="image/svg+xml"><media:description>Esquema de izquierda a derecha: una foto de una persona con fondo gris, rotulada «Foto con fondo gris»; un pincel, rotulado «Lo pides con palabras»; y la misma foto con montañas y un sol detrás, rotulada «Con un paisaje detrás».</media:description></media:content>
+  </item>
+  <item>
     <title>La técnica dejó de frenar el vídeo con IA; ahora lo frenan el precio y los permisos</title>
     <link>https://diarioiaeducativa.github.io/2026-12-12/balance-2026-edumedia-iag.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-12/balance-2026-edumedia-iag.html</guid>
@@ -439,15 +448,6 @@
     <category>Multimedia</category>
     <description>Con un solo prompt, el modelo preparó un vídeo cuadrado con voz natural pensado para bachillerato. El autor lo considera aceptable para clase y habla de una nueva vía para crear materiales.</description>
     <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-11-10-fable-animacion-fotosintesis.svg" medium="image" type="image/svg+xml"><media:description>Esquema de izquierda a derecha: una burbuja de mensaje con el rótulo «Un prompt» lleva a un recuadro con el símbolo de la consola y el rótulo «Consola», que lleva a una pantalla cuadrada con una hoja y el rótulo «Vídeo cuadrado»; arriba, un reloj rojo con el rótulo «45 min».</media:description></media:content>
-  </item>
-  <item>
-    <title>Así se rodó «Buzz»: Claude, Blender por MCP, gafas de realidad virtual y Seedance</title>
-    <link>https://diarioiaeducativa.github.io/2026-11-09/buzz-flujo-claude-blender.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-11-09/buzz-flujo-claude-blender.html</guid>
-    <pubDate>Tue, 10 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Multimedia</category>
-    <description>Su director detalla el proceso del cortometraje que el diario contó ayer, y avisa de que es caro en créditos.</description>
-    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-11-09-buzz-flujo-claude-blender.svg" medium="image" type="image/svg+xml"><media:description>Cuatro pasos en fila unidos por flechas: un documento de código con el rótulo «App con Claude», un cubo 3D con «Blender y MCP», unas gafas con «Rodaje en VR» y una claqueta con «Seedance»; una flecha roja señala este último con el rótulo «Caro en créditos».</media:description></media:content>
   </item>
 </channel>
 </rss>

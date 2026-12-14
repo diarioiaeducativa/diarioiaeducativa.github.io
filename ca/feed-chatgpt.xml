@@ -9,6 +9,23 @@
   <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Diari d&#x27;IA Educativa · ChatGPT-IA-edu</title><link>https://diarioiaeducativa.github.io/ca/</link></image>
   <item>
+    <title>Un cas inventat serveix per explicar que el que s&#x27;escriu a un bot de conversa no és privat</title>
+    <link>https://diarioiaeducativa.github.io/ca/2026-12-13/familias-solo-pregunte-chatgpt.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-13/familias-solo-pregunte-chatgpt.html</guid>
+    <pubDate>Mon, 14 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Debats</category>
+    <description>Chema Falcó planteja el cas d&#x27;un adolescent que explica a ChatGPT la malaltia del seu pare. El text proposa regles senzilles per decidir quines dades es comparteixen amb una IA.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-12-13-familias-solo-pregunte-chatgpt.svg" medium="image" type="image/svg+xml"><media:description>Un telèfon, un cadenat i un núvol units per fletxes, amb tres preguntes a sota abans d&#x27;escriure a una IA. Rètols: «És necessari?», «Identifica algú?» i «Puc compartir-ho?».</media:description></media:content>
+  </item>
+  <item>
+    <title>Després de la retirada dels GPT personalitzats, Juan José de Haro va explicar a ChatGPT-IA-edu que n&#x27;ha…</title>
+    <link>https://diarioiaeducativa.github.io/ca/2026-12-13/breve-1.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-13/breve-1.html</guid>
+    <pubDate>Mon, 14 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Breus</category>
+    <description>Després de la retirada dels GPT personalitzats, Juan José de Haro va explicar a ChatGPT-IA-edu que n&#x27;ha passat molts dels seus a quaderns de Gemini Notebook, l&#x27;assistent de Google que respon a partir de les fonts que se li donen. Segons la seva experiència, aquests quaderns permeten enganxar text i fer consultes, però no pujar-hi arxius per treballar-hi una estona.</description>
+  </item>
+  <item>
     <title>Gemini estrena plugins que activa cada persona; el centre només pot apagar Gemini</title>
     <link>https://diarioiaeducativa.github.io/ca/2026-12-12/gemini-plugins-sin-control.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-12/gemini-plugins-sin-control.html</guid>
@@ -429,24 +446,6 @@
     <category>Fa un any</category>
     <description>Al novembre de 2025 es celebrava que un sistema d&#x27;IA havia demostrat per si sol un problema matemàtic obert des de feia uns 30 anys. Va resultar un avenç parcial; el 2026, la IA ja aporta resultats que els matemàtics donen per bons.</description>
     <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-11-28-problemas-erdos-ia.svg" medium="image" type="image/svg+xml"><media:description>Díptic partit per una línia vertical. A l&#x27;esquerra, «Nov. 2025»: un document rotulat «Problema 124» i un cercle mig ple rotulat «Parcial». A la dreta, «Maig 2026»: el mateix document, rotulat «Conjectura de 1946», i un segell blau de verificació rotulat «Refutada».</media:description></media:content>
-  </item>
-  <item>
-    <title>Google exigirà a partir del febrer del 2027 que els agents d&#x27;IA facin servir les seves eines pròpies</title>
-    <link>https://diarioiaeducativa.github.io/ca/2026-11-27/google-workspace-agentes-mcp.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-11-27/google-workspace-agentes-mcp.html</guid>
-    <pubDate>Sat, 28 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Institucions i empreses</category>
-    <description>Els agents que llegeixin o escriguin a Gmail, Drive o Docs hauran de passar per eines pròpies de Google, que demanen confirmació abans d&#x27;enviar correus o canviar permisos.</description>
-    <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-11-27-google-workspace-agentes-mcp.svg" medium="image" type="image/svg+xml"><media:description>Esquema d&#x27;esquerra a dreta: una icona de robot amb el rètol «Agent» avança cap a una porta oberta amb el rètol «MCP / CLI», sobre la qual hi ha una persona amb una marca de verificació que confirma; de la porta surten línies cap a tres icones amb els rètols «Gmail», «Drive» i «Docs».</media:description></media:content>
-  </item>
-  <item>
-    <title>L&#x27;ús d&#x27;IA entre els docents dels EUA s&#x27;estanca en el 62 %, un punt més que el 2025</title>
-    <link>https://diarioiaeducativa.github.io/ca/2026-11-27/edweek-uso-ia-docentes-62.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-11-27/edweek-uso-ia-docentes-62.html</guid>
-    <pubDate>Sat, 28 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Institucions i empreses</category>
-    <description>Una enquesta d&#x27;EdWeek a 590 docents, feta d&#x27;agost a octubre del 2026, mostra que l&#x27;ús, que gairebé es va duplicar entre el 2023 i el 2025, amb prou feines ha crescut aquest curs.</description>
-    <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-11-27-edweek-uso-ia-docentes-62.svg" medium="image" type="image/svg+xml"><media:description>Una escala de tres trams: puja amb força entre «2023» i «2025», amb el rètol «Gairebé es duplica», i entre «2025» i «2026» queda gairebé plana, amb el rètol «Un punt més», sobre un grup de persones que representa el professorat.</media:description></media:content>
   </item>
 </channel>
 </rss>

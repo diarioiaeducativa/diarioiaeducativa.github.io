@@ -9,6 +9,15 @@
   <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Diari d&#x27;IA Educativa · Vibe coding</title><link>https://diarioiaeducativa.github.io/ca/</link></image>
   <item>
+    <title>Un generador prepara en PDF carnets de biblioteca amb un codi QR per a cada persona</title>
+    <link>https://diarioiaeducativa.github.io/ca/2026-12-13/generador-de-carnets-de-biblioteca-con-q.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-13/generador-de-carnets-de-biblioteca-con-q.html</guid>
+    <pubDate>Mon, 14 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>Àngel AC proposa una web que col·loca un codi QR numerat sobre les plantilles del carnet i retorna fulls A4 a punt per imprimir i doblegar.</description>
+    <media:content url="https://diarioiaeducativa.github.io/capturas/2026-12-13-generador-de-carnets-de-biblioteca-con-q.jpg" medium="image" type="image/png"><media:description>Pàgina del generador amb la barra d&#x27;idiomes CA, ES i EN i, a sota, les plantilles d&#x27;anvers i revers d&#x27;un carnet d&#x27;exemple.</media:description></media:content>
+  </item>
+  <item>
     <title>Joaquín Mesa publica dos scripts que passen qüestionaris de Google Forms a Moodle</title>
     <link>https://diarioiaeducativa.github.io/ca/2026-12-12/mesa-forms-moodle.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-12/mesa-forms-moodle.html</guid>
@@ -446,15 +455,6 @@
     <category>Vibe coding</category>
     <description>La guia reuneix solucions verificades per experts i dades de compatibilitat per corregir el coneixement desfasat dels models.</description>
     <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-11-15-modern-web-guidance.svg" medium="image" type="image/svg+xml"><media:description>Tres quadres units per fletxes: un fitxer amb rellotge, rotulat «Dades antigues», una guia de llibre obert, rotulada «Guia web actual», i un fitxer de codi amb una marca vermella de visat, rotulat «Codi actual».</media:description></media:content>
-  </item>
-  <item>
-    <title>Enfonsar la flota en català, contra la màquina o en línia amb un codi de sala</title>
-    <link>https://diarioiaeducativa.github.io/ca/2026-11-15/enfonsar-la-flota.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-11-15/enfonsar-la-flota.html</guid>
-    <pubDate>Mon, 16 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>«Enfonsar la flota» és una versió web del clàssic joc dels vaixells, amb tauler de 10×10, que treballa les coordenades i l&#x27;estratègia a primària i secundària.</description>
-    <media:content url="https://diarioiaeducativa.github.io/capturas/2026-11-15-enfonsar-la-flota.jpg" medium="image" type="image/png"><media:description>Pantalla d&#x27;inici del joc amb dues targetes: «Partida en línia», amb botó per crear una sala i camp de codi, i «Contra la màquina», amb tres nivells de dificultat.</media:description></media:content>
   </item>
 </channel>
 </rss>

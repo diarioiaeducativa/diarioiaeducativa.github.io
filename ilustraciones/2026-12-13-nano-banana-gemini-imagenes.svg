@@ -1,0 +1,15 @@
+<svg class="ilu-d" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 340"><style>svg.ilu-d{background:var(--sec-tinte,#fae4f0)}.ilu-d .t{stroke: var(--ilu-tinta,#16181d); fill: none; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round;}.ilu-d .a{stroke: var(--ilu-azul,#a8206f); fill: none; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round;}.ilu-d .r{stroke: var(--ilu-rojo,#c8202c); fill: none; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round;}.ilu-d .fa{fill: var(--ilu-relleno,#f2bedb); stroke: none;}.ilu-d .ft{fill: var(--ilu-tinta,#16181d); stroke: none;}.ilu-d .fz{fill: var(--ilu-azul,#a8206f); stroke: none;}.ilu-d .sr{fill: #e0403a; stroke: none;}.ilu-d .sa{fill: #f2a516; stroke: none;}.ilu-d .sv{fill: #2fa84f; stroke: none;}.ilu-d .lbl{fill: var(--ilu-tinta,#16181d); font-family: 'Newsreader', Georgia, serif; font-style: italic; font-size: 18px;}.ilu-d .num{fill: var(--ilu-tinta,#16181d); font-family: 'Newsreader', Georgia, serif; font-size: 34px; font-weight: 600;}.ilu-d .num-tres{font-size: 38px; font-weight: 700;}.ilu-d .nom-chatgpt{fill: var(--c-herramientas,#1c3faa);}.ilu-d .nom-vce{fill: var(--c-comunidad,#1d7547);}.ilu-d .nom-edumedia{fill: var(--c-multimedia,#a8206f);}.ilu-d .total{fill: var(--ilu-tinta,#16181d); font-family: 'Newsreader', Georgia, serif; font-size: 60px; font-weight: 700;}.ilu-d g.li2{stroke-width: 1.25;}.ilu-d g.li3{stroke-width: 0.8333;}.ilu-d g.li4{stroke-width: 0.625;}</style>
+<rect class="fa t" x="40" y="60" width="140" height="140"/>
+<circle class="t" cx="110" cy="105" r="16"/>
+<path class="t" d="M76 200 C76 160 144 160 144 200"/>
+<text class="lbl" x="110" y="244" text-anchor="middle">Foto con fondo gris</text>
+<line class="t" x1="190" y1="130" x2="228" y2="130"/>
+<g class="a li4" transform="translate(252 82) scale(4)"><!-- Lucide: brush (ISC) --><path d="m11 10 3 3"/><path d="M6.5 21A3.5 3.5 0 1 0 3 17.5a2.62 2.62 0 0 1-.708 1.792A1 1 0 0 0 3 21z"/><path d="M9.969 17.031 21.378 5.624a1 1 0 0 0-3.002-3.002L6.967 14.031"/></g>
+<text class="a lbl" x="300" y="244" text-anchor="middle">Lo pides con palabras</text>
+<line class="t" x1="372" y1="130" x2="410" y2="130"/>
+<path class="t" d="M400 120 L410 130 L400 140"/>
+<rect class="fa t" x="420" y="60" width="140" height="140"/>
+<circle class="ft" cx="530" cy="90" r="9"/>
+<path class="fz t" d="M420 200 L420 160 L458 120 L488 156 L508 138 L560 180 L560 200 Z"/>
+<text class="lbl" x="490" y="244" text-anchor="middle">Con un paisaje detrás</text>
+</svg>

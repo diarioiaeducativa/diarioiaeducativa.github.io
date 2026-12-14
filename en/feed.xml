@@ -9,6 +9,58 @@
   <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Educational AI Daily</title><link>https://diarioiaeducativa.github.io/en/</link></image>
   <item>
+    <title>An invented case explains why what you write to a chatbot is not private</title>
+    <link>https://diarioiaeducativa.github.io/en/2026-12-13/familias-solo-pregunte-chatgpt.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-13/familias-solo-pregunte-chatgpt.html</guid>
+    <pubDate>Mon, 14 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Debates</category>
+    <description>Chema Falcó sets out the case of a teenager who tells ChatGPT about his father’s illness. The text proposes simple rules for deciding what data to share with an AI.</description>
+    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-12-13-familias-solo-pregunte-chatgpt.svg" medium="image" type="image/svg+xml"><media:description>A phone, a padlock and a cloud joined by arrows, with three questions underneath to ask before writing to an AI. Labels: “Is it necessary?”, “Does it identify anyone?” and “Can I share it?”.</media:description></media:content>
+  </item>
+  <item>
+    <title>A generator produces PDF library cards with a QR code for each person</title>
+    <link>https://diarioiaeducativa.github.io/en/2026-12-13/generador-de-carnets-de-biblioteca-con-q.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-13/generador-de-carnets-de-biblioteca-con-q.html</guid>
+    <pubDate>Mon, 14 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>Àngel AC offers a web page that places a numbered QR code on card templates and returns A4 sheets ready to print and fold.</description>
+    <media:content url="https://diarioiaeducativa.github.io/capturas/2026-12-13-generador-de-carnets-de-biblioteca-con-q.jpg" medium="image" type="image/png"><media:description>The generator&#x27;s page with the CA, ES and EN language bar and, below it, the front and back templates of a sample card.</media:description></media:content>
+  </item>
+  <item>
+    <title>Nano Banana creates and edits images in Gemini, with a limited free version</title>
+    <link>https://diarioiaeducativa.github.io/en/2026-12-13/nano-banana-gemini-imagenes.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-13/nano-banana-gemini-imagenes.html</guid>
+    <pubDate>Mon, 14 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Multimedia</category>
+    <description>Nano Banana is the image generator in Google’s Gemini app. It creates an image from a text prompt and retouches a photo when you ask for changes in words.</description>
+    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-12-13-nano-banana-gemini-imagenes.svg" medium="image" type="image/svg+xml"><media:description>Diagram from left to right: a photo of a person against a grey background, labelled “Photo with grey background”; a brush, labelled “You ask in words”; and the same photo with mountains and a sun behind the person, labelled “With a landscape behind”.</media:description></media:content>
+  </item>
+  <item>
+    <title>Gemini’s voices supported 24 languages; a year on, they have passed a hundred</title>
+    <link>https://diarioiaeducativa.github.io/en/2026-12-13/voces-gemini-tts-24-idiomas-100.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-13/voces-gemini-tts-24-idiomas-100.html</guid>
+    <pubDate>Mon, 14 Dec 2026 06:00:00 +0000</pubDate>
+    <category>A year ago</category>
+    <description>In December 2025 Google had new voice models in preview, and the groups were sharing an app for reading texts aloud. A year on, their successors support more than a hundred languages and create voices from a description.</description>
+    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-12-13-voces-gemini-tts-24-idiomas-100.svg" medium="image" type="image/svg+xml"><media:description>Diptych split by a vertical line. On the left, “Dec. 2025”: a text document with an arrow pointing to a sound wave and the label “24 languages”. On the right, “Today”, in blue: a text bubble with an arrow pointing to a sound wave, and the labels “Voice from a description” and “Over 100 languages”.</media:description></media:content>
+  </item>
+  <item>
+    <title>Following the withdrawal of custom GPTs, Juan José de Haro said in ChatGPT-IA-edu that he has moved many…</title>
+    <link>https://diarioiaeducativa.github.io/en/2026-12-13/breve-1.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-13/breve-1.html</guid>
+    <pubDate>Mon, 14 Dec 2026 06:00:00 +0000</pubDate>
+    <category>In brief</category>
+    <description>Following the withdrawal of custom GPTs, Juan José de Haro said in ChatGPT-IA-edu that he has moved many of his to Gemini Notebook notebooks, Google’s assistant that answers from the sources it is given. In his experience, these notebooks let you paste text and ask questions, but not upload files to work with for a while.</description>
+  </item>
+  <item>
+    <title>Asked how to keep a tablet app and its web version in sync without spending many tokens (the units used to…</title>
+    <link>https://diarioiaeducativa.github.io/en/2026-12-13/breve-2.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-13/breve-2.html</guid>
+    <pubDate>Mon, 14 Dec 2026 06:00:00 +0000</pubDate>
+    <category>In brief</category>
+    <description>Asked how to keep a tablet app and its web version in sync without spending many tokens (the units used to measure how much an AI model is used), the author of EDUmind MiClase replied in Vibe Coding Educativo that, without a server of your own, the data has to be passed from one device to another. His app does it with a QR code between devices on the same wifi network.</description>
+  </item>
+  <item>
     <title>Technique no longer holds back AI video; price and permissions do</title>
     <link>https://diarioiaeducativa.github.io/en/2026-12-12/balance-2026-edumedia-iag.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-12/balance-2026-edumedia-iag.html</guid>
@@ -829,58 +881,6 @@
     <category>A year ago</category>
     <description>In December 2025, people were celebrating an AI agent that solved a fault from the command line. A year on, that tool is in ChatGPT’s desktop app, which clicks and types in other programs.</description>
     <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-12-01-codex-consola-wifi-uso-del-ordenador.svg" medium="image" type="image/svg+xml"><media:description>Diptych in two halves. On the left, “Dec. 2025”: a monitor with the icon of a text-command window, labelled “Command line”. On the right, “Today”: a monitor with two app windows and a pointer clicking on them, labelled “Desktop”.</media:description></media:content>
-  </item>
-  <item>
-    <title>Felip Sarroca, author of Traces, has announced that the extension is now available in several languages,…</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-12-01/breve-1.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-01/breve-1.html</guid>
-    <pubDate>Wed, 02 Dec 2026 06:00:00 +0000</pubDate>
-    <category>In brief</category>
-    <description>Felip Sarroca, author of Traces, has announced that the extension is now available in several languages, including Spanish, English, French, Basque and Portuguese, following a request from the group.</description>
-  </item>
-  <item>
-    <title>A member shares an interactive 3D electricity book on Eduvers, the simulations platform that the paper…</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-12-01/breve-2.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-01/breve-2.html</guid>
-    <pubDate>Wed, 02 Dec 2026 06:00:00 +0000</pubDate>
-    <category>In brief</category>
-    <description>A member shares an interactive 3D electricity book on Eduvers, the simulations platform that the paper presented on 11 November; the page does not name its author.</description>
-  </item>
-  <item>
-    <title>Spain’s data protection agency makes it clear: teachers do not decide alone what to do with student data</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-11-30/guia-aepd-datos-ambito-educativo.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-11-30/guia-aepd-datos-ambito-educativo.html</guid>
-    <pubDate>Tue, 01 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Special feature</category>
-    <description>On 30 November 2026 the Spanish Data Protection Agency (AEPD) published a 104-page guide with more than a hundred questions and answers on personal data in schools. It creates no new obligations, but it answers in writing the questions teachers face every day (putting a piece of work into a chatbot, recording a lesson, setting up a messaging group) and separates what the education authority decides from what a teacher can do. This report goes through it page by page, with artificial intelligence in the foreground.</description>
-    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-11-30-guia-aepd-datos-ambito-educativo.svg" medium="image" type="image/svg+xml"><media:description>Two-band infographic. At the top, three columns with an arrow from one to the next: a building with columns labelled “The controller decides”, a figure labelled “The officer advises” and a mortarboard labelled “The teacher proposes”. Below, under the red label “Discouraged or banned”, four icons: a cloud with “Data in open AI”, a phone with “Recording on your phone”, a message bubble with “Groups with students” and a face with “Emotions: banned”.</media:description></media:content>
-  </item>
-  <item>
-    <title>A developer builds a home software factory with agents in virtual machines</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-11-30/fabrica-software-agentes.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-11-30/fabrica-software-agentes.html</guid>
-    <pubDate>Tue, 01 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>Dmitry Kudryavtsev describes on his blog how he sets Claude Code agents, Anthropic’s coding tool, to work on a mini PC, with one virtual machine per project and the keys kept out of their reach.</description>
-    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-11-30-fabrica-software-agentes.svg" medium="image" type="image/svg+xml"><media:description>Three computers, one per project, labelled “One machine per project” and holding no keys (“No keys”), communicate with a strongbox labelled “Keys and code” only through a gap in a wall, the “Hatch”.</media:description></media:content>
-  </item>
-  <item>
-    <title>Gestor de Patis assigns playground duty rotas according to each teacher&#x27;s constraints</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-11-30/gestor-de-patis-herramienta-de-organizac.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-11-30/gestor-de-patis-herramienta-de-organizac.html</guid>
-    <pubDate>Tue, 01 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>According to its website, this web app by Marc Gúdel Téllez assigns teachers to supervision shifts, handles public holidays and prints timetables, and runs in the browser without sending data to any server.</description>
-    <media:content url="https://diarioiaeducativa.github.io/capturas/2026-11-30-gestor-de-patis-herramienta-de-organizac.jpg" medium="image" type="image/png"><media:description>Main page of Gestor de Patis, with an aerial photo of a school playground full of students and the text “Què és el Gestor de Patis?” in Catalan.</media:description></media:content>
-  </item>
-  <item>
-    <title>Gemini Notebook creates video overviews of classroom materials in more than 80 languages</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-11-30/gemini-notebook-resumenes-video.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-11-30/gemini-notebook-resumenes-video.html</guid>
-    <pubDate>Tue, 01 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Multimedia</category>
-    <description>Google&#x27;s tool, formerly known as NotebookLM, turns the documents it is given into an explainer video. Teachers can use it to prepare revision material.</description>
-    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-11-30-gemini-notebook-resumenes-video.svg" medium="image" type="image/svg+xml"><media:description>A book and some notes (“Sources”) go into a notebook (“Notebook”) that produces a screen showing a video (“Video”); on the right, an hourglass (“Wait”) and a magnifying glass (“Review”) stand for the wait and the checking of the result.</media:description></media:content>
   </item>
 </channel>
 </rss>
