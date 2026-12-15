@@ -9,6 +9,15 @@
   <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Hezkuntzako AA Egunkaria · Vibe coding</title><link>https://diarioiaeducativa.github.io/eu/</link></image>
   <item>
+    <title>Eduversen dentsitateari buruzko ikasgai batek azalpen-bideoa eta ariketak nahasten ditu</title>
+    <link>https://diarioiaeducativa.github.io/eu/2026-12-14/eduvers-leccion-densidad-video.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/eu/2026-12-14/eduvers-leccion-densidad-video.html</guid>
+    <pubDate>Tue, 15 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>Egileak, Vibe Coding Educativo taldean partekatu zuenak, dio simulazioak eta ariketa-orriak motz geratzen direla eta ahotsezko azalpenekin eta animazioekin uztartu behar direla.</description>
+    <media:content url="https://diarioiaeducativa.github.io/eu/ilustraciones/2026-12-14-eduvers-leccion-densidad-video.svg" medium="image" type="image/svg+xml"><media:description>Erreproduzitzeko botoia duen pantaila bat, matraze urdin bat eta zerrenda bat duen paper-euskarri bat, batuketa-zeinuz lotuta. Etiketak: «Dentsitate-ikasgaia», «Bideoa», «Simulazioa», «Ariketak».</media:description></media:content>
+  </item>
+  <item>
     <title>Sorgailu batek liburutegi-txartelak PDF formatuan prestatzen ditu, pertsona bakoitzarentzat QR kode batekin</title>
     <link>https://diarioiaeducativa.github.io/eu/2026-12-13/generador-de-carnets-de-biblioteca-con-q.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/eu/2026-12-13/generador-de-carnets-de-biblioteca-con-q.html</guid>
@@ -446,15 +455,6 @@
     <category>Vibe coding</category>
     <description>Katalanezko eta gaztelaniazko katalogoa batez ere Lehen Hezkuntzako 4. mailatik 6.era arteko ikasleentzat pentsatuta dago, eta fitxa inprimatu edo PDF gisa deskargatu aurretik galderak aukeratzeko aukera ematen du.</description>
     <media:content url="https://diarioiaeducativa.github.io/capturas/2026-11-16-trama-comprensio-lectora.jpg" medium="image" type="image/png"><media:description>Tramaren irakurgai-katalogoa: ezkerrean iragazkiak, eta eskuinean irudia, izenburua, maila, zailtasuna eta «Prepara la fitxa» botoia dituzten txartelak.</media:description></media:content>
-  </item>
-  <item>
-    <title>Chromek Modern Web Guidance 1.0 argitaratu du, kode-agenteentzako egungo weberako gida</title>
-    <link>https://diarioiaeducativa.github.io/eu/2026-11-15/modern-web-guidance.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/eu/2026-11-15/modern-web-guidance.html</guid>
-    <pubDate>Mon, 16 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>Gidak adituek egiaztatutako irtenbideak eta bateragarritasun-datuak biltzen ditu, ereduen ezagutza zaharkitua zuzentzeko.</description>
-    <media:content url="https://diarioiaeducativa.github.io/eu/ilustraciones/2026-11-15-modern-web-guidance.svg" medium="image" type="image/svg+xml"><media:description>Gezi batzuekin lotutako hiru koadro: erloju bat duen fitxategi bat, «Datu zaharrak» errotuluduna; liburu irekizko gida bat, «Egungo web-gida» errotuluduna, eta egiaztapen-marka gorri bat duen kode-fitxategi bat, «Egungo kodea» errotuluduna.</media:description></media:content>
   </item>
 </channel>
 </rss>

@@ -9,6 +9,15 @@
   <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Diario de IA Educativa · EduMedia-IAG</title><link>https://diarioiaeducativa.github.io/</link></image>
   <item>
+    <title>ElevenLabs añade efectos a las voces generadas: teléfono, radio, lluvia o catedral</title>
+    <link>https://diarioiaeducativa.github.io/2026-12-14/elevenlabs-efectos-audio.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-14/elevenlabs-efectos-audio.html</guid>
+    <pubDate>Tue, 15 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Multimedia</category>
+    <description>El servicio de voces con IA permite ahora elegir por dónde parece hablar una voz y qué suena alrededor. El 7 de diciembre de 2026 la empresa lo presentó en su blog.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-12-14-elevenlabs-efectos-audio.svg" medium="image" type="image/svg+xml"><media:description>Un micrófono con ondas de sonido, en azul, seguido de un teléfono, una nube con lluvia y una iglesia. Rótulos: «Voz con IA», «Teléfono», «Lluvia», «Catedral».</media:description></media:content>
+  </item>
+  <item>
     <title>Nano Banana crea y edita imágenes en Gemini con una versión gratuita limitada</title>
     <link>https://diarioiaeducativa.github.io/2026-12-13/nano-banana-gemini-imagenes.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-13/nano-banana-gemini-imagenes.html</guid>
@@ -439,15 +448,6 @@
     <category>Multimedia</category>
     <description>Un miembro del grupo ha compartido su primer cortometraje, una parodia de terror simpático hecha con IA generativa.</description>
     <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-11-11-polvo-eres-corto.svg" medium="image" type="image/svg+xml"><media:description>Tres fotogramas seguidos de un corto stop-motion en los que un monstruito de polvo avanza de izquierda a derecha; rótulos: «Stop-motion», «Monstruitos de polvo» y «Generado con IA».</media:description></media:content>
-  </item>
-  <item>
-    <title>Un solo prompt basta para que Fable 5.2 prepare una animación de la fotosíntesis para bachillerato</title>
-    <link>https://diarioiaeducativa.github.io/2026-11-10/fable-animacion-fotosintesis.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-11-10/fable-animacion-fotosintesis.html</guid>
-    <pubDate>Wed, 11 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Multimedia</category>
-    <description>Con un solo prompt, el modelo preparó un vídeo cuadrado con voz natural pensado para bachillerato. El autor lo considera aceptable para clase y habla de una nueva vía para crear materiales.</description>
-    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-11-10-fable-animacion-fotosintesis.svg" medium="image" type="image/svg+xml"><media:description>Esquema de izquierda a derecha: una burbuja de mensaje con el rótulo «Un prompt» lleva a un recuadro con el símbolo de la consola y el rótulo «Consola», que lleva a una pantalla cuadrada con una hoja y el rótulo «Vídeo cuadrado»; arriba, un reloj rojo con el rótulo «45 min».</media:description></media:content>
   </item>
 </channel>
 </rss>

@@ -1,31 +1,31 @@
 {
- "numero": 43,
- "sale": "2026-12-14",
+ "numero": 44,
+ "sale": "2026-12-15",
  "idiomas": {
   "es": {
    "url": "https://diarioiaeducativa.github.io/",
    "titulo": "Diario de IA Educativa",
-   "titular": "Un caso inventado sirve para explicar que lo que se escribe a un chatbot no es privado"
+   "titular": "Un estudio asocia la IA para docentes con mejor aprendizaje, a unos 4 dólares por alumno"
   },
   "ca": {
    "url": "https://diarioiaeducativa.github.io/ca/",
    "titulo": "Diari d'IA Educativa",
-   "titular": "Un cas inventat serveix per explicar que el que s'escriu a un bot de conversa no és privat"
+   "titular": "Un estudi associa la IA per a docents amb un millor aprenentatge, a uns 4 dòlars per alumne"
   },
   "gl": {
    "url": "https://diarioiaeducativa.github.io/gl/",
    "titulo": "Diario de IA Educativa",
-   "titular": "Un caso inventado serve para explicar que o que se lle escribe a un chatbot non é privado"
+   "titular": "Un estudo asocia a IA para docentes cunha mellor aprendizaxe, por uns 4 dólares por alumno"
   },
   "eu": {
    "url": "https://diarioiaeducativa.github.io/eu/",
    "titulo": "Hezkuntzako AA Egunkaria",
-   "titular": "Asmatutako kasu batek azaltzen du txatbot bati idazten zaiona ez dela pribatua"
+   "titular": "Ikerketa batek irakasleentzako AA hobeto ikastearekin lotzen du, ikasleko 4 dolar inguruko kostuarekin"
   },
   "en": {
    "url": "https://diarioiaeducativa.github.io/en/",
    "titulo": "Educational AI Daily",
-   "titular": "An invented case explains why what you write to a chatbot is not private"
+   "titular": "A study links AI for teachers to better learning, at about $4 per student"
   }
  }
 }

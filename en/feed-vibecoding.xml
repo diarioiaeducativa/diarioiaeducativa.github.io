@@ -9,6 +9,15 @@
   <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Educational AI Daily · Vibe coding</title><link>https://diarioiaeducativa.github.io/en/</link></image>
   <item>
+    <title>A density lesson on Eduvers combines explanatory video and exercises</title>
+    <link>https://diarioiaeducativa.github.io/en/2026-12-14/eduvers-leccion-densidad-video.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-14/eduvers-leccion-densidad-video.html</guid>
+    <pubDate>Tue, 15 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>Its author, who shared it in the Vibe Coding Educativo group, argues that simulations and exercise pages fall short on their own and should be combined with spoken explanations and animations.</description>
+    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-12-14-eduvers-leccion-densidad-video.svg" medium="image" type="image/svg+xml"><media:description>A screen with a play button, a blue flask and a clipboard with a list, joined by plus signs. Labels: “Density lesson”, “Video”, “Simulation” and “Exercises”.</media:description></media:content>
+  </item>
+  <item>
     <title>A generator produces PDF library cards with a QR code for each person</title>
     <link>https://diarioiaeducativa.github.io/en/2026-12-13/generador-de-carnets-de-biblioteca-con-q.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-13/generador-de-carnets-de-biblioteca-con-q.html</guid>
@@ -446,15 +455,6 @@
     <category>Vibe coding</category>
     <description>The catalogue, in Catalan and Spanish, is aimed mainly at the fourth to sixth years of primary school and lets teachers choose the questions before printing the worksheet or downloading it as a PDF.</description>
     <media:content url="https://diarioiaeducativa.github.io/capturas/2026-11-16-trama-comprensio-lectora.jpg" medium="image" type="image/png"><media:description>Trama&#x27;s catalogue of reading texts with filters on the left and cards showing an illustration, title, school year, difficulty and a “Prepara la fitxa” button.</media:description></media:content>
-  </item>
-  <item>
-    <title>Chrome publishes Modern Web Guidance 1.0, a guide to the current web for coding agents</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-11-15/modern-web-guidance.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-11-15/modern-web-guidance.html</guid>
-    <pubDate>Mon, 16 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>The guide brings together expert-verified solutions and compatibility data to correct the outdated knowledge of models.</description>
-    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-11-15-modern-web-guidance.svg" medium="image" type="image/svg+xml"><media:description>Three boxes joined by arrows: a file with a clock, labelled “Old data”, an open book guide, labelled “Current web guide”, and a code file with a red tick, labelled “Current code”.</media:description></media:content>
   </item>
 </channel>
 </rss>

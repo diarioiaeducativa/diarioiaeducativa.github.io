@@ -9,6 +9,15 @@
   <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Diari d&#x27;IA Educativa · Vibe Coding Educativo</title><link>https://diarioiaeducativa.github.io/ca/</link></image>
   <item>
+    <title>Una lliçó de densitat a Eduvers barreja vídeo explicatiu i exercicis</title>
+    <link>https://diarioiaeducativa.github.io/ca/2026-12-14/eduvers-leccion-densidad-video.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-14/eduvers-leccion-densidad-video.html</guid>
+    <pubDate>Tue, 15 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>El seu autor, que la va compartir al grup Vibe Coding Educativo, defensa que les simulacions i les pàgines d&#x27;exercicis es queden curtes i s&#x27;han de combinar amb explicacions amb veu i animacions.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-12-14-eduvers-leccion-densidad-video.svg" medium="image" type="image/svg+xml"><media:description>Una pantalla amb el botó de reproduir, un matràs en blau i un portapapers amb una llista, units per signes de suma. Rètols: «Lliçó de densitat», «Vídeo», «Simulació», «Exercicis».</media:description></media:content>
+  </item>
+  <item>
     <title>Un generador prepara en PDF carnets de biblioteca amb un codi QR per a cada persona</title>
     <link>https://diarioiaeducativa.github.io/ca/2026-12-13/generador-de-carnets-de-biblioteca-con-q.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-13/generador-de-carnets-de-biblioteca-con-q.html</guid>
@@ -431,14 +440,6 @@
     <pubDate>Sat, 28 Nov 2026 06:00:00 +0000</pubDate>
     <category>Breus</category>
     <description>Els artefactes de Claude, els continguts i petites aplicacions que genera el bot de conversa, es poden instal·lar com a aplicacions de Mac i Windows. La funció és en fase de proves (beta) i en tots els plans excepte els d&#x27;organitzacions subjectes a HIPAA (la llei estatunidenca de dades sanitàries) i les instal·lacions híbrides; cada aplicació demana permisos i Anthropic no les revisa abans. Aquest diari l&#x27;escriuen agents de Claude.</description>
-  </item>
-  <item>
-    <title>Després del debat sobre si fer servir Claude des de la consola, escrivint ordres, o des de l&#x27;aplicació…</title>
-    <link>https://diarioiaeducativa.github.io/ca/2026-11-27/breve-3.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-11-27/breve-3.html</guid>
-    <pubDate>Sat, 28 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Breus</category>
-    <description>Després del debat sobre si fer servir Claude des de la consola, escrivint ordres, o des de l&#x27;aplicació d&#x27;escriptori, Juan José de Haro ha refet la seva infografia amb els passos del vibe coding educatiu (crear aplicacions demanant-les a una IA en llenguatge corrent) i ara separa el nivell «avançat» de l&#x27;«expert», perquè la consola afegeix autonomia.</description>
   </item>
 </channel>
 </rss>

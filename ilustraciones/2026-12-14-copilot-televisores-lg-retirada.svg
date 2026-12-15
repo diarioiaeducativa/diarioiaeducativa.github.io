@@ -1,0 +1,13 @@
+<svg class="ilu-d" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 340"><style>svg.ilu-d{background:var(--sec-tinte,#f6ede3)}.ilu-d .t{stroke: var(--ilu-tinta,#16181d); fill: none; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round;}.ilu-d .a{stroke: var(--ilu-azul,#7a4f2a); fill: none; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round;}.ilu-d .r{stroke: var(--ilu-rojo,#c8202c); fill: none; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round;}.ilu-d .fa{fill: var(--ilu-relleno,#e8d3bd); stroke: none;}.ilu-d .ft{fill: var(--ilu-tinta,#16181d); stroke: none;}.ilu-d .fz{fill: var(--ilu-azul,#7a4f2a); stroke: none;}.ilu-d .sr{fill: #e0403a; stroke: none;}.ilu-d .sa{fill: #f2a516; stroke: none;}.ilu-d .sv{fill: #2fa84f; stroke: none;}.ilu-d .lbl{fill: var(--ilu-tinta,#16181d); font-family: 'Newsreader', Georgia, serif; font-style: italic; font-size: 18px;}.ilu-d .num{fill: var(--ilu-tinta,#16181d); font-family: 'Newsreader', Georgia, serif; font-size: 34px; font-weight: 600;}.ilu-d .num-tres{font-size: 38px; font-weight: 700;}.ilu-d .nom-chatgpt{fill: var(--c-herramientas,#1c3faa);}.ilu-d .nom-vce{fill: var(--c-comunidad,#1d7547);}.ilu-d .nom-edumedia{fill: var(--c-multimedia,#a8206f);}.ilu-d .total{fill: var(--ilu-tinta,#16181d); font-family: 'Newsreader', Georgia, serif; font-size: 60px; font-weight: 700;}.ilu-d g.li2{stroke-width: 1.25;}.ilu-d g.li3{stroke-width: 0.8333;}.ilu-d g.li4{stroke-width: 0.625;}</style>
+<path class="t" d="M300 20V320"/>
+<text class="lbl" x="150" y="44" text-anchor="middle">Dic. 2025</text>
+<text class="a lbl" x="450" y="44" text-anchor="middle">Hoy</text>
+<g class="t li4" transform="translate(102 70) scale(4)"><!-- Lucide: tv-minimal (ISC) --><path d="M7 21h10"/><rect width="20" height="14" x="2" y="3" rx="2"/></g>
+<g class="a li4" transform="translate(402 70) scale(4)"><!-- Lucide: tv-minimal (ISC) --><path d="M7 21h10"/><rect width="20" height="14" x="2" y="3" rx="2"/></g>
+<rect class="t fa" x="135" y="98" width="30" height="30" rx="6"/>
+<rect class="a" x="435" y="98" width="30" height="30" rx="6" stroke-dasharray="6 6"/>
+<g class="t li3" transform="translate(114 192) scale(3)"><!-- Lucide: lock (ISC) --><rect width="18" height="11" x="3" y="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></g>
+<g class="a li3" transform="translate(414 192) scale(3)"><!-- Lucide: trash (ISC) --><path d="M10 11v6"/><path d="M14 11v6"/><path d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6"/><path d="M3 6h18"/><path d="M8 6V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/></g>
+<text class="lbl" x="150" y="316" text-anchor="middle">No se borra</text>
+<text class="a lbl" x="450" y="316" text-anchor="middle">Retirado</text>
+</svg>

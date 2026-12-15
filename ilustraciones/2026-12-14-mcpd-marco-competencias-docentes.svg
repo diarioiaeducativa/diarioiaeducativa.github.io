@@ -1,0 +1,23 @@
+<svg class="ilu-d" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 340"><style>svg.ilu-d{background:var(--sec-tinte,#e0f2f3)}.ilu-d .t{stroke: var(--ilu-tinta,#16181d); fill: none; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round;}.ilu-d .a{stroke: var(--ilu-azul,#0b6e79); fill: none; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round;}.ilu-d .r{stroke: var(--ilu-rojo,#c8202c); fill: none; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round;}.ilu-d .fa{fill: var(--ilu-relleno,#b7e1e5); stroke: none;}.ilu-d .ft{fill: var(--ilu-tinta,#16181d); stroke: none;}.ilu-d .fz{fill: var(--ilu-azul,#0b6e79); stroke: none;}.ilu-d .sr{fill: #e0403a; stroke: none;}.ilu-d .sa{fill: #f2a516; stroke: none;}.ilu-d .sv{fill: #2fa84f; stroke: none;}.ilu-d .lbl{fill: var(--ilu-tinta,#16181d); font-family: 'Newsreader', Georgia, serif; font-style: italic; font-size: 18px;}.ilu-d .num{fill: var(--ilu-tinta,#16181d); font-family: 'Newsreader', Georgia, serif; font-size: 34px; font-weight: 600;}.ilu-d .num-tres{font-size: 38px; font-weight: 700;}.ilu-d .nom-chatgpt{fill: var(--c-herramientas,#1c3faa);}.ilu-d .nom-vce{fill: var(--c-comunidad,#1d7547);}.ilu-d .nom-edumedia{fill: var(--c-multimedia,#a8206f);}.ilu-d .total{fill: var(--ilu-tinta,#16181d); font-family: 'Newsreader', Georgia, serif; font-size: 60px; font-weight: 700;}.ilu-d g.li2{stroke-width: 1.25;}.ilu-d g.li3{stroke-width: 0.8333;}.ilu-d g.li4{stroke-width: 0.625;}</style>
+<text class="lbl" x="200" y="32" text-anchor="middle">9 competencias</text>
+<rect class="t fa" x="20" y="50" width="110" height="40" rx="6"/>
+<rect class="t fa" x="145" y="50" width="110" height="40" rx="6"/>
+<rect class="t fa" x="270" y="50" width="110" height="40" rx="6"/>
+<rect class="t fa" x="20" y="100" width="110" height="40" rx="6"/>
+<rect class="t fa" x="145" y="100" width="110" height="40" rx="6"/>
+<rect class="t fa" x="270" y="100" width="110" height="40" rx="6"/>
+<rect class="t fa" x="20" y="150" width="110" height="40" rx="6"/>
+<rect class="t fa" x="145" y="150" width="110" height="40" rx="6"/>
+<rect class="t fa" x="270" y="150" width="110" height="40" rx="6"/>
+<rect class="a fz" x="20" y="215" width="110" height="40" rx="6"/>
+<rect class="a fz" x="145" y="215" width="110" height="40" rx="6"/>
+<rect class="a fz" x="270" y="215" width="110" height="40" rx="6"/>
+<text class="lbl" x="200" y="295" text-anchor="middle">3 vehiculares</text>
+<rect class="t fa" x="410" y="210" width="43" height="45"/>
+<rect class="t fa" x="453" y="165" width="43" height="90"/>
+<rect class="t fa" x="496" y="120" width="43" height="135"/>
+<rect class="a fz" x="539" y="75" width="43" height="180"/>
+<path class="t" d="M400 255H592"/>
+<text class="lbl" x="431" y="285" text-anchor="middle">Nivel 0</text>
+<text class="a lbl" x="560" y="285" text-anchor="middle">Nivel 3</text>
+</svg>
