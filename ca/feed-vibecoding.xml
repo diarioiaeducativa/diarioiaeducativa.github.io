@@ -9,6 +9,24 @@
   <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Diari d&#x27;IA Educativa · Vibe coding</title><link>https://diarioiaeducativa.github.io/ca/</link></image>
   <item>
+    <title>Una aplicació anonimitza al mateix dispositiu les fotos de treballs de l&#x27;alumnat</title>
+    <link>https://diarioiaeducativa.github.io/ca/2026-12-15/camara-evidencias-lopd.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-15/camara-evidencias-lopd.html</guid>
+    <pubDate>Wed, 16 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>Una aplicació ajuda a guardar fotos de tasques com a prova de l&#x27;aprenentatge sense pujar res a internet. La va crear Luis Vilela Acuña.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-12-15-camara-evidencias-lopd.svg" medium="image" type="image/svg+xml"><media:description>Una càmera, un ull ratllat i una carpeta units per fletxes, amb els rètols «Foto del treball», «Cares tapades» i «Sense pujar res».</media:description></media:content>
+  </item>
+  <item>
+    <title>Un diari de classe per a Educació Física reuneix punts, grups, jocs i temporitzador</title>
+    <link>https://diarioiaeducativa.github.io/ca/2026-12-15/diario-de-sesiones-de-educacion-fisica.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-15/diario-de-sesiones-de-educacion-fisica.html</guid>
+    <pubDate>Wed, 16 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>Miguel Ángel Contreras va crear una web per organitzar i anotar les sessions d&#x27;Educació Física a primària mentre es fan, amb un cercador de jocs per categories.</description>
+    <media:content url="https://diarioiaeducativa.github.io/capturas/2026-12-15-diario-de-sesiones-de-educacion-fisica.jpg" medium="image" type="image/png"><media:description>Pàgina «Gestor de Sesiones Educativas» amb panells de gestió de classes, alumnes de la sessió, generador de grups, cercador de jocs, temporitzador i historial de sessions.</media:description></media:content>
+  </item>
+  <item>
     <title>Una lliçó de densitat a Eduvers barreja vídeo explicatiu i exercicis</title>
     <link>https://diarioiaeducativa.github.io/ca/2026-12-14/eduvers-leccion-densidad-video.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-14/eduvers-leccion-densidad-video.html</guid>
@@ -177,6 +195,7 @@
     <pubDate>Fri, 04 Dec 2026 06:00:00 +0000</pubDate>
     <category>Vibe coding</category>
     <description>«Gestor de Proyectos», creat per Pablo G. Guízar amb l&#x27;ajuda de Gemini, reuneix projectes, tasques i notes en una web que s&#x27;obre al navegador i està disponible en cinc llengües.</description>
+    <media:content url="https://diarioiaeducativa.github.io/capturas/2026-12-03-gestor-de-proyectos.jpg" medium="image" type="image/png"><media:description>Pantalla d&#x27;inici del gestor: camp per afegir un projecte, cercador amb filtres i panell de properes tasques a set dies.</media:description></media:content>
   </item>
   <item>
     <title>Una anàlisi atribueix a les pauses el 23 % de la despesa en Claude en programar amb agents</title>
@@ -437,24 +456,6 @@
     <category>Vibe coding</category>
     <description>L&#x27;aplicació llegeix els registres de sensors i els compara amb els límits de la norma sobre llocs de treball.</description>
     <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-11-17-agente-clima-ies.svg" medium="image" type="image/svg+xml"><media:description>Un document amb el rètol «CSV» passa a una finestra de navegador, amb el rètol «Al navegador», que conté un termòmetre amb el rètol «17–27 °C» i gotes d&#x27;aigua amb el rètol «30–70 %».</media:description></media:content>
-  </item>
-  <item>
-    <title>Una cel·la robotitzada de paletització se simula al navegador i exporta l&#x27;escena en .glb</title>
-    <link>https://diarioiaeducativa.github.io/ca/2026-11-16/celda-paletizado-3d.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-11-16/celda-paletizado-3d.html</guid>
-    <pubDate>Tue, 17 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>Segons el missatge de la persona que la comparteix, l&#x27;aplicació es va fer amb models d&#x27;IA; permet aturar, reprendre i vigilar una cel·la industrial virtual i exportar l&#x27;escena per a Blender.</description>
-    <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-11-16-celda-paletizado-3d.svg" medium="image" type="image/svg+xml"><media:description>Esquema d&#x27;esquerra a dreta: una finestra de navegador amb una cel·la robotitzada (cinta amb caixes, braç robòtic i palet) i una línia vermella vertical que marca la cortina de seguretat; una fletxa blava cap a un cub en 3D. Rètols: «Cel·la al navegador», «Cortina òptica», «.glb» i «Blender».</media:description></media:content>
-  </item>
-  <item>
-    <title>Trama ofereix 206 lectures amb preguntes per preparar fitxes de comprensió lectora</title>
-    <link>https://diarioiaeducativa.github.io/ca/2026-11-16/trama-comprensio-lectora.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-11-16/trama-comprensio-lectora.html</guid>
-    <pubDate>Tue, 17 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>El catàleg, en català i en castellà, està pensat sobretot per a 4t a 6è de primària i permet triar les preguntes abans d&#x27;imprimir la fitxa o descarregar-la en PDF.</description>
-    <media:content url="https://diarioiaeducativa.github.io/capturas/2026-11-16-trama-comprensio-lectora.jpg" medium="image" type="image/png"><media:description>Catàleg de lectures de Trama amb filtres a l&#x27;esquerra i targetes amb il·lustració, títol, curs, dificultat i botó «Prepara la fitxa».</media:description></media:content>
   </item>
 </channel>
 </rss>

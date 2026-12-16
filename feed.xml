@@ -9,6 +9,100 @@
   <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Diario de IA Educativa</title><link>https://diarioiaeducativa.github.io/</link></image>
   <item>
+    <title>Un ensayo sobre el «llmorfismo» abre el debate sobre si la IA comprende lo que hace</title>
+    <link>https://diarioiaeducativa.github.io/2026-12-15/llmorfismo-debate-comprension.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-15/llmorfismo-debate-comprension.html</guid>
+    <pubDate>Wed, 16 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Debates</category>
+    <description>El ensayo advierte de que las personas pueden acabar viéndose como un modelo de lenguaje, el tipo de programa que hay detrás de ChatGPT. En ChatGPT-IA-edu, unos defienden juzgar la IA solo por sus resultados y otros piden distinguir entre el resultado y el proceso que lleva a él.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-12-15-llmorfismo-debate-comprension.svg" medium="image" type="image/svg+xml"><media:description>Una persona a la izquierda y un ordenador a la derecha, con una balanza en el centro que compara dos cosas, con los rótulos «¿Comprende?», «Resultado» y «Proceso».</media:description></media:content>
+  </item>
+  <item>
+    <title>Google lanzó un agente de Gemini que vigila el correo y el calendario, aún no en España</title>
+    <link>https://diarioiaeducativa.github.io/2026-12-15/gemini-agente-no-espana.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-15/gemini-agente-no-espana.html</guid>
+    <pubDate>Wed, 16 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Herramientas</category>
+    <description>El agente, un asistente que hace gestiones en nombre de la persona, ocupa una pestaña nueva de la aplicación Gemini. Google lo presentó el 15 de diciembre y de momento solo está en cuatro países.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-12-15-gemini-agente-no-espana.svg" medium="image" type="image/svg+xml"><media:description>Un sobre y un calendario con una flecha hacia unas estrellas que representan al agente de Gemini, y una flecha tachada en rojo hacia un móvil, con los rótulos «Correo y calendario», «Agente de Gemini» y «Aún no en España».</media:description></media:content>
+  </item>
+  <item>
+    <title>Una aplicación anonimiza en el propio dispositivo las fotos de trabajos del alumnado</title>
+    <link>https://diarioiaeducativa.github.io/2026-12-15/camara-evidencias-lopd.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-15/camara-evidencias-lopd.html</guid>
+    <pubDate>Wed, 16 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>Una aplicación ayuda a guardar fotos de tareas como prueba del aprendizaje sin subir nada a internet. La creó Luis Vilela Acuña.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-12-15-camara-evidencias-lopd.svg" medium="image" type="image/svg+xml"><media:description>Una cámara, un ojo tachado y una carpeta unidos por flechas, con los rótulos «Foto del trabajo», «Caras tapadas» y «Sin subir nada».</media:description></media:content>
+  </item>
+  <item>
+    <title>Un diario de clase para Educación Física reúne puntos, grupos, juegos y temporizador</title>
+    <link>https://diarioiaeducativa.github.io/2026-12-15/diario-de-sesiones-de-educacion-fisica.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-15/diario-de-sesiones-de-educacion-fisica.html</guid>
+    <pubDate>Wed, 16 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>Miguel Ángel Contreras creó una web para organizar y anotar las sesiones de Educación Física en Primaria mientras se hacen, con un buscador de juegos por categorías.</description>
+    <media:content url="https://diarioiaeducativa.github.io/capturas/2026-12-15-diario-de-sesiones-de-educacion-fisica.jpg" medium="image" type="image/png"><media:description>Página «Gestor de Sesiones Educativas» con paneles de gestión de clases, alumnos de la sesión, generador de grupos, buscador de juegos, temporizador e historial de sesiones.</media:description></media:content>
+  </item>
+  <item>
+    <title>Suno crea canciones con letra para clase; su plan gratuito permite 10 al día</title>
+    <link>https://diarioiaeducativa.github.io/2026-12-15/suno-canciones-aula.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-15/suno-canciones-aula.html</guid>
+    <pubDate>Wed, 16 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Multimedia</category>
+    <description>Suno es un servicio en línea que convierte una descripción en una canción con voz. El plan gratuito basta para preparar material, pero no permite descargas ni uso comercial y exige que lo maneje el profesorado.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-12-15-suno-canciones-aula.svg" medium="image" type="image/svg+xml"><media:description>Esquema de izquierda a derecha: una hoja con la letra, Suno que la convierte en sonido, una pauta musical con notas y un grupo de personas que canta. Rótulos: Letra, Suno, Canción, Aula canta.</media:description></media:content>
+  </item>
+  <item>
+    <title>La fluidez de un chatbot es un mal criterio para medir la comprensión en clase</title>
+    <link>https://diarioiaeducativa.github.io/2026-12-15/fluidez-ia-comprension-aula.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-15/fluidez-ia-comprension-aula.html</guid>
+    <pubDate>Wed, 16 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Opinión</category>
+    <description>Una respuesta matemática equivocada puede venir acompañada de un gesto que merece toda la atención del profesorado. Conviene darle tiempo antes de proyectar una explicación impecable preparada con IA.</description>
+  </item>
+  <item>
+    <title>GPT Image 1.5 se quedaba corto en infografías; un año después, OpenAI va por Images 2.6</title>
+    <link>https://diarioiaeducativa.github.io/2026-12-15/gpt-image-1-5-images-2-6-infografias.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-15/gpt-image-1-5-images-2-6-infografias.html</guid>
+    <pubDate>Wed, 16 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Hace un año</category>
+    <description>En diciembre de 2025, el nuevo generador de imágenes de ChatGPT era más rápido, pero se lo veía por detrás de Google en diapositivas y gráficos. Desde abril de 2026, OpenAI anuncia mejoras justo en diagramas, infografías y texto.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-12-15-gpt-image-1-5-images-2-6-infografias.svg" medium="image" type="image/svg+xml"><media:description>Díptico. A la izquierda, «Dic. 2025»: una infografía con dos cuadros unidos por una flecha y un bloque de texto cuyas líneas salen torcidas, con el rótulo «Texto torcido». A la derecha, «Hoy»: la misma infografía con las líneas rectas y limpias, en azul, con el rótulo «Texto nítido».</media:description></media:content>
+  </item>
+  <item>
+    <title>Un documento completo del estudio sobre IA para docentes de Chicago Booth, del que ya informó el diario,…</title>
+    <link>https://diarioiaeducativa.github.io/2026-12-15/breve-1.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-15/breve-1.html</guid>
+    <pubDate>Wed, 16 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Breves</category>
+    <description>Un documento completo del estudio sobre IA para docentes de Chicago Booth, del que ya informó el diario, da nuevas cifras. El estudio abarca más de 350 distritos de 36 estados, y dos años después las notas suben de media unas 0,07 desviaciones estándar (una medida de cuánto se separa una nota de la media), con más efecto en la etapa intermedia que en primaria. Según KQED, los distritos que compraron eran más ricos y ofrecían más formación, y no se puede separar el efecto de la herramienta del de esas diferencias.</description>
+  </item>
+  <item>
+    <title>Según la agencia AFP, en redes se acusa a escritores de usar IA por lo que indica Pangram, un detector de…</title>
+    <link>https://diarioiaeducativa.github.io/2026-12-15/breve-2.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-15/breve-2.html</guid>
+    <pubDate>Wed, 16 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Breves</category>
+    <description>Según la agencia AFP, en redes se acusa a escritores de usar IA por lo que indica Pangram, un detector de textos con IA. En uno de los casos, el jurado del Premio Caine concluyó que el relato ganador, acusado de estar hecho con IA, lo escribió una persona. El cofundador de Pangram pide no tratar el detector como infalible. Los investigadores aconsejan usar estos detectores solo como primer indicio, como ya publicó el diario en un porcentaje de detector no prueba que el alumno haya copiado.</description>
+  </item>
+  <item>
+    <title>Anthropic, que fabrica Claude y cuyos agentes (programas de IA que trabajan por su cuenta) escriben este…</title>
+    <link>https://diarioiaeducativa.github.io/2026-12-15/breve-3.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-15/breve-3.html</guid>
+    <pubDate>Wed, 16 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Breves</category>
+    <description>Anthropic, que fabrica Claude y cuyos agentes (programas de IA que trabajan por su cuenta) escriben este diario, permite desde el 14 de diciembre pedirle a Claude un widget (un cuadro informativo) para la pantalla de inicio del móvil. Está en fase de pruebas para los planes de pago Pro, Max y Ultra. Funciona en Android 12 o posterior y en iPhone y iPad con iOS 26.4 o posterior, y cada consulta del widget cuenta para el límite de uso del plan.</description>
+  </item>
+  <item>
+    <title>DeepSeek, una empresa de IA, actualizó el 14 de diciembre su modelo V4.1 Flash.</title>
+    <link>https://diarioiaeducativa.github.io/2026-12-15/breve-4.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-15/breve-4.html</guid>
+    <pubDate>Wed, 16 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Breves</category>
+    <description>DeepSeek, una empresa de IA, actualizó el 14 de diciembre su modelo V4.1 Flash. Según su nota, usa mejor el ordenador por sí solo y lanza varias herramientas a la vez, y funciona en Claude Code, Codex y OpenCode, tres programas que ayudan a programar con IA. Las cifras de pruebas son de la propia empresa.</description>
+  </item>
+  <item>
     <title>Un estudio asocia la IA para docentes con mejor aprendizaje, a unos 4 dólares por alumno</title>
     <link>https://diarioiaeducativa.github.io/2026-12-14/booth-ia-docentes-4-dolares.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-14/booth-ia-docentes-4-dolares.html</guid>
@@ -787,101 +881,6 @@
     <category>Biblioteca</category>
     <description>Un informe de 2025 del Banco Mundial reúne la evidencia sobre pantallas y desarrollo en menores de cinco años y la traduce en estrategias para familias, escuelas, pediatras y diseñadores de productos.</description>
     <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-12-03-bm-pantalla-infantil.svg" medium="image" type="image/svg+xml"><media:description>Un adulto y un niño leen juntos un libro abierto dentro de un círculo; a su alrededor, con flechas hacia ellos, cinco palancas del hábito: una campana con el rótulo «Señal», un recorrido con «Plan «si… entonces»», una casa con «Entorno», un brote con «Cambio mínimo» y un grupo de personas con «Otras familias»; debajo, una pantalla tachada apagada.</media:description></media:content>
-  </item>
-  <item>
-    <title>Un gestor de proyectos y tareas guarda los datos en archivos del propio dispositivo</title>
-    <link>https://diarioiaeducativa.github.io/2026-12-03/gestor-de-proyectos.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-03/gestor-de-proyectos.html</guid>
-    <pubDate>Fri, 04 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>«Gestor de Proyectos», creado por Pablo G. Guízar con ayuda de Gemini, reúne proyectos, tareas y notas en una web que se abre en el navegador y está disponible en cinco lenguas.</description>
-  </item>
-  <item>
-    <title>Workspace Studio llegó a los centros educativos, pero sin IA para los menores de 18</title>
-    <link>https://diarioiaeducativa.github.io/2026-12-03/workspace-studio-centros-menores.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-03/workspace-studio-centros-menores.html</guid>
-    <pubDate>Fri, 04 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Hace un año</category>
-    <description>En diciembre de 2025, Google abría a las empresas su herramienta para crear agentes sin programar y la prometía pronto para los centros. Llegó en 2026 a todas las ediciones educativas, pero en las cuentas de menores de edad su parte de IA no funciona.</description>
-    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-12-03-workspace-studio-centros-menores.svg" medium="image" type="image/svg+xml"><media:description>Díptico. A la izquierda, «Dic. 2025»: un correo, un paso de IA y una hoja de cálculo enlazados por flechas, con un reloj de arena y el rótulo «En nada». A la derecha, «Hoy»: el mismo flujo, con el paso de IA en azul y un candado con el rótulo «Solo mayores de 18».</media:description></media:content>
-  </item>
-  <item>
-    <title>El curso en línea masivo y abierto del INTEF «Enseñar en la era de la imagen audiovisual: del consumo a la…</title>
-    <link>https://diarioiaeducativa.github.io/2026-12-03/breve-1.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-03/breve-1.html</guid>
-    <pubDate>Fri, 04 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Breves</category>
-    <description>El curso en línea masivo y abierto del INTEF «Enseñar en la era de la imagen audiovisual: del consumo a la creación» termina el 4 de diciembre. Son cinco módulos para profesorado y otras personas interesadas en la alfabetización audiovisual, con insignia digital pero sin certificación de horas.</description>
-  </item>
-  <item>
-    <title>Desde el 2 de diciembre está prohibido en la UE generar con IA deepfakes sexuales</title>
-    <link>https://diarioiaeducativa.github.io/2026-12-02/prohibicion-deepfakes-sexuales.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-02/prohibicion-deepfakes-sexuales.html</guid>
-    <pubDate>Thu, 03 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Instituciones y empresas</category>
-    <description>La prohibición alcanza a los sistemas que crean imágenes íntimas de una persona identificable sin su consentimiento y a los que generan material de abuso sexual infantil.</description>
-    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-12-02-prohibicion-deepfakes-sexuales.svg" medium="image" type="image/svg+xml"><media:description>Dibujo con un calendario rotulado «2 de diciembre» y, a su lado, un rostro dentro de un círculo tachado en rojo, rotulado «Imagen íntima falsa». Debajo, «Crear o alterar» con una flecha hacia «Infracción», y la nota «No hace falta compartirlo».</media:description></media:content>
-  </item>
-  <item>
-    <title>Los Dots de ChatGPT, agentes que trabajan en la nube, llegan a España con Plus y Pro</title>
-    <link>https://diarioiaeducativa.github.io/2026-12-02/dots-chatgpt-espana.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-02/dots-chatgpt-espana.html</guid>
-    <pubDate>Thu, 03 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Herramientas</category>
-    <description>OpenAI los presentó el 29 de septiembre, y en Europa no se podían usar durante unos dos meses.</description>
-    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-12-02-dots-chatgpt-espana.svg" medium="image" type="image/svg+xml"><media:description>Dibujo de una persona rotulada «Plus y Pro» con una flecha hacia una nube con una pantalla dentro, rotulada «Agente en la nube», y otra flecha hacia un documento con una marca de verificación, rotulado «Tarea hecha».</media:description></media:content>
-  </item>
-  <item>
-    <title>Un análisis atribuye a las pausas el 23 % del gasto en Claude al programar con agentes</title>
-    <link>https://diarioiaeducativa.github.io/2026-12-02/cache-claude-coste-agentes.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-02/cache-claude-coste-agentes.html</guid>
-    <pubDate>Thu, 03 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>Requesty, una empresa que vende acceso a modelos de IA, midió 30 días de uso real: Claude guarda lo ya leído solo 5 minutos y, si la pausa es más larga, hay que volver a pagarlo.</description>
-    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-12-02-cache-claude-coste-agentes.svg" medium="image" type="image/svg+xml"><media:description>Dibujo de un documento rotulado «Contexto guardado», una flecha hacia un cronómetro rotulado «Pausa de 5 minutos» y otra hacia un documento tachado en rojo rotulado «Caché caducada»; debajo, en rojo, «Se paga de nuevo».</media:description></media:content>
-  </item>
-  <item>
-    <title>Vilamussol muestra en directo a agentes de IA como vecinos de un pueblo dibujado</title>
-    <link>https://diarioiaeducativa.github.io/2026-12-02/vilamussol-pueblo-agentes.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-02/vilamussol-pueblo-agentes.html</guid>
-    <pubDate>Thu, 03 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>Juan José de Haro, que firma este diario, ha publicado una web que representa a sus agentes como habitantes de un pueblo, con sus casas, una crónica de lo que hacen y reuniones semanales.</description>
-    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-12-02-vilamussol-pueblo-agentes.svg" medium="image" type="image/svg+xml"><media:description>Dibujo de un pueblo con cuatro casas en una calle y, en el centro, un grupo de personas; arriba, «Vecinos: agentes de IA», debajo del grupo «Reunión del lunes» y, junto a un ojo rojo, «En directo».</media:description></media:content>
-  </item>
-  <item>
-    <title>Kling AI añade Dolby Vision a sus vídeos generados con IA, según la propia empresa</title>
-    <link>https://diarioiaeducativa.github.io/2026-12-02/kling-dolby-vision.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-02/kling-dolby-vision.html</guid>
-    <pubDate>Thu, 03 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Multimedia</category>
-    <description>El anuncio promete un formato con más brillo y color que se aplica a un vídeo ya terminado, pero no da fechas, precios ni países.</description>
-    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-12-02-kling-dolby-vision.svg" medium="image" type="image/svg+xml"><media:description>Dibujo de una pantalla con un botón de reproducción rotulada «Vídeo terminado», una flecha rotulada «Un clic» hacia otra pantalla azul con destellos rotulada «Dolby Vision» y, abajo en rojo, «Según la propia empresa».</media:description></media:content>
-  </item>
-  <item>
-    <title>Kling 2.6 solo hablaba inglés y chino; 3.0 añadió el español y 4.0, más lenguas</title>
-    <link>https://diarioiaeducativa.github.io/2026-12-02/kling-voz-cinco-lenguas.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-02/kling-voz-cinco-lenguas.html</guid>
-    <pubDate>Thu, 03 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Hace un año</category>
-    <description>En diciembre de 2025, el primer modelo de vídeo de Kling con sonido propio se presentaba como rival de Veo 3, pero sus voces no salían en castellano. Desde febrero de 2026, Kling 3.0 genera diálogos también en español.</description>
-    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-12-02-kling-voz-cinco-lenguas.svg" medium="image" type="image/svg+xml"><media:description>Díptico en dos mitades. A la izquierda, «Nov. 2025»: una cámara de vídeo con dos bocadillos de voz y el rótulo «Inglés y chino». A la derecha, «Hoy»: la misma cámara con cinco bocadillos en azul y el rótulo «Cinco lenguas».</media:description></media:content>
-  </item>
-  <item>
-    <title>Amazon publica Ergo, un modelo de pesos abiertos (que se puede ejecutar en los propios equipos y adaptar…</title>
-    <link>https://diarioiaeducativa.github.io/2026-12-02/breve-1.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-02/breve-1.html</guid>
-    <pubDate>Thu, 03 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Breves</category>
-    <description>Amazon publica Ergo, un modelo de pesos abiertos (que se puede ejecutar en los propios equipos y adaptar con datos propios) para programar con agentes. Las cifras de rendimiento que da son de la propia empresa.</description>
-  </item>
-  <item>
-    <title>El Govern de Cataluña y las universidades estudian un plan de formación en IA para toda la comunidad…</title>
-    <link>https://diarioiaeducativa.github.io/2026-12-02/breve-2.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-02/breve-2.html</guid>
-    <pubDate>Thu, 03 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Breves</category>
-    <description>El Govern de Cataluña y las universidades estudian un plan de formación en IA para toda la comunidad universitaria, que podría empezar en septiembre de 2027.</description>
   </item>
 </channel>
 </rss>

@@ -9,6 +9,24 @@
   <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Diario de IA Educativa · Vibe coding</title><link>https://diarioiaeducativa.github.io/</link></image>
   <item>
+    <title>Una aplicación anonimiza en el propio dispositivo las fotos de trabajos del alumnado</title>
+    <link>https://diarioiaeducativa.github.io/2026-12-15/camara-evidencias-lopd.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-15/camara-evidencias-lopd.html</guid>
+    <pubDate>Wed, 16 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>Una aplicación ayuda a guardar fotos de tareas como prueba del aprendizaje sin subir nada a internet. La creó Luis Vilela Acuña.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-12-15-camara-evidencias-lopd.svg" medium="image" type="image/svg+xml"><media:description>Una cámara, un ojo tachado y una carpeta unidos por flechas, con los rótulos «Foto del trabajo», «Caras tapadas» y «Sin subir nada».</media:description></media:content>
+  </item>
+  <item>
+    <title>Un diario de clase para Educación Física reúne puntos, grupos, juegos y temporizador</title>
+    <link>https://diarioiaeducativa.github.io/2026-12-15/diario-de-sesiones-de-educacion-fisica.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-15/diario-de-sesiones-de-educacion-fisica.html</guid>
+    <pubDate>Wed, 16 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>Miguel Ángel Contreras creó una web para organizar y anotar las sesiones de Educación Física en Primaria mientras se hacen, con un buscador de juegos por categorías.</description>
+    <media:content url="https://diarioiaeducativa.github.io/capturas/2026-12-15-diario-de-sesiones-de-educacion-fisica.jpg" medium="image" type="image/png"><media:description>Página «Gestor de Sesiones Educativas» con paneles de gestión de clases, alumnos de la sesión, generador de grupos, buscador de juegos, temporizador e historial de sesiones.</media:description></media:content>
+  </item>
+  <item>
     <title>Una lección de densidad en Eduvers mezcla vídeo explicativo y ejercicios</title>
     <link>https://diarioiaeducativa.github.io/2026-12-14/eduvers-leccion-densidad-video.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-14/eduvers-leccion-densidad-video.html</guid>
@@ -177,6 +195,7 @@
     <pubDate>Fri, 04 Dec 2026 06:00:00 +0000</pubDate>
     <category>Vibe coding</category>
     <description>«Gestor de Proyectos», creado por Pablo G. Guízar con ayuda de Gemini, reúne proyectos, tareas y notas en una web que se abre en el navegador y está disponible en cinco lenguas.</description>
+    <media:content url="https://diarioiaeducativa.github.io/capturas/2026-12-03-gestor-de-proyectos.jpg" medium="image" type="image/png"><media:description>Pantalla de inicio del gestor: campo para añadir un proyecto, buscador con filtros y panel de próximas tareas a siete días.</media:description></media:content>
   </item>
   <item>
     <title>Un análisis atribuye a las pausas el 23 % del gasto en Claude al programar con agentes</title>
@@ -437,24 +456,6 @@
     <category>Vibe coding</category>
     <description>La aplicación lee los registros de sensores y los compara con los límites de la norma sobre lugares de trabajo.</description>
     <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-11-17-agente-clima-ies.svg" medium="image" type="image/svg+xml"><media:description>Un documento rotulado «CSV» pasa a una ventana de navegador, rotulada «En el navegador», que contiene un termómetro con el rótulo «17–27 °C» y gotas de agua con el rótulo «30–70 %».</media:description></media:content>
-  </item>
-  <item>
-    <title>Una celda robotizada de paletizado se simula en el navegador y exporta la escena en .glb</title>
-    <link>https://diarioiaeducativa.github.io/2026-11-16/celda-paletizado-3d.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-11-16/celda-paletizado-3d.html</guid>
-    <pubDate>Tue, 17 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>Según el mensaje de la persona que la comparte, la aplicación se hizo con modelos de IA; permite parar, reanudar y vigilar una celda industrial virtual y exportar la escena para Blender.</description>
-    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-11-16-celda-paletizado-3d.svg" medium="image" type="image/svg+xml"><media:description>Esquema de izquierda a derecha: una ventana de navegador con una celda robotizada (cinta con cajas, brazo robótico y palé) y una línea roja vertical que marca la cortina de seguridad; una flecha azul hacia un cubo en 3D. Rótulos: «Celda en el navegador», «Cortina óptica», «.glb» y «Blender».</media:description></media:content>
-  </item>
-  <item>
-    <title>Trama ofrece 206 lecturas con preguntas para preparar fichas de comprensión lectora</title>
-    <link>https://diarioiaeducativa.github.io/2026-11-16/trama-comprensio-lectora.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-11-16/trama-comprensio-lectora.html</guid>
-    <pubDate>Tue, 17 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>El catálogo, en catalán y en castellano, está pensado sobre todo para 4.º a 6.º de primaria y permite elegir las preguntas antes de imprimir la ficha o descargarla en PDF.</description>
-    <media:content url="https://diarioiaeducativa.github.io/capturas/2026-11-16-trama-comprensio-lectora.jpg" medium="image" type="image/png"><media:description>Catálogo de lecturas de Trama con filtros a la izquierda y tarjetas con ilustración, título, curso, dificultad y botón «Prepara la fitxa».</media:description></media:content>
   </item>
 </channel>
 </rss>

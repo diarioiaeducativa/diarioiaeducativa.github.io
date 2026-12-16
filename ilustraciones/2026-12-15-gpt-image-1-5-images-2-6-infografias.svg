@@ -1,0 +1,26 @@
+<svg class="ilu-d" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 340"><style>svg.ilu-d{background:var(--sec-tinte,#f6ede3)}.ilu-d .t{stroke: var(--ilu-tinta,#16181d); fill: none; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round;}.ilu-d .a{stroke: var(--ilu-azul,#7a4f2a); fill: none; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round;}.ilu-d .r{stroke: var(--ilu-rojo,#c8202c); fill: none; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round;}.ilu-d .fa{fill: var(--ilu-relleno,#e8d3bd); stroke: none;}.ilu-d .ft{fill: var(--ilu-tinta,#16181d); stroke: none;}.ilu-d .fz{fill: var(--ilu-azul,#7a4f2a); stroke: none;}.ilu-d .sr{fill: #e0403a; stroke: none;}.ilu-d .sa{fill: #f2a516; stroke: none;}.ilu-d .sv{fill: #2fa84f; stroke: none;}.ilu-d .lbl{fill: var(--ilu-tinta,#16181d); font-family: 'Newsreader', Georgia, serif; font-style: italic; font-size: 18px;}.ilu-d .num{fill: var(--ilu-tinta,#16181d); font-family: 'Newsreader', Georgia, serif; font-size: 34px; font-weight: 600;}.ilu-d .num-tres{font-size: 38px; font-weight: 700;}.ilu-d .nom-chatgpt{fill: var(--c-herramientas,#1c3faa);}.ilu-d .nom-vce{fill: var(--c-comunidad,#1d7547);}.ilu-d .nom-edumedia{fill: var(--c-multimedia,#a8206f);}.ilu-d .total{fill: var(--ilu-tinta,#16181d); font-family: 'Newsreader', Georgia, serif; font-size: 60px; font-weight: 700;}.ilu-d g.li2{stroke-width: 1.25;}.ilu-d g.li3{stroke-width: 0.8333;}.ilu-d g.li4{stroke-width: 0.625;}</style>
+<line class="t" x1="300" y1="20" x2="300" y2="320"/>
+<text class="lbl" x="160" y="42" text-anchor="middle">Dic. 2025</text>
+<text class="a lbl" x="450" y="42" text-anchor="middle">Hoy</text>
+<rect class="t" x="50" y="64" width="220" height="210" rx="10"/>
+<line class="t" x1="70" y1="88" x2="150" y2="88"/>
+<rect class="t" x="70" y="108" width="60" height="44" rx="6"/>
+<rect class="t" x="190" y="108" width="60" height="44" rx="6"/>
+<path class="t" d="M130 130H190M182 124L190 130L182 136"/>
+<path class="t" d="M78 130l7-6 7 10 7-10 7 8 7-6 7 8"/>
+<path class="t" d="M198 130l7-6 7 10 7-10 7 8 7-6 7 8"/>
+<rect class="t" x="70" y="172" width="180" height="82" rx="6"/>
+<path class="t" d="M84 192l9-5 9 10 9-10 9 10 9-10 9 10 9-10 9 10 9-10 9 10 9-10 9 8 9-8"/>
+<path class="t" d="M84 214l9-5 9 10 9-10 9 10 9-10 9 10 9-10 9 10 9-10 9 10 9-10 9 8 9-8"/>
+<path class="t" d="M84 236l9-5 9 10 9-10 9 10 9-10 9 10 9-10 9 10 9-10 9 10"/>
+<text class="lbl" x="160" y="310" text-anchor="middle">Texto torcido</text>
+<rect class="a fa" x="350" y="64" width="220" height="210" rx="10"/>
+<line class="a" x1="370" y1="88" x2="450" y2="88"/>
+<rect class="a" x="370" y="108" width="60" height="44" rx="6"/>
+<rect class="a" x="490" y="108" width="60" height="44" rx="6"/>
+<path class="a" d="M430 130H490M482 124L490 130L482 136"/>
+<path class="a" d="M380 124H420M380 136H412M500 124H540M500 136H532"/>
+<rect class="a" x="370" y="172" width="180" height="82" rx="6"/>
+<path class="a" d="M384 192H536M384 214H536M384 236H500"/>
+<text class="a lbl" x="450" y="310" text-anchor="middle">Texto nítido</text>
+</svg>

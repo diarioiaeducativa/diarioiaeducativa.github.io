@@ -1,31 +1,31 @@
 {
- "numero": 44,
- "sale": "2026-12-15",
+ "numero": 45,
+ "sale": "2026-12-16",
  "idiomas": {
   "es": {
    "url": "https://diarioiaeducativa.github.io/",
    "titulo": "Diario de IA Educativa",
-   "titular": "Un estudio asocia la IA para docentes con mejor aprendizaje, a unos 4 dólares por alumno"
+   "titular": "Un ensayo sobre el «llmorfismo» abre el debate sobre si la IA comprende lo que hace"
   },
   "ca": {
    "url": "https://diarioiaeducativa.github.io/ca/",
    "titulo": "Diari d'IA Educativa",
-   "titular": "Un estudi associa la IA per a docents amb un millor aprenentatge, a uns 4 dòlars per alumne"
+   "titular": "Un assaig sobre el «llmorfisme» obre el debat sobre si la IA comprèn el que fa"
   },
   "gl": {
    "url": "https://diarioiaeducativa.github.io/gl/",
    "titulo": "Diario de IA Educativa",
-   "titular": "Un estudo asocia a IA para docentes cunha mellor aprendizaxe, por uns 4 dólares por alumno"
+   "titular": "Un ensaio sobre o «llmorfismo» abre o debate sobre se a IA comprende o que fai"
   },
   "eu": {
    "url": "https://diarioiaeducativa.github.io/eu/",
    "titulo": "Hezkuntzako AA Egunkaria",
-   "titular": "Ikerketa batek irakasleentzako AA hobeto ikastearekin lotzen du, ikasleko 4 dolar inguruko kostuarekin"
+   "titular": "«Llmorfismoari» buruzko saiakera batek eztabaida ireki du: ulertzen al du AAk egiten duena?"
   },
   "en": {
    "url": "https://diarioiaeducativa.github.io/en/",
    "titulo": "Educational AI Daily",
-   "titular": "A study links AI for teachers to better learning, at about $4 per student"
+   "titular": "An essay on “LLMorphism” opens a debate on whether AI understands what it does"
   }
  }
 }

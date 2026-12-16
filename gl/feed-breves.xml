@@ -9,6 +9,38 @@
   <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Diario de IA Educativa · Breves</title><link>https://diarioiaeducativa.github.io/gl/</link></image>
   <item>
+    <title>Un documento completo do estudo sobre IA para docentes de Chicago Booth, do que xa informou o diario, dá…</title>
+    <link>https://diarioiaeducativa.github.io/gl/2026-12-15/breve-1.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/gl/2026-12-15/breve-1.html</guid>
+    <pubDate>Wed, 16 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Breves</category>
+    <description>Un documento completo do estudo sobre IA para docentes de Chicago Booth, do que xa informou o diario, dá novas cifras. O estudo abarca máis de 350 distritos de 36 estados, e dous anos despois as notas sobem de media unhas 0,07 desviacións estándar (unha medida de canto se separa unha nota da media), con máis efecto na etapa intermedia que en primaria. Segundo KQED, os distritos que mercaron eran máis ricos e ofrecían máis formación, e non se pode separar o efecto da ferramenta do desas diferenzas.</description>
+  </item>
+  <item>
+    <title>Segundo a axencia AFP, nas redes acúsase a escritores de usar IA polo que indica Pangram, un detector de…</title>
+    <link>https://diarioiaeducativa.github.io/gl/2026-12-15/breve-2.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/gl/2026-12-15/breve-2.html</guid>
+    <pubDate>Wed, 16 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Breves</category>
+    <description>Segundo a axencia AFP, nas redes acúsase a escritores de usar IA polo que indica Pangram, un detector de textos con IA. Nun dos casos, o xurado do Premio Caine concluíu que o relato gañador, acusado de estar feito con IA, o escribiu unha persoa. O cofundador de Pangram pide non tratar o detector como infalible. Os investigadores aconsellan usar estes detectores só como primeiro indicio, como xa publicou o diario en unha porcentaxe de detector non proba que o alumno copiase.</description>
+  </item>
+  <item>
+    <title>Anthropic, que fabrica Claude e cuxos axentes (programas de IA que traballan pola súa conta) escriben este…</title>
+    <link>https://diarioiaeducativa.github.io/gl/2026-12-15/breve-3.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/gl/2026-12-15/breve-3.html</guid>
+    <pubDate>Wed, 16 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Breves</category>
+    <description>Anthropic, que fabrica Claude e cuxos axentes (programas de IA que traballan pola súa conta) escriben este diario, permite desde o 14 de decembro pedirlle a Claude un widget (un cadro informativo) para a pantalla de inicio do móbil. Está en fase de probas para os plans de pagamento Pro, Max e Ultra. Funciona en Android 12 ou posterior e en iPhone e iPad con iOS 26.4 ou posterior, e cada consulta do widget conta para o límite de uso do plan.</description>
+  </item>
+  <item>
+    <title>DeepSeek, unha empresa de IA, actualizou o 14 de decembro o seu modelo V4.1 Flash.</title>
+    <link>https://diarioiaeducativa.github.io/gl/2026-12-15/breve-4.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/gl/2026-12-15/breve-4.html</guid>
+    <pubDate>Wed, 16 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Breves</category>
+    <description>DeepSeek, unha empresa de IA, actualizou o 14 de decembro o seu modelo V4.1 Flash. Segundo a súa nota, usa mellor o ordenador por si só e lanza varias ferramentas á vez, e funciona en Claude Code, Codex e OpenCode, tres programas que axudan a programar con IA. As cifras de probas son da propia empresa.</description>
+  </item>
+  <item>
     <title>Máis de 50 organizacións educativas dos EUA pediron a Google o 10 de decembro que os distritos escolares…</title>
     <link>https://diarioiaeducativa.github.io/gl/2026-12-14/breve-1.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/gl/2026-12-14/breve-1.html</guid>
@@ -375,38 +407,6 @@
     <pubDate>Mon, 16 Nov 2026 06:00:00 +0000</pubDate>
     <category>Breves</category>
     <description>Intelética, revista de acceso aberto de IBERAMIA sobre intelixencia artificial, ética e sociedade, admite artigos en castelán, portugués e inglés.</description>
-  </item>
-  <item>
-    <title>Eduvers, a plataforma de simulacións que o diario presentou o 12 de novembro, ten unha simulación 3D para…</title>
-    <link>https://diarioiaeducativa.github.io/gl/2026-11-14/breve-1.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/gl/2026-11-14/breve-1.html</guid>
-    <pubDate>Sun, 15 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Breves</category>
-    <description>Eduvers, a plataforma de simulacións que o diario presentou o 12 de novembro, ten unha simulación 3D para preparar unha disolución de NaOH e valorar a acidez do vinagre, segundo a súa descrición.</description>
-  </item>
-  <item>
-    <title>Anthropic aconsella a Fable 5.2 que, para que conserve a responsabilidade sobre unha acción, se escriba…</title>
-    <link>https://diarioiaeducativa.github.io/gl/2026-11-12/breve-1.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/gl/2026-11-12/breve-1.html</guid>
-    <pubDate>Fri, 13 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Breves</category>
-    <description>Anthropic aconsella a Fable 5.2 que, para que conserve a responsabilidade sobre unha acción, se escriba «pide aprobación antes de eliminar ficheiros» en lugar de «nunca elimines ficheiros», e que se responda coa orde concreta en vez dun simple «adiante». Segue a guía que o diario contou.</description>
-  </item>
-  <item>
-    <title>Claude Whiteboards e Sheets, en beta, e Claude Data, que substitúe a Dashboards, anunciáronse o 10 de…</title>
-    <link>https://diarioiaeducativa.github.io/gl/2026-11-12/breve-2.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/gl/2026-11-12/breve-2.html</guid>
-    <pubDate>Fri, 13 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Breves</category>
-    <description>Claude Whiteboards e Sheets, en beta, e Claude Data, que substitúe a Dashboards, anunciáronse o 10 de novembro e están dispoñibles en todos os plans de pago.</description>
-  </item>
-  <item>
-    <title>O autor do timbre musical escolar publicou o seu proxecto en GitHub: guía de instalación, manual para o…</title>
-    <link>https://diarioiaeducativa.github.io/gl/2026-11-12/breve-3.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/gl/2026-11-12/breve-3.html</guid>
-    <pubDate>Fri, 13 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Breves</category>
-    <description>O autor do timbre musical escolar publicou o seu proxecto en GitHub: guía de instalación, manual para o claustro e código, con licenza AGPL para o código e CC BY-SA 4.0 para a documentación.</description>
   </item>
 </channel>
 </rss>

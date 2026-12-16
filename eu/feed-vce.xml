@@ -9,6 +9,24 @@
   <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Hezkuntzako AA Egunkaria · Vibe Coding Educativo</title><link>https://diarioiaeducativa.github.io/eu/</link></image>
   <item>
+    <title>Aplikazio batek ikasleen lanen argazkiak anonimizatzen ditu gailu berean</title>
+    <link>https://diarioiaeducativa.github.io/eu/2026-12-15/camara-evidencias-lopd.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/eu/2026-12-15/camara-evidencias-lopd.html</guid>
+    <pubDate>Wed, 16 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>Aplikazio batek ikasketaren froga gisa zereginen argazkiak gordetzen laguntzen du, ezer internetera igo gabe. Luis Vilela Acuñak sortu zuen.</description>
+    <media:content url="https://diarioiaeducativa.github.io/eu/ilustraciones/2026-12-15-camara-evidencias-lopd.svg" medium="image" type="image/svg+xml"><media:description>Kamera bat, begi marratu bat eta karpeta bat geziz lotuta, «Lanaren argazkia», «Aurpegiak estalita» eta «Ezer igo gabe» etiketekin.</media:description></media:content>
+  </item>
+  <item>
+    <title>Gela-egunkari batek Gorputz Hezkuntzarako puntuak, taldeak, jolasak eta tenporizadorea biltzen ditu</title>
+    <link>https://diarioiaeducativa.github.io/eu/2026-12-15/diario-de-sesiones-de-educacion-fisica.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/eu/2026-12-15/diario-de-sesiones-de-educacion-fisica.html</guid>
+    <pubDate>Wed, 16 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>Miguel Ángel Contrerasek web bat sortu du Lehen Hezkuntzako Gorputz Hezkuntzako saioak antolatzeko eta saioak egin bitartean oharrak hartzeko, kategorien arabera jolasak bilatzeko bilatzaile batekin.</description>
+    <media:content url="https://diarioiaeducativa.github.io/capturas/2026-12-15-diario-de-sesiones-de-educacion-fisica.jpg" medium="image" type="image/png"><media:description>«Gestor de Sesiones Educativas» orria, klaseak kudeatzeko, saioko ikasleen, talde-sorgailuaren, jolas-bilatzailearen, tenporizadorearen eta saio-historialaren paneletan banatuta.</media:description></media:content>
+  </item>
+  <item>
     <title>Eduversen dentsitateari buruzko ikasgai batek azalpen-bideoa eta ariketak nahasten ditu</title>
     <link>https://diarioiaeducativa.github.io/eu/2026-12-14/eduvers-leccion-densidad-video.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/eu/2026-12-14/eduvers-leccion-densidad-video.html</guid>
@@ -251,6 +269,7 @@
     <pubDate>Fri, 04 Dec 2026 06:00:00 +0000</pubDate>
     <category>Vibe coding</category>
     <description>Pablo G. Guízarrek Gemini-ren laguntzaz sortutako «Gestor de Proyectos» aplikazioak proiektuak, zereginak eta oharrak biltzen ditu nabigatzailean irekitzen den web batean, eta bost hizkuntzatan dago eskuragarri.</description>
+    <media:content url="https://diarioiaeducativa.github.io/capturas/2026-12-03-gestor-de-proyectos.jpg" medium="image" type="image/png"><media:description>Kudeatzailearen hasierako pantaila: proiektu bat gehitzeko eremua, iragazkidun bilatzailea eta zazpi egunetarako hurrengo zereginen panela.</media:description></media:content>
   </item>
   <item>
     <title>Analisi batek AArekin agenteekin programatzean Claude-n egiten den gastuaren % 23 etenaldiei egozten die</title>
@@ -423,23 +442,6 @@
     <pubDate>Sat, 28 Nov 2026 06:00:00 +0000</pubDate>
     <category>Vibe coding</category>
     <description>Vibe Coding Educativoren Baliabideen biltegiak lau baliabide gehitu ditu azaroaren 27an amaitzen den astean: bat ere ez dago hemen aurkezteko, lauek jada izan baitzuten euren artikulua.</description>
-  </item>
-  <item>
-    <title>Googleren AA duten webguneak ezin ziren Gemini-tik atera; urtebete geroago, AI Studiok argitaratu egiten ditu</title>
-    <link>https://diarioiaeducativa.github.io/eu/2026-11-27/webs-ia-gemini-ai-studio-publicar.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/eu/2026-11-27/webs-ia-gemini-ai-studio-publicar.html</guid>
-    <pubDate>Sat, 28 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Duela urtebete</category>
-    <description>2025eko azaroan, ikasleen audioak transkribatzen eta iruzkintzen zituen web batek Gemini barruan bakarrik funtzionatzen zuen. Urtebete geroago, Google AI Studiok zerbitzari propioa duten aplikazioak sortzen ditu eta helbide publiko batean argitaratzen ditu.</description>
-    <media:content url="https://diarioiaeducativa.github.io/eu/ilustraciones/2026-11-27-webs-ia-gemini-ai-studio-publicar.svg" medium="image" type="image/svg+xml"><media:description>Diptikoa. Ezkerrean, «2025 aza.»: aplikazio-leiho bat, giltzarrapo bat duen koadro baten barruan, «Gemini» errotuluarekin. Eskuinean, «Gaur»: leiho bera, urdinez, lurreko globo batekin, «AI Studio» eta «Helbide publikoa» errotuluekin.</media:description></media:content>
-  </item>
-  <item>
-    <title>Claude-ren artefaktuak, txatbotak sortzen dituen eduki eta aplikazio txikiak, Mac eta Windows-eko…</title>
-    <link>https://diarioiaeducativa.github.io/eu/2026-11-27/breve-1.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/eu/2026-11-27/breve-1.html</guid>
-    <pubDate>Sat, 28 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Laburrak</category>
-    <description>Claude-ren artefaktuak, txatbotak sortzen dituen eduki eta aplikazio txikiak, Mac eta Windows-eko aplikazio gisa instala daitezke. Funtzioa proba-fasean (beta) dago, eta plan guztietan, HIPAA (osasun-datuei buruzko AEBetako legea) aplikatzen zaien erakundeenetan eta instalazio hibridoetan izan ezik; aplikazio bakoitzak baimenak eskatzen ditu, eta Anthropicek ez ditu aurrez berrikusten. Egunkari hau Claude-ren agenteek idazten dute.</description>
   </item>
 </channel>
 </rss>

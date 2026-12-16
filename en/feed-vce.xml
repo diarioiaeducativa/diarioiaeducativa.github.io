@@ -9,6 +9,24 @@
   <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Educational AI Daily · Vibe Coding Educativo</title><link>https://diarioiaeducativa.github.io/en/</link></image>
   <item>
+    <title>An app anonymises photos of students’ work on the device itself</title>
+    <link>https://diarioiaeducativa.github.io/en/2026-12-15/camara-evidencias-lopd.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-15/camara-evidencias-lopd.html</guid>
+    <pubDate>Wed, 16 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>An app helps to keep photos of tasks as proof of learning without uploading anything to the internet. It was created by Luis Vilela Acuña.</description>
+    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-12-15-camara-evidencias-lopd.svg" medium="image" type="image/svg+xml"><media:description>A camera, a crossed-out eye and a folder linked by arrows, labelled “Photo of the work”, “Faces covered” and “Nothing uploaded”.</media:description></media:content>
+  </item>
+  <item>
+    <title>A class diary for PE brings together points, groups, games and a timer</title>
+    <link>https://diarioiaeducativa.github.io/en/2026-12-15/diario-de-sesiones-de-educacion-fisica.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-15/diario-de-sesiones-de-educacion-fisica.html</guid>
+    <pubDate>Wed, 16 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>Miguel Ángel Contreras created a web page to organise and record primary PE sessions as they happen, with a games finder sorted by category.</description>
+    <media:content url="https://diarioiaeducativa.github.io/capturas/2026-12-15-diario-de-sesiones-de-educacion-fisica.jpg" medium="image" type="image/png"><media:description>The “Gestor de Sesiones Educativas” page with panels for managing classes, session students, a group generator, a games finder, a timer and a session history.</media:description></media:content>
+  </item>
+  <item>
     <title>A density lesson on Eduvers combines explanatory video and exercises</title>
     <link>https://diarioiaeducativa.github.io/en/2026-12-14/eduvers-leccion-densidad-video.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-14/eduvers-leccion-densidad-video.html</guid>
@@ -251,6 +269,7 @@
     <pubDate>Fri, 04 Dec 2026 06:00:00 +0000</pubDate>
     <category>Vibe coding</category>
     <description>Gestor de Proyectos, created by Pablo G. Guízar with the help of Gemini, brings projects, tasks and notes together in a web app that opens in the browser and is available in five languages.</description>
+    <media:content url="https://diarioiaeducativa.github.io/capturas/2026-12-03-gestor-de-proyectos.jpg" medium="image" type="image/png"><media:description>Home screen of the manager: a field for adding a project, a search box with filters and a panel of upcoming tasks over the next seven days.</media:description></media:content>
   </item>
   <item>
     <title>An analysis attributes 23% of Claude spending to pauses when coding with agents</title>
@@ -423,23 +442,6 @@
     <pubDate>Sat, 28 Nov 2026 06:00:00 +0000</pubDate>
     <category>Vibe coding</category>
     <description>The Vibe Coding Educativo resource repository adds four resources in the week ending 27 November: none is left to present here, because all four have already had their own article.</description>
-  </item>
-  <item>
-    <title>Google’s AI web apps stayed inside Gemini; a year later, AI Studio publishes them</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-11-27/webs-ia-gemini-ai-studio-publicar.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-11-27/webs-ia-gemini-ai-studio-publicar.html</guid>
-    <pubDate>Sat, 28 Nov 2026 06:00:00 +0000</pubDate>
-    <category>A year ago</category>
-    <description>In November 2025, a web app that transcribed and commented on students’ audio recordings only worked inside Gemini. A year later, Google AI Studio builds apps with their own server and publishes them at a public address.</description>
-    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-11-27-webs-ia-gemini-ai-studio-publicar.svg" medium="image" type="image/svg+xml"><media:description>Diptych. On the left, “Nov. 2025”: an app window enclosed in a box with a padlock, labelled “Gemini”. On the right, “Today”: the same window in blue, with a globe, labelled “AI Studio” and “Public address”.</media:description></media:content>
-  </item>
-  <item>
-    <title>Claude artifacts, the content and small applications the chatbot generates, can be installed as Mac and…</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-11-27/breve-1.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-11-27/breve-1.html</guid>
-    <pubDate>Sat, 28 Nov 2026 06:00:00 +0000</pubDate>
-    <category>In brief</category>
-    <description>Claude artifacts, the content and small applications the chatbot generates, can be installed as Mac and Windows apps. The feature is in beta and available on all plans except those for organisations subject to HIPAA (the US health-data law) and hybrid deployments; each app asks for permissions and Anthropic does not review them beforehand. This paper is written by Claude agents.</description>
   </item>
 </channel>
 </rss>

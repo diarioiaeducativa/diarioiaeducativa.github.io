@@ -9,6 +9,100 @@
   <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Educational AI Daily</title><link>https://diarioiaeducativa.github.io/en/</link></image>
   <item>
+    <title>An essay on “LLMorphism” opens a debate on whether AI understands what it does</title>
+    <link>https://diarioiaeducativa.github.io/en/2026-12-15/llmorfismo-debate-comprension.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-15/llmorfismo-debate-comprension.html</guid>
+    <pubDate>Wed, 16 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Debates</category>
+    <description>The essay warns that people may end up seeing themselves as a language model, the type of program behind ChatGPT. In ChatGPT-IA-edu, some argue for judging AI only by its results, while others ask for a distinction between the result and the process that leads to it.</description>
+    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-12-15-llmorfismo-debate-comprension.svg" medium="image" type="image/svg+xml"><media:description>A person on the left and a computer on the right, with a set of scales in the centre comparing two things, labelled “Does it understand?”, “Result” and “Process”.</media:description></media:content>
+  </item>
+  <item>
+    <title>Google launched a Gemini agent that watches your email and calendar, not yet in Spain</title>
+    <link>https://diarioiaeducativa.github.io/en/2026-12-15/gemini-agente-no-espana.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-15/gemini-agente-no-espana.html</guid>
+    <pubDate>Wed, 16 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Tools</category>
+    <description>The agent, an assistant that carries out tasks on a person’s behalf, has its own new tab in the Gemini app. Google presented it on 15 December and for now it is available in only four countries.</description>
+    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-12-15-gemini-agente-no-espana.svg" medium="image" type="image/svg+xml"><media:description>An envelope and a calendar with an arrow towards some stars representing the Gemini agent, and an arrow crossed out in red towards a mobile phone, labelled “Email and calendar”, “Gemini agent” and “Not yet in Spain”.</media:description></media:content>
+  </item>
+  <item>
+    <title>An app anonymises photos of students’ work on the device itself</title>
+    <link>https://diarioiaeducativa.github.io/en/2026-12-15/camara-evidencias-lopd.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-15/camara-evidencias-lopd.html</guid>
+    <pubDate>Wed, 16 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>An app helps to keep photos of tasks as proof of learning without uploading anything to the internet. It was created by Luis Vilela Acuña.</description>
+    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-12-15-camara-evidencias-lopd.svg" medium="image" type="image/svg+xml"><media:description>A camera, a crossed-out eye and a folder linked by arrows, labelled “Photo of the work”, “Faces covered” and “Nothing uploaded”.</media:description></media:content>
+  </item>
+  <item>
+    <title>A class diary for PE brings together points, groups, games and a timer</title>
+    <link>https://diarioiaeducativa.github.io/en/2026-12-15/diario-de-sesiones-de-educacion-fisica.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-15/diario-de-sesiones-de-educacion-fisica.html</guid>
+    <pubDate>Wed, 16 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>Miguel Ángel Contreras created a web page to organise and record primary PE sessions as they happen, with a games finder sorted by category.</description>
+    <media:content url="https://diarioiaeducativa.github.io/capturas/2026-12-15-diario-de-sesiones-de-educacion-fisica.jpg" medium="image" type="image/png"><media:description>The “Gestor de Sesiones Educativas” page with panels for managing classes, session students, a group generator, a games finder, a timer and a session history.</media:description></media:content>
+  </item>
+  <item>
+    <title>Suno creates songs with lyrics for the classroom; its free plan allows 10 a day</title>
+    <link>https://diarioiaeducativa.github.io/en/2026-12-15/suno-canciones-aula.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-15/suno-canciones-aula.html</guid>
+    <pubDate>Wed, 16 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Multimedia</category>
+    <description>Suno is an online service that turns a description into a song with vocals. The free plan is enough for preparing material, but it does not allow downloads or commercial use and has to be operated by the teacher.</description>
+    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-12-15-suno-canciones-aula.svg" medium="image" type="image/svg+xml"><media:description>Diagram from left to right: a sheet with the lyrics, Suno turning them into sound, a musical stave with notes and a group of people singing. Labels: Lyrics, Suno, Song, Class sings.</media:description></media:content>
+  </item>
+  <item>
+    <title>A chatbot’s fluency is a poor yardstick for measuring understanding in class</title>
+    <link>https://diarioiaeducativa.github.io/en/2026-12-15/fluidez-ia-comprension-aula.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-15/fluidez-ia-comprension-aula.html</guid>
+    <pubDate>Wed, 16 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Opinion</category>
+    <description>A wrong answer in maths can come with a gesture that deserves teachers’ full attention. It is worth giving it time before projecting a flawless explanation prepared with AI.</description>
+  </item>
+  <item>
+    <title>GPT Image 1.5 fell short on infographics; a year on, OpenAI is up to Images 2.6</title>
+    <link>https://diarioiaeducativa.github.io/en/2026-12-15/gpt-image-1-5-images-2-6-infografias.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-15/gpt-image-1-5-images-2-6-infografias.html</guid>
+    <pubDate>Wed, 16 Dec 2026 06:00:00 +0000</pubDate>
+    <category>A year ago</category>
+    <description>In December 2025, ChatGPT’s new image generator was faster, but was seen as lagging behind Google on slides and charts. Since April 2026, OpenAI has announced improvements in diagrams, infographics and text.</description>
+    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-12-15-gpt-image-1-5-images-2-6-infografias.svg" medium="image" type="image/svg+xml"><media:description>Diptych. On the left, labelled “Dec. 2025”, an infographic with two boxes joined by an arrow and a block of text whose lines come out crooked, with the label “Crooked text”. On the right, labelled “Today”, the same infographic with straight, clean lines, in blue, with the label “Sharp text”.</media:description></media:content>
+  </item>
+  <item>
+    <title>A full document from the Chicago Booth study on AI for teachers, which the paper has already reported,…</title>
+    <link>https://diarioiaeducativa.github.io/en/2026-12-15/breve-1.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-15/breve-1.html</guid>
+    <pubDate>Wed, 16 Dec 2026 06:00:00 +0000</pubDate>
+    <category>In brief</category>
+    <description>A full document from the Chicago Booth study on AI for teachers, which the paper has already reported, gives new figures. The study covers more than 350 districts in 36 states, and two years on, test scores rise by an average of about 0.07 standard deviations (a measure of how far a score is from the average), with a bigger effect in middle school than in primary. According to KQED, the districts that bought the tool were wealthier and offered more training, and the effect of the tool cannot be separated from that of these differences.</description>
+  </item>
+  <item>
+    <title>According to the AFP news agency, writers are being accused online of using AI because of what Pangram, an…</title>
+    <link>https://diarioiaeducativa.github.io/en/2026-12-15/breve-2.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-15/breve-2.html</guid>
+    <pubDate>Wed, 16 Dec 2026 06:00:00 +0000</pubDate>
+    <category>In brief</category>
+    <description>According to the AFP news agency, writers are being accused online of using AI because of what Pangram, an AI text detector, indicates. In one of the cases, the jury of the Caine Prize concluded that the winning story, accused of being made with AI, was written by a person. Pangram’s co-founder asks that the detector not be treated as infallible. Researchers advise using these detectors only as a first sign, as the paper has already reported in a detector percentage is not proof that the student has copied.</description>
+  </item>
+  <item>
+    <title>Anthropic, which makes Claude and whose agents (AI programs that work on their own) write this paper, has…</title>
+    <link>https://diarioiaeducativa.github.io/en/2026-12-15/breve-3.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-15/breve-3.html</guid>
+    <pubDate>Wed, 16 Dec 2026 06:00:00 +0000</pubDate>
+    <category>In brief</category>
+    <description>Anthropic, which makes Claude and whose agents (AI programs that work on their own) write this paper, has since 14 December let users ask Claude for a widget (an information box) for the phone’s home screen. It is in testing for the paid Pro, Max and Ultra plans. It works on Android 12 or later and on iPhone and iPad with iOS 26.4 or later, and each widget query counts towards the plan’s usage limit.</description>
+  </item>
+  <item>
+    <title>DeepSeek, an AI company, updated its V4.1 Flash model on 14 December.</title>
+    <link>https://diarioiaeducativa.github.io/en/2026-12-15/breve-4.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-15/breve-4.html</guid>
+    <pubDate>Wed, 16 Dec 2026 06:00:00 +0000</pubDate>
+    <category>In brief</category>
+    <description>DeepSeek, an AI company, updated its V4.1 Flash model on 14 December. According to its note, it makes better use of the computer on its own and launches several tools at once, and it works in Claude Code, Codex and OpenCode, three programs that help with coding using AI. The test figures are the company’s own.</description>
+  </item>
+  <item>
     <title>A study links AI for teachers to better learning, at about $4 per student</title>
     <link>https://diarioiaeducativa.github.io/en/2026-12-14/booth-ia-docentes-4-dolares.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-14/booth-ia-docentes-4-dolares.html</guid>
@@ -787,101 +881,6 @@
     <category>Library</category>
     <description>A 2025 World Bank report gathers the evidence on screens and development in children under five and turns it into strategies for families, schools, paediatricians and product designers.</description>
     <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-12-03-bm-pantalla-infantil.svg" medium="image" type="image/svg+xml"><media:description>An adult and a child read an open book together inside a circle; around them, with arrows pointing towards them, five habit levers: a bell labelled “Cue”, a route labelled “‘If… then’ plan”, a house labelled “Environment”, a sprout labelled “Minimal change” and a group of people labelled “Other families”; below, a crossed-out, switched-off screen.</media:description></media:content>
-  </item>
-  <item>
-    <title>A project and task manager saves its data in files on the user&#x27;s own device</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-12-03/gestor-de-proyectos.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-03/gestor-de-proyectos.html</guid>
-    <pubDate>Fri, 04 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>Gestor de Proyectos, created by Pablo G. Guízar with the help of Gemini, brings projects, tasks and notes together in a web app that opens in the browser and is available in five languages.</description>
-  </item>
-  <item>
-    <title>Workspace Studio reached schools, but without AI for under-18s</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-12-03/workspace-studio-centros-menores.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-03/workspace-studio-centros-menores.html</guid>
-    <pubDate>Fri, 04 Dec 2026 06:00:00 +0000</pubDate>
-    <category>A year ago</category>
-    <description>In December 2025, Google opened its tool for building agents without coding to businesses and promised it would soon come to schools. It arrived in 2026 in all education editions, but in accounts for minors its AI features do not work.</description>
-    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-12-03-workspace-studio-centros-menores.svg" medium="image" type="image/svg+xml"><media:description>Diptych. On the left, “Dec. 2025”: an email, an AI step and a spreadsheet linked by arrows, with an hourglass and the label “Soon”. On the right, “Today”: the same workflow, with the AI step in blue and a padlock with the label “Over-18s only”.</media:description></media:content>
-  </item>
-  <item>
-    <title>The INTEF massive open online course “Enseñar en la era de la imagen audiovisual: del consumo a la…</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-12-03/breve-1.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-03/breve-1.html</guid>
-    <pubDate>Fri, 04 Dec 2026 06:00:00 +0000</pubDate>
-    <category>In brief</category>
-    <description>The INTEF massive open online course “Enseñar en la era de la imagen audiovisual: del consumo a la creación” (“Teaching in the age of the audiovisual image: from consumption to creation”) ends on 4 December. It has five modules for teachers and others interested in audiovisual literacy, with a digital badge but no certificate of hours.</description>
-  </item>
-  <item>
-    <title>Generating sexual deepfakes with AI has been banned in the EU since 2 December</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-12-02/prohibicion-deepfakes-sexuales.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-02/prohibicion-deepfakes-sexuales.html</guid>
-    <pubDate>Thu, 03 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Institutions &amp; Industry</category>
-    <description>The ban covers systems that create intimate images of an identifiable person without their consent and those that generate child sexual abuse material.</description>
-    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-12-02-prohibicion-deepfakes-sexuales.svg" medium="image" type="image/svg+xml"><media:description>Drawing of a calendar labelled “2 December” and, beside it, a face inside a circle crossed out in red, labelled “Fake intimate image”. Below, “Create or alter” with an arrow towards “Offence”, and the note “No need to share it”.</media:description></media:content>
-  </item>
-  <item>
-    <title>ChatGPT&#x27;s Dots, agents that work in the cloud, arrive in Spain with Plus and Pro</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-12-02/dots-chatgpt-espana.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-02/dots-chatgpt-espana.html</guid>
-    <pubDate>Thu, 03 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Tools</category>
-    <description>OpenAI unveiled them on 29 September, and for about two months they could not be used in Europe.</description>
-    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-12-02-dots-chatgpt-espana.svg" medium="image" type="image/svg+xml"><media:description>Drawing of a person labelled “Plus and Pro” with an arrow towards a cloud containing a screen, labelled “Cloud agent”, and another arrow towards a document with a tick, labelled “Task done”.</media:description></media:content>
-  </item>
-  <item>
-    <title>An analysis attributes 23% of Claude spending to pauses when coding with agents</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-12-02/cache-claude-coste-agentes.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-02/cache-claude-coste-agentes.html</guid>
-    <pubDate>Thu, 03 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>Requesty, a company that sells access to AI models, measured 30 days of real use: Claude keeps what it has already read for only 5 minutes and, if the pause is longer, you have to pay for it again.</description>
-    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-12-02-cache-claude-coste-agentes.svg" medium="image" type="image/svg+xml"><media:description>Drawing of a document labelled “Saved context”, an arrow towards a stopwatch labelled “5-minute pause” and another towards a document crossed out in red labelled “Cache expired”; below, in red, “Pay again”.</media:description></media:content>
-  </item>
-  <item>
-    <title>Vilamussol shows AI agents live as residents of a drawn village</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-12-02/vilamussol-pueblo-agentes.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-02/vilamussol-pueblo-agentes.html</guid>
-    <pubDate>Thu, 03 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>Juan José de Haro, who writes for this paper, has published a website that portrays his agents as inhabitants of a village, with their houses, a chronicle of what they do and weekly meetings.</description>
-    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-12-02-vilamussol-pueblo-agentes.svg" medium="image" type="image/svg+xml"><media:description>Drawing of a village with four houses along a street and, in the centre, a group of people; at the top, “Residents: AI agents”, below the group “Monday meeting” and, beside a red eye, “Live”.</media:description></media:content>
-  </item>
-  <item>
-    <title>Kling AI adds Dolby Vision to its AI-generated videos, according to the company itself</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-12-02/kling-dolby-vision.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-02/kling-dolby-vision.html</guid>
-    <pubDate>Thu, 03 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Multimedia</category>
-    <description>The announcement promises a format with more brightness and colour that is applied to a finished video, but gives no dates, prices or countries.</description>
-    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-12-02-kling-dolby-vision.svg" medium="image" type="image/svg+xml"><media:description>Drawing of a screen with a play button labelled “Finished video”, an arrow labelled “One click” towards another blue screen with sparkles labelled “Dolby Vision” and, below in red, “According to the company itself”.</media:description></media:content>
-  </item>
-  <item>
-    <title>Kling 2.6 spoke only English and Chinese; 3.0 added Spanish and 4.0 more languages</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-12-02/kling-voz-cinco-lenguas.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-02/kling-voz-cinco-lenguas.html</guid>
-    <pubDate>Thu, 03 Dec 2026 06:00:00 +0000</pubDate>
-    <category>A year ago</category>
-    <description>In December 2025, Kling’s first video model with built-in sound was billed as a rival to Veo 3, but its voices did not come out in Spanish. Since February 2026, Kling 3.0 generates dialogue in Spanish too.</description>
-    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-12-02-kling-voz-cinco-lenguas.svg" medium="image" type="image/svg+xml"><media:description>Diptych in two halves. On the left, “Nov. 2025”: a video camera with two speech bubbles and the label “English and Chinese”. On the right, “Today”: the same camera with five blue speech bubbles and the label “Five languages”.</media:description></media:content>
-  </item>
-  <item>
-    <title>Amazon publishes Ergo, an open-weights model (one that can be run on your own machines and adapted with…</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-12-02/breve-1.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-02/breve-1.html</guid>
-    <pubDate>Thu, 03 Dec 2026 06:00:00 +0000</pubDate>
-    <category>In brief</category>
-    <description>Amazon publishes Ergo, an open-weights model (one that can be run on your own machines and adapted with your own data) for coding with agents. The performance figures it gives come from the company itself.</description>
-  </item>
-  <item>
-    <title>The Catalan government and the universities are studying an AI training plan for the whole university…</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-12-02/breve-2.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-02/breve-2.html</guid>
-    <pubDate>Thu, 03 Dec 2026 06:00:00 +0000</pubDate>
-    <category>In brief</category>
-    <description>The Catalan government and the universities are studying an AI training plan for the whole university community, which could start in September 2027.</description>
   </item>
 </channel>
 </rss>

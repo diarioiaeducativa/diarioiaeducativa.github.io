@@ -393,6 +393,9 @@ main.portada :is(.pieza, .editorial) .ilu { cursor: pointer; }
 .bloque.sec-breves .bloque-piezas { display: block; column-count: var(--n, 3); column-gap: 2.4rem; column-rule: 1px solid var(--filete); }
 .bloque.sec-breves .bloque-piezas > * { max-width: none; margin: 0 0 1.1rem; }
 .bloque.sec-breves .bloque-piezas > * { break-inside: avoid; }
+/* Junto a «Hace un año», si sus columnas no se igualan, un breve puede seguir en la de al lado (ADR 0041) */
+.bloque.sec-breves .bloque-piezas.partidos > * { break-inside: auto; }
+.bloque.sec-breves .bloque-piezas.partidos .fecha-pieza { break-after: avoid; }
 @media (max-width: 52rem) { .bloque.sec-breves .bloque-piezas { column-count: min(var(--n, 2), 2); } }
 @media (max-width: 40rem) {
   .bloque.sec-breves .bloque-piezas { column-count: 1; }
