@@ -9,6 +9,67 @@
   <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Diario de IA Educativa</title><link>https://diarioiaeducativa.github.io/</link></image>
   <item>
+    <title>ChatGPT y Codex pasan a gastar del mismo cupo de uso en los planes de pago</title>
+    <link>https://diarioiaeducativa.github.io/2026-12-16/chatgpt-codex-cupo-compartido.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-16/chatgpt-codex-cupo-compartido.html</guid>
+    <pubDate>Thu, 17 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Herramientas</category>
+    <description>OpenAI ha unido en una sola conversación las pestañas Chat y Work de ChatGPT. El cambio que más notan las personas que programan con Codex es el cupo: ahora se reparte con ChatGPT.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-12-16-chatgpt-codex-cupo-compartido.svg" medium="image" type="image/svg+xml"><media:description>Un depósito rotulado «Un solo cupo», con una flecha roja que indica que el nivel baja, del que salen cuatro tuberías con grifo hacia «Imágenes», «Voz», «Razonamiento avanzado» y «Codex».</media:description></media:content>
+  </item>
+  <item>
+    <title>Claude ya puede trabajar en otro ordenador a distancia desde su aplicación</title>
+    <link>https://diarioiaeducativa.github.io/2026-12-16/claude-desktop-ssh-consola.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-16/claude-desktop-ssh-consola.html</guid>
+    <pubDate>Thu, 17 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>Las sesiones SSH (conexiones seguras a otro ordenador) de Claude Desktop, la aplicación de escritorio de Claude, han dejado de estar en pruebas. En el grupo Vibe Coding Educativo se abrió un debate sobre si la aplicación llega a hacer lo mismo que la consola, la ventana donde se escriben las órdenes.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-12-16-claude-desktop-ssh-consola.svg" medium="image" type="image/svg+xml"><media:description>Una ventana de aplicación rotulada «Claude Desktop» se conecta, a través de un candado rotulado «Conexión SSH», con un servidor rotulado «Otro ordenador».</media:description></media:content>
+  </item>
+  <item>
+    <title>Falç, una aplicación que comprueba vídeos en catalán, gana la segunda Aina Hack</title>
+    <link>https://diarioiaeducativa.github.io/2026-12-16/falc-aina-hack-bulos.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-16/falc-aina-hack-bulos.html</guid>
+    <pubDate>Thu, 17 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Herramientas</category>
+    <description>La aplicación escucha el vídeo que se está viendo en una red social y le superpone un semáforo de fiabilidad. Ganó 4.000 euros en una hackatón de 24 horas.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-12-16-falc-aina-hack-bulos.svg" medium="image" type="image/svg+xml"><media:description>Un móvil rotulado «Vídeo en el móvil» lleva a un semáforo rojo, ámbar y verde rotulado «Semáforo», y este a un documento rotulado «Motivos y fuentes».</media:description></media:content>
+  </item>
+  <item>
+    <title>La OCDE duda de que controlar la IA en cada evaluación universitaria sea eficaz</title>
+    <link>https://diarioiaeducativa.github.io/2026-12-16/ocde-evaluar-con-ia.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-16/ocde-evaluar-con-ia.html</guid>
+    <pubDate>Thu, 17 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Instituciones y empresas</category>
+    <description>Un informe breve de la OCDE propone repensar qué se evalúa y reservar unas pocas pruebas en condiciones controladas. Habla de enseñanza superior, no de secundaria.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-12-16-ocde-evaluar-con-ia.svg" medium="image" type="image/svg+xml"><media:description>Un candado tachado en rojo rotulado «Controlar todo» da paso a una balanza rotulada «Repensar qué evaluar» y esta a una hoja de comprobación rotulada «Algunas controladas».</media:description></media:content>
+  </item>
+  <item>
+    <title>Gemini 3 Flash llegó gratis a todos; Gemini 3.8 Flash, a los suscriptores de pago</title>
+    <link>https://diarioiaeducativa.github.io/2026-12-16/gemini-3-flash-gratis-sucesores-pago.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-16/gemini-3-flash-gratis-sucesores-pago.html</guid>
+    <pubDate>Thu, 17 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Hace un año</category>
+    <description>En diciembre de 2025, el nuevo modelo rápido de Google pasaba a ser el predeterminado de la aplicación de Gemini, sin coste para nadie. Le han seguido las versiones 3.5, 3.6, 3.7 y 3.8 en menos de nueve meses, y la 3.8 se ofrece en la aplicación a los suscriptores de pago.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-12-16-gemini-3-flash-gratis-sucesores-pago.svg" medium="image" type="image/svg+xml"><media:description>Díptico en dos mitades. A la izquierda, «Dic. 2025»: una tarjeta de modelo con un candado abierto y el rótulo «3 Flash». A la derecha, «Hoy»: la misma tarjeta con un candado cerrado en azul, el rótulo «Suscripción» y debajo «3.8 Flash».</media:description></media:content>
+  </item>
+  <item>
+    <title>OpenAI cerró Prism, su editor en línea de documentos científicos en LaTeX (un formato para componer textos…</title>
+    <link>https://diarioiaeducativa.github.io/2026-12-16/breve-1.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-16/breve-1.html</guid>
+    <pubDate>Thu, 17 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Breves</category>
+    <description>OpenAI cerró Prism, su editor en línea de documentos científicos en LaTeX (un formato para componer textos con fórmulas), antes de la fecha prevista, el 1 de enero de 2027. Las personas con proyectos allí pueden pedir una copia por correo a OpenAI hasta el 1 de enero. Los datos se borrarán a más tardar el 1 de febrero de 2027.</description>
+  </item>
+  <item>
+    <title>OpenAI publicó el 14 de diciembre un texto de Kai Chen, su responsable de alineamiento (el trabajo para…</title>
+    <link>https://diarioiaeducativa.github.io/2026-12-16/breve-2.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-16/breve-2.html</guid>
+    <pubDate>Thu, 17 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Breves</category>
+    <description>OpenAI publicó el 14 de diciembre un texto de Kai Chen, su responsable de alineamiento (el trabajo para que la IA actúe como se pretende). Advierte de que delegar siempre en la IA puede desgastar la capacidad de juicio propia. La empresa no aporta datos: expone sus intenciones.</description>
+  </item>
+  <item>
     <title>Un ensayo sobre el «llmorfismo» abre el debate sobre si la IA comprende lo que hace</title>
     <link>https://diarioiaeducativa.github.io/2026-12-15/llmorfismo-debate-comprension.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-15/llmorfismo-debate-comprension.html</guid>
@@ -819,68 +880,6 @@
     <category>Debates</category>
     <description>Un vídeo sobre una máquina china que corrige deberes escritos a mano abre la discusión. Una de las posturas sostiene que la IA puede corregir respuestas cerradas, pero que, si pone la nota a respuestas abiertas, hacen falta autorización y revisión.</description>
     <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-12-04-ia-corregir-examenes.svg" medium="image" type="image/svg+xml"><media:description>Esquema en dos filas. Arriba, una hoja de test con la etiqueta «Respuesta cerrada» lleva con una flecha a una insignia de verificación con la etiqueta «Automática». Abajo, una hoja escrita con la etiqueta «Respuesta abierta» pasa por una lupa con la etiqueta «Alto riesgo» y llega a una persona con la etiqueta «Revisión humana».</media:description></media:content>
-  </item>
-  <item>
-    <title>Declarar el uso de IA: dos casos recientes reabren la discusión entre docentes</title>
-    <link>https://diarioiaeducativa.github.io/2026-12-04/declarar-uso-ia-debate.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-04/declarar-uso-ia-debate.html</guid>
-    <pubDate>Sat, 05 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Debates</category>
-    <description>Un blog sostiene que, por ahora, conviene explicar siempre cómo se ha usado la IA; en un grupo de docentes se debate dónde está el límite.</description>
-    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-12-04-declarar-uso-ia-debate.svg" medium="image" type="image/svg+xml"><media:description>Esquema en dos filas. Arriba, un texto con la etiqueta «Uso declarado» pasa ante un ojo lector y termina en una insignia de verificación con la etiqueta «Confianza». Abajo, un texto con la etiqueta «Uso sin declarar» pasa ante el ojo y termina en una cruz roja con la etiqueta «Confianza rota».</media:description></media:content>
-  </item>
-  <item>
-    <title>CodiAula genera actividades de robótica y programación con su rúbrica y adaptaciones</title>
-    <link>https://diarioiaeducativa.github.io/2026-12-04/codiaula-robotica.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-04/codiaula-robotica.html</guid>
-    <pubDate>Sat, 05 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>La web, en catalán, está pensada para Primaria y las prepara a partir de unos pocos datos que elige cada docente.</description>
-    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-12-04-codiaula-robotica.svg" medium="image" type="image/svg+xml"><media:description>Una persona con la etiqueta «Docente elige» envía sus datos a unas chispas con la etiqueta «CodiAula», de las que salen tres resultados: un documento con la etiqueta «Actividad», una hoja de evaluación con la etiqueta «Rúbrica» y un grupo de personas con la etiqueta «Adaptación DUA».</media:description></media:content>
-  </item>
-  <item>
-    <title>ElevenLabs graba 100 horas de cretense para que su IA de voz reconozca este dialecto</title>
-    <link>https://diarioiaeducativa.github.io/2026-12-04/elevenlabs-cretense.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-04/elevenlabs-cretense.html</guid>
-    <pubDate>Sat, 05 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Multimedia</category>
-    <description>El proyecto de la empresa, con un centro de investigación griego, busca que las personas que hablan cretense puedan recibir ayuda en su dialecto.</description>
-    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-12-04-elevenlabs-cretense.svg" medium="image" type="image/svg+xml"><media:description>Esquema en dos filas. Arriba, un micrófono con la etiqueta «Habla cretense» lleva a una onda de sonido con la etiqueta «100 horas» y a un símbolo de idiomas con la etiqueta «Voz de IA». Abajo, un edificio público con la etiqueta «Servicios públicos» y un candado abierto con la etiqueta «Datos abiertos».</media:description></media:content>
-  </item>
-  <item>
-    <title>Firebase chocaba con las cuentas educativas; Firebase Studio cierra en marzo de 2027</title>
-    <link>https://diarioiaeducativa.github.io/2026-12-04/firebase-studio-cuentas-educativas.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-04/firebase-studio-cuentas-educativas.html</guid>
-    <pubDate>Sat, 05 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Hace un año</category>
-    <description>En diciembre de 2025, usar Firebase con una cuenta educativa chocaba con los permisos de Google Cloud. Un año después, Firebase Studio, el entorno de Google para crear aplicaciones con IA, no admite proyectos nuevos y cerrará en marzo de 2027.</description>
-    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-12-04-firebase-studio-cuentas-educativas.svg" medium="image" type="image/svg+xml"><media:description>Díptico partido por una línea vertical. Izquierda, «Dic. 2025»: una ventana de aplicación con una flecha hacia un candado y el rótulo «Sin acceso». Derecha, «Hoy»: la misma ventana con una flecha hacia un calendario tachado y el rótulo «Cierra en 2027».</media:description></media:content>
-  </item>
-  <item>
-    <title>Familias de ocho estados de EE.</title>
-    <link>https://diarioiaeducativa.github.io/2026-12-04/breve-1.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-04/breve-1.html</guid>
-    <pubDate>Sat, 05 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Breves</category>
-    <description>Familias de ocho estados de EE. UU. han presentado una demanda colectiva contra Google por integrar sus herramientas de IA en las escuelas. Según Fortune, Google dice que revisará las alegaciones y que sus cambios dan «más opciones» a los centros. El asunto sigue la línea de lo que ya publicó el diario sobre Chicago.</description>
-  </item>
-  <item>
-    <title>Google presenta Gemini 4 Live y Live Translate, modelos de voz y de traducción en directo</title>
-    <link>https://diarioiaeducativa.github.io/2026-12-03/gemini4-live-translate.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-03/gemini4-live-translate.html</guid>
-    <pubDate>Fri, 04 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Multimedia</category>
-    <description>Google anunció el 2 de diciembre dos modelos de audio en tiempo real, uno para conversar con voz y otro para traducir mientras se habla. Se pueden probar en Google AI Studio y en la aplicación Google Translate.</description>
-    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-12-03-gemini4-live-translate.svg" medium="image" type="image/svg+xml"><media:description>Esquema en dos filas. Arriba, una persona habla, su voz pasa por Live Translate y llega a unos auriculares; rótulos: «Live Translate» y «Más de 70 idiomas». Abajo, un micrófono envía la voz a Gemini 4 Live, que responde por un altavoz; rótulos: «Gemini 4 Live» y «Responde con voz».</media:description></media:content>
-  </item>
-  <item>
-    <title>El Banco Mundial propone sustituir el límite de horas de pantalla por hábitos familiares concretos en la primera infancia</title>
-    <link>https://diarioiaeducativa.github.io/2026-12-03/bm-pantalla-infantil.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-03/bm-pantalla-infantil.html</guid>
-    <pubDate>Fri, 04 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Biblioteca</category>
-    <description>Un informe de 2025 del Banco Mundial reúne la evidencia sobre pantallas y desarrollo en menores de cinco años y la traduce en estrategias para familias, escuelas, pediatras y diseñadores de productos.</description>
-    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-12-03-bm-pantalla-infantil.svg" medium="image" type="image/svg+xml"><media:description>Un adulto y un niño leen juntos un libro abierto dentro de un círculo; a su alrededor, con flechas hacia ellos, cinco palancas del hábito: una campana con el rótulo «Señal», un recorrido con «Plan «si… entonces»», una casa con «Entorno», un brote con «Cambio mínimo» y un grupo de personas con «Otras familias»; debajo, una pantalla tachada apagada.</media:description></media:content>
   </item>
 </channel>
 </rss>

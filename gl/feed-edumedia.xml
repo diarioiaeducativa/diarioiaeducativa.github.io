@@ -9,6 +9,15 @@
   <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Diario de IA Educativa · EduMedia-IAG</title><link>https://diarioiaeducativa.github.io/gl/</link></image>
   <item>
+    <title>Falç, unha aplicación que comproba vídeos en catalán, gaña a segunda Aina Hack</title>
+    <link>https://diarioiaeducativa.github.io/gl/2026-12-16/falc-aina-hack-bulos.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/gl/2026-12-16/falc-aina-hack-bulos.html</guid>
+    <pubDate>Thu, 17 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Ferramentas</category>
+    <description>A aplicación escoita o vídeo que se está vendo nunha rede social e superpónlle un semáforo de fiabilidade. Gañou 4.000 euros nun hackathon de 24 horas.</description>
+    <media:content url="https://diarioiaeducativa.github.io/gl/ilustraciones/2026-12-16-falc-aina-hack-bulos.svg" medium="image" type="image/svg+xml"><media:description>Un móbil co rótulo «Vídeo no móbil» leva a un semáforo vermello, ámbar e verde co rótulo «Semáforo», e este a un documento co rótulo «Motivos e fontes».</media:description></media:content>
+  </item>
+  <item>
     <title>Suno crea cancións con letra para a aula; o seu plan gratuíto permite 10 ao día</title>
     <link>https://diarioiaeducativa.github.io/gl/2026-12-15/suno-canciones-aula.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/gl/2026-12-15/suno-canciones-aula.html</guid>
@@ -439,15 +448,6 @@
     <category>Multimedia</category>
     <description>Un membro do grupo compartiu o seu primeiro curtametraxe, unha parodia de terror simpático feita con IA xerativa.</description>
     <media:content url="https://diarioiaeducativa.github.io/gl/ilustraciones/2026-11-11-polvo-eres-corto.svg" medium="image" type="image/svg+xml"><media:description>Tres fotogramas seguidos dun curto stop-motion nos que un monstriño de po avanza de esquerda a dereita; rótulos: «Stop-motion», «Monstriños de po» e «Xerado con IA».</media:description></media:content>
-  </item>
-  <item>
-    <title>Abonda cun só prompt para que Fable 5.2 prepare unha animación da fotosíntese para bacharelato</title>
-    <link>https://diarioiaeducativa.github.io/gl/2026-11-10/fable-animacion-fotosintesis.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/gl/2026-11-10/fable-animacion-fotosintesis.html</guid>
-    <pubDate>Wed, 11 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Multimedia</category>
-    <description>Cun só prompt, o modelo preparou un vídeo cadrado con voz natural pensado para bacharelato. O autor considérao aceptable para a clase e fala dunha nova vía para crear materiais.</description>
-    <media:content url="https://diarioiaeducativa.github.io/gl/ilustraciones/2026-11-10-fable-animacion-fotosintesis.svg" medium="image" type="image/svg+xml"><media:description>Esquema de esquerda a dereita: unha burbulla de mensaxe co rótulo «Un prompt» leva a un recadro co símbolo da consola e o rótulo «Consola», que leva a unha pantalla cadrada cunha folla e o rótulo «Vídeo cadrado»; arriba, un reloxo vermello co rótulo «45 min».</media:description></media:content>
   </item>
 </channel>
 </rss>

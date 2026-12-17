@@ -9,6 +9,15 @@
   <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Diario de IA Educativa · Vibe Coding Educativo</title><link>https://diarioiaeducativa.github.io/</link></image>
   <item>
+    <title>Claude ya puede trabajar en otro ordenador a distancia desde su aplicación</title>
+    <link>https://diarioiaeducativa.github.io/2026-12-16/claude-desktop-ssh-consola.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-16/claude-desktop-ssh-consola.html</guid>
+    <pubDate>Thu, 17 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>Las sesiones SSH (conexiones seguras a otro ordenador) de Claude Desktop, la aplicación de escritorio de Claude, han dejado de estar en pruebas. En el grupo Vibe Coding Educativo se abrió un debate sobre si la aplicación llega a hacer lo mismo que la consola, la ventana donde se escriben las órdenes.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-12-16-claude-desktop-ssh-consola.svg" medium="image" type="image/svg+xml"><media:description>Una ventana de aplicación rotulada «Claude Desktop» se conecta, a través de un candado rotulado «Conexión SSH», con un servidor rotulado «Otro ordenador».</media:description></media:content>
+  </item>
+  <item>
     <title>Una aplicación anonimiza en el propio dispositivo las fotos de trabajos del alumnado</title>
     <link>https://diarioiaeducativa.github.io/2026-12-15/camara-evidencias-lopd.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-15/camara-evidencias-lopd.html</guid>
@@ -434,14 +443,6 @@
     <category>Vibe coding</category>
     <description>Aarón Fortuño ha creado, con Codex, un repositorio abierto de actividades de escucha que el alumnado responde en papel.</description>
     <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-11-27-sentit-comprension-oral-catalan.svg" medium="image" type="image/svg+xml"><media:description>Bajo el rótulo «Comprensión oral en catalán», tres pasos unidos por flechas: ondas de sonido con el rótulo «Voz sintética», un código con el rótulo «Código QR» y una hoja de papel con el rótulo «Ficha en papel».</media:description></media:content>
-  </item>
-  <item>
-    <title>Máquinas simples, privacidad, viajes en tren y comprensión oral, nuevos en el repositorio</title>
-    <link>https://diarioiaeducativa.github.io/2026-11-27/semana-del-repositorio.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-11-27/semana-del-repositorio.html</guid>
-    <pubDate>Sat, 28 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>El Repositorio de recursos de Vibe Coding Educativo suma en la semana que termina el 27 de noviembre cuatro recursos: ninguno queda por presentar aquí, porque los cuatro ya tuvieron su artículo.</description>
   </item>
 </channel>
 </rss>

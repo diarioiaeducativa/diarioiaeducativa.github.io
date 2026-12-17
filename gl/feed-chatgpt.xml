@@ -9,6 +9,49 @@
   <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Diario de IA Educativa · ChatGPT-IA-edu</title><link>https://diarioiaeducativa.github.io/gl/</link></image>
   <item>
+    <title>ChatGPT e Codex pasan a gastar do mesmo cupo de uso nos plans de pagamento</title>
+    <link>https://diarioiaeducativa.github.io/gl/2026-12-16/chatgpt-codex-cupo-compartido.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/gl/2026-12-16/chatgpt-codex-cupo-compartido.html</guid>
+    <pubDate>Thu, 17 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Ferramentas</category>
+    <description>OpenAI uniu nunha soa conversa as lapelas Chat e Work de ChatGPT. O cambio que máis notan as persoas que programan con Codex é o cupo: agora repártese con ChatGPT.</description>
+    <media:content url="https://diarioiaeducativa.github.io/gl/ilustraciones/2026-12-16-chatgpt-codex-cupo-compartido.svg" medium="image" type="image/svg+xml"><media:description>Un depósito co rótulo «Un só cupo», cunha frecha vermella que indica que o nivel baixa, do que saen catro tubaxes con billa cara a «Imaxes», «Voz», «Razoamento avanzado» e «Codex».</media:description></media:content>
+  </item>
+  <item>
+    <title>A OCDE dubida de que controlar a IA en cada avaliación universitaria sexa eficaz</title>
+    <link>https://diarioiaeducativa.github.io/gl/2026-12-16/ocde-evaluar-con-ia.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/gl/2026-12-16/ocde-evaluar-con-ia.html</guid>
+    <pubDate>Thu, 17 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Institucións e empresas</category>
+    <description>Un informe breve da OCDE propón repensar que se avalía e reservar unhas poucas probas en condicións controladas. Fala de ensino superior, non de secundaria.</description>
+    <media:content url="https://diarioiaeducativa.github.io/gl/ilustraciones/2026-12-16-ocde-evaluar-con-ia.svg" medium="image" type="image/svg+xml"><media:description>Un cadeado riscado en vermello co rótulo «Controlar todo» dá paso a unha balanza co rótulo «Repensar que avaliar» e esta a unha folla de comprobación co rótulo «Algunhas controladas».</media:description></media:content>
+  </item>
+  <item>
+    <title>Gemini 3 Flash chegou de balde a todo o mundo; Gemini 3.8 Flash, ás persoas subscritoras de pagamento</title>
+    <link>https://diarioiaeducativa.github.io/gl/2026-12-16/gemini-3-flash-gratis-sucesores-pago.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/gl/2026-12-16/gemini-3-flash-gratis-sucesores-pago.html</guid>
+    <pubDate>Thu, 17 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Hai un ano</category>
+    <description>En decembro de 2025, o novo modelo rápido de Google pasaba a ser o predeterminado da aplicación de Gemini, sen custo para ninguén. Seguírono as versións 3.5, 3.6, 3.7 e 3.8 en menos de nove meses, e a 3.8 ofrécese na aplicación ás persoas subscritoras de pagamento.</description>
+    <media:content url="https://diarioiaeducativa.github.io/gl/ilustraciones/2026-12-16-gemini-3-flash-gratis-sucesores-pago.svg" medium="image" type="image/svg+xml"><media:description>Díptico en dúas metades. Á esquerda, «Dec. 2025»: unha tarxeta de modelo cun cadeado aberto e o rótulo «3 Flash». Á dereita, «Hoxe»: a mesma tarxeta cun cadeado pechado en azul, o rótulo «Subscrición» e debaixo «3.8 Flash».</media:description></media:content>
+  </item>
+  <item>
+    <title>OpenAI pechou Prism, o seu editor en liña de documentos científicos en LaTeX (un formato para compoñer…</title>
+    <link>https://diarioiaeducativa.github.io/gl/2026-12-16/breve-1.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/gl/2026-12-16/breve-1.html</guid>
+    <pubDate>Thu, 17 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Breves</category>
+    <description>OpenAI pechou Prism, o seu editor en liña de documentos científicos en LaTeX (un formato para compoñer textos con fórmulas), antes da data prevista, o 1 de xaneiro de 2027. As persoas con proxectos alí poden pedir unha copia por correo a OpenAI ata o 1 de xaneiro. Os datos borraranse como tarde o 1 de febreiro de 2027.</description>
+  </item>
+  <item>
+    <title>OpenAI publicou o 14 de decembro un texto de Kai Chen, o seu responsable de aliñamento (o traballo para…</title>
+    <link>https://diarioiaeducativa.github.io/gl/2026-12-16/breve-2.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/gl/2026-12-16/breve-2.html</guid>
+    <pubDate>Thu, 17 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Breves</category>
+    <description>OpenAI publicou o 14 de decembro un texto de Kai Chen, o seu responsable de aliñamento (o traballo para que a IA actúe como se pretende). Advirte de que delegar sempre na IA pode desgastar a capacidade de xuízo propia. A empresa non achega datos: expón as súas intencións.</description>
+  </item>
+  <item>
     <title>Un ensaio sobre o «llmorfismo» abre o debate sobre se a IA comprende o que fai</title>
     <link>https://diarioiaeducativa.github.io/gl/2026-12-15/llmorfismo-debate-comprension.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/gl/2026-12-15/llmorfismo-debate-comprension.html</guid>
@@ -399,49 +442,6 @@
     <category>Vibe coding</category>
     <description>O profesor Joaquín Mesa creou, con axuda de IA, unha web que traslada as cualificacións exportadas de Moodle ao libro de cualificacións de cada docente sen que os datos saian do navegador.</description>
     <media:content url="https://diarioiaeducativa.github.io/gl/ilustraciones/2026-12-05-moodle-libro-calificaciones.svg" medium="image" type="image/svg+xml"><media:description>Unha folla de cálculo coa etiqueta «Notas de Moodle» á esquerda e outra coa etiqueta «O teu libro» á dereita, unidas por frechas a través dunha xanela de navegador cun cadeado azul, coa etiqueta «Só no teu navegador».</media:description></media:content>
-  </item>
-  <item>
-    <title>Falábase dun Gemini 4 na recámara; chegou case dez meses despois</title>
-    <link>https://diarioiaeducativa.github.io/gl/2026-12-05/gemini-4-recamara-diez-meses.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/gl/2026-12-05/gemini-4-recamara-diez-meses.html</guid>
-    <pubDate>Sun, 06 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Hai un ano</category>
-    <description>En decembro de 2025, mentres OpenAI ultimaba GPT-5.2, comentábase que Google podía ter listo un Gemini 4 por se a competencia se adiantaba. O primeiro anunciouse a finais de setembro de 2026, e só para uns poucos.</description>
-    <media:content url="https://diarioiaeducativa.github.io/gl/ilustraciones/2026-12-05-gemini-4-recamara-diez-meses.svg" medium="image" type="image/svg+xml"><media:description>Díptico partido por unha liña vertical. Á esquerda, «dec. 2025»: unha tarxeta co rótulo «Gemini 3» e, ao lado, outra tarxeta cun cadeado co rótulo «Gemini 4?». Á dereita, «Hoxe»: a primeira tarxeta igual e, ao lado, unha tarxeta azul con chispas co rótulo «Gemini 4».</media:description></media:content>
-  </item>
-  <item>
-    <title>Joaquín Mesa actualizou para eXeLearning 4.06, un programa libre e gratuíto para crear recursos educativos…</title>
-    <link>https://diarioiaeducativa.github.io/gl/2026-12-05/breve-2.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/gl/2026-12-05/breve-2.html</guid>
-    <pubDate>Sun, 06 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Breves</category>
-    <description>Joaquín Mesa actualizou para eXeLearning 4.06, un programa libre e gratuíto para crear recursos educativos interactivos, o estilo EducaAnd Adultos, que usa o profesorado de Educación Permanente de Andalucía.</description>
-  </item>
-  <item>
-    <title>Declarar o uso de IA: dous casos recentes reabren a discusión entre docentes</title>
-    <link>https://diarioiaeducativa.github.io/gl/2026-12-04/declarar-uso-ia-debate.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/gl/2026-12-04/declarar-uso-ia-debate.html</guid>
-    <pubDate>Sat, 05 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Debates</category>
-    <description>Un blog sostén que, polo de agora, convén explicar sempre como se usou a IA; nun grupo de docentes debátese onde está o límite.</description>
-    <media:content url="https://diarioiaeducativa.github.io/gl/ilustraciones/2026-12-04-declarar-uso-ia-debate.svg" medium="image" type="image/svg+xml"><media:description>Esquema en dúas filas. Arriba, un texto coa etiqueta «Uso declarado» pasa ante un ollo lector e remata nunha insignia de verificación coa etiqueta «Confianza». Abaixo, un texto coa etiqueta «Uso sen declarar» pasa ante o ollo e remata nunha cruz vermella coa etiqueta «Confianza rota».</media:description></media:content>
-  </item>
-  <item>
-    <title>Familias de oito estados dos EUA presentaron unha demanda colectiva contra Google por integrar as súas…</title>
-    <link>https://diarioiaeducativa.github.io/gl/2026-12-04/breve-1.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/gl/2026-12-04/breve-1.html</guid>
-    <pubDate>Sat, 05 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Breves</category>
-    <description>Familias de oito estados dos EUA presentaron unha demanda colectiva contra Google por integrar as súas ferramentas de IA nas escolas. Segundo Fortune, Google di que revisará as alegacións e que os seus cambios dan «máis opcións» aos centros. O asunto segue a liña do que xa publicou o diario sobre Chicago.</description>
-  </item>
-  <item>
-    <title>O Banco Mundial propón substituír o límite de horas de pantalla por hábitos familiares concretos na primeira infancia</title>
-    <link>https://diarioiaeducativa.github.io/gl/2026-12-03/bm-pantalla-infantil.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/gl/2026-12-03/bm-pantalla-infantil.html</guid>
-    <pubDate>Fri, 04 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Biblioteca</category>
-    <description>Un informe de 2025 do Banco Mundial reúne a evidencia sobre pantallas e desenvolvemento en menores de cinco anos e tradúcea en estratexias para familias, escolas, pediatras e deseñadores de produtos.</description>
-    <media:content url="https://diarioiaeducativa.github.io/gl/ilustraciones/2026-12-03-bm-pantalla-infantil.svg" medium="image" type="image/svg+xml"><media:description>Un adulto e un neno len xuntos un libro aberto dentro dun círculo; ao seu arredor, con frechas cara a eles, cinco pancas do hábito: unha campá co rótulo «Sinal», un percorrido con «Plan “se… entón”», unha casa con «Contorno», un gromo con «Cambio mínimo» e un grupo de persoas con «Outras familias»; debaixo, unha pantalla riscada e apagada.</media:description></media:content>
   </item>
 </channel>
 </rss>

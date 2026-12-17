@@ -9,6 +9,15 @@
   <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Diari d&#x27;IA Educativa · Vibe coding</title><link>https://diarioiaeducativa.github.io/ca/</link></image>
   <item>
+    <title>Claude ja pot treballar en un altre ordinador a distància des de la seva aplicació</title>
+    <link>https://diarioiaeducativa.github.io/ca/2026-12-16/claude-desktop-ssh-consola.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-16/claude-desktop-ssh-consola.html</guid>
+    <pubDate>Thu, 17 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>Les sessions SSH (connexions segures a un altre ordinador) de Claude Desktop, l&#x27;aplicació d&#x27;escriptori de Claude, han deixat de ser en proves. Al grup Vibe Coding Educativo es va obrir un debat sobre si l&#x27;aplicació arriba a fer el mateix que la consola, la finestra on s&#x27;escriuen les ordres.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-12-16-claude-desktop-ssh-consola.svg" medium="image" type="image/svg+xml"><media:description>Una finestra d&#x27;aplicació amb el rètol «Claude Desktop» es connecta, a través d&#x27;un cadenat amb el rètol «Connexió SSH», amb un servidor amb el rètol «Un altre ordinador».</media:description></media:content>
+  </item>
+  <item>
     <title>Una aplicació anonimitza al mateix dispositiu les fotos de treballs de l&#x27;alumnat</title>
     <link>https://diarioiaeducativa.github.io/ca/2026-12-15/camara-evidencias-lopd.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-15/camara-evidencias-lopd.html</guid>
@@ -447,15 +456,6 @@
     <category>Vibe coding</category>
     <description>Felip Sarroca i Gil comparteix Subhasta, per treballar escassetat i pressupost, i Densitats i Densitat, per estudiar la flotació amb el principi d&#x27;Arquimedes.</description>
     <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-11-17-sarroca-subhasta-densitat.svg" medium="image" type="image/svg+xml"><media:description>A l&#x27;esquerra, un martell de subhastador sobre la seva base, amb monedes, amb el rètol «Subhasta». A la dreta, un tanc amb aigua en què sura un bloc, amb una fletxa cap amunt amb el rètol «Empenta» i el rètol «Flotació».</media:description></media:content>
-  </item>
-  <item>
-    <title>Agente Clima IES analitza al navegador la temperatura i la humitat de les aules</title>
-    <link>https://diarioiaeducativa.github.io/ca/2026-11-17/agente-clima-ies.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-11-17/agente-clima-ies.html</guid>
-    <pubDate>Wed, 18 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>L&#x27;aplicació llegeix els registres de sensors i els compara amb els límits de la norma sobre llocs de treball.</description>
-    <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-11-17-agente-clima-ies.svg" medium="image" type="image/svg+xml"><media:description>Un document amb el rètol «CSV» passa a una finestra de navegador, amb el rètol «Al navegador», que conté un termòmetre amb el rètol «17–27 °C» i gotes d&#x27;aigua amb el rètol «30–70 %».</media:description></media:content>
   </item>
 </channel>
 </rss>

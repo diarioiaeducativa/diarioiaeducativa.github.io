@@ -9,6 +9,22 @@
   <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Educational AI Daily · In brief</title><link>https://diarioiaeducativa.github.io/en/</link></image>
   <item>
+    <title>OpenAI shut down Prism, its online editor for scientific documents in LaTeX (a format for typesetting…</title>
+    <link>https://diarioiaeducativa.github.io/en/2026-12-16/breve-1.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-16/breve-1.html</guid>
+    <pubDate>Thu, 17 Dec 2026 06:00:00 +0000</pubDate>
+    <category>In brief</category>
+    <description>OpenAI shut down Prism, its online editor for scientific documents in LaTeX (a format for typesetting texts with formulas), ahead of the planned date of 1 January 2027. People with projects there can request a copy by email from OpenAI until 1 January. The data will be deleted by 1 February 2027 at the latest.</description>
+  </item>
+  <item>
+    <title>On 14 December OpenAI published a text by Kai Chen, its head of alignment (the work of making AI act as…</title>
+    <link>https://diarioiaeducativa.github.io/en/2026-12-16/breve-2.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-16/breve-2.html</guid>
+    <pubDate>Thu, 17 Dec 2026 06:00:00 +0000</pubDate>
+    <category>In brief</category>
+    <description>On 14 December OpenAI published a text by Kai Chen, its head of alignment (the work of making AI act as intended). It warns that always delegating to AI can wear down one’s own capacity for judgement. The company offers no data: it sets out its intentions.</description>
+  </item>
+  <item>
     <title>A full document from the Chicago Booth study on AI for teachers, which the paper has already reported,…</title>
     <link>https://diarioiaeducativa.github.io/en/2026-12-15/breve-1.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-15/breve-1.html</guid>
@@ -391,22 +407,6 @@
     <pubDate>Thu, 19 Nov 2026 06:00:00 +0000</pubDate>
     <category>In brief</category>
     <description>Trama now has 245 reading texts in Catalan and Spanish, from the third year of primary school to the first year of ESO, according to its own website.</description>
-  </item>
-  <item>
-    <title>ChatGPT Learn publishes a guide to giving tasks to GPT-6.2 Astra and Sol in Codex, OpenAI’s programming…</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-11-18/breve-3.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-11-18/breve-3.html</guid>
-    <pubDate>Thu, 19 Nov 2026 06:00:00 +0000</pubDate>
-    <category>In brief</category>
-    <description>ChatGPT Learn publishes a guide to giving tasks to GPT-6.2 Astra and Sol in Codex, OpenAI’s programming assistant; the page does not state a launch date or plans.</description>
-  </item>
-  <item>
-    <title>Kling AI announces Kling Image 4.0, with images generated directly in 8K resolution, text in several…</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-11-18/breve-4.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-11-18/breve-4.html</guid>
-    <pubDate>Thu, 19 Nov 2026 06:00:00 +0000</pubDate>
-    <category>In brief</category>
-    <description>Kling AI announces Kling Image 4.0, with images generated directly in 8K resolution, text in several languages and up to 10 mutually consistent images per request, according to its statement of 17 November; it does not state availability or prices.</description>
   </item>
 </channel>
 </rss>

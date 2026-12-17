@@ -9,6 +9,15 @@
   <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Educational AI Daily · Vibe Coding Educativo</title><link>https://diarioiaeducativa.github.io/en/</link></image>
   <item>
+    <title>Claude can now work on another computer remotely from its app</title>
+    <link>https://diarioiaeducativa.github.io/en/2026-12-16/claude-desktop-ssh-consola.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-16/claude-desktop-ssh-consola.html</guid>
+    <pubDate>Thu, 17 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>SSH sessions (secure connections to another computer) in Claude Desktop, Claude’s desktop app, are no longer in testing. In the Vibe Coding Educativo group, a debate began over whether the app can do the same as the terminal, the window where commands are typed.</description>
+    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-12-16-claude-desktop-ssh-consola.svg" medium="image" type="image/svg+xml"><media:description>An app window labelled “Claude Desktop” connects, through a padlock labelled “SSH connection”, to a server labelled “Another computer”.</media:description></media:content>
+  </item>
+  <item>
     <title>An app anonymises photos of students’ work on the device itself</title>
     <link>https://diarioiaeducativa.github.io/en/2026-12-15/camara-evidencias-lopd.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-15/camara-evidencias-lopd.html</guid>
@@ -434,14 +443,6 @@
     <category>Vibe coding</category>
     <description>Aarón Fortuño has created, with Codex, an open repository of listening activities that students answer on paper.</description>
     <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-11-27-sentit-comprension-oral-catalan.svg" medium="image" type="image/svg+xml"><media:description>Under the heading “Listening comprehension in Catalan”, three steps joined by arrows: sound waves labelled “Synthetic voice”, a code labelled “QR code” and a sheet of paper labelled “Paper worksheet”.</media:description></media:content>
-  </item>
-  <item>
-    <title>Simple machines, privacy, train travel and listening comprehension are new in the repository</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-11-27/semana-del-repositorio.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-11-27/semana-del-repositorio.html</guid>
-    <pubDate>Sat, 28 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>The Vibe Coding Educativo resource repository adds four resources in the week ending 27 November: none is left to present here, because all four have already had their own article.</description>
   </item>
 </channel>
 </rss>

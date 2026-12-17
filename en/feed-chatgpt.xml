@@ -9,6 +9,49 @@
   <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Educational AI Daily · ChatGPT-IA-edu</title><link>https://diarioiaeducativa.github.io/en/</link></image>
   <item>
+    <title>ChatGPT and Codex now draw on the same usage allowance in paid plans</title>
+    <link>https://diarioiaeducativa.github.io/en/2026-12-16/chatgpt-codex-cupo-compartido.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-16/chatgpt-codex-cupo-compartido.html</guid>
+    <pubDate>Thu, 17 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Tools</category>
+    <description>OpenAI has merged ChatGPT’s Chat and Work tabs into a single conversation. The change that people who code with Codex will notice most is the allowance: it is now shared with ChatGPT.</description>
+    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-12-16-chatgpt-codex-cupo-compartido.svg" medium="image" type="image/svg+xml"><media:description>A tank labelled “One allowance”, with a red arrow showing the level dropping, from which four pipes with taps lead to “Images”, “Voice”, “Advanced reasoning” and “Codex”.</media:description></media:content>
+  </item>
+  <item>
+    <title>The OECD doubts that policing AI in every university assessment is effective</title>
+    <link>https://diarioiaeducativa.github.io/en/2026-12-16/ocde-evaluar-con-ia.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-16/ocde-evaluar-con-ia.html</guid>
+    <pubDate>Thu, 17 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Institutions &amp; Industry</category>
+    <description>A short OECD report proposes rethinking what is assessed and reserving a few tests for controlled conditions. It concerns higher education, not secondary school.</description>
+    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-12-16-ocde-evaluar-con-ia.svg" medium="image" type="image/svg+xml"><media:description>A padlock crossed out in red, labelled “Control everything”, gives way to a set of scales labelled “Rethink what to assess” and this to a checklist labelled “Some controlled”.</media:description></media:content>
+  </item>
+  <item>
+    <title>Gemini 3 Flash arrived free for everyone; Gemini 3.8 Flash, for paying subscribers</title>
+    <link>https://diarioiaeducativa.github.io/en/2026-12-16/gemini-3-flash-gratis-sucesores-pago.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-16/gemini-3-flash-gratis-sucesores-pago.html</guid>
+    <pubDate>Thu, 17 Dec 2026 06:00:00 +0000</pubDate>
+    <category>A year ago</category>
+    <description>In December 2025, Google’s new fast model became the default in the Gemini app, at no cost to anyone. Versions 3.5, 3.6, 3.7 and 3.8 have followed in less than nine months, and 3.8 is offered in the app to paying subscribers.</description>
+    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-12-16-gemini-3-flash-gratis-sucesores-pago.svg" medium="image" type="image/svg+xml"><media:description>Diptych in two halves. On the left, “Dec. 2025”: a model card with an open padlock and the label “3 Flash”. On the right, “Today”: the same card with a closed blue padlock, the label “Subscription” and below it “3.8 Flash”.</media:description></media:content>
+  </item>
+  <item>
+    <title>OpenAI shut down Prism, its online editor for scientific documents in LaTeX (a format for typesetting…</title>
+    <link>https://diarioiaeducativa.github.io/en/2026-12-16/breve-1.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-16/breve-1.html</guid>
+    <pubDate>Thu, 17 Dec 2026 06:00:00 +0000</pubDate>
+    <category>In brief</category>
+    <description>OpenAI shut down Prism, its online editor for scientific documents in LaTeX (a format for typesetting texts with formulas), ahead of the planned date of 1 January 2027. People with projects there can request a copy by email from OpenAI until 1 January. The data will be deleted by 1 February 2027 at the latest.</description>
+  </item>
+  <item>
+    <title>On 14 December OpenAI published a text by Kai Chen, its head of alignment (the work of making AI act as…</title>
+    <link>https://diarioiaeducativa.github.io/en/2026-12-16/breve-2.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-16/breve-2.html</guid>
+    <pubDate>Thu, 17 Dec 2026 06:00:00 +0000</pubDate>
+    <category>In brief</category>
+    <description>On 14 December OpenAI published a text by Kai Chen, its head of alignment (the work of making AI act as intended). It warns that always delegating to AI can wear down one’s own capacity for judgement. The company offers no data: it sets out its intentions.</description>
+  </item>
+  <item>
     <title>An essay on “LLMorphism” opens a debate on whether AI understands what it does</title>
     <link>https://diarioiaeducativa.github.io/en/2026-12-15/llmorfismo-debate-comprension.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-15/llmorfismo-debate-comprension.html</guid>
@@ -399,49 +442,6 @@
     <category>Vibe coding</category>
     <description>Teacher Joaquín Mesa has built, with the help of AI, a web app that transfers grades exported from Moodle into each teacher’s gradebook without the data ever leaving the browser.</description>
     <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-12-05-moodle-libro-calificaciones.svg" medium="image" type="image/svg+xml"><media:description>A spreadsheet labelled “Moodle grades” on the left and another labelled “Your gradebook” on the right, joined by arrows through a browser window with a blue padlock, labelled “Only in your browser”.</media:description></media:content>
-  </item>
-  <item>
-    <title>A Gemini 4 was said to be up Google’s sleeve; it arrived almost ten months later</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-12-05/gemini-4-recamara-diez-meses.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-05/gemini-4-recamara-diez-meses.html</guid>
-    <pubDate>Sun, 06 Dec 2026 06:00:00 +0000</pubDate>
-    <category>A year ago</category>
-    <description>In December 2025, as OpenAI rushed out GPT-5.2, there was talk that Google might have a Gemini 4 ready in case its rivals got ahead. The first one was announced in late September 2026, and only for a select few.</description>
-    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-12-05-gemini-4-recamara-diez-meses.svg" medium="image" type="image/svg+xml"><media:description>Diptych split by a vertical line. On the left, “Dec. 2025”: a card labelled “Gemini 3” and, beside it, another card with a padlock labelled “Gemini 4?”. On the right, “Today”: the first card unchanged and, beside it, a blue card with sparkles labelled “Gemini 4”.</media:description></media:content>
-  </item>
-  <item>
-    <title>Joaquín Mesa has updated the EducaAnd Adultos style for eXeLearning 4.06, a free program for creating…</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-12-05/breve-2.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-05/breve-2.html</guid>
-    <pubDate>Sun, 06 Dec 2026 06:00:00 +0000</pubDate>
-    <category>In brief</category>
-    <description>Joaquín Mesa has updated the EducaAnd Adultos style for eXeLearning 4.06, a free program for creating interactive educational resources, which is used by teachers in adult education in Andalusia.</description>
-  </item>
-  <item>
-    <title>Declaring AI use: two recent cases reopen the discussion among teachers</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-12-04/declarar-uso-ia-debate.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-04/declarar-uso-ia-debate.html</guid>
-    <pubDate>Sat, 05 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Debates</category>
-    <description>A blog argues that, for now, it is best to always explain how AI has been used; in a teachers’ group, people debate where the line lies.</description>
-    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-12-04-declarar-uso-ia-debate.svg" medium="image" type="image/svg+xml"><media:description>Diagram in two rows. Top, a text labelled “Use declared” passes before a reading eye and ends at a verification badge labelled “Trust”. Bottom, a text labelled “Use not declared” passes before the eye and ends at a red cross labelled “Trust broken”.</media:description></media:content>
-  </item>
-  <item>
-    <title>Families in eight US states have filed a class action against Google for building its AI tools into schools.</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-12-04/breve-1.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-04/breve-1.html</guid>
-    <pubDate>Sat, 05 Dec 2026 06:00:00 +0000</pubDate>
-    <category>In brief</category>
-    <description>Families in eight US states have filed a class action against Google for building its AI tools into schools. According to Fortune, Google says it will review the allegations and that its changes give schools “more options”. The matter follows the line of what the paper already published about Chicago.</description>
-  </item>
-  <item>
-    <title>The World Bank proposes replacing screen-time limits with concrete family habits in early childhood</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-12-03/bm-pantalla-infantil.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-03/bm-pantalla-infantil.html</guid>
-    <pubDate>Fri, 04 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Library</category>
-    <description>A 2025 World Bank report gathers the evidence on screens and development in children under five and turns it into strategies for families, schools, paediatricians and product designers.</description>
-    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-12-03-bm-pantalla-infantil.svg" medium="image" type="image/svg+xml"><media:description>An adult and a child read an open book together inside a circle; around them, with arrows pointing towards them, five habit levers: a bell labelled “Cue”, a route labelled “‘If… then’ plan”, a house labelled “Environment”, a sprout labelled “Minimal change” and a group of people labelled “Other families”; below, a crossed-out, switched-off screen.</media:description></media:content>
   </item>
 </channel>
 </rss>

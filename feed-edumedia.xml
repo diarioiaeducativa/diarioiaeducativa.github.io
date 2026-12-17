@@ -9,6 +9,15 @@
   <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Diario de IA Educativa · EduMedia-IAG</title><link>https://diarioiaeducativa.github.io/</link></image>
   <item>
+    <title>Falç, una aplicación que comprueba vídeos en catalán, gana la segunda Aina Hack</title>
+    <link>https://diarioiaeducativa.github.io/2026-12-16/falc-aina-hack-bulos.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-16/falc-aina-hack-bulos.html</guid>
+    <pubDate>Thu, 17 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Herramientas</category>
+    <description>La aplicación escucha el vídeo que se está viendo en una red social y le superpone un semáforo de fiabilidad. Ganó 4.000 euros en una hackatón de 24 horas.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-12-16-falc-aina-hack-bulos.svg" medium="image" type="image/svg+xml"><media:description>Un móvil rotulado «Vídeo en el móvil» lleva a un semáforo rojo, ámbar y verde rotulado «Semáforo», y este a un documento rotulado «Motivos y fuentes».</media:description></media:content>
+  </item>
+  <item>
     <title>Suno crea canciones con letra para clase; su plan gratuito permite 10 al día</title>
     <link>https://diarioiaeducativa.github.io/2026-12-15/suno-canciones-aula.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-15/suno-canciones-aula.html</guid>
@@ -439,15 +448,6 @@
     <category>Multimedia</category>
     <description>Epic Games ha publicado una versión preliminar del motor con funciones de IA, todas experimentales.</description>
     <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-11-12-unreal-engine-5-9-ia.svg" medium="image" type="image/svg+xml"><media:description>Una consola rotulada «Agente» y un cubo rotulado «Editor 3D» unidos por una flecha de doble punta con el rótulo «MCP»; bajo el cubo, una línea quebrada roja y el rótulo «Experimental».</media:description></media:content>
-  </item>
-  <item>
-    <title>Tres modelos dibujan en SVG una lámina de la célula animal sin errores de contenido</title>
-    <link>https://diarioiaeducativa.github.io/2026-11-11/svg-celula-tres-modelos.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-11-11/svg-celula-tres-modelos.html</guid>
-    <pubDate>Thu, 12 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Multimedia</category>
-    <description>Un docente pidió a tres modelos avanzados una lámina de la célula animal. Ninguno cometió errores de contenido, y atribuye la fiabilidad al formato vectorial.</description>
-    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-11-11-svg-celula-tres-modelos.svg" medium="image" type="image/svg+xml"><media:description>Esquema de dos caminos que parten de «Modelo»: uno pasa por «Código SVG» y llega a una célula animal con una marca de verificación; el otro pasa por «Generador» y llega a otra célula sin marca.</media:description></media:content>
   </item>
 </channel>
 </rss>
