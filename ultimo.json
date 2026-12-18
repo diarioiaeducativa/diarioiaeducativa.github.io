@@ -1,31 +1,31 @@
 {
- "numero": 46,
- "sale": "2026-12-17",
+ "numero": 47,
+ "sale": "2026-12-18",
  "idiomas": {
   "es": {
    "url": "https://diarioiaeducativa.github.io/",
    "titulo": "Diario de IA Educativa",
-   "titular": "ChatGPT y Codex pasan a gastar del mismo cupo de uso en los planes de pago"
+   "titular": "Google dejará que los centros escolares elijan un buscador sin resúmenes de IA"
   },
   "ca": {
    "url": "https://diarioiaeducativa.github.io/ca/",
    "titulo": "Diari d'IA Educativa",
-   "titular": "ChatGPT i Codex passen a gastar de la mateixa quota d'ús als plans de pagament"
+   "titular": "Google deixarà que els centres escolars triïn un cercador sense resums d'IA"
   },
   "gl": {
    "url": "https://diarioiaeducativa.github.io/gl/",
    "titulo": "Diario de IA Educativa",
-   "titular": "ChatGPT e Codex pasan a gastar do mesmo cupo de uso nos plans de pagamento"
+   "titular": "Google deixará que os centros escolares escollan un buscador sen resumos de IA"
   },
   "eu": {
    "url": "https://diarioiaeducativa.github.io/eu/",
    "titulo": "Hezkuntzako AA Egunkaria",
-   "titular": "ChatGPT eta Codex erabilera-kupo bera gastatzen hasiko dira ordainpeko planetan"
+   "titular": "Googlek utziko die ikastetxeei AAren laburpenik gabeko bilatzailea aukeratzen"
   },
   "en": {
    "url": "https://diarioiaeducativa.github.io/en/",
    "titulo": "Educational AI Daily",
-   "titular": "ChatGPT and Codex now draw on the same usage allowance in paid plans"
+   "titular": "Google will let schools choose a search engine without AI summaries"
   }
  }
 }

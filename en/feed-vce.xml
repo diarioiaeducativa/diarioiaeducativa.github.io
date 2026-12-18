@@ -9,6 +9,15 @@
   <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Educational AI Daily · Vibe Coding Educativo</title><link>https://diarioiaeducativa.github.io/en/</link></image>
   <item>
+    <title>INTEF offers an online microcourse for getting started with building apps using AI</title>
+    <link>https://diarioiaeducativa.github.io/en/2026-12-17/intef-microcurso-vibe-coding.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-17/intef-microcurso-vibe-coding.html</guid>
+    <pubDate>Fri, 18 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>It is called “Creación de aplicaciones sencillas” (Creating simple apps). It is offered by Spain’s National Institute of Educational Technologies and Teacher Training (INTEF) as part of the “IA práctica para docentes” (Practical AI for teachers) pathway on Aula en Abierto.</description>
+    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-12-17-intef-microcurso-vibe-coding.svg" medium="image" type="image/svg+xml"><media:description>A laptop labelled “Microcourse”, a line with six blue dots labelled “Six sections” and a clipboard with a tick labelled “Quiz”.</media:description></media:content>
+  </item>
+  <item>
     <title>Claude can now work on another computer remotely from its app</title>
     <link>https://diarioiaeducativa.github.io/en/2026-12-16/claude-desktop-ssh-consola.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-16/claude-desktop-ssh-consola.html</guid>
@@ -434,15 +443,6 @@
     <category>Vibe coding</category>
     <description>Luis Vilela Acuña has created a web app for classroom design from the third year of primary school (ages 8 to 9), exporting the result as STL or SVG; according to its author, it works without accounts or a server.</description>
     <media:content url="https://diarioiaeducativa.github.io/capturas/2026-11-28-forxa.jpg" medium="image" type="image/png"><media:description>Forxa editor with a millimetre grid, a shape bar on the left (Rectangle, Circle, Polygon, Star, Heart, Text, More shapes, Draw, Import drawing), the 3D printer and Laser cutter tabs at the top and the “This is how it will look” panel with a 3D view on the right.</media:description></media:content>
-  </item>
-  <item>
-    <title>Sentit gathers Catalan listening exercises with synthetic voices and printable worksheets</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-11-27/sentit-comprension-oral-catalan.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-11-27/sentit-comprension-oral-catalan.html</guid>
-    <pubDate>Sat, 28 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>Aarón Fortuño has created, with Codex, an open repository of listening activities that students answer on paper.</description>
-    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-11-27-sentit-comprension-oral-catalan.svg" medium="image" type="image/svg+xml"><media:description>Under the heading “Listening comprehension in Catalan”, three steps joined by arrows: sound waves labelled “Synthetic voice”, a code labelled “QR code” and a sheet of paper labelled “Paper worksheet”.</media:description></media:content>
   </item>
 </channel>
 </rss>

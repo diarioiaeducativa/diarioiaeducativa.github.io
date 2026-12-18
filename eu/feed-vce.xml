@@ -9,6 +9,15 @@
   <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Hezkuntzako AA Egunkaria · Vibe Coding Educativo</title><link>https://diarioiaeducativa.github.io/eu/</link></image>
   <item>
+    <title>INTEFek lineako mikroikastaro bat eskaintzen du AArekin aplikazioak sortzen hasteko</title>
+    <link>https://diarioiaeducativa.github.io/eu/2026-12-17/intef-microcurso-vibe-coding.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/eu/2026-12-17/intef-microcurso-vibe-coding.html</guid>
+    <pubDate>Fri, 18 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>«Creación de aplicaciones sencillas» du izena. Irakasleen Prestakuntzarako eta Hezkuntza Teknologietarako Institutu Nazionalak (INTEF) eskaintzen du, Aula en Abierto plataformako «IA práctica para docentes» ibilbidearen barruan.</description>
+    <media:content url="https://diarioiaeducativa.github.io/eu/ilustraciones/2026-12-17-intef-microcurso-vibe-coding.svg" medium="image" type="image/svg+xml"><media:description>«Mikroikastaroa» etiketadun ordenagailu eramangarri bat, «Sei atal» etiketadun sei puntu urdineko lerro bat eta «Galdetegia» etiketadun egiaztapen-marka duen idazkigailu bat.</media:description></media:content>
+  </item>
+  <item>
     <title>Claudek urruneko beste ordenagailu batean lan egin dezake dagoeneko, bere aplikaziotik</title>
     <link>https://diarioiaeducativa.github.io/eu/2026-12-16/claude-desktop-ssh-consola.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/eu/2026-12-16/claude-desktop-ssh-consola.html</guid>
@@ -434,15 +443,6 @@
     <category>Vibe coding</category>
     <description>Luis Vilela Acuñak web-aplikazio bat sortu du gelan Lehen Hezkuntzako 3. mailatik diseinatzeko eta emaitza STL edo SVG formatuan esportatzeko; egilearen arabera, konturik eta zerbitzaririk gabe dabil.</description>
     <media:content url="https://diarioiaeducativa.github.io/capturas/2026-11-28-forxa.jpg" medium="image" type="image/png"><media:description>Forxaren editorea, milimetrotan zatitutako sareta batekin, ezkerrean irudien barra bat (Rectángulo, Círculo, Polígono, Estrella, Corazón, Texto, Más formas, Dibujar, Traer dibujo), goian Impresora 3D eta Cortadora láser fitxak eta eskuinean «Así quedará» panela, 3D ikuspegi batekin.</media:description></media:content>
-  </item>
-  <item>
-    <title>Sentit-ek katalanezko entzumen-ulermenak biltzen ditu ahots sintetikoekin eta inprimatzeko fitxekin</title>
-    <link>https://diarioiaeducativa.github.io/eu/2026-11-27/sentit-comprension-oral-catalan.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/eu/2026-11-27/sentit-comprension-oral-catalan.html</guid>
-    <pubDate>Sat, 28 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>Aarón Fortuñok, Codex-ekin, ikasleek paperean erantzuten dituzten entzute-jardueren biltegi ireki bat sortu du.</description>
-    <media:content url="https://diarioiaeducativa.github.io/eu/ilustraciones/2026-11-27-sentit-comprension-oral-catalan.svg" medium="image" type="image/svg+xml"><media:description>«Katalanezko entzumen-ulermena» errotuluaren azpian, geziz lotutako hiru urrats: soinu-uhinak, «Ahots sintetikoa» errotuluarekin; kode bat, «QR kodea» errotuluarekin, eta paper-orri bat, «Paperezko fitxa» errotuluarekin.</media:description></media:content>
   </item>
 </channel>
 </rss>

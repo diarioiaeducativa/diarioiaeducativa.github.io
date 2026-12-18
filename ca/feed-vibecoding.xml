@@ -9,6 +9,15 @@
   <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Diari d&#x27;IA Educativa · Vibe coding</title><link>https://diarioiaeducativa.github.io/ca/</link></image>
   <item>
+    <title>L&#x27;INTEF ofereix un microcurs en línia per iniciar-se a crear aplicacions amb IA</title>
+    <link>https://diarioiaeducativa.github.io/ca/2026-12-17/intef-microcurso-vibe-coding.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-17/intef-microcurso-vibe-coding.html</guid>
+    <pubDate>Fri, 18 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>Es diu «Creación de aplicaciones sencillas». L&#x27;ofereix l&#x27;Instituto Nacional de Tecnologías Educativas y de Formación del Profesorado (INTEF) dins de l&#x27;itinerari «IA práctica para docentes» d&#x27;Aula en Abierto.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-12-17-intef-microcurso-vibe-coding.svg" medium="image" type="image/svg+xml"><media:description>Un portàtil amb el rètol «Microcurs», una línia amb sis punts blaus amb el rètol «Sis apartats» i un portapapers amb una marca de verificació amb el rètol «Qüestionari».</media:description></media:content>
+  </item>
+  <item>
     <title>Claude ja pot treballar en un altre ordinador a distància des de la seva aplicació</title>
     <link>https://diarioiaeducativa.github.io/ca/2026-12-16/claude-desktop-ssh-consola.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-16/claude-desktop-ssh-consola.html</guid>
@@ -447,15 +456,6 @@
     <category>Vibe coding</category>
     <description>Aquesta eina permet saber quines funcions fa servir l&#x27;alumnat sense recollir noms ni correus.</description>
     <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-11-18-umami-analitica-privacidad.svg" medium="image" type="image/svg+xml"><media:description>Esquema: una finestra d&#x27;aplicació amb un punter que fa clic envia el seu ús a un tauler amb un ull ratllat; al costat, una galeta ratllada en vermell i una bandera. Rètols: Aplicació, Umami, Sense galetes, Avís d&#x27;error.</media:description></media:content>
-  </item>
-  <item>
-    <title>Tres aplicacions en català: una subhasta a l&#x27;aula i dos laboratoris de densitat</title>
-    <link>https://diarioiaeducativa.github.io/ca/2026-11-17/sarroca-subhasta-densitat.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-11-17/sarroca-subhasta-densitat.html</guid>
-    <pubDate>Wed, 18 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>Felip Sarroca i Gil comparteix Subhasta, per treballar escassetat i pressupost, i Densitats i Densitat, per estudiar la flotació amb el principi d&#x27;Arquimedes.</description>
-    <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-11-17-sarroca-subhasta-densitat.svg" medium="image" type="image/svg+xml"><media:description>A l&#x27;esquerra, un martell de subhastador sobre la seva base, amb monedes, amb el rètol «Subhasta». A la dreta, un tanc amb aigua en què sura un bloc, amb una fletxa cap amunt amb el rètol «Empenta» i el rètol «Flotació».</media:description></media:content>
   </item>
 </channel>
 </rss>
