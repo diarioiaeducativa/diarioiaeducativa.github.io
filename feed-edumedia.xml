@@ -9,6 +9,24 @@
   <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Diario de IA Educativa · EduMedia-IAG</title><link>https://diarioiaeducativa.github.io/</link></image>
   <item>
+    <title>ElevenLabs estrena la versión 2 de su cambiador de voz, que también convierte canciones</title>
+    <link>https://diarioiaeducativa.github.io/2026-12-18/elevenlabs-voice-changer-v2.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-18/elevenlabs-voice-changer-v2.html</guid>
+    <pubDate>Sat, 19 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Multimedia</category>
+    <description>ElevenLabs, un servicio de voces con IA, permite grabar una frase y cambiarle solo la voz. La nueva versión sigue mejor el ritmo y la entonación, y cuesta lo mismo que la anterior.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-12-18-elevenlabs-voice-changer-v2.svg" medium="image" type="image/svg+xml"><media:description>Esquema en tres pasos: un micrófono, una onda de sonido y una persona. Rótulos: Frase grabada, Cambio de voz, Voz elegida.</media:description></media:content>
+  </item>
+  <item>
+    <title>Separar capas pedía un modelo aparte; Qwen-Image 2.1 crea y edita transparencias</title>
+    <link>https://diarioiaeducativa.github.io/2026-12-18/qwen-image-layered-capas-transparencias.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-18/qwen-image-layered-capas-transparencias.html</guid>
+    <pubDate>Sat, 19 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Hace un año</category>
+    <description>En diciembre de 2025, Alibaba publicaba un modelo abierto que separa una imagen en capas que se editan por separado. En septiembre de 2026, parte de esa capacidad se integró en su modelo general de imágenes, que crea y edita transparencias.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-12-18-qwen-image-layered-capas-transparencias.svg" medium="image" type="image/svg+xml"><media:description>Díptico. A la izquierda, «Dic. 2025»: una imagen se separa en tres capas con un «Modelo aparte». A la derecha, «Hoy»: la misma imagen da tres capas en azul, con un lápiz que las edita; «Crea y edita» y «Transparencias».</media:description></media:content>
+  </item>
+  <item>
     <title>Google presenta Gemini Live 1 y Duplex 1, dos modelos de voz en tiempo real</title>
     <link>https://diarioiaeducativa.github.io/2026-12-17/gemini-live-duplex.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-17/gemini-live-duplex.html</guid>
@@ -429,24 +447,6 @@
     <pubDate>Mon, 16 Nov 2026 06:00:00 +0000</pubDate>
     <category>Breves</category>
     <description>Según el Financial Times, recogido por Deseret News, Spotify prepara para principios de 2027 un complemento de pago (de 4 a 5 dólares al mes, según esa información) para crear remezclas y versiones con IA, con acuerdos con Universal, Merlin y Believe. Spotify no ha confirmado ni fecha ni precio; en agosto ya anunció el proyecto con Universal y Merlin.</description>
-  </item>
-  <item>
-    <title>Wharton publica Primer, un sistema abierto que convierte una conversación en simulación</title>
-    <link>https://diarioiaeducativa.github.io/2026-11-13/primer-wharton.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-11-13/primer-wharton.html</guid>
-    <pubDate>Sat, 14 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Herramientas</category>
-    <description>Wharton Generative AI Labs ofrece un prototipo de código abierto en el que un equipo de agentes entrevista al docente y construye una simulación para el alumnado. Sus autores advierten de que no se ha evaluado en aulas.</description>
-    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-11-13-primer-wharton.svg" medium="image" type="image/svg+xml"><media:description>Esquema en dos recuadros: a la izquierda, un docente con el rótulo «Docente» entrega su conversación y recibe un documento con una marca de aprobado, rotulado «Diseño»; a la derecha, una persona del alumnado, rotulada «Alumno», dialoga con un personaje, rotulado «Personaje»; debajo, una flecha roja con el rótulo «Informe» vuelve de la simulación al docente.</media:description></media:content>
-  </item>
-  <item>
-    <title>Scribe v3 de ElevenLabs reduce, según la empresa, un 35 % los errores en español</title>
-    <link>https://diarioiaeducativa.github.io/2026-11-13/elevenlabs-scribe-v3.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-11-13/elevenlabs-scribe-v3.html</guid>
-    <pubDate>Sat, 14 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Multimedia</category>
-    <description>Los nuevos modelos de voz a texto de ElevenLabs reducen los errores de palabras respecto a Scribe v2. Las cifras son de la propia empresa.</description>
-    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-11-13-elevenlabs-scribe-v3.svg" medium="image" type="image/svg+xml"><media:description>A la izquierda, una onda de sonido rotulada «Voz» se convierte en una hoja con líneas de texto rotulada «Texto»; a la derecha, dos columnas rotuladas «Scribe v2» y «Scribe v3», la segunda más baja, con una flecha roja hacia abajo y el rótulo «−35 %».</media:description></media:content>
   </item>
 </channel>
 </rss>

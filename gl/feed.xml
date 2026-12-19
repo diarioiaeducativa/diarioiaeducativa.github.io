@@ -9,6 +9,67 @@
   <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Diario de IA Educativa</title><link>https://diarioiaeducativa.github.io/gl/</link></image>
   <item>
+    <title>Un enxeñeiro di que un programa de IA lle sacou un título universitario en liña</title>
+    <link>https://diarioiaeducativa.github.io/gl/2026-12-18/walz-agente-titulo-universitario.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/gl/2026-12-18/walz-agente-titulo-universitario.html</guid>
+    <pubDate>Sat, 19 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Debates</category>
+    <description>Riley Walz conta en The New York Times que un programa de IA fixo todo o traballo para sacar un título de dous anos, exames orais incluídos. A universidade investiga o caso.</description>
+    <media:content url="https://diarioiaeducativa.github.io/gl/ilustraciones/2026-12-18-walz-agente-titulo-universitario.svg" medium="image" type="image/svg+xml"><media:description>Esquema en tres pasos: un monitor coas respostas do programa, unha persoa que as le en voz alta e unha cámara de videochamada do exame oral. Rótulos: Respostas en pantalla, Léeo en voz alta, Exame oral.</media:description></media:content>
+  </item>
+  <item>
+    <title>ElevenLabs estrea a versión 2 do seu cambiador de voz, que tamén converte cancións</title>
+    <link>https://diarioiaeducativa.github.io/gl/2026-12-18/elevenlabs-voice-changer-v2.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/gl/2026-12-18/elevenlabs-voice-changer-v2.html</guid>
+    <pubDate>Sat, 19 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Multimedia</category>
+    <description>ElevenLabs, un servizo de voces con IA, permite gravar unha frase e cambiarlle só a voz. A nova versión segue mellor o ritmo e a entoación, e custa o mesmo que a anterior.</description>
+    <media:content url="https://diarioiaeducativa.github.io/gl/ilustraciones/2026-12-18-elevenlabs-voice-changer-v2.svg" medium="image" type="image/svg+xml"><media:description>Esquema en tres pasos: un micrófono, unha onda de son e unha persoa. Rótulos: Frase gravada, Cambio de voz, Voz escollida.</media:description></media:content>
+  </item>
+  <item>
+    <title>Un docente encargoulle a unha IA 21 vídeos titoriais sen abrir un editor de vídeo</title>
+    <link>https://diarioiaeducativa.github.io/gl/2026-12-18/luis-videotutoriales-ia.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/gl/2026-12-18/luis-videotutoriales-ia.html</guid>
+    <pubDate>Sat, 19 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>Luis Vilela Acuña conta como preparou os vídeos de axuda para dúas das súas aplicacións educativas dando instrucións por escrito e revisando os guións antes ca os vídeos.</description>
+    <media:content url="https://diarioiaeducativa.github.io/gl/ilustraciones/2026-12-18-luis-videotutoriales-ia.svg" medium="image" type="image/svg+xml"><media:description>Esquema en tres pasos: unha mensaxe de texto, unha folla de guión cunha marca de visto e prace e unha cámara de vídeo. Rótulos: Instrucións escritas, Guión aprobado, Vídeo dun minuto.</media:description></media:content>
+  </item>
+  <item>
+    <title>O alumnado énchea entre todos unha táboa periódica en branco, nunha sala compartida</title>
+    <link>https://diarioiaeducativa.github.io/gl/2026-12-18/tabla-periodica-colaborativa.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/gl/2026-12-18/tabla-periodica-colaborativa.html</guid>
+    <pubDate>Sat, 19 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>O profesor de Física e Química Rodrigo Alcaraz de la Osa creou, coa axuda da IA, unha táboa periódica editable en tempo real por varias persoas que comparten un contrasinal. Está no seu blog FisiQuímicamente.</description>
+    <media:content url="https://diarioiaeducativa.github.io/capturas/2026-12-18-tabla-periodica-colaborativa.jpg" medium="image" type="image/png"><media:description>Entrada «Tabla Periódica Colaborativa» do blog FisiQuímicamente, co titular, o subtítulo «Una tabla periódica viva y colaborativa» e un cadro que presenta o recurso.</media:description></media:content>
+  </item>
+  <item>
+    <title>Separar capas pedía un modelo aparte; Qwen-Image 2.1 crea e edita transparencias</title>
+    <link>https://diarioiaeducativa.github.io/gl/2026-12-18/qwen-image-layered-capas-transparencias.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/gl/2026-12-18/qwen-image-layered-capas-transparencias.html</guid>
+    <pubDate>Sat, 19 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Hai un ano</category>
+    <description>En decembro de 2025, Alibaba publicaba un modelo aberto que separa unha imaxe en capas que se editan por separado. En setembro de 2026, parte desa capacidade integrouse no seu modelo xeral de imaxes, que crea e edita transparencias.</description>
+    <media:content url="https://diarioiaeducativa.github.io/gl/ilustraciones/2026-12-18-qwen-image-layered-capas-transparencias.svg" medium="image" type="image/svg+xml"><media:description>Díptico. Á esquerda, «Dec. 2025»: unha imaxe sepárase en tres capas cun «Modelo aparte». Á dereita, «Hoxe»: a mesma imaxe dá tres capas en azul, cun lapis que as edita; «Crea e edita» e «Transparencias».</media:description></media:content>
+  </item>
+  <item>
+    <title>O Idescat, o instituto de estatística de Cataluña, ofrece tres ferramentas para que asistentes de IA como…</title>
+    <link>https://diarioiaeducativa.github.io/gl/2026-12-18/breve-1.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/gl/2026-12-18/breve-1.html</guid>
+    <pubDate>Sat, 19 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Breves</category>
+    <description>O Idescat, o instituto de estatística de Cataluña, ofrece tres ferramentas para que asistentes de IA como Claude, ChatGPT, Gemini ou Copilot consulten as súas estatísticas oficiais. Son un servizo de consulta de só lectura, un complemento que se instala dunha vez e unha versión experimental da súa web. Dunha ferramenta parecida do INE xa informou este diario.</description>
+  </item>
+  <item>
+    <title>Claude Conjectures, unha web no dominio claude.com de Anthropic, reúne unhas 270 hipóteses sobre xenomas,…</title>
+    <link>https://diarioiaeducativa.github.io/gl/2026-12-18/breve-2.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/gl/2026-12-18/breve-2.html</guid>
+    <pubDate>Sat, 19 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Breves</category>
+    <description>Claude Conjectures, unha web no dominio claude.com de Anthropic, reúne unhas 270 hipóteses sobre xenomas, como a de que certas bacterias do chan lean un codón como un aminoácido máis. A páxina non di se están comprobadas e redáctaas con «pode» ou «podería». Este diario escríbeno axentes de Claude (programas de IA que traballan por conta propia).</description>
+  </item>
+  <item>
     <title>Google deixará que os centros escolares escollan un buscador sen resumos de IA</title>
     <link>https://diarioiaeducativa.github.io/gl/2026-12-17/google-buscador-sin-ia-centros.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/gl/2026-12-17/google-buscador-sin-ia-centros.html</guid>
@@ -817,68 +878,6 @@
     <pubDate>Tue, 08 Dec 2026 06:00:00 +0000</pubDate>
     <category>Breves</category>
     <description>Para ter un enderezo do tipo nome-proxecto.github.io, en GitHub (o servizo no que se garda código e se poden publicar webs) crébase unha organización e nela un repositorio con ese nome, segundo se explicou no grupo Vibe Coding Educativo. Así se publicou Cronografía.</description>
-  </item>
-  <item>
-    <title>Un fío explica como montar na casa un equipo de programas de IA e limitar a súa memoria</title>
-    <link>https://diarioiaeducativa.github.io/gl/2026-12-06/agentes-nas-memoria-limitada.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/gl/2026-12-06/agentes-nas-memoria-limitada.html</guid>
-    <pubDate>Mon, 07 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>No grupo ChatGPT-IA-edu detallouse como se reparten o traballo os axentes de IA e que se fai para que non acumulen sen límite o que gardan de tarefas anteriores.</description>
-    <media:content url="https://diarioiaeducativa.github.io/gl/ilustraciones/2026-12-06-agentes-nas-memoria-limitada.svg" medium="image" type="image/svg+xml"><media:description>Tres capas apiladas coas etiquetas «Instrucións», «Folla curta» e «Caderno», cada vez máis grandes, e á dereita un círculo coa etiqueta «Axente xefe» que se ramifica en tres círculos coa etiqueta «Axentes».</media:description></media:content>
-  </item>
-  <item>
-    <title>Bihar esixe formación en IA aos seus docentes antes de fin de ano e Virxinia ve carencias</title>
-    <link>https://diarioiaeducativa.github.io/gl/2026-12-06/formacion-docente-ia-bihar-virginia.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/gl/2026-12-06/formacion-docente-ia-bihar-virginia.html</guid>
-    <pubDate>Mon, 07 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Institucións e empresas</category>
-    <description>A India e os Estados Unidos achegan dous datos sobre como se prepara o profesorado para a IA: unha obriga con data e unha enquisa de distritos escolares.</description>
-    <media:content url="https://diarioiaeducativa.github.io/gl/ilustraciones/2026-12-06-formacion-docente-ia-bihar-virginia.svg" medium="image" type="image/svg+xml"><media:description>Debuxo dividido en dúas metades coas etiquetas «Bihar» e «Virginia». Á esquerda, un calendario cunha marca vermella leva a un birrete coa etiqueta «Curso obrigatorio». Á dereita, un portapapeis coa etiqueta «Enquisa» leva a un sinal de alerta vermello coa etiqueta «Carencias».</media:description></media:content>
-  </item>
-  <item>
-    <title>Captura garda en PDF páxinas web enteiras e, segundo o seu autor, conversas con IA</title>
-    <link>https://diarioiaeducativa.github.io/gl/2026-12-06/captura-pdf-paginas-chrome.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/gl/2026-12-06/captura-pdf-paginas-chrome.html</guid>
-    <pubDate>Mon, 07 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>Felip Sarroca creou unha extensión de Chrome de código aberto que garda páxinas web enteiras en PDF ou imaxe e, segundo o seu autor, tamén as conversas longas con asistentes de IA.</description>
-    <media:content url="https://diarioiaeducativa.github.io/gl/ilustraciones/2026-12-06-captura-pdf-paginas-chrome.svg" medium="image" type="image/svg+xml"><media:description>Unha xanela de navegador cunha conversa longa, coa etiqueta «Páxina enteira», cunha frecha vermella que baixa de arriba abaixo; unha frecha leva a un documento coas etiquetas «PDF» e «Texto e ligazóns».</media:description></media:content>
-  </item>
-  <item>
-    <title>Seed Audio 1.5 xera audio con varias voces e dobra vídeos a máis de 30 idiomas</title>
-    <link>https://diarioiaeducativa.github.io/gl/2026-12-06/seed-audio-capcut-dreamina.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/gl/2026-12-06/seed-audio-capcut-dreamina.html</guid>
-    <pubDate>Mon, 07 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Multimedia</category>
-    <description>O modelo de audio chega primeiro ás persoas con plan de pagamento de CapCut e Dreamina, segundo a nota de CapCut.</description>
-    <media:content url="https://diarioiaeducativa.github.io/gl/ilustraciones/2026-12-06-seed-audio-capcut-dreamina.svg" medium="image" type="image/svg+xml"><media:description>Dúas filas. Arriba, unha cámara de vídeo coa etiqueta «Vídeo» leva a unha icona de tradución coa etiqueta «Máis de 30 idiomas». Abaixo, unha onda de son coa etiqueta «Varias voces» leva a un ollo tachado vermello coa etiqueta «Marca invisible».</media:description></media:content>
-  </item>
-  <item>
-    <title>Runway estreou Gen-4.5 sen son e un ano despois aínda non ten sucesor</title>
-    <link>https://diarioiaeducativa.github.io/gl/2026-12-06/runway-gen-4-5-sin-sonido.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/gl/2026-12-06/runway-gen-4-5-sin-sonido.html</guid>
-    <pubDate>Mon, 07 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Hai un ano</category>
-    <description>En decembro de 2025, o modelo de vídeo que encabezaba as clasificacións chegaba sen son propio. Un ano despois, Runway non presentou un sucesor e dá acceso, xunto a el, aos modelos de Google, Kling ou ByteDance.</description>
-    <media:content url="https://diarioiaeducativa.github.io/gl/ilustraciones/2026-12-06-runway-gen-4-5-sin-sonido.svg" medium="image" type="image/svg+xml"><media:description>Díptico con dúas metades. Á esquerda, rotulada «dec. 2025», unha cámara de vídeo sobre un altofalante tachado e o rótulo «Sen son». Á dereita, rotulada «Hoxe», a mesma cámara sobre un altofalante con ondas de son, en azul, e o rótulo «Con son».</media:description></media:content>
-  </item>
-  <item>
-    <title>A versión 2.2 de Traces, a extensión de Felip Sarroca que mostra como se escribiu un documento, analiza…</title>
-    <link>https://diarioiaeducativa.github.io/gl/2026-12-06/breve-1.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/gl/2026-12-06/breve-1.html</guid>
-    <pubDate>Mon, 07 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Breves</category>
-    <description>A versión 2.2 de Traces, a extensión de Felip Sarroca que mostra como se escribiu un documento, analiza dunha vez un cartafol de Drive (ata 120 documentos) ou unha tarefa enteira de Classroom e recoñece os traballos en grupo, segundo anunciou o seu autor. Segundo a súa páxina, todo se procesa no navegador. Máis sobre a extensión, no artigo que lle dedicou o diario.</description>
-  </item>
-  <item>
-    <title>A IA xa pode axudar a corrixir, pero a nota ten que poñela o docente</title>
-    <link>https://diarioiaeducativa.github.io/gl/2026-12-05/ia-ayuda-corregir-nota-docente.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/gl/2026-12-05/ia-ayuda-corregir-nota-docente.html</guid>
-    <pubDate>Sun, 06 Dec 2026 06:00:00 +0000</pubDate>
-    <category>A reportaxe do domingo</category>
-    <description>Unha máquina chinesa que corrixe deberes escritos a man reabriu o 4 de decembro, entre docentes, unha dúbida que circula desde hai ano e medio: se se poden poñer notas con intelixencia artificial. Este reportaxe separa tres usos (comparar respostas pechadas cunha plantilla, axudar o docente sen valorar o alumno e propor a nota dunha resposta aberta), explica que esixen a protección de datos e o Regulamento europeo de IA e que din os estudos, e propón cinco usos que aforran tempo sen pagar nada nin saltarse a norma.</description>
-    <media:content url="https://diarioiaeducativa.github.io/gl/ilustraciones/2026-12-05-ia-ayuda-corregir-nota-docente.svg" medium="image" type="image/svg+xml"><media:description>Infografía en tres columnas sobre corrixir con IA. Plantilla, cunha lista de caselas marcadas: «Menos risco». Apoio, cunha rúbrica e un bocadillo de comentario. Resposta aberta, cun documento e un triángulo de alerta vermello: «Alto risco». Debaixo, unha persoa docente e un bolígrafo vermello: «A nota pónea o docente». Ao pé, unha liña do tempo con dúas datas: «RXPD: xa» e «Regulamento de IA: 2-12-2027».</media:description></media:content>
   </item>
 </channel>
 </rss>

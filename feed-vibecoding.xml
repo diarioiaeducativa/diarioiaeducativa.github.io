@@ -9,6 +9,24 @@
   <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Diario de IA Educativa · Vibe coding</title><link>https://diarioiaeducativa.github.io/</link></image>
   <item>
+    <title>Un docente encargó a una IA 21 vídeos tutoriales sin abrir un editor de vídeo</title>
+    <link>https://diarioiaeducativa.github.io/2026-12-18/luis-videotutoriales-ia.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-18/luis-videotutoriales-ia.html</guid>
+    <pubDate>Sat, 19 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>Luis Vilela Acuña cuenta cómo preparó los vídeos de ayuda para dos de sus aplicaciones educativas dando instrucciones por escrito y revisando los guiones antes que los vídeos.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-12-18-luis-videotutoriales-ia.svg" medium="image" type="image/svg+xml"><media:description>Esquema en tres pasos: un mensaje de texto, una hoja de guion con una marca de visto bueno y una cámara de vídeo. Rótulos: Instrucciones escritas, Guion aprobado, Vídeo de un minuto.</media:description></media:content>
+  </item>
+  <item>
+    <title>El alumnado rellena entre todos una tabla periódica en blanco, en una sala compartida</title>
+    <link>https://diarioiaeducativa.github.io/2026-12-18/tabla-periodica-colaborativa.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-18/tabla-periodica-colaborativa.html</guid>
+    <pubDate>Sat, 19 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>El profesor de Física y Química Rodrigo Alcaraz de la Osa creó, con ayuda de la IA, una tabla periódica editable en tiempo real por varias personas que comparten una contraseña. Está en su blog FisiQuímicamente.</description>
+    <media:content url="https://diarioiaeducativa.github.io/capturas/2026-12-18-tabla-periodica-colaborativa.jpg" medium="image" type="image/png"><media:description>Entrada «Tabla Periódica Colaborativa» del blog FisiQuímicamente, con el titular, el subtítulo «Una tabla periódica viva y colaborativa» y un recuadro que presenta el recurso.</media:description></media:content>
+  </item>
+  <item>
     <title>El INTEF ofrece un microcurso en línea para iniciarse en crear aplicaciones con IA</title>
     <link>https://diarioiaeducativa.github.io/2026-12-17/intef-microcurso-vibe-coding.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-17/intef-microcurso-vibe-coding.html</guid>
@@ -438,24 +456,6 @@
     <category>Vibe coding</category>
     <description>El catálogo de comprensión lectora permite elegir lecturas que comparten un mismo mundo y versiones del mismo texto con distinto nivel. Su autor pide ayuda para traducirlo al gallego, al euskera y al aranés.</description>
     <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-11-20-trama-universos-variantes.svg" medium="image" type="image/svg+xml"><media:description>A la izquierda, tres libros abiertos dentro de un círculo punteado, «Universo»; a la derecha, tres hojas apiladas con líneas de texto de distinta longitud, «Variantes».</media:description></media:content>
-  </item>
-  <item>
-    <title>Google AI Studio crea aplicaciones Android completas a partir de una descripción</title>
-    <link>https://diarioiaeducativa.github.io/2026-11-19/ai-studio-apps-android.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-11-19/ai-studio-apps-android.html</guid>
-    <pubDate>Fri, 20 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>Genera aplicaciones en Kotlin con inicio de sesión y base de datos, las prueba en un emulador del navegador y permite instalarlas desde la biblioteca personal de Google Play.</description>
-    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-11-19-ai-studio-apps-android.svg" medium="image" type="image/svg+xml"><media:description>Un globo de diálogo rotulado «Descripción» lleva, con una flecha, a una ventana de navegador con un móvil dentro, rotulada «Emulador», y de ahí, con otra flecha, a un recuadro con el símbolo de reproducir, rotulado «Google Play».</media:description></media:content>
-  </item>
-  <item>
-    <title>Un docente mide el uso de sus aplicaciones con Umami, unas estadísticas sin cookies</title>
-    <link>https://diarioiaeducativa.github.io/2026-11-18/umami-analitica-privacidad.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-11-18/umami-analitica-privacidad.html</guid>
-    <pubDate>Thu, 19 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>Esta herramienta permite saber qué funciones usa el alumnado sin recoger nombres ni correos.</description>
-    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-11-18-umami-analitica-privacidad.svg" medium="image" type="image/svg+xml"><media:description>Esquema: una ventana de aplicación con un puntero que hace clic envía su uso a un panel con un ojo tachado; al lado, una galleta tachada en rojo y una bandera. Rótulos: Aplicación, Umami, Sin cookies, Aviso de error.</media:description></media:content>
   </item>
 </channel>
 </rss>

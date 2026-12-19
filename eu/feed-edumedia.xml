@@ -9,6 +9,24 @@
   <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Hezkuntzako AA Egunkaria · EduMedia-IAG</title><link>https://diarioiaeducativa.github.io/eu/</link></image>
   <item>
+    <title>ElevenLabsek ahots-aldatzailearen 2. bertsioa aurkeztu du, abestiak ere bihurtzen dituena</title>
+    <link>https://diarioiaeducativa.github.io/eu/2026-12-18/elevenlabs-voice-changer-v2.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/eu/2026-12-18/elevenlabs-voice-changer-v2.html</guid>
+    <pubDate>Sat, 19 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Multimedia</category>
+    <description>ElevenLabsek, AA bidezko ahots-zerbitzu batek, esaldi bat grabatzeko eta ahotsa bakarrik aldatzeko aukera ematen du. Bertsio berriak erritmoa eta intonazioa hobeto jarraitzen ditu, eta aurrekoak adina balio du.</description>
+    <media:content url="https://diarioiaeducativa.github.io/eu/ilustraciones/2026-12-18-elevenlabs-voice-changer-v2.svg" medium="image" type="image/svg+xml"><media:description>Hiru urratsetako eskema: mikrofono bat, soinu-uhin bat eta pertsona bat. Etiketak: «Grabatutako esaldia», «Ahots-aldaketa», «Aukeratutako ahotsa».</media:description></media:content>
+  </item>
+  <item>
+    <title>Geruzak bereizteko eredu bereizi bat behar zen; Qwen-Image 2.1-ek gardentasunak sortu eta editatzen ditu</title>
+    <link>https://diarioiaeducativa.github.io/eu/2026-12-18/qwen-image-layered-capas-transparencias.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/eu/2026-12-18/qwen-image-layered-capas-transparencias.html</guid>
+    <pubDate>Sat, 19 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Duela urtebete</category>
+    <description>2025eko abenduan, Alibabak irudi bat bereizita edita daitezkeen geruzatan banatzen duen eredu ireki bat argitaratu zuen. 2026ko irailean, gaitasun horren zati bat irudiak sortzeko eredu orokorrean txertatu zen, eta horrek gardentasunak sortu eta editatzen ditu.</description>
+    <media:content url="https://diarioiaeducativa.github.io/eu/ilustraciones/2026-12-18-qwen-image-layered-capas-transparencias.svg" medium="image" type="image/svg+xml"><media:description>Diptikoa. Ezkerrean, «2025 abe.»: irudi bat hiru geruzatan banatzen da, «Eredu bereizi» baten bidez. Eskuinean, «Gaur»: irudi berak hiru geruza ematen ditu urdinez, editatzen dituen arkatz batekin; «Sortu eta editatu» eta «Gardentasunak».</media:description></media:content>
+  </item>
+  <item>
     <title>Googlek Gemini Live 1 eta Duplex 1 aurkeztu ditu, denbora errealeko bi ahots-eredu</title>
     <link>https://diarioiaeducativa.github.io/eu/2026-12-17/gemini-live-duplex.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/eu/2026-12-17/gemini-live-duplex.html</guid>
@@ -429,24 +447,6 @@
     <pubDate>Mon, 16 Nov 2026 06:00:00 +0000</pubDate>
     <category>Laburrak</category>
     <description>Financial Times-ek dioenez, Deseret News-ek jasoa, Spotifyk 2027 hasierarako ordainpeko gehigarri bat prestatzen du AAz remixak eta bertsioak sortzeko (hilean 4-5 dolar, informazio horren arabera), Universal, Merlin eta Believe-rekin akordioak eginda. Spotifyk ez du data ez prezioa baieztatu; abuztuan jada iragarri zuen proiektua Universal eta Merlin-ekin.</description>
-  </item>
-  <item>
-    <title>Whartonek Primer argitaratu du, elkarrizketa bat simulazio bihurtzen duen sistema irekia</title>
-    <link>https://diarioiaeducativa.github.io/eu/2026-11-13/primer-wharton.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/eu/2026-11-13/primer-wharton.html</guid>
-    <pubDate>Sat, 14 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Tresnak</category>
-    <description>Wharton Generative AI Labsek kode irekiko prototipo bat eskaintzen du: agente-talde batek irakaslea elkarrizketatzen du eta ikasleentzako simulazio bat eraikitzen du. Egileek ohartarazten dute ez dela ikasgelan ebaluatu.</description>
-    <media:content url="https://diarioiaeducativa.github.io/eu/ilustraciones/2026-11-13-primer-wharton.svg" medium="image" type="image/svg+xml"><media:description>Bi laukitan egindako eskema: ezkerrean, «Irakaslea» errotuluko irakasle batek bere elkarrizketa ematen du eta onartuta dagoela dioen marka duen dokumentu bat jasotzen du, «Diseinua» errotulukoa; eskuinean, «Ikaslea» errotuluko ikasle batek pertsonaia batekin hitz egiten du, «Pertsonaia» errotulukoarekin; behean, «Txostena» errotuluko gezi gorri batek simulaziotik irakaslearengana itzultzen da.</media:description></media:content>
-  </item>
-  <item>
-    <title>ElevenLabsen Scribe v3-k, enpresaren arabera, % 35 murrizten ditu akatsak gaztelaniaz</title>
-    <link>https://diarioiaeducativa.github.io/eu/2026-11-13/elevenlabs-scribe-v3.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/eu/2026-11-13/elevenlabs-scribe-v3.html</guid>
-    <pubDate>Sat, 14 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Multimedia</category>
-    <description>ElevenLabsen ahotsetik testurako eredu berriek Scribe v2-k baino hitz-akats gutxiago egiten dituzte. Zifrak enpresarenak dira.</description>
-    <media:content url="https://diarioiaeducativa.github.io/eu/ilustraciones/2026-11-13-elevenlabs-scribe-v3.svg" medium="image" type="image/svg+xml"><media:description>Ezkerrean, «Ahotsa» errotuluko soinu-uhin bat «Testua» errotuluko lerroz betetako orri bihurtzen da; eskuinean, «Scribe v2» eta «Scribe v3» errotuluko bi zutabe, bigarrena baxuagoa, behera doan gezi gorri batekin eta «−% 35» errotuluarekin.</media:description></media:content>
   </item>
 </channel>
 </rss>

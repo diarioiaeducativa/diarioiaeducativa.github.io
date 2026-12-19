@@ -1,31 +1,31 @@
 {
- "numero": 47,
- "sale": "2026-12-18",
+ "numero": 48,
+ "sale": "2026-12-19",
  "idiomas": {
   "es": {
    "url": "https://diarioiaeducativa.github.io/",
    "titulo": "Diario de IA Educativa",
-   "titular": "Google dejará que los centros escolares elijan un buscador sin resúmenes de IA"
+   "titular": "Un ingeniero dice que un programa de IA le sacó un título universitario en línea"
   },
   "ca": {
    "url": "https://diarioiaeducativa.github.io/ca/",
    "titulo": "Diari d'IA Educativa",
-   "titular": "Google deixarà que els centres escolars triïn un cercador sense resums d'IA"
+   "titular": "Un enginyer diu que un programa d'IA li va treure un títol universitari en línia"
   },
   "gl": {
    "url": "https://diarioiaeducativa.github.io/gl/",
    "titulo": "Diario de IA Educativa",
-   "titular": "Google deixará que os centros escolares escollan un buscador sen resumos de IA"
+   "titular": "Un enxeñeiro di que un programa de IA lle sacou un título universitario en liña"
   },
   "eu": {
    "url": "https://diarioiaeducativa.github.io/eu/",
    "titulo": "Hezkuntzako AA Egunkaria",
-   "titular": "Googlek utziko die ikastetxeei AAren laburpenik gabeko bilatzailea aukeratzen"
+   "titular": "Ingeniari batek dio AA programa batek lineako unibertsitate-titulua ateraziola"
   },
   "en": {
    "url": "https://diarioiaeducativa.github.io/en/",
    "titulo": "Educational AI Daily",
-   "titular": "Google will let schools choose a search engine without AI summaries"
+   "titular": "An engineer says an AI program got him an online university degree"
   }
  }
 }
