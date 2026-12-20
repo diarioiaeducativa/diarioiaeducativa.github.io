@@ -9,6 +9,85 @@
   <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Diari d&#x27;IA Educativa</title><link>https://diarioiaeducativa.github.io/ca/</link></image>
   <item>
+    <title>Amb els agents, crear aplicacions va ser més fàcil, però més car i de més responsabilitat</title>
+    <link>https://diarioiaeducativa.github.io/ca/2026-12-19/balance-2026-vibe-coding-educativo.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-19/balance-2026-vibe-coding-educativo.html</guid>
+    <pubDate>Sun, 20 Dec 2026 06:00:00 +0000</pubDate>
+    <category>El reportatge del diumenge</category>
+    <description>Vibe Coding Educativo, el grup de Telegram de docents que creen aplicacions educatives amb l&#x27;ajuda de la intel·ligència artificial, va començar el 2026 copiant codi del xat i acaba l&#x27;any encarregant la feina a agents que actuen sols a l&#x27;ordinador. Pel camí han aparegut les preguntes que es fa la persona que publica programari per a una aula: on van les dades de l&#x27;alumnat, si l&#x27;aplicació és segura, amb quina llicència es comparteix i quant costa tot això.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-12-19-balance-2026-vibe-coding-educativo.svg" medium="image" type="image/svg+xml"><media:description>Camí d&#x27;esquerra a dreta: una bafarada de xat amb codi, «Gener: copiar del xat»; un terminal, «Octubre: l&#x27;agent treballa»; i una porta, «Publicar». Sota la porta, tres senyals: una silueta d&#x27;alumne amb un cadenat, «On van les dades?»; un escut amb una marca de verificació, «És segura?»; i una balança, «Amb quina llicència?». A la dreta, una guardiola amb una fletxa vermella cap avall, «El que és gratuït s&#x27;encongeix».</media:description></media:content>
+  </item>
+  <item>
+    <title>Nova York dona 90 minuts de formació en IA a l&#x27;alumnat i un estudi dubta que bastin</title>
+    <link>https://diarioiaeducativa.github.io/ca/2026-12-19/nueva-york-90-minutos-60-horas.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-19/nueva-york-90-minutos-60-horas.html</guid>
+    <pubDate>Sun, 20 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Debats</category>
+    <description>Els instituts públics de Nova York han començat la primera de dues sessions obligatòries sobre IA. Un estudi sobre docents que van rebre 60 hores de formació assenyala que, tot i això, una part del seu alumnat no confia a saber valorar si una eina és segura.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-12-19-nueva-york-90-minutos-60-horas.svg" medium="image" type="image/svg+xml"><media:description>Un rellotge petit amb el rètol «90 min alumnat», una balança amb el rètol «N&#x27;hi ha prou?» i un rellotge gran amb el rètol «60 h professorat».</media:description></media:content>
+  </item>
+  <item>
+    <title>Google presenta Gemini Helium, un model pensat per donar respostes ràpides</title>
+    <link>https://diarioiaeducativa.github.io/ca/2026-12-19/gemini-helium.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-19/gemini-helium.html</guid>
+    <pubDate>Sun, 20 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Eines</category>
+    <description>El 18 de desembre Google va presentar Gemini Helium, un model pensat per a tasques de molt volum i respostes ràpides. Al pla gratuït de l&#x27;aplicació de Gemini només s&#x27;usa si el selector automàtic de model l&#x27;tria per a la consulta.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-12-19-gemini-helium.svg" medium="image" type="image/svg+xml"><media:description>Un llamp amb el rètol «Model ràpid», una llista de comprovació amb el rètol «Selector automàtic» i un mòbil amb el rètol «App de Gemini», units per fletxes.</media:description></media:content>
+  </item>
+  <item>
+    <title>OpenAI estrena GPT-Live-1.2, una veu de ChatGPT que usa la càmera mentre parla</title>
+    <link>https://diarioiaeducativa.github.io/ca/2026-12-19/gpt-live-1-2-video.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-19/gpt-live-1-2-video.html</guid>
+    <pubDate>Sun, 20 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Multimèdia</category>
+    <description>El nou sistema de veu de ChatGPT escolta, parla i mira alhora la càmera o la pantalla del mòbil. És la veu per defecte als plans Plus, Pro, Business i Enterprise; els plans Free i Go reben una versió diferent.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-12-19-gpt-live-1-2-video.svg" medium="image" type="image/svg+xml"><media:description>Un micròfon amb el rètol «Escolta», una càmera amb el rètol «Mira la càmera» i una bafarada de conversa amb el rètol «Respon parlant».</media:description></media:content>
+  </item>
+  <item>
+    <title>Un docent crea amb IA activitats en català per a l&#x27;aula i comparteix les instruccions</title>
+    <link>https://diarioiaeducativa.github.io/ca/2026-12-19/painous-actividades-html.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-19/painous-actividades-html.html</guid>
+    <pubDate>Sun, 20 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>Josep Painous ha publicat activitats interactives de matemàtiques i llengua, fetes amb Gemini Notebook i DeepSeek, i les instruccions que va donar a la IA per a dues d&#x27;elles, perquè altres docents les adaptin.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-12-19-painous-actividades-html.svg" medium="image" type="image/svg+xml"><media:description>Un document amb el rètol «Instruccions», un símbol de codi amb el rètol «Activitat web» i un llapis amb el rètol «Altres l&#x27;adapten», units per fletxes.</media:description></media:content>
+  </item>
+  <item>
+    <title>Una universitat neerlandesa demana decidir què ha de saber fer l&#x27;alumnat sense IA</title>
+    <link>https://diarioiaeducativa.github.io/ca/2026-12-19/radboud-sin-ia.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-19/radboud-sin-ia.html</guid>
+    <pubDate>Sun, 20 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Institucions i empreses</category>
+    <description>La Universitat de Radboud demana al seu professorat fixar què ha de demostrar l&#x27;alumnat sense IA i redissenyar les proves que ja no ho comproven.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-12-19-radboud-sin-ia.svg" medium="image" type="image/svg+xml"><media:description>Una llista de comprovació amb el rètol «Què mesurar», una balança amb el rètol «Si es permet la IA» i un micròfon amb el rètol «Examen oral», units per fletxes.</media:description></media:content>
+  </item>
+  <item>
+    <title>Faltaven normes d&#x27;IA als instituts; el 2026, gairebé dos terços de sistemes la tracten</title>
+    <link>https://diarioiaeducativa.github.io/ca/2026-12-19/normas-ia-institutos-europa-jrc-eurydice.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-19/normas-ia-institutos-europa-jrc-eurydice.html</guid>
+    <pubDate>Sun, 20 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Fa un any</category>
+    <description>Al desembre de 2025, un estudi europeu sobre els pioners de la IA als instituts de cinc països recollia que les normes mancaven o estaven per escriure. Al setembre de 2026, la Comissió Europea va constatar que gairebé dos terços dels sistemes educatius ja tracten la IA, tot i que l&#x27;aplicació encara és incipient.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-12-19-normas-ia-institutos-europa-jrc-eurydice.svg" medium="image" type="image/svg+xml"><media:description>Díptic. A l&#x27;esquerra, «Des. 2025»: un institut i un full en blanc, amb el rètol «Sense normes». A la dreta, «Avui»: el mateix institut i el full ja escrit, en blau, amb el rètol «Gairebé dos terços».</media:description></media:content>
+  </item>
+  <item>
+    <title>La Universitat de Salamanca va celebrar el 18 de desembre la segona edició de la seva Trobada de Bones…</title>
+    <link>https://diarioiaeducativa.github.io/ca/2026-12-19/breve-1.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-19/breve-1.html</guid>
+    <pubDate>Sun, 20 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Breus</category>
+    <description>La Universitat de Salamanca va celebrar el 18 de desembre la segona edició de la seva Trobada de Bones Pràctiques Docents amb Intel·ligència Artificial. Va reunir uns 220 docents i va presentar 54 experiències; la tercera edició s&#x27;avança al novembre del 2027.</description>
+  </item>
+  <item>
+    <title>Codex CLI 0.179.0, publicada el 17 de desembre, és una versió de l&#x27;assistent de programació d&#x27;OpenAI per…</title>
+    <link>https://diarioiaeducativa.github.io/ca/2026-12-19/breve-2.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-19/breve-2.html</guid>
+    <pubDate>Sun, 20 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Breus</category>
+    <description>Codex CLI 0.179.0, publicada el 17 de desembre, és una versió de l&#x27;assistent de programació d&#x27;OpenAI per al terminal (la finestra d&#x27;ordres). Entre les seves correccions, dues afecten l&#x27;entorn aïllat on s&#x27;executen les ordres: reintentar-ne una fora d&#x27;aquest entorn demana ara un permís a part i els límits de només lectura, que impedeixen modificar arxius, es mantenen també en passar per enllaços simbòlics (accessos directes a altres arxius o carpetes). Afegeix a més petites millores de comoditat.</description>
+  </item>
+  <item>
     <title>Un enginyer diu que un programa d&#x27;IA li va treure un títol universitari en línia</title>
     <link>https://diarioiaeducativa.github.io/ca/2026-12-18/walz-agente-titulo-universitario.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-18/walz-agente-titulo-universitario.html</guid>
@@ -801,83 +880,6 @@
     <pubDate>Wed, 09 Dec 2026 06:00:00 +0000</pubDate>
     <category>Breus</category>
     <description>Suno, un servei que crea cançons amb IA, va publicar el 7 de desembre els seus principis sobre música i creativitat humana: una insígnia opcional d&#x27;autoria humana i «Liner Notes», enllaços privats que mostren quant d&#x27;esforç humà hi ha en una cançó, per a les properes setmanes. Diu estar d&#x27;acord amb l&#x27;esperit de la decisió de YouTube de no pagar per la música feta íntegrament amb IA, i defensa que cobrar depengui de l&#x27;esforç i la intenció humans, no només de les eines.</description>
-  </item>
-  <item>
-    <title>Un moderador del fòrum LessWrong va passar per Pangram, un detector de textos generats amb IA, 1.226…</title>
-    <link>https://diarioiaeducativa.github.io/ca/2026-12-08/breve-2.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-08/breve-2.html</guid>
-    <pubDate>Wed, 09 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Breus</category>
-    <description>Un moderador del fòrum LessWrong va passar per Pangram, un detector de textos generats amb IA, 1.226 fragments de textos humans anteriors al 2020 i cap no va sortir marcat com a IA. Adverteix que les traduccions automàtiques sí que es marquen, perquè molts serveis ja fan servir models de llenguatge; sobre els detectors, el diari va recollir abans la «cacera de bruixes».</description>
-  </item>
-  <item>
-    <title>L&#x27;Institut de Seguretat de la IA del Regne Unit resumeix dos anys de recerca: en un experiment de 2025,…</title>
-    <link>https://diarioiaeducativa.github.io/ca/2026-12-08/breve-3.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-08/breve-3.html</guid>
-    <pubDate>Wed, 09 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Breus</category>
-    <description>L&#x27;Institut de Seguretat de la IA del Regne Unit resumeix dos anys de recerca: en un experiment de 2025, una conversa d&#x27;uns deu minuts amb una IA va moure, de mitjana, 9,4 punts sobre 100 les actituds declarades de 42.300 adults britànics sobre temes polítics. Són proves controlades amb participants, que mostren el que la IA pot fer, no el que passa de manera habitual.</description>
-  </item>
-  <item>
-    <title>Felip Sarroca va explicar al grup Vibe Coding Educativo que ha renovat el seu mapa Els viatges de Colom,…</title>
-    <link>https://diarioiaeducativa.github.io/ca/2026-12-08/breve-4.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-08/breve-4.html</guid>
-    <pubDate>Wed, 09 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Breus</category>
-    <description>Felip Sarroca va explicar al grup Vibe Coding Educativo que ha renovat el seu mapa Els viatges de Colom, l&#x27;únic dels seus recursos d&#x27;història que li faltava per millorar.</description>
-  </item>
-  <item>
-    <title>Cronografía crea línies de temps amb zoom, a mà o amb una IA, i no demana compte</title>
-    <link>https://diarioiaeducativa.github.io/ca/2026-12-07/cronografia-lineas-tiempo.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-07/cronografia-lineas-tiempo.html</guid>
-    <pubDate>Tue, 08 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>Juan José de Haro ha creat una aplicació web lliure per fer línies de temps i compartir-les sense desar-les en cap servidor. Serveix per a història, ciències o qualsevol tema amb dates.</description>
-    <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-12-07-cronografia-lineas-tiempo.svg" medium="image" type="image/svg+xml"><media:description>Un enllaç i un paquet zip, amb el rètol «Enllaç o zip», al costat d&#x27;un eix de temps que una lupa amplia; de la lupa surten tres vistes de la línia: «Eix amb zoom», «Fet a fet» i «Llista per eres».</media:description></media:content>
-  </item>
-  <item>
-    <title>Memoria expandida passa a ser una web perquè diversos agents d&#x27;IA comparteixin el que han après</title>
-    <link>https://diarioiaeducativa.github.io/ca/2026-12-07/memoria-expandida-web.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-07/memoria-expandida-web.html</guid>
-    <pubDate>Tue, 08 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Eines</category>
-    <description>Juan José de Haro ha reunit el seu sistema de memòria compartida per a agents d&#x27;IA en una web, que substitueix el seu article anterior. Una correcció feta a un agent també serveix als altres.</description>
-    <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-12-07-memoria-expandida-web.svg" medium="image" type="image/svg+xml"><media:description>Un agent amb terminal envia una fletxa vermella, «Correcció», a una pila de capes amb el rètol «Memòria compartida»; d&#x27;ella surten fletxes blaves cap a dos agents més, amb el rètol «Altres agents». Un altre rètol diu «Agent».</media:description></media:content>
-  </item>
-  <item>
-    <title>Un mapa interactiu en català recorre els quatre viatges de Colom amb una línia del temps</title>
-    <link>https://diarioiaeducativa.github.io/ca/2026-12-07/los-viajes-de-colon.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-07/los-viajes-de-colon.html</guid>
-    <pubDate>Tue, 08 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>«Els viatges de Colom», de Felip Sarroca, permet triar una de les quatre expedicions atlàntiques i seguir-la en un mapa, segons la fitxa, amb pestanyes sobre el seu objectiu, els seus vaixells, els seus problemes i els seus resultats.</description>
-    <media:content url="https://diarioiaeducativa.github.io/capturas/2026-12-07-los-viajes-de-colon.jpg" medium="image" type="image/png"><media:description>Pantalla d&#x27;inici sobre un fons de mapa antic amb quatre targetes, una per cada viatge de Colom: descobriment atlàntic, colonització i fortaleses, Sud-amèrica revelada i declivi a Centreamèrica.</media:description></media:content>
-  </item>
-  <item>
-    <title>Krea Enhancer amplia imatges de poca resolució amb una versió gratuïta limitada</title>
-    <link>https://diarioiaeducativa.github.io/ca/2026-12-07/krea-enhancer-mejorar-resolucion.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-07/krea-enhancer-mejorar-resolucion.html</guid>
-    <pubDate>Tue, 08 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Multimèdia</category>
-    <description>Les imatges creades amb IA solen sortir amb poca resolució per imprimir-les o projectar-les. Krea ofereix una eina que les amplia i hi afegeix detall.</description>
-    <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-12-07-krea-enhancer-mejorar-resolucion.svg" medium="image" type="image/svg+xml"><media:description>Una imatge petita i pixelada, amb el rètol «Poca resolució», passa per una lupa amb espurnes, amb el rètol «Enhancer», i surt com la mateixa escena de sol i muntanya, més gran i nítida, amb una regla i el rètol «Més mida i detall».</media:description></media:content>
-  </item>
-  <item>
-    <title>NotebookLM estrenava fonts de Word; un any després admet CSV i llibres electrònics</title>
-    <link>https://diarioiaeducativa.github.io/ca/2026-12-07/notebooklm-word-csv-formatos-fuentes.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-07/notebooklm-word-csv-formatos-fuentes.html</guid>
-    <pubDate>Tue, 08 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Fa un any</category>
-    <description>Al desembre de 2025 se celebrava que NotebookLM acceptés documents de Word, i el seu equip posava les taules en CSV com el següent format de la llista. Un any després, l&#x27;eina es diu Gemini Notebook i admet CSV i llibres electrònics en EPUB.</description>
-    <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-12-07-notebooklm-word-csv-formatos-fuentes.svg" medium="image" type="image/svg+xml"><media:description>Díptic. A l&#x27;esquerra, «Des. 2025»: un quadern amb un document «Word» i, al costat, un document de taula dibuixat amb línia discontínua, encara sense arribar. A la dreta, «Avui»: el mateix quadern amb el document de Word i, en blau, dues fonts noves: «CSV» i «EPUB».</media:description></media:content>
-  </item>
-  <item>
-    <title>Per tenir una adreça del tipus nom-projecte.github.io, a GitHub (el servei on es desa codi i es poden…</title>
-    <link>https://diarioiaeducativa.github.io/ca/2026-12-07/breve-1.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-07/breve-1.html</guid>
-    <pubDate>Tue, 08 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Breus</category>
-    <description>Per tenir una adreça del tipus nom-projecte.github.io, a GitHub (el servei on es desa codi i es poden publicar webs) es crea una organització i, dins seu, un repositori amb aquest nom, segons es va explicar al grup Vibe Coding Educativo. Així es va publicar Cronografía.</description>
   </item>
 </channel>
 </rss>

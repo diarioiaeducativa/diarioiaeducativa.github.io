@@ -9,6 +9,32 @@
   <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Diario de IA Educativa · Vibe Coding Educativo</title><link>https://diarioiaeducativa.github.io/</link></image>
   <item>
+    <title>Con los agentes, crear aplicaciones fue más fácil, pero más caro y de más responsabilidad</title>
+    <link>https://diarioiaeducativa.github.io/2026-12-19/balance-2026-vibe-coding-educativo.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-19/balance-2026-vibe-coding-educativo.html</guid>
+    <pubDate>Sun, 20 Dec 2026 06:00:00 +0000</pubDate>
+    <category>El reportaje del domingo</category>
+    <description>Vibe Coding Educativo, el grupo de Telegram de docentes que crean aplicaciones educativas con ayuda de la inteligencia artificial, empezó 2026 copiando código del chat y termina el año encargando el trabajo a agentes que actúan solos en el ordenador. Por el camino aparecieron las preguntas que se hace la persona que publica software para un aula: dónde van los datos del alumnado, si la aplicación es segura, con qué licencia se comparte y cuánto cuesta todo eso.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-12-19-balance-2026-vibe-coding-educativo.svg" medium="image" type="image/svg+xml"><media:description>Camino de izquierda a derecha: un bocadillo de chat con código, «Enero: copiar del chat»; una terminal, «Octubre: el agente trabaja»; y una puerta, «Publicar». Bajo la puerta, tres señales: una silueta de alumno con un candado, «¿Dónde van los datos?»; un escudo con una marca de verificación, «¿Es segura?»; y una balanza, «¿Con qué licencia?». A la derecha, una hucha con una flecha roja hacia abajo, «Lo gratuito se encoge».</media:description></media:content>
+  </item>
+  <item>
+    <title>Un docente crea con IA actividades en catalán para el aula y comparte las instrucciones</title>
+    <link>https://diarioiaeducativa.github.io/2026-12-19/painous-actividades-html.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-19/painous-actividades-html.html</guid>
+    <pubDate>Sun, 20 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>Josep Painous ha publicado actividades interactivas de matemáticas y lengua, hechas con Gemini Notebook y DeepSeek, y las instrucciones que dio a la IA para dos de ellas, para que otros docentes las adapten.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-12-19-painous-actividades-html.svg" medium="image" type="image/svg+xml"><media:description>Un documento con el rótulo «Instrucciones», un símbolo de código con el rótulo «Actividad web» y un lápiz con el rótulo «Otros la adaptan», unidos por flechas.</media:description></media:content>
+  </item>
+  <item>
+    <title>Codex CLI 0.179.0, publicada el 17 de diciembre, es una versión del asistente de programación de OpenAI…</title>
+    <link>https://diarioiaeducativa.github.io/2026-12-19/breve-2.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-19/breve-2.html</guid>
+    <pubDate>Sun, 20 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Breves</category>
+    <description>Codex CLI 0.179.0, publicada el 17 de diciembre, es una versión del asistente de programación de OpenAI para el terminal (la ventana de comandos). Entre sus correcciones, dos afectan al entorno aislado donde se ejecutan los comandos: reintentar uno fuera de él pide ahora un permiso aparte y los límites de solo lectura, que impiden modificar archivos, se mantienen también al pasar por enlaces simbólicos (accesos directos a otros archivos o carpetas). Añade además pequeñas mejoras de comodidad.</description>
+  </item>
+  <item>
     <title>Un docente encargó a una IA 21 vídeos tutoriales sin abrir un editor de vídeo</title>
     <link>https://diarioiaeducativa.github.io/2026-12-18/luis-videotutoriales-ia.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-18/luis-videotutoriales-ia.html</guid>
@@ -417,32 +443,6 @@
     <pubDate>Tue, 01 Dec 2026 06:00:00 +0000</pubDate>
     <category>Breves</category>
     <description>En un pódcast con Lenny Rachitsky, Simon Willison sostiene que lo que desaparece con los agentes de programación es escribir el código a mano, no el criterio de ingeniería para decidir qué construir.</description>
-  </item>
-  <item>
-    <title>Traces muestra cómo se ha escrito un documento de Google para comentarlo con el alumnado</title>
-    <link>https://diarioiaeducativa.github.io/2026-11-29/traces-proceso-escritura.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-11-29/traces-proceso-escritura.html</guid>
-    <pubDate>Mon, 30 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>La extensión de Chrome de Felip Sarroca enseña cuánto tiempo y en qué días se trabajó un documento y qué partes se escribieron o se pegaron. Su página aclara que no es un detector de IA.</description>
-    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-11-29-traces-proceso-escritura.svg" medium="image" type="image/svg+xml"><media:description>Una barra que representa el documento, con trazos de escritura paso a paso y un bloque pegado en medio, bajo una lupa, y debajo dos personas conversando. Rótulos: «Escrito paso a paso», «Pegado», «Conversar sobre el proceso».</media:description></media:content>
-  </item>
-  <item>
-    <title>El Generador de Mitjos Grups reparte una clase en dos grupos equilibrados sin enviar datos</title>
-    <link>https://diarioiaeducativa.github.io/2026-11-29/mitjos-grups-desdoble.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-11-29/mitjos-grups-desdoble.html</guid>
-    <pubDate>Mon, 30 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>David Cordones propone una herramienta en catalán para dividir una clase de Primaria en dos mitades teniendo en cuenta la autonomía de cada estudiante, los grupos de trimestres anteriores y las parejas que conviene separar.</description>
-    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-11-29-mitjos-grups-desdoble.svg" medium="image" type="image/svg+xml"><media:description>Una clase, dibujada como un grupo de personas, se reparte con flechas en dos recuadros de cuatro personas cada uno, con un candado que indica que todo queda en el navegador. Rótulos: «Una clase», «Grupo A», «Grupo B», «En el navegador».</media:description></media:content>
-  </item>
-  <item>
-    <title>David Cordones ha creado Operacions Combinades, una aplicación en catalán para practicar en 5.º y 6.º de…</title>
-    <link>https://diarioiaeducativa.github.io/2026-11-29/breve-1.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-11-29/breve-1.html</guid>
-    <pubDate>Mon, 30 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Breves</category>
-    <description>David Cordones ha creado Operacions Combinades, una aplicación en catalán para practicar en 5.º y 6.º de Primaria el orden de las operaciones paso a paso, con retos de colocar paréntesis y de encontrar errores, y un informe imprimible.</description>
   </item>
 </channel>
 </rss>

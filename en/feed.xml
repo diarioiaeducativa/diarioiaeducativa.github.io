@@ -9,6 +9,85 @@
   <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Educational AI Daily</title><link>https://diarioiaeducativa.github.io/en/</link></image>
   <item>
+    <title>With agents, building apps got easier, but dearer and more of a responsibility</title>
+    <link>https://diarioiaeducativa.github.io/en/2026-12-19/balance-2026-vibe-coding-educativo.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-19/balance-2026-vibe-coding-educativo.html</guid>
+    <pubDate>Sun, 20 Dec 2026 06:00:00 +0000</pubDate>
+    <category>The Sunday feature</category>
+    <description>Vibe Coding Educativo, the Telegram group of teachers who build educational apps with the help of artificial intelligence, began 2026 copying code from the chat and ends the year handing the work to agents that act on their own on the computer. Along the way came the questions faced by anyone who publishes software for a classroom: where the students’ data goes, whether the app is secure, what licence it is shared under and how much all of that costs.</description>
+    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-12-19-balance-2026-vibe-coding-educativo.svg" medium="image" type="image/svg+xml"><media:description>A path from left to right: a chat bubble with code, “January: copying from the chat”; a terminal, “October: the agent works”; and a door, “Publish”. Below the door, three signs: a student silhouette with a padlock, “Where does the data go?”; a shield with a tick, “Is it secure?”; and a pair of scales, “Which licence?”. On the right, a piggy bank with a red arrow pointing down, “Free tools are shrinking”.</media:description></media:content>
+  </item>
+  <item>
+    <title>New York gives students 90 minutes of AI training, and a study doubts it is enough</title>
+    <link>https://diarioiaeducativa.github.io/en/2026-12-19/nueva-york-90-minutos-60-horas.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-19/nueva-york-90-minutos-60-horas.html</guid>
+    <pubDate>Sun, 20 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Debates</category>
+    <description>New York’s public high schools have begun the first of two compulsory AI sessions. A study of teachers who received 60 hours of training notes that, even so, some of their students are not confident they can judge whether a tool is safe.</description>
+    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-12-19-nueva-york-90-minutos-60-horas.svg" medium="image" type="image/svg+xml"><media:description>A small clock labelled “90 min students”, a set of scales labelled “Enough?” and a large clock labelled “60 h teachers”.</media:description></media:content>
+  </item>
+  <item>
+    <title>Google unveils Gemini Helium, a model designed for fast answers</title>
+    <link>https://diarioiaeducativa.github.io/en/2026-12-19/gemini-helium.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-19/gemini-helium.html</guid>
+    <pubDate>Sun, 20 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Tools</category>
+    <description>On 18 December Google unveiled Gemini Helium, a model designed for high-volume tasks and fast answers. On the free plan of the Gemini app, it is used only if the automatic model selector picks it for the query.</description>
+    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-12-19-gemini-helium.svg" medium="image" type="image/svg+xml"><media:description>A lightning bolt labelled “Fast model”, a checklist labelled “Automatic selector” and a phone labelled “Gemini app”, joined by arrows.</media:description></media:content>
+  </item>
+  <item>
+    <title>OpenAI launches GPT-Live-1.2, a ChatGPT voice that uses the camera while it talks</title>
+    <link>https://diarioiaeducativa.github.io/en/2026-12-19/gpt-live-1-2-video.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-19/gpt-live-1-2-video.html</guid>
+    <pubDate>Sun, 20 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Multimedia</category>
+    <description>ChatGPT’s new voice system listens, speaks and watches the phone’s camera or screen at the same time. It is the default voice on the Plus, Pro, Business and Enterprise plans; Free and Go plans get a different version.</description>
+    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-12-19-gpt-live-1-2-video.svg" medium="image" type="image/svg+xml"><media:description>A microphone labelled “Listens”, a camera labelled “Watches the camera” and a speech bubble labelled “Answers aloud”.</media:description></media:content>
+  </item>
+  <item>
+    <title>A teacher uses AI to create classroom activities in Catalan and shares the instructions</title>
+    <link>https://diarioiaeducativa.github.io/en/2026-12-19/painous-actividades-html.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-19/painous-actividades-html.html</guid>
+    <pubDate>Sun, 20 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>Josep Painous has published interactive maths and language activities made with Gemini Notebook and DeepSeek, along with the instructions he gave the AI for two of them, so that other teachers can adapt them.</description>
+    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-12-19-painous-actividades-html.svg" medium="image" type="image/svg+xml"><media:description>A document labelled “Instructions”, a code symbol labelled “Web activity” and a pencil labelled “Others adapt it”, joined by arrows.</media:description></media:content>
+  </item>
+  <item>
+    <title>A Dutch university asks what students should be able to do without AI</title>
+    <link>https://diarioiaeducativa.github.io/en/2026-12-19/radboud-sin-ia.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-19/radboud-sin-ia.html</guid>
+    <pubDate>Sun, 20 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Institutions &amp; Industry</category>
+    <description>Radboud University asks its staff to set what students must demonstrate without AI and to redesign the tests that no longer check it.</description>
+    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-12-19-radboud-sin-ia.svg" medium="image" type="image/svg+xml"><media:description>A checklist labelled “What to measure”, a set of scales labelled “Whether AI is allowed” and a microphone labelled “Oral exam”, joined by arrows.</media:description></media:content>
+  </item>
+  <item>
+    <title>Secondary schools lacked AI rules; in 2026, almost two thirds of systems address it</title>
+    <link>https://diarioiaeducativa.github.io/en/2026-12-19/normas-ia-institutos-europa-jrc-eurydice.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-19/normas-ia-institutos-europa-jrc-eurydice.html</guid>
+    <pubDate>Sun, 20 Dec 2026 06:00:00 +0000</pubDate>
+    <category>A year ago</category>
+    <description>In December 2025, a European study of AI pioneers in secondary schools in five countries found that rules were missing or still being drafted. In September 2026, the European Commission reported that almost two thirds of education systems now address AI, although its implementation is still at an early stage.</description>
+    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-12-19-normas-ia-institutos-europa-jrc-eurydice.svg" medium="image" type="image/svg+xml"><media:description>Diptych. On the left, “Dec. 2025”: a secondary school and a blank sheet of paper, labelled “No rules”. On the right, “Today”: the same school and the sheet now written on, in blue, labelled “Almost two thirds”.</media:description></media:content>
+  </item>
+  <item>
+    <title>The University of Salamanca held the second edition of its Meeting on Good Teaching Practices with…</title>
+    <link>https://diarioiaeducativa.github.io/en/2026-12-19/breve-1.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-19/breve-1.html</guid>
+    <pubDate>Sun, 20 Dec 2026 06:00:00 +0000</pubDate>
+    <category>In brief</category>
+    <description>The University of Salamanca held the second edition of its Meeting on Good Teaching Practices with Artificial Intelligence on 18 December. It brought together some 220 teachers and presented 54 experiences; the third edition has been brought forward to November 2027.</description>
+  </item>
+  <item>
+    <title>Codex CLI 0.179.0, released on 17 December, is a version of OpenAI’s command-line coding assistant (the…</title>
+    <link>https://diarioiaeducativa.github.io/en/2026-12-19/breve-2.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-19/breve-2.html</guid>
+    <pubDate>Sun, 20 Dec 2026 06:00:00 +0000</pubDate>
+    <category>In brief</category>
+    <description>Codex CLI 0.179.0, released on 17 December, is a version of OpenAI’s command-line coding assistant (the terminal, or command window). Among its fixes, two affect the sandbox where commands run: retrying a command outside it now asks for a separate permission, and read-only limits, which prevent files being modified, are also kept when going through symbolic links (shortcuts to other files or folders). It also adds some small convenience improvements.</description>
+  </item>
+  <item>
     <title>An engineer says an AI program got him an online university degree</title>
     <link>https://diarioiaeducativa.github.io/en/2026-12-18/walz-agente-titulo-universitario.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-18/walz-agente-titulo-universitario.html</guid>
@@ -801,83 +880,6 @@
     <pubDate>Wed, 09 Dec 2026 06:00:00 +0000</pubDate>
     <category>In brief</category>
     <description>Suno, a service that creates songs with AI, published its principles on music and human creativity on 7 December: an optional human-authorship badge and “Liner Notes”, private links showing how much human effort went into a song, due in the coming weeks. It says it agrees with the spirit of YouTube’s decision not to pay for music made entirely with AI, and argues that getting paid should depend on human effort and intention, not just on the tools.</description>
-  </item>
-  <item>
-    <title>A moderator of the LessWrong forum ran 1,226 fragments of human-written texts from before 2020 through…</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-12-08/breve-2.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-08/breve-2.html</guid>
-    <pubDate>Wed, 09 Dec 2026 06:00:00 +0000</pubDate>
-    <category>In brief</category>
-    <description>A moderator of the LessWrong forum ran 1,226 fragments of human-written texts from before 2020 through Pangram, a detector of AI-generated text, and none was flagged as AI. The moderator warns that machine translations are flagged, because many services now use language models; on detectors, the paper previously covered the “witch hunt”.</description>
-  </item>
-  <item>
-    <title>The UK AI Security Institute summarises two years of research: in a 2025 experiment, a conversation of…</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-12-08/breve-3.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-08/breve-3.html</guid>
-    <pubDate>Wed, 09 Dec 2026 06:00:00 +0000</pubDate>
-    <category>In brief</category>
-    <description>The UK AI Security Institute summarises two years of research: in a 2025 experiment, a conversation of about ten minutes with an AI shifted the stated attitudes of 42,300 British adults on political topics by an average of 9.4 points out of 100. These are controlled tests with participants, which show what AI can do, not what happens as a matter of course.</description>
-  </item>
-  <item>
-    <title>Felip Sarroca said in the Vibe Coding Educativo group that the map Els viatges de Colom has been renewed,…</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-12-08/breve-4.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-08/breve-4.html</guid>
-    <pubDate>Wed, 09 Dec 2026 06:00:00 +0000</pubDate>
-    <category>In brief</category>
-    <description>Felip Sarroca said in the Vibe Coding Educativo group that the map Els viatges de Colom has been renewed, the only one of their history resources that was still to be improved.</description>
-  </item>
-  <item>
-    <title>Cronografía makes timelines with zoom, by hand or with an AI, and needs no account</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-12-07/cronografia-lineas-tiempo.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-07/cronografia-lineas-tiempo.html</guid>
-    <pubDate>Tue, 08 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>Juan José de Haro has created a free web app for making timelines and sharing them without storing them on any server. It works for history, science or any topic with dates.</description>
-    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-12-07-cronografia-lineas-tiempo.svg" medium="image" type="image/svg+xml"><media:description>A link and a zip package, labelled “Link or zip”, next to a timeline axis that a magnifying glass enlarges; from the magnifying glass come three views of the timeline: “Zoomable axis”, “One event at a time” and “List by eras”.</media:description></media:content>
-  </item>
-  <item>
-    <title>Memoria expandida becomes a website so that several AI agents can share what they learn</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-12-07/memoria-expandida-web.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-07/memoria-expandida-web.html</guid>
-    <pubDate>Tue, 08 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Tools</category>
-    <description>Juan José de Haro has gathered his shared-memory system for AI agents into a website, which replaces his earlier article. A correction made to one agent also helps the others.</description>
-    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-12-07-memoria-expandida-web.svg" medium="image" type="image/svg+xml"><media:description>An agent with a terminal sends a red arrow, “Correction”, to a stack of layers labelled “Shared memory”; from it, blue arrows lead to two other agents, labelled “Other agents”. Another label reads “Agent”.</media:description></media:content>
-  </item>
-  <item>
-    <title>An interactive map in Catalan traces Columbus&#x27;s four voyages with a timeline</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-12-07/los-viajes-de-colon.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-07/los-viajes-de-colon.html</guid>
-    <pubDate>Tue, 08 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>“Els viatges de Colom”, by Felip Sarroca, lets users pick one of the four Atlantic expeditions and follow it on a map, with tabs on its aim, its ships, its problems and its results, according to the repository entry.</description>
-    <media:content url="https://diarioiaeducativa.github.io/capturas/2026-12-07-los-viajes-de-colon.jpg" medium="image" type="image/png"><media:description>Opening screen on an old-map background with four cards, one for each of Columbus&#x27;s voyages: Atlantic discovery, colonisation and fortresses, South America revealed and decline in Central America.</media:description></media:content>
-  </item>
-  <item>
-    <title>Krea Enhancer upscales low-resolution images, with a limited free version</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-12-07/krea-enhancer-mejorar-resolucion.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-07/krea-enhancer-mejorar-resolucion.html</guid>
-    <pubDate>Tue, 08 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Multimedia</category>
-    <description>Images created with AI often come out at too low a resolution to print or project. Krea offers a tool that enlarges them and adds detail.</description>
-    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-12-07-krea-enhancer-mejorar-resolucion.svg" medium="image" type="image/svg+xml"><media:description>A small, pixelated image, labelled “Low resolution”, passes through a magnifying glass with sparkles, labelled “Enhancer”, and comes out as the same scene of sun and mountain, larger and sharper, with a ruler and the label “More size and detail”.</media:description></media:content>
-  </item>
-  <item>
-    <title>NotebookLM launched Word sources; a year later it accepts CSV and e-books</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-12-07/notebooklm-word-csv-formatos-fuentes.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-07/notebooklm-word-csv-formatos-fuentes.html</guid>
-    <pubDate>Tue, 08 Dec 2026 06:00:00 +0000</pubDate>
-    <category>A year ago</category>
-    <description>In December 2025, people were celebrating that NotebookLM accepted Word documents, and its team named data tables in CSV as the next format on the list. A year later, the tool is called Gemini Notebook and accepts CSV files and EPUB e-books.</description>
-    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-12-07-notebooklm-word-csv-formatos-fuentes.svg" medium="image" type="image/svg+xml"><media:description>Diptych. On the left, “Dec. 2025”: a notebook with a “Word” document and, beside it, a spreadsheet document drawn with a dashed line, not yet arrived. On the right, “Today”: the same notebook with the Word document and, in blue, two new sources: “CSV” and “EPUB”.</media:description></media:content>
-  </item>
-  <item>
-    <title>To get an address of the form project-name.github.io, on GitHub (the service where code is stored and…</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-12-07/breve-1.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-07/breve-1.html</guid>
-    <pubDate>Tue, 08 Dec 2026 06:00:00 +0000</pubDate>
-    <category>In brief</category>
-    <description>To get an address of the form project-name.github.io, on GitHub (the service where code is stored and websites can be published) you create an organisation and, within it, a repository with that name, as explained in the Vibe Coding Educativo group. That is how Cronografía was published.</description>
   </item>
 </channel>
 </rss>

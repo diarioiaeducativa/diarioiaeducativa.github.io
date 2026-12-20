@@ -9,6 +9,32 @@
   <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Diario de IA Educativa · Vibe Coding Educativo</title><link>https://diarioiaeducativa.github.io/gl/</link></image>
   <item>
+    <title>Cos axentes, crear aplicacións foi máis doado, pero máis caro e de máis responsabilidade</title>
+    <link>https://diarioiaeducativa.github.io/gl/2026-12-19/balance-2026-vibe-coding-educativo.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/gl/2026-12-19/balance-2026-vibe-coding-educativo.html</guid>
+    <pubDate>Sun, 20 Dec 2026 06:00:00 +0000</pubDate>
+    <category>A reportaxe do domingo</category>
+    <description>Vibe Coding Educativo, o grupo de Telegram de docentes que crean aplicacións educativas coa axuda da intelixencia artificial, comezou 2026 copiando código do chat e remata o ano encargando o traballo a axentes que actúan sós no ordenador. Polo camiño apareceron as preguntas que se fai a persoa que publica software para unha aula: onde van os datos do alumnado, se a aplicación é segura, con que licenza se comparte e canto custa todo iso.</description>
+    <media:content url="https://diarioiaeducativa.github.io/gl/ilustraciones/2026-12-19-balance-2026-vibe-coding-educativo.svg" medium="image" type="image/svg+xml"><media:description>Camiño de esquerda a dereita: un bocadillo de chat con código, «Xaneiro: copiar do chat»; un terminal, «Outubro: o axente traballa»; e unha porta, «Publicar». Debaixo da porta, tres sinais: unha silueta de alumno cun cadeado, «Onde van os datos?»; un escudo cunha marca de verificación, «É segura?»; e unha balanza, «Con que licenza?». Á dereita, un cofre de aforro con moedas e unha frecha vermella cara abaixo, «O gratuíto encolle».</media:description></media:content>
+  </item>
+  <item>
+    <title>Un docente crea con IA actividades en catalán para a aula e comparte as instrucións</title>
+    <link>https://diarioiaeducativa.github.io/gl/2026-12-19/painous-actividades-html.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/gl/2026-12-19/painous-actividades-html.html</guid>
+    <pubDate>Sun, 20 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>Josep Painous publicou actividades interactivas de matemáticas e lingua, feitas con Gemini Notebook e DeepSeek, e as instrucións que lle deu á IA para dúas delas, para que outros docentes as adapten.</description>
+    <media:content url="https://diarioiaeducativa.github.io/gl/ilustraciones/2026-12-19-painous-actividades-html.svg" medium="image" type="image/svg+xml"><media:description>Un documento co rótulo «Instrucións», un símbolo de código co rótulo «Actividade web» e un lapis co rótulo «Outros adáptana», unidos por frechas.</media:description></media:content>
+  </item>
+  <item>
+    <title>Codex CLI 0.179.0, publicada o 17 de decembro, é unha versión do asistente de programación de OpenAI para…</title>
+    <link>https://diarioiaeducativa.github.io/gl/2026-12-19/breve-2.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/gl/2026-12-19/breve-2.html</guid>
+    <pubDate>Sun, 20 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Breves</category>
+    <description>Codex CLI 0.179.0, publicada o 17 de decembro, é unha versión do asistente de programación de OpenAI para o terminal (a xanela de comandos). Entre as súas correccións, dúas afectan o contorno illado onde se executan os comandos: reintentar un fóra del pide agora un permiso aparte e os límites de só lectura, que impiden modificar ficheiros, mantéñense tamén ao pasar por ligazóns simbólicas (accesos directos a outros ficheiros ou cartafoles). Engade ademais pequenas melloras de comodidade.</description>
+  </item>
+  <item>
     <title>Un docente encargoulle a unha IA 21 vídeos titoriais sen abrir un editor de vídeo</title>
     <link>https://diarioiaeducativa.github.io/gl/2026-12-18/luis-videotutoriales-ia.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/gl/2026-12-18/luis-videotutoriales-ia.html</guid>
@@ -418,33 +444,6 @@
     <pubDate>Mon, 30 Nov 2026 06:00:00 +0000</pubDate>
     <category>Breves</category>
     <description>David Cordones creou Operacions Combinades, unha aplicación en catalán para practicar en 5.º e 6.º de primaria a orde das operacións paso a paso, con retos de colocar parénteses e de atopar erros, e un informe imprimible.</description>
-  </item>
-  <item>
-    <title>Unha web con visor 3D, realidade aumentada e virtual ensina as posicións de soldadura en FP</title>
-    <link>https://diarioiaeducativa.github.io/gl/2026-11-28/posiciones-soldeo-3d.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/gl/2026-11-28/posiciones-soldeo-3d.html</guid>
-    <pubDate>Sun, 29 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>Un docente de Formación Profesional comparte unha aplicación para estudar tipos de unión e posicións de soldadura, pensada para proxectar no encerado dixital.</description>
-    <media:content url="https://diarioiaeducativa.github.io/gl/ilustraciones/2026-11-28-posiciones-soldeo-3d.svg" medium="image" type="image/svg+xml"><media:description>Unha pantalla cunha unión en T de dúas chapas soldadas e un cubo para xirala en 3D, rotulada Unión en T, co rótulo Visor 3D debaixo; unha frecha leva a unhas lentes de realidade virtual rotuladas Lentes VR.</media:description></media:content>
-  </item>
-  <item>
-    <title>Forxa permite deseñar pezas en milímetros reais e fabricalas con impresora 3D ou cortadora láser</title>
-    <link>https://diarioiaeducativa.github.io/gl/2026-11-28/forxa.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/gl/2026-11-28/forxa.html</guid>
-    <pubDate>Sun, 29 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>Luis Vilela Acuña creou unha aplicación web para deseñar na aula desde 3.º de educación primaria e exportar o resultado como STL ou SVG, que segundo o seu autor funciona sen contas nin servidor.</description>
-    <media:content url="https://diarioiaeducativa.github.io/capturas/2026-11-28-forxa.jpg" medium="image" type="image/png"><media:description>Editor de Forxa cunha cuadrícula en milímetros, unha barra de figuras á esquerda (Rectángulo, Círculo, Polígono, Estrella, Corazón, Texto, Más formas, Dibujar, Traer dibujo), as lapelas Impresora 3D e Cortadora láser arriba e o panel «Así quedará» cunha vista en 3D á dereita.</media:description></media:content>
-  </item>
-  <item>
-    <title>Sentit reúne comprensións orais en catalán con voces sintéticas e fichas para imprimir</title>
-    <link>https://diarioiaeducativa.github.io/gl/2026-11-27/sentit-comprension-oral-catalan.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/gl/2026-11-27/sentit-comprension-oral-catalan.html</guid>
-    <pubDate>Sat, 28 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>Aarón Fortuño creou, con Codex, un repositorio aberto de actividades de escoita que o alumnado responde en papel.</description>
-    <media:content url="https://diarioiaeducativa.github.io/gl/ilustraciones/2026-11-27-sentit-comprension-oral-catalan.svg" medium="image" type="image/svg+xml"><media:description>Baixo o rótulo «Comprensión oral en catalán», tres pasos unidos por frechas: ondas de son co rótulo «Voz sintética», un código co rótulo «Código QR» e unha folla de papel co rótulo «Ficha en papel».</media:description></media:content>
   </item>
 </channel>
 </rss>

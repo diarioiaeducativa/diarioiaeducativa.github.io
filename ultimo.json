@@ -1,31 +1,31 @@
 {
- "numero": 48,
- "sale": "2026-12-19",
+ "numero": 49,
+ "sale": "2026-12-20",
  "idiomas": {
   "es": {
    "url": "https://diarioiaeducativa.github.io/",
    "titulo": "Diario de IA Educativa",
-   "titular": "Un ingeniero dice que un programa de IA le sacó un título universitario en línea"
+   "titular": "Nueva York da 90 minutos de formación en IA al alumnado y un estudio duda de que basten"
   },
   "ca": {
    "url": "https://diarioiaeducativa.github.io/ca/",
    "titulo": "Diari d'IA Educativa",
-   "titular": "Un enginyer diu que un programa d'IA li va treure un títol universitari en línia"
+   "titular": "Nova York dona 90 minuts de formació en IA a l'alumnat i un estudi dubta que bastin"
   },
   "gl": {
    "url": "https://diarioiaeducativa.github.io/gl/",
    "titulo": "Diario de IA Educativa",
-   "titular": "Un enxeñeiro di que un programa de IA lle sacou un título universitario en liña"
+   "titular": "Nova York dá 90 minutos de formación en IA ao alumnado e un estudo dubida de que cheguen"
   },
   "eu": {
    "url": "https://diarioiaeducativa.github.io/eu/",
    "titulo": "Hezkuntzako AA Egunkaria",
-   "titular": "Ingeniari batek dio AA programa batek lineako unibertsitate-titulua ateraziola"
+   "titular": "New Yorkek 90 minutuko AA prestakuntza ematen die ikasleei, eta ikerketa batek zalantzan jartzen du aski izatea"
   },
   "en": {
    "url": "https://diarioiaeducativa.github.io/en/",
    "titulo": "Educational AI Daily",
-   "titular": "An engineer says an AI program got him an online university degree"
+   "titular": "New York gives students 90 minutes of AI training, and a study doubts it is enough"
   }
  }
 }

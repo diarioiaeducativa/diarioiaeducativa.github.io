@@ -9,6 +9,22 @@
   <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Diario de IA Educativa · Breves</title><link>https://diarioiaeducativa.github.io/gl/</link></image>
   <item>
+    <title>A Universidade de Salamanca celebrou o 18 de decembro a segunda edición do seu Encontro de Boas Prácticas…</title>
+    <link>https://diarioiaeducativa.github.io/gl/2026-12-19/breve-1.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/gl/2026-12-19/breve-1.html</guid>
+    <pubDate>Sun, 20 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Breves</category>
+    <description>A Universidade de Salamanca celebrou o 18 de decembro a segunda edición do seu Encontro de Boas Prácticas Docentes con Intelixencia Artificial. Reuniu a uns 220 docentes e presentou 54 experiencias; a terceira edición adiántase a novembro de 2027.</description>
+  </item>
+  <item>
+    <title>Codex CLI 0.179.0, publicada o 17 de decembro, é unha versión do asistente de programación de OpenAI para…</title>
+    <link>https://diarioiaeducativa.github.io/gl/2026-12-19/breve-2.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/gl/2026-12-19/breve-2.html</guid>
+    <pubDate>Sun, 20 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Breves</category>
+    <description>Codex CLI 0.179.0, publicada o 17 de decembro, é unha versión do asistente de programación de OpenAI para o terminal (a xanela de comandos). Entre as súas correccións, dúas afectan o contorno illado onde se executan os comandos: reintentar un fóra del pide agora un permiso aparte e os límites de só lectura, que impiden modificar ficheiros, mantéñense tamén ao pasar por ligazóns simbólicas (accesos directos a outros ficheiros ou cartafoles). Engade ademais pequenas melloras de comodidade.</description>
+  </item>
+  <item>
     <title>O Idescat, o instituto de estatística de Cataluña, ofrece tres ferramentas para que asistentes de IA como…</title>
     <link>https://diarioiaeducativa.github.io/gl/2026-12-18/breve-1.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/gl/2026-12-18/breve-1.html</guid>
@@ -391,22 +407,6 @@
     <pubDate>Sun, 22 Nov 2026 06:00:00 +0000</pubDate>
     <category>Breves</category>
     <description>Google DeepMind ofrece, en inglés, unha guía interactiva que explica co seu modelo Gemma 4 como un modelo de linguaxe, o tipo de programa que hai detrás de ChatGPT, xera a partir dun texto o fragmento que vén a continuación. Percorre cinco etapas, desde dividir o texto ata o formato de chat.</description>
-  </item>
-  <item>
-    <title>Eduvers, a plataforma de simulacións que o diario presentou o 12 de novembro, xa ten en liña «Laboratorio…</title>
-    <link>https://diarioiaeducativa.github.io/gl/2026-11-19/breve-1.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/gl/2026-11-19/breve-1.html</guid>
-    <pubDate>Fri, 20 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Breves</category>
-    <description>Eduvers, a plataforma de simulacións que o diario presentou o 12 de novembro, xa ten en liña «Laboratorio XR: Ensayo a la llama» e unha simulación do ollo humano. A páxina non explica que requisitos ten o laboratorio nin indica quen o fai.</description>
-  </item>
-  <item>
-    <title>Google pon en marcha fíos temporais no Modo IA do seu buscador: as preguntas desas conversas non se gardan…</title>
-    <link>https://diarioiaeducativa.github.io/gl/2026-11-18/breve-1.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/gl/2026-11-18/breve-1.html</guid>
-    <pubDate>Thu, 19 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Breves</category>
-    <description>Google pon en marcha fíos temporais no Modo IA do seu buscador: as preguntas desas conversas non se gardan no historial nin inflúen na personalización, segundo o seu anuncio do 17 de novembro.</description>
   </item>
 </channel>
 </rss>

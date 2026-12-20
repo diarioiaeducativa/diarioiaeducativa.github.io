@@ -9,6 +9,15 @@
   <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Diari d&#x27;IA Educativa · Vibe coding</title><link>https://diarioiaeducativa.github.io/ca/</link></image>
   <item>
+    <title>Un docent crea amb IA activitats en català per a l&#x27;aula i comparteix les instruccions</title>
+    <link>https://diarioiaeducativa.github.io/ca/2026-12-19/painous-actividades-html.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-19/painous-actividades-html.html</guid>
+    <pubDate>Sun, 20 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>Josep Painous ha publicat activitats interactives de matemàtiques i llengua, fetes amb Gemini Notebook i DeepSeek, i les instruccions que va donar a la IA per a dues d&#x27;elles, perquè altres docents les adaptin.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-12-19-painous-actividades-html.svg" medium="image" type="image/svg+xml"><media:description>Un document amb el rètol «Instruccions», un símbol de codi amb el rètol «Activitat web» i un llapis amb el rètol «Altres l&#x27;adapten», units per fletxes.</media:description></media:content>
+  </item>
+  <item>
     <title>Un docent va encarregar a una IA 21 vídeos tutorials sense obrir un editor de vídeo</title>
     <link>https://diarioiaeducativa.github.io/ca/2026-12-18/luis-videotutoriales-ia.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-18/luis-videotutoriales-ia.html</guid>
@@ -447,15 +456,6 @@
     <category>Vibe coding</category>
     <description>El Repositori de recursos de Vibe Coding Educativo suma a la setmana que acaba el 20 de novembre vuit recursos: un es presenta aquí i set ja van tenir el seu article.</description>
     <media:content url="https://diarioiaeducativa.github.io/capturas/2026-11-20-maniobres-cada-moviment-compta.jpg" medium="image" type="image/png"><media:description>Pantalla de benvinguda del joc sobre un tauler de vies amb vagons numerats de colors, amb un camp per escriure el nom de jugador.</media:description></media:content>
-  </item>
-  <item>
-    <title>Trama afegeix lectures agrupades per «universos» i versions de diferent dificultat</title>
-    <link>https://diarioiaeducativa.github.io/ca/2026-11-20/trama-universos-variantes.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-11-20/trama-universos-variantes.html</guid>
-    <pubDate>Sat, 21 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>El catàleg de comprensió lectora permet triar lectures que comparteixen un mateix món i versions del mateix text amb diferent nivell. El seu autor demana ajuda per traduir-lo al gallec, a l&#x27;èuscar i a l&#x27;aranès.</description>
-    <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-11-20-trama-universos-variantes.svg" medium="image" type="image/svg+xml"><media:description>A l&#x27;esquerra, tres llibres oberts dins d&#x27;un cercle de punts, «Univers»; a la dreta, tres fulls apilats amb línies de text de diferent longitud, «Variants».</media:description></media:content>
   </item>
 </channel>
 </rss>

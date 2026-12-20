@@ -9,6 +9,22 @@
   <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Educational AI Daily · In brief</title><link>https://diarioiaeducativa.github.io/en/</link></image>
   <item>
+    <title>The University of Salamanca held the second edition of its Meeting on Good Teaching Practices with…</title>
+    <link>https://diarioiaeducativa.github.io/en/2026-12-19/breve-1.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-19/breve-1.html</guid>
+    <pubDate>Sun, 20 Dec 2026 06:00:00 +0000</pubDate>
+    <category>In brief</category>
+    <description>The University of Salamanca held the second edition of its Meeting on Good Teaching Practices with Artificial Intelligence on 18 December. It brought together some 220 teachers and presented 54 experiences; the third edition has been brought forward to November 2027.</description>
+  </item>
+  <item>
+    <title>Codex CLI 0.179.0, released on 17 December, is a version of OpenAI’s command-line coding assistant (the…</title>
+    <link>https://diarioiaeducativa.github.io/en/2026-12-19/breve-2.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-19/breve-2.html</guid>
+    <pubDate>Sun, 20 Dec 2026 06:00:00 +0000</pubDate>
+    <category>In brief</category>
+    <description>Codex CLI 0.179.0, released on 17 December, is a version of OpenAI’s command-line coding assistant (the terminal, or command window). Among its fixes, two affect the sandbox where commands run: retrying a command outside it now asks for a separate permission, and read-only limits, which prevent files being modified, are also kept when going through symbolic links (shortcuts to other files or folders). It also adds some small convenience improvements.</description>
+  </item>
+  <item>
     <title>Idescat, Catalonia’s statistics institute, offers three tools so that AI assistants such as Claude,…</title>
     <link>https://diarioiaeducativa.github.io/en/2026-12-18/breve-1.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-18/breve-1.html</guid>
@@ -391,22 +407,6 @@
     <pubDate>Wed, 25 Nov 2026 06:00:00 +0000</pubDate>
     <category>In brief</category>
     <description>According to what was explained in the Vibe Coding Educativo group, the privacy guide that uses a traffic light to classify the tools analysed by the INTEF (Spain’s National Institute of Educational Technologies and Teacher Training) no longer shows the apps from the group’s repository, because that information is now in the repository itself. Background: the guide, published as a website with search.</description>
-  </item>
-  <item>
-    <title>Gemini now shows one user the option to switch off the use of their conversations to train Google’s…</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-11-24/breve-3.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-11-24/breve-3.html</guid>
-    <pubDate>Wed, 25 Nov 2026 06:00:00 +0000</pubDate>
-    <category>In brief</category>
-    <description>Gemini now shows one user the option to switch off the use of their conversations to train Google’s models, according to a screenshot shared in ChatGPT-IA-edu. Background: the announced change.</description>
-  </item>
-  <item>
-    <title>According to the poster shared in ChatGPT-IA-edu, the INTEF is keeping enrolment open until 27 November…</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-11-24/breve-4.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-11-24/breve-4.html</guid>
-    <pubDate>Wed, 25 Nov 2026 06:00:00 +0000</pubDate>
-    <category>In brief</category>
-    <description>According to the poster shared in ChatGPT-IA-edu, the INTEF is keeping enrolment open until 27 November for the NOOC (a very short open online course) “IA en las aulas: normativa, riesgos y oportunidades” (AI in the classroom: regulation, risks and opportunities).</description>
   </item>
 </channel>
 </rss>

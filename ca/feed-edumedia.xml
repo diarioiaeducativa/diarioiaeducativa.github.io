@@ -9,6 +9,15 @@
   <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Diari d&#x27;IA Educativa · EduMedia-IAG</title><link>https://diarioiaeducativa.github.io/ca/</link></image>
   <item>
+    <title>OpenAI estrena GPT-Live-1.2, una veu de ChatGPT que usa la càmera mentre parla</title>
+    <link>https://diarioiaeducativa.github.io/ca/2026-12-19/gpt-live-1-2-video.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-19/gpt-live-1-2-video.html</guid>
+    <pubDate>Sun, 20 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Multimèdia</category>
+    <description>El nou sistema de veu de ChatGPT escolta, parla i mira alhora la càmera o la pantalla del mòbil. És la veu per defecte als plans Plus, Pro, Business i Enterprise; els plans Free i Go reben una versió diferent.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-12-19-gpt-live-1-2-video.svg" medium="image" type="image/svg+xml"><media:description>Un micròfon amb el rètol «Escolta», una càmera amb el rètol «Mira la càmera» i una bafarada de conversa amb el rètol «Respon parlant».</media:description></media:content>
+  </item>
+  <item>
     <title>ElevenLabs estrena la versió 2 del seu canviador de veu, que també converteix cançons</title>
     <link>https://diarioiaeducativa.github.io/ca/2026-12-18/elevenlabs-voice-changer-v2.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-18/elevenlabs-voice-changer-v2.html</guid>
@@ -439,14 +448,6 @@
     <category>Multimèdia</category>
     <description>ByteDance presenta una versió del seu generador d&#x27;imatges pensada per continuar retocant la mateixa imatge sense que canviï el que no es toca, i que genera fons transparents.</description>
     <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-11-15-seedream-55.svg" medium="image" type="image/svg+xml"><media:description>Sota el títol «Seedream 5.5», una imatge passa per fletxes circulars, amb el rètol «100 rondes», i en surt igual que hi ha entrat. A la dreta, un cercle blau sobre un fons de quadrats alternats, rotulat «Fons transparent».</media:description></media:content>
-  </item>
-  <item>
-    <title>Segons el Financial Times, recollit per Deseret News, Spotify prepara per a principis de 2027 un…</title>
-    <link>https://diarioiaeducativa.github.io/ca/2026-11-15/breve-1.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-11-15/breve-1.html</guid>
-    <pubDate>Mon, 16 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Breus</category>
-    <description>Segons el Financial Times, recollit per Deseret News, Spotify prepara per a principis de 2027 un complement de pagament (de 4 a 5 dòlars al mes, segons aquesta informació) per crear remixos i versions amb IA, amb acords amb Universal, Merlin i Believe. Spotify no n&#x27;ha confirmat ni la data ni el preu; a l&#x27;agost ja va anunciar el projecte amb Universal i Merlin.</description>
   </item>
 </channel>
 </rss>

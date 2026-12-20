@@ -9,6 +9,50 @@
   <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Educational AI Daily · ChatGPT-IA-edu</title><link>https://diarioiaeducativa.github.io/en/</link></image>
   <item>
+    <title>New York gives students 90 minutes of AI training, and a study doubts it is enough</title>
+    <link>https://diarioiaeducativa.github.io/en/2026-12-19/nueva-york-90-minutos-60-horas.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-19/nueva-york-90-minutos-60-horas.html</guid>
+    <pubDate>Sun, 20 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Debates</category>
+    <description>New York’s public high schools have begun the first of two compulsory AI sessions. A study of teachers who received 60 hours of training notes that, even so, some of their students are not confident they can judge whether a tool is safe.</description>
+    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-12-19-nueva-york-90-minutos-60-horas.svg" medium="image" type="image/svg+xml"><media:description>A small clock labelled “90 min students”, a set of scales labelled “Enough?” and a large clock labelled “60 h teachers”.</media:description></media:content>
+  </item>
+  <item>
+    <title>Google unveils Gemini Helium, a model designed for fast answers</title>
+    <link>https://diarioiaeducativa.github.io/en/2026-12-19/gemini-helium.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-19/gemini-helium.html</guid>
+    <pubDate>Sun, 20 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Tools</category>
+    <description>On 18 December Google unveiled Gemini Helium, a model designed for high-volume tasks and fast answers. On the free plan of the Gemini app, it is used only if the automatic model selector picks it for the query.</description>
+    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-12-19-gemini-helium.svg" medium="image" type="image/svg+xml"><media:description>A lightning bolt labelled “Fast model”, a checklist labelled “Automatic selector” and a phone labelled “Gemini app”, joined by arrows.</media:description></media:content>
+  </item>
+  <item>
+    <title>A Dutch university asks what students should be able to do without AI</title>
+    <link>https://diarioiaeducativa.github.io/en/2026-12-19/radboud-sin-ia.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-19/radboud-sin-ia.html</guid>
+    <pubDate>Sun, 20 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Institutions &amp; Industry</category>
+    <description>Radboud University asks its staff to set what students must demonstrate without AI and to redesign the tests that no longer check it.</description>
+    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-12-19-radboud-sin-ia.svg" medium="image" type="image/svg+xml"><media:description>A checklist labelled “What to measure”, a set of scales labelled “Whether AI is allowed” and a microphone labelled “Oral exam”, joined by arrows.</media:description></media:content>
+  </item>
+  <item>
+    <title>Secondary schools lacked AI rules; in 2026, almost two thirds of systems address it</title>
+    <link>https://diarioiaeducativa.github.io/en/2026-12-19/normas-ia-institutos-europa-jrc-eurydice.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-19/normas-ia-institutos-europa-jrc-eurydice.html</guid>
+    <pubDate>Sun, 20 Dec 2026 06:00:00 +0000</pubDate>
+    <category>A year ago</category>
+    <description>In December 2025, a European study of AI pioneers in secondary schools in five countries found that rules were missing or still being drafted. In September 2026, the European Commission reported that almost two thirds of education systems now address AI, although its implementation is still at an early stage.</description>
+    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-12-19-normas-ia-institutos-europa-jrc-eurydice.svg" medium="image" type="image/svg+xml"><media:description>Diptych. On the left, “Dec. 2025”: a secondary school and a blank sheet of paper, labelled “No rules”. On the right, “Today”: the same school and the sheet now written on, in blue, labelled “Almost two thirds”.</media:description></media:content>
+  </item>
+  <item>
+    <title>The University of Salamanca held the second edition of its Meeting on Good Teaching Practices with…</title>
+    <link>https://diarioiaeducativa.github.io/en/2026-12-19/breve-1.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-19/breve-1.html</guid>
+    <pubDate>Sun, 20 Dec 2026 06:00:00 +0000</pubDate>
+    <category>In brief</category>
+    <description>The University of Salamanca held the second edition of its Meeting on Good Teaching Practices with Artificial Intelligence on 18 December. It brought together some 220 teachers and presented 54 experiences; the third edition has been brought forward to November 2027.</description>
+  </item>
+  <item>
     <title>An engineer says an AI program got him an online university degree</title>
     <link>https://diarioiaeducativa.github.io/en/2026-12-18/walz-agente-titulo-universitario.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-18/walz-agente-titulo-universitario.html</guid>
@@ -396,50 +440,6 @@
     <category>Tools</category>
     <description>Sans AI changes the code behind each letter to throw off programs that copy web pages. An independent test of the extension recovered the text without using AI.</description>
     <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-12-09-sans-ai-tipografia.svg" medium="image" type="image/svg+xml"><media:description>An eye labelled “A person reads” and an arrow to a page of text; another arrow leads to a box of wavy lines labelled “Meaningless symbols”. A red arrow returns from the box to the page with the label “Decoded without AI”.</media:description></media:content>
-  </item>
-  <item>
-    <title>APDCAT updates its free app for carrying out data protection impact assessments</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-12-09/apdcat-aplicacion-aipd.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-09/apdcat-aplicacion-aipd.html</guid>
-    <pubDate>Thu, 10 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Institutions &amp; Industry</category>
-    <description>The Catalan data protection authority’s app helps prepare the impact assessment, which is mandatory when data processing poses a high risk. It works offline, on your own computer.</description>
-    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-12-09-apdcat-aplicacion-aipd.svg" medium="image" type="image/svg+xml"><media:description>Three icons joined by plus signs: a laptop labelled “On your computer”, a crossed-out wifi signal labelled “No data sent” and a document with a tick labelled “Assesses the risk”.</media:description></media:content>
-  </item>
-  <item>
-    <title>Adobe came to ChatGPT with three apps; a year later it offers more than 70 tools</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-12-09/adobe-chatgpt-tres-aplicaciones-70-herramientas.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-09/adobe-chatgpt-tres-aplicaciones-70-herramientas.html</guid>
-    <pubDate>Thu, 10 Dec 2026 06:00:00 +0000</pubDate>
-    <category>A year ago</category>
-    <description>In December 2025, Photoshop, Express and Acrobat were being tried out inside ChatGPT, with no clear idea of what could be done with them. Since August 2026, a single Adobe extension has brought together more than 70 tools, including video, illustration and layout.</description>
-    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-12-09-adobe-chatgpt-tres-aplicaciones-70-herramientas.svg" medium="image" type="image/svg+xml"><media:description>Diptych. On the left, “Dec. 2025”: a window with three icons, an image, a grid and a document, and the label “3 apps”. On the right, “Today”: the same window in blue with fifteen small squares and the label “70+ tools”.</media:description></media:content>
-  </item>
-  <item>
-    <title>UNICEF invites children and teenagers to answer an anonymous four-question survey for its Manifesto on…</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-12-09/breve-1.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-09/breve-1.html</guid>
-    <pubDate>Thu, 10 Dec 2026 06:00:00 +0000</pubDate>
-    <category>In brief</category>
-    <description>UNICEF invites children and teenagers to answer an anonymous four-question survey for its Manifesto on children’s rights and AI, which will go to governments and companies; the page gives no deadline.</description>
-  </item>
-  <item>
-    <title>Only 10% of the activities in 450 AI-made lesson plans use technology</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-12-08/planes-clase-ia-tecnologia.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-08/planes-clase-ia-tecnologia.html</guid>
-    <pubDate>Wed, 09 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Tools</category>
-    <description>Two teachers at the University of Massachusetts Amherst analysed civics lesson plans written by eight chatbots. Almost always, the technology came down to a video or some slides.</description>
-    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-12-08-planes-clase-ia-tecnologia.svg" medium="image" type="image/svg+xml"><media:description>A document labelled “AI plan” forks: one arrow leads to a slide board and a play symbol, labelled “Video or slides”; the other, in blue, leads to a pencil labelled “Create something”.</media:description></media:content>
-  </item>
-  <item>
-    <title>The Netherlands to firm up its national agreements on AI in schools in early 2027</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-12-08/paises-bajos-ia-escuela-2027.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-08/paises-bajos-ia-escuela-2027.html</guid>
-    <pubDate>Wed, 09 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Institutions &amp; Industry</category>
-    <description>The Dutch government and education organisations presented a digitalisation plan built on one principle: AI must not do the thinking work of students.</description>
-    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-12-08-paises-bajos-ia-escuela-2027.svg" medium="image" type="image/svg+xml"><media:description>A timeline with three milestones: an official building labelled “Plan presented”, a handshake labelled “Agreements in 2027” and an open book labelled “Safe schools”.</media:description></media:content>
   </item>
 </channel>
 </rss>
