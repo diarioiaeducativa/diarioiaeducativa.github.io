@@ -9,6 +9,58 @@
   <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Diari d&#x27;IA Educativa · ChatGPT-IA-edu</title><link>https://diarioiaeducativa.github.io/ca/</link></image>
   <item>
+    <title>Claude amplia la veu: dictar a l&#x27;ordinador, encarregar tasques i traduir en directe</title>
+    <link>https://diarioiaeducativa.github.io/ca/2026-12-20/claude-voz-dictado-traduccion.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-20/claude-voz-dictado-traduccion.html</guid>
+    <pubDate>Mon, 21 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Eines</category>
+    <description>Anthropic, l&#x27;empresa de Claude, anuncia més funcions de veu i més idiomes per dictar. El dictat a l&#x27;ordinador arriba també al pla gratuït; la traducció en directe, només als de pagament.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-12-20-claude-voz-dictado-traduccion.svg" medium="image" type="image/svg+xml"><media:description>Tres icones en fila: un micròfon amb el rètol «Dictar», el símbol dels idiomes amb el rètol «Traduir en directe» i un cadenat amb el rètol «Àudio no desat».</media:description></media:content>
+  </item>
+  <item>
+    <title>Una organització de drets digitals llança una extensió que amaga els resums d&#x27;IA</title>
+    <link>https://diarioiaeducativa.github.io/ca/2026-12-20/eff-just-the-links.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-20/eff-just-the-links.html</guid>
+    <pubDate>Mon, 21 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Eines</category>
+    <description>L&#x27;extensió, un complement que s&#x27;afegeix al navegador, es diu Just the Links. Els centres poden instal·lar-la als seus equips de manera que ningú no torni a activar els resums.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-12-20-eff-just-the-links.svg" medium="image" type="image/svg+xml"><media:description>Una finestra de navegador amb un requadre superior ratllat en vermell, assenyalat amb el rètol «Resum d&#x27;IA», i a sota tres línies d&#x27;enllaços, assenyalades amb el rètol «Només enllaços».</media:description></media:content>
+  </item>
+  <item>
+    <title>Set de cada deu docents catalans d&#x27;un estudi coneixen i usen poc la IA</title>
+    <link>https://diarioiaeducativa.github.io/ca/2026-12-20/perfiles-docentes-catalunya.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-20/perfiles-docentes-catalunya.html</guid>
+    <pubDate>Mon, 21 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Institucions i empreses</category>
+    <description>Una investigació de la Universitat Oberta de Catalunya i de La Salle agrupa 372 docents de secundària en cinc perfils. Els autors la presenten com una descripció inicial, no com una mesura de tota la població docent.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-12-20-perfiles-docentes-catalunya.svg" medium="image" type="image/svg+xml"><media:description>A l&#x27;esquerra, un grup de persones amb el rètol «Perfil majoritari»; a la dreta, separades per una línia, quatre persones soltes amb el rètol «Altres quatre perfils».</media:description></media:content>
+  </item>
+  <item>
+    <title>Els models entrenats només amb textos d&#x27;abans de 1913 continuen sense descàrrega pública</title>
+    <link>https://diarioiaeducativa.github.io/ca/2026-12-20/modelos-historicos-1913-ranke.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-20/modelos-historicos-1913-ranke.html</guid>
+    <pubDate>Mon, 21 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Fa un any</category>
+    <description>Al desembre de 2025 es preguntava si algú havia provat uns models de llenguatge entrenats només amb textos antics. Un any després, el seu projecte va per la segona versió, però l&#x27;equip encara no té cap model públic a Hugging Face.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-12-20-modelos-historicos-1913-ranke.svg" medium="image" type="image/svg+xml"><media:description>Díptic partit per una línia vertical. A l&#x27;esquerra, «Des. 2025»: un llibre amb un cadenat i el rètol «Ranke v1». A la dreta, «Avui»: el mateix llibre amb cadenat, en blau, amb els rètols «Ranke v2» i «Sense descàrrega».</media:description></media:content>
+  </item>
+  <item>
+    <title>OpenAI ofereix Skydive, una funció amb la qual ChatGPT rep en vídeo el que hi ha a la pantalla de…</title>
+    <link>https://diarioiaeducativa.github.io/ca/2026-12-20/breve-1.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-20/breve-1.html</guid>
+    <pubDate>Mon, 21 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Breus</category>
+    <description>OpenAI ofereix Skydive, una funció amb la qual ChatGPT rep en vídeo el que hi ha a la pantalla de l&#x27;ordinador i fa clic i escriu en lloc de la persona usuària. Segons la web The Decoder, les persones amb els plans Plus o Business Standard de ChatGPT poden provar-ho a Windows i macOS, una hora per setmana com a màxim, fins al 2 de gener. En el llançament no arriba a les persones amb el pla Pro a Europa.</description>
+  </item>
+  <item>
+    <title>Google presenta Cogentic, un sistema en què diversos programes de Gemini, la IA de Google, busquen…</title>
+    <link>https://diarioiaeducativa.github.io/ca/2026-12-20/breve-2.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-20/breve-2.html</guid>
+    <pubDate>Mon, 21 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Breus</category>
+    <description>Google presenta Cogentic, un sistema en què diversos programes de Gemini, la IA de Google, busquen demostracions matemàtiques. Segons Google, els resultats els van verificar especialistes o el programa Lean 4, que comprova demostracions. També segons Google, l&#x27;algorisme de factorització obtingut pel sistema és molt més lent que els actuals.</description>
+  </item>
+  <item>
     <title>Nova York dona 90 minuts de formació en IA a l&#x27;alumnat i un estudi dubta que bastin</title>
     <link>https://diarioiaeducativa.github.io/ca/2026-12-19/nueva-york-90-minutos-60-horas.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-19/nueva-york-90-minutos-60-horas.html</guid>
@@ -386,60 +438,6 @@
     <category>Biblioteca</category>
     <description>El marc de competències per a estudiants creua quatre àmbits amb tres nivells de domini i proposa com adaptar-lo a un currículum, un centre o un grup. L&#x27;edició en castellà és del 2025.</description>
     <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-12-11-unesco-marco-competencias-estudiantes-ia.svg" medium="image" type="image/svg+xml"><media:description>Una quadrícula de dotze caselles, quatre files sota la clau «4 àmbits» i tres columnes, amb una casella central ressaltada i una fletxa d&#x27;esquerra a dreta a sota; les columnes es rotulen «Comprendre», «Aplicar» i «Crear».</media:description></media:content>
-  </item>
-  <item>
-    <title>Euria, la IA suïssa que es deia ètica, suma Apertus, un model obert suís</title>
-    <link>https://diarioiaeducativa.github.io/ca/2026-12-11/euria-ia-suiza-apertus.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-11/euria-ia-suiza-apertus.html</guid>
-    <pubDate>Sat, 12 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Fa un any</category>
-    <description>Al desembre de 2025, una empresa suïssa estrenava un assistent gratuït que prometia privadesa i escalfar habitatges, i es dubtava que una IA ètica pogués competir. Un any després, l&#x27;assistent deixa triar un model obert d&#x27;universitats suïsses.</description>
-    <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-12-11-euria-ia-suiza-apertus.svg" medium="image" type="image/svg+xml"><media:description>Díptic. A l&#x27;esquerra, «Des. 2025»: l&#x27;assistent «Euria», un robot de conversa, sol. A la dreta, «Avui»: el mateix assistent «Euria» amb una fletxa blava cap a un xip, «Apertus», el model obert suís que ara es pot triar.</media:description></media:content>
-  </item>
-  <item>
-    <title>Nova York publica l&#x27;enquesta que va influir a vetar la IA a l&#x27;alumnat fins a 8è curs</title>
-    <link>https://diarioiaeducativa.github.io/ca/2026-12-10/nueva-york-encuesta-ia.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-10/nueva-york-encuesta-ia.html</guid>
-    <pubDate>Fri, 11 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Debats</category>
-    <description>Les escoles públiques de Nova York han donat a conèixer les respostes d&#x27;unes 6.500 persones. Els adults es preocupen pel desenvolupament cognitiu; l&#x27;alumnat, pel seu benestar.</description>
-    <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-12-10-nueva-york-encuesta-ia.svg" medium="image" type="image/svg+xml"><media:description>Una balança entre un engranatge i un cor. Rètols: «Adults», «Alumnat», «Desenvolupament cognitiu», «Pors diferents» i «Benestar».</media:description></media:content>
-  </item>
-  <item>
-    <title>Creix la protesta perquè Google lliga el cercador escolar als seus resums d&#x27;IA</title>
-    <link>https://diarioiaeducativa.github.io/ca/2026-12-10/google-buscador-ia-escuelas.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-10/google-buscador-ia-escuelas.html</guid>
-    <pubDate>Fri, 11 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Institucions i empreses</category>
-    <description>Si un centre activa la Cerca de Google per a l&#x27;alumnat, rep també les funcions d&#x27;IA, sense poder treure-les per separat.</description>
-    <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-12-10-google-buscador-ia-escuelas.svg" medium="image" type="image/svg+xml"><media:description>Una lupa unida per una baula de cadena a unes guspires d&#x27;IA. Rètols: «Cerca», «Van units» i «Resums d&#x27;IA».</media:description></media:content>
-  </item>
-  <item>
-    <title>Catalunya publica l&#x27;actualització de les seves orientacions sobre IA als centres</title>
-    <link>https://diarioiaeducativa.github.io/ca/2026-12-10/cataluna-orientaciones-ia-actualizacion.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-10/cataluna-orientaciones-ia-actualizacion.html</guid>
-    <pubDate>Fri, 11 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Institucions i empreses</category>
-    <description>El web de XTEC presenta el document renovat, que recomana que l&#x27;alumnat menor de 14 anys no faci servir IA general sense acompanyament adult.</description>
-    <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-12-10-cataluna-orientaciones-ia-actualizacion.svg" medium="image" type="image/svg+xml"><media:description>Un document, un nadó i un grup de persones. Rètols: «Orientacions noves», «Menys de 14 anys» i «Amb acompanyament».</media:description></media:content>
-  </item>
-  <item>
-    <title>S&#x27;envejava el pla turc d&#x27;IA a les aules; Espanya ha anunciat una IA pròpia</title>
-    <link>https://diarioiaeducativa.github.io/ca/2026-12-10/plan-turco-ia-educacion-espana.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-10/plan-turco-ia-educacion-espana.html</guid>
-    <pubDate>Fri, 11 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Fa un any</category>
-    <description>Al desembre de 2025, el pla de Turquia per a la IA a les seves aules fins al 2029 es llegia amb enveja des d&#x27;Espanya, on es trobava a faltar debat. Un any després, el Govern ha anunciat una intel·ligència artificial pròpia per a Educació i canvis en el currículum.</description>
-    <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-12-10-plan-turco-ia-educacion-espana.svg" medium="image" type="image/svg+xml"><media:description>Díptic partit per una línia vertical. A l&#x27;esquerra, amb el rètol «Des. 2025», un document amb el rètol «Pla turc». A la dreta, amb el rètol «Avui», en blau, un edifici institucional amb el rètol «IA pròpia» i un birret amb el rètol «Pla IA360».</media:description></media:content>
-  </item>
-  <item>
-    <title>Una tipografia de RMIT promet amagar el text a les màquines, però es desxifra</title>
-    <link>https://diarioiaeducativa.github.io/ca/2026-12-09/sans-ai-tipografia.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-09/sans-ai-tipografia.html</guid>
-    <pubDate>Thu, 10 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Eines</category>
-    <description>Sans AI canvia el codi de cada lletra per despistar els programes que copien pàgines. Una prova independent de l&#x27;extensió va recuperar el text sense fer servir IA.</description>
-    <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-12-09-sans-ai-tipografia.svg" medium="image" type="image/svg+xml"><media:description>Un ull amb el rètol «La persona llegeix» i una fletxa cap a una pàgina de text; una altra fletxa porta a un requadre de línies ondulades amb el rètol «Signes sense sentit». Una fletxa vermella torna del requadre a la pàgina amb el rètol «Es desxifra sense IA».</media:description></media:content>
   </item>
 </channel>
 </rss>

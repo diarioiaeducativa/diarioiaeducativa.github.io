@@ -9,6 +9,84 @@
   <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Diari d&#x27;IA Educativa</title><link>https://diarioiaeducativa.github.io/ca/</link></image>
   <item>
+    <title>Claude amplia la veu: dictar a l&#x27;ordinador, encarregar tasques i traduir en directe</title>
+    <link>https://diarioiaeducativa.github.io/ca/2026-12-20/claude-voz-dictado-traduccion.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-20/claude-voz-dictado-traduccion.html</guid>
+    <pubDate>Mon, 21 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Eines</category>
+    <description>Anthropic, l&#x27;empresa de Claude, anuncia més funcions de veu i més idiomes per dictar. El dictat a l&#x27;ordinador arriba també al pla gratuït; la traducció en directe, només als de pagament.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-12-20-claude-voz-dictado-traduccion.svg" medium="image" type="image/svg+xml"><media:description>Tres icones en fila: un micròfon amb el rètol «Dictar», el símbol dels idiomes amb el rètol «Traduir en directe» i un cadenat amb el rètol «Àudio no desat».</media:description></media:content>
+  </item>
+  <item>
+    <title>Una organització de drets digitals llança una extensió que amaga els resums d&#x27;IA</title>
+    <link>https://diarioiaeducativa.github.io/ca/2026-12-20/eff-just-the-links.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-20/eff-just-the-links.html</guid>
+    <pubDate>Mon, 21 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Eines</category>
+    <description>L&#x27;extensió, un complement que s&#x27;afegeix al navegador, es diu Just the Links. Els centres poden instal·lar-la als seus equips de manera que ningú no torni a activar els resums.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-12-20-eff-just-the-links.svg" medium="image" type="image/svg+xml"><media:description>Una finestra de navegador amb un requadre superior ratllat en vermell, assenyalat amb el rètol «Resum d&#x27;IA», i a sota tres línies d&#x27;enllaços, assenyalades amb el rètol «Només enllaços».</media:description></media:content>
+  </item>
+  <item>
+    <title>Un periodista va aconseguir que Nano Banana 3 deixés quasi nu el seu selfi sense escriure res</title>
+    <link>https://diarioiaeducativa.github.io/ca/2026-12-20/nano-banana-3-selfi-wired.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-20/nano-banana-3-selfi-wired.html</guid>
+    <pubDate>Mon, 21 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Multimèdia</category>
+    <description>Google reconeix que els seus filtres «no sempre l&#x27;encerten». El cas és una sola prova, però afecta allò que convé fer amb fotos de l&#x27;alumnat.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-12-20-nano-banana-3-selfi-wired.svg" medium="image" type="image/svg+xml"><media:description>Una foto amb el rètol «Foto de l&#x27;alumnat», un símbol de prohibit en vermell amb el rètol «No pujar-la» i una pantalla amb el rètol «Editor d&#x27;IA».</media:description></media:content>
+  </item>
+  <item>
+    <title>Una guia interactiva perquè l&#x27;alumnat calculi el MCD i el mcm descomponent en factors primers</title>
+    <link>https://diarioiaeducativa.github.io/ca/2026-12-20/mcd-y-mcm-guia-interactiva-de-aprendizaj.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-20/mcd-y-mcm-guia-interactiva-de-aprendizaj.html</guid>
+    <pubDate>Mon, 21 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>«MCD · mcm» proposa arrossegar factors primers per arribar al màxim comú divisor i al mínim comú múltiple. S&#x27;obre al navegador, sense compte, i està en català.</description>
+    <media:content url="https://diarioiaeducativa.github.io/capturas/2026-12-20-mcd-y-mcm-guia-interactiva-de-aprendizaj.jpg" medium="image" type="image/png"><media:description>Pantalla inicial de «MCD · mcm» amb tres pestanyes (Mode lliure, Pràctica, Problemes), dues caselles per a nombres i els botons «+ Afegeix nombre» i «Comença».</media:description></media:content>
+  </item>
+  <item>
+    <title>Set de cada deu docents catalans d&#x27;un estudi coneixen i usen poc la IA</title>
+    <link>https://diarioiaeducativa.github.io/ca/2026-12-20/perfiles-docentes-catalunya.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-20/perfiles-docentes-catalunya.html</guid>
+    <pubDate>Mon, 21 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Institucions i empreses</category>
+    <description>Una investigació de la Universitat Oberta de Catalunya i de La Salle agrupa 372 docents de secundària en cinc perfils. Els autors la presenten com una descripció inicial, no com una mesura de tota la població docent.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-12-20-perfiles-docentes-catalunya.svg" medium="image" type="image/svg+xml"><media:description>A l&#x27;esquerra, un grup de persones amb el rètol «Perfil majoritari»; a la dreta, separades per una línia, quatre persones soltes amb el rètol «Altres quatre perfils».</media:description></media:content>
+  </item>
+  <item>
+    <title>Els models entrenats només amb textos d&#x27;abans de 1913 continuen sense descàrrega pública</title>
+    <link>https://diarioiaeducativa.github.io/ca/2026-12-20/modelos-historicos-1913-ranke.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-20/modelos-historicos-1913-ranke.html</guid>
+    <pubDate>Mon, 21 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Fa un any</category>
+    <description>Al desembre de 2025 es preguntava si algú havia provat uns models de llenguatge entrenats només amb textos antics. Un any després, el seu projecte va per la segona versió, però l&#x27;equip encara no té cap model públic a Hugging Face.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-12-20-modelos-historicos-1913-ranke.svg" medium="image" type="image/svg+xml"><media:description>Díptic partit per una línia vertical. A l&#x27;esquerra, «Des. 2025»: un llibre amb un cadenat i el rètol «Ranke v1». A la dreta, «Avui»: el mateix llibre amb cadenat, en blau, amb els rètols «Ranke v2» i «Sense descàrrega».</media:description></media:content>
+  </item>
+  <item>
+    <title>OpenAI ofereix Skydive, una funció amb la qual ChatGPT rep en vídeo el que hi ha a la pantalla de…</title>
+    <link>https://diarioiaeducativa.github.io/ca/2026-12-20/breve-1.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-20/breve-1.html</guid>
+    <pubDate>Mon, 21 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Breus</category>
+    <description>OpenAI ofereix Skydive, una funció amb la qual ChatGPT rep en vídeo el que hi ha a la pantalla de l&#x27;ordinador i fa clic i escriu en lloc de la persona usuària. Segons la web The Decoder, les persones amb els plans Plus o Business Standard de ChatGPT poden provar-ho a Windows i macOS, una hora per setmana com a màxim, fins al 2 de gener. En el llançament no arriba a les persones amb el pla Pro a Europa.</description>
+  </item>
+  <item>
+    <title>Google presenta Cogentic, un sistema en què diversos programes de Gemini, la IA de Google, busquen…</title>
+    <link>https://diarioiaeducativa.github.io/ca/2026-12-20/breve-2.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-20/breve-2.html</guid>
+    <pubDate>Mon, 21 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Breus</category>
+    <description>Google presenta Cogentic, un sistema en què diversos programes de Gemini, la IA de Google, busquen demostracions matemàtiques. Segons Google, els resultats els van verificar especialistes o el programa Lean 4, que comprova demostracions. També segons Google, l&#x27;algorisme de factorització obtingut pel sistema és molt més lent que els actuals.</description>
+  </item>
+  <item>
+    <title>Josep Painous reuneix en una pàgina d&#x27;enllaços set recursos de llengua fets amb IA (activitats i guies),…</title>
+    <link>https://diarioiaeducativa.github.io/ca/2026-12-20/breve-3.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-20/breve-3.html</guid>
+    <pubDate>Mon, 21 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Breus</category>
+    <description>Josep Painous reuneix en una pàgina d&#x27;enllaços set recursos de llengua fets amb IA (activitats i guies), entre ells els del seu article anterior. La pàgina no indica la data ni l&#x27;autor.</description>
+  </item>
+  <item>
     <title>Amb els agents, crear aplicacions va ser més fàcil, però més car i de més responsabilitat</title>
     <link>https://diarioiaeducativa.github.io/ca/2026-12-19/balance-2026-vibe-coding-educativo.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-19/balance-2026-vibe-coding-educativo.html</guid>
@@ -801,85 +879,6 @@
     <pubDate>Thu, 10 Dec 2026 06:00:00 +0000</pubDate>
     <category>Breus</category>
     <description>Una aplicació de física de batxillerat simula una ona que passa d&#x27;una corda a una altra més densa, i l&#x27;alumnat mesura en totes dues el període i comprova que la freqüència no canvia.</description>
-  </item>
-  <item>
-    <title>L&#x27;estrena d&#x27;una pel·lícula feta sencera amb IA reobre el debat sobre premis i crèdits</title>
-    <link>https://diarioiaeducativa.github.io/ca/2026-12-08/cine-ia-premios-transparencia.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-08/cine-ia-premios-transparencia.html</guid>
-    <pubDate>Wed, 09 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Debats</category>
-    <description>L&#x27;Acadèmia de Hollywood ha deixat «Gods Don&#x27;t Give Gifts» fora de l&#x27;Òscar d&#x27;animació. En un fil del grup EduMedia-IAG es va plantejar si el cinema amb IA ha de competir amb la resta i què s&#x27;ha de declarar.</description>
-    <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-12-08-cine-ia-premios-transparencia.svg" medium="image" type="image/svg+xml"><media:description>Una balança en equilibri: en un plat, una claqueta de cinema amb el rètol «Pel·lícula»; a l&#x27;altre, un full de crèdits amb dues columnes retolades «La IA» i «L&#x27;equip».</media:description></media:content>
-  </item>
-  <item>
-    <title>Google presenta Nano Banana 3, el seu model d&#x27;imatges pensat per editar pas a pas</title>
-    <link>https://diarioiaeducativa.github.io/ca/2026-12-08/nano-banana-3.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-08/nano-banana-3.html</guid>
-    <pubDate>Wed, 09 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Multimèdia</category>
-    <description>Google DeepMind descriu Nano Banana 3 com el seu model d&#x27;imatges més precís. Es pot provar a Gemini i a Google AI Studio.</description>
-    <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-12-08-nano-banana-3.svg" medium="image" type="image/svg+xml"><media:description>Una imatge amb el rètol «Imatge» passa a una pila de tres capes amb el rètol «Capes» i d&#x27;allà a una figura retallada sobre un fons de quadres, amb el rètol «Fons transparent».</media:description></media:content>
-  </item>
-  <item>
-    <title>Només el 10 % de les activitats de 450 plans de classe fets amb IA fa servir tecnologia</title>
-    <link>https://diarioiaeducativa.github.io/ca/2026-12-08/planes-clase-ia-tecnologia.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-08/planes-clase-ia-tecnologia.html</guid>
-    <pubDate>Wed, 09 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Eines</category>
-    <description>Dos docents de la Universitat de Massachusetts Amherst van analitzar plans d&#x27;educació cívica que van escriure vuit bots de conversa. Gairebé sempre la tecnologia es reduïa a un vídeo o unes diapositives.</description>
-    <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-12-08-planes-clase-ia-tecnologia.svg" medium="image" type="image/svg+xml"><media:description>Un document amb el rètol «Pla amb IA» es bifurca: una fletxa porta a una pissarra de diapositives i a un símbol de reproducció, amb el rètol «Vídeo o diapositives»; l&#x27;altra, en blau, porta a un llapis amb el rètol «Crear alguna cosa».</media:description></media:content>
-  </item>
-  <item>
-    <title>Els Països Baixos concretaran a començaments de 2027 els seus acords nacionals sobre IA a l&#x27;escola</title>
-    <link>https://diarioiaeducativa.github.io/ca/2026-12-08/paises-bajos-ia-escuela-2027.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-08/paises-bajos-ia-escuela-2027.html</guid>
-    <pubDate>Wed, 09 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Institucions i empreses</category>
-    <description>El Govern neerlandès i organitzacions educatives van presentar un pla de digitalització amb un principi: la IA no ha de fer la feina de pensar de l&#x27;alumnat.</description>
-    <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-12-08-paises-bajos-ia-escuela-2027.svg" medium="image" type="image/svg+xml"><media:description>Una línia de temps amb tres fites: un edifici oficial amb el rètol «Pla presentat», una encaixada de mans amb el rètol «Acords el 2027» i un llibre obert amb el rètol «Escoles segures».</media:description></media:content>
-  </item>
-  <item>
-    <title>Docents comparen dues maneres de consultar amb IA els documents d&#x27;un centre</title>
-    <link>https://diarioiaeducativa.github.io/ca/2026-12-08/asistente-centro-documentos-drive.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-08/asistente-centro-documentos-drive.html</guid>
-    <pubDate>Wed, 09 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Eines</category>
-    <description>Davant el dubte de com muntar un assistent amb la documentació d&#x27;un centre desada a Google Drive, el grup ChatGPT-IA-edu va rebre dues respostes diferents.</description>
-    <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-12-08-asistente-centro-documentos-drive.svg" medium="image" type="image/svg+xml"><media:description>Una carpeta amb el rètol «Carpeta de Drive» es bifurca: un camí porta a un llibre obert i un grup de persones, amb el rètol «Quadern compartit»; l&#x27;altre, en blau, a un llibre amb una lupa, amb el rètol «Biblioteca personal».</media:description></media:content>
-  </item>
-  <item>
-    <title>Un web reuneix per temes més de 200 aplicacions gratuïtes de Juan José de Haro</title>
-    <link>https://diarioiaeducativa.github.io/ca/2026-12-08/indice-aplicaciones-bilateria.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-08/indice-aplicaciones-bilateria.html</guid>
-    <pubDate>Wed, 09 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>La pàgina «IES Bilateria» ordena les seves aplicacions per temes. Diu que no recull dades de les persones que la visiten.</description>
-    <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-12-08-indice-aplicaciones-bilateria.svg" medium="image" type="image/svg+xml"><media:description>Un institut dibuixat en secció, amb sis aules, sota el rètol «Un tema per aula»; al seu costat, un ull ratllat amb el text «Diu no recollir» i «dades».</media:description></media:content>
-  </item>
-  <item>
-    <title>Traduir un recurs d&#x27;aula hauria de ser una feina compartida</title>
-    <link>https://diarioiaeducativa.github.io/ca/2026-12-08/traducir-recursos-lengua-aula.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-08/traducir-recursos-lengua-aula.html</guid>
-    <pubDate>Wed, 09 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Opinió</category>
-    <description>Una activitat en català ja compleix el seu propòsit si serveix a la classe per a la qual es va preparar. Si un altre centre la necessita en castellà, pot aportar alguna cosa més que la petició de traduir-la.</description>
-  </item>
-  <item>
-    <title>L&#x27;ajudant de programació de Mistral per al terminal va donar nom a tot el seu assistent</title>
-    <link>https://diarioiaeducativa.github.io/ca/2026-12-08/mistral-vibe-devstral-terminal-asistente.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-08/mistral-vibe-devstral-terminal-asistente.html</guid>
-    <pubDate>Wed, 09 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Fa un any</category>
-    <description>Al desembre de 2025, l&#x27;empresa francesa Mistral presentava un model obert per programar i una eina per usar-lo des del terminal. Al maig de 2026, el seu assistent, Le Chat, va passar a dir-se com aquesta eina: Vibe.</description>
-    <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-12-08-mistral-vibe-devstral-terminal-asistente.svg" medium="image" type="image/svg+xml"><media:description>Díptic. A l&#x27;esquerra, amb el rètol «Des. 2025», una finestra de terminal amb el rètol «Vibe CLI». A la dreta, amb el rètol «Avui», una finestra blava amb dues pestanyes, una de feina i una altra de codi, i el rètol «Vibe».</media:description></media:content>
-  </item>
-  <item>
-    <title>Suno, un servei que crea cançons amb IA, va publicar el 7 de desembre els seus principis sobre música i…</title>
-    <link>https://diarioiaeducativa.github.io/ca/2026-12-08/breve-1.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-08/breve-1.html</guid>
-    <pubDate>Wed, 09 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Breus</category>
-    <description>Suno, un servei que crea cançons amb IA, va publicar el 7 de desembre els seus principis sobre música i creativitat humana: una insígnia opcional d&#x27;autoria humana i «Liner Notes», enllaços privats que mostren quant d&#x27;esforç humà hi ha en una cançó, per a les properes setmanes. Diu estar d&#x27;acord amb l&#x27;esperit de la decisió de YouTube de no pagar per la música feta íntegrament amb IA, i defensa que cobrar depengui de l&#x27;esforç i la intenció humans, no només de les eines.</description>
   </item>
 </channel>
 </rss>

@@ -9,6 +9,84 @@
   <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Educational AI Daily</title><link>https://diarioiaeducativa.github.io/en/</link></image>
   <item>
+    <title>Claude expands its voice features: dictate on the computer, hand over tasks and translate live</title>
+    <link>https://diarioiaeducativa.github.io/en/2026-12-20/claude-voz-dictado-traduccion.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-20/claude-voz-dictado-traduccion.html</guid>
+    <pubDate>Mon, 21 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Tools</category>
+    <description>Anthropic, the company behind Claude, announces more voice features and more languages for dictation. Desktop dictation also reaches the free plan; live translation is only for paid plans.</description>
+    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-12-20-claude-voz-dictado-traduccion.svg" medium="image" type="image/svg+xml"><media:description>Three icons in a row: a microphone labelled “Dictate”, the languages symbol labelled “Live translation” and a padlock labelled “Audio not stored”.</media:description></media:content>
+  </item>
+  <item>
+    <title>A digital rights organisation launches an extension that hides AI summaries</title>
+    <link>https://diarioiaeducativa.github.io/en/2026-12-20/eff-just-the-links.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-20/eff-just-the-links.html</guid>
+    <pubDate>Mon, 21 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Tools</category>
+    <description>The extension, an add-on for the browser, is called Just the Links. Schools can install it on their computers so that nobody can switch the summaries back on.</description>
+    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-12-20-eff-just-the-links.svg" medium="image" type="image/svg+xml"><media:description>A browser window with a box at the top crossed out in red, labelled “AI summary”, and below it three lines of links, labelled “Just the links”.</media:description></media:content>
+  </item>
+  <item>
+    <title>A journalist got Nano Banana 3 to leave his selfie almost naked without typing anything</title>
+    <link>https://diarioiaeducativa.github.io/en/2026-12-20/nano-banana-3-selfi-wired.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-20/nano-banana-3-selfi-wired.html</guid>
+    <pubDate>Mon, 21 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Multimedia</category>
+    <description>Google acknowledges that its filters “do not always get it right”. The case is a single test, but it bears on what to do with photos of students.</description>
+    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-12-20-nano-banana-3-selfi-wired.svg" medium="image" type="image/svg+xml"><media:description>A photo labelled “Student photo”, a red prohibition symbol labelled “Do not upload it” and a screen labelled “AI editor”.</media:description></media:content>
+  </item>
+  <item>
+    <title>An interactive guide for students to work out the GCD and LCM by breaking numbers into prime factors</title>
+    <link>https://diarioiaeducativa.github.io/en/2026-12-20/mcd-y-mcm-guia-interactiva-de-aprendizaj.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-20/mcd-y-mcm-guia-interactiva-de-aprendizaj.html</guid>
+    <pubDate>Mon, 21 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>“MCD · mcm” asks students to drag prime factors to reach the greatest common divisor and the least common multiple. It opens in the browser, needs no account, and is in Catalan.</description>
+    <media:content url="https://diarioiaeducativa.github.io/capturas/2026-12-20-mcd-y-mcm-guia-interactiva-de-aprendizaj.jpg" medium="image" type="image/png"><media:description>Opening screen of “MCD · mcm” with three tabs (Mode lliure, Pràctica, Problemes), two boxes for numbers and the buttons “+ Afegeix nombre” and “Comença”.</media:description></media:content>
+  </item>
+  <item>
+    <title>Seven in ten Catalan teachers in a study know little about AI and use it little</title>
+    <link>https://diarioiaeducativa.github.io/en/2026-12-20/perfiles-docentes-catalunya.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-20/perfiles-docentes-catalunya.html</guid>
+    <pubDate>Mon, 21 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Institutions &amp; Industry</category>
+    <description>Research by the Universitat Oberta de Catalunya and La Salle groups 372 secondary teachers into five profiles. The authors present it as an initial description, not a measure of the whole teaching population.</description>
+    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-12-20-perfiles-docentes-catalunya.svg" medium="image" type="image/svg+xml"><media:description>On the left, a group of people labelled “Majority profile”; on the right, separated by a line, four individual people labelled “Other four profiles”.</media:description></media:content>
+  </item>
+  <item>
+    <title>Models trained only on texts from before 1913 still have no public download</title>
+    <link>https://diarioiaeducativa.github.io/en/2026-12-20/modelos-historicos-1913-ranke.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-20/modelos-historicos-1913-ranke.html</guid>
+    <pubDate>Mon, 21 Dec 2026 06:00:00 +0000</pubDate>
+    <category>A year ago</category>
+    <description>In December 2025 someone asked whether anyone had tried language models trained only on old texts. A year on, the project is on its second version, but the team still has no public model on Hugging Face.</description>
+    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-12-20-modelos-historicos-1913-ranke.svg" medium="image" type="image/svg+xml"><media:description>Diptych split by a vertical line. On the left, “Dec. 2025”: a book with a padlock and the label “Ranke v1”. On the right, “Today”: the same book with a padlock, in blue, with the labels “Ranke v2” and “No download”.</media:description></media:content>
+  </item>
+  <item>
+    <title>OpenAI offers Skydive, a feature with which ChatGPT receives, as video, what is on the computer screen and…</title>
+    <link>https://diarioiaeducativa.github.io/en/2026-12-20/breve-1.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-20/breve-1.html</guid>
+    <pubDate>Mon, 21 Dec 2026 06:00:00 +0000</pubDate>
+    <category>In brief</category>
+    <description>OpenAI offers Skydive, a feature with which ChatGPT receives, as video, what is on the computer screen and clicks and types in place of the user. According to the website The Decoder, people on ChatGPT’s Plus or Business Standard plans can try it on Windows and macOS, for a maximum of one hour a week, until 2 January. At launch it does not reach people on the Pro plan in Europe.</description>
+  </item>
+  <item>
+    <title>Google presents Cogentic, a system in which several programs based on Gemini, Google’s AI, search for…</title>
+    <link>https://diarioiaeducativa.github.io/en/2026-12-20/breve-2.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-20/breve-2.html</guid>
+    <pubDate>Mon, 21 Dec 2026 06:00:00 +0000</pubDate>
+    <category>In brief</category>
+    <description>Google presents Cogentic, a system in which several programs based on Gemini, Google’s AI, search for mathematical proofs. According to Google, the results were verified by specialists or by the program Lean 4, which checks proofs. Also according to Google, the factorisation algorithm obtained by the system is much slower than current ones.</description>
+  </item>
+  <item>
+    <title>Josep Painous gathers on a links page seven language resources made with AI (activities and guides), among…</title>
+    <link>https://diarioiaeducativa.github.io/en/2026-12-20/breve-3.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-20/breve-3.html</guid>
+    <pubDate>Mon, 21 Dec 2026 06:00:00 +0000</pubDate>
+    <category>In brief</category>
+    <description>Josep Painous gathers on a links page seven language resources made with AI (activities and guides), among them those from his previous article. The page gives neither the date nor the author.</description>
+  </item>
+  <item>
     <title>With agents, building apps got easier, but dearer and more of a responsibility</title>
     <link>https://diarioiaeducativa.github.io/en/2026-12-19/balance-2026-vibe-coding-educativo.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-19/balance-2026-vibe-coding-educativo.html</guid>
@@ -801,85 +879,6 @@
     <pubDate>Thu, 10 Dec 2026 06:00:00 +0000</pubDate>
     <category>In brief</category>
     <description>A Bachillerato physics app simulates a wave passing from one string to a denser one, and students measure the period in both and check that the frequency does not change.</description>
-  </item>
-  <item>
-    <title>The release of a film made entirely with AI reopens the debate over awards and credits</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-12-08/cine-ia-premios-transparencia.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-08/cine-ia-premios-transparencia.html</guid>
-    <pubDate>Wed, 09 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Debates</category>
-    <description>The Hollywood Academy has ruled “Gods Don’t Give Gifts” out of the Oscar for animation. In a thread in the EduMedia-IAG group, people asked whether AI cinema should compete with the rest and what should be disclosed.</description>
-    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-12-08-cine-ia-premios-transparencia.svg" medium="image" type="image/svg+xml"><media:description>A balance in equilibrium: on one pan, a film clapperboard labelled “Film”; on the other, a credits sheet with two columns labelled “The AI” and “The team”.</media:description></media:content>
-  </item>
-  <item>
-    <title>Google unveils Nano Banana 3, its image model designed for editing step by step</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-12-08/nano-banana-3.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-08/nano-banana-3.html</guid>
-    <pubDate>Wed, 09 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Multimedia</category>
-    <description>Google DeepMind describes Nano Banana 3 as its most precise image model. It can be tried in Gemini and in Google AI Studio.</description>
-    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-12-08-nano-banana-3.svg" medium="image" type="image/svg+xml"><media:description>An image labelled “Image” passes to a stack of three layers labelled “Layers” and from there to a cut-out figure on a chequered background, labelled “Transparent background”.</media:description></media:content>
-  </item>
-  <item>
-    <title>Only 10% of the activities in 450 AI-made lesson plans use technology</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-12-08/planes-clase-ia-tecnologia.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-08/planes-clase-ia-tecnologia.html</guid>
-    <pubDate>Wed, 09 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Tools</category>
-    <description>Two teachers at the University of Massachusetts Amherst analysed civics lesson plans written by eight chatbots. Almost always, the technology came down to a video or some slides.</description>
-    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-12-08-planes-clase-ia-tecnologia.svg" medium="image" type="image/svg+xml"><media:description>A document labelled “AI plan” forks: one arrow leads to a slide board and a play symbol, labelled “Video or slides”; the other, in blue, leads to a pencil labelled “Create something”.</media:description></media:content>
-  </item>
-  <item>
-    <title>The Netherlands to firm up its national agreements on AI in schools in early 2027</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-12-08/paises-bajos-ia-escuela-2027.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-08/paises-bajos-ia-escuela-2027.html</guid>
-    <pubDate>Wed, 09 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Institutions &amp; Industry</category>
-    <description>The Dutch government and education organisations presented a digitalisation plan built on one principle: AI must not do the thinking work of students.</description>
-    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-12-08-paises-bajos-ia-escuela-2027.svg" medium="image" type="image/svg+xml"><media:description>A timeline with three milestones: an official building labelled “Plan presented”, a handshake labelled “Agreements in 2027” and an open book labelled “Safe schools”.</media:description></media:content>
-  </item>
-  <item>
-    <title>Teachers compare two ways of querying a school’s documents with AI</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-12-08/asistente-centro-documentos-drive.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-08/asistente-centro-documentos-drive.html</guid>
-    <pubDate>Wed, 09 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Tools</category>
-    <description>Faced with the question of how to build an assistant from a school’s documentation stored in Google Drive, the ChatGPT-IA-edu group received two different answers.</description>
-    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-12-08-asistente-centro-documentos-drive.svg" medium="image" type="image/svg+xml"><media:description>A folder labelled “Drive folder” forks: one path leads to an open book and a group of people, labelled “Shared notebook”; the other, in blue, to a book with a magnifying glass, labelled “Personal library”.</media:description></media:content>
-  </item>
-  <item>
-    <title>A website gathers, by topic, more than 200 free apps by Juan José de Haro</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-12-08/indice-aplicaciones-bilateria.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-08/indice-aplicaciones-bilateria.html</guid>
-    <pubDate>Wed, 09 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>The “IES Bilateria” page organises its apps by topic. It says it does not collect data from the people who visit it.</description>
-    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-12-08-indice-aplicaciones-bilateria.svg" medium="image" type="image/svg+xml"><media:description>A secondary school drawn in cross-section, with six classrooms, under the label “One topic per classroom”; beside it, a crossed-out eye with the text “Says it collects” and “no data”.</media:description></media:content>
-  </item>
-  <item>
-    <title>Translating a classroom resource should be shared work</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-12-08/traducir-recursos-lengua-aula.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-08/traducir-recursos-lengua-aula.html</guid>
-    <pubDate>Wed, 09 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Opinion</category>
-    <description>An activity in Catalan has already done its job if it serves the class it was prepared for. If another school needs it in Spanish, it can offer something more than a request to translate it.</description>
-  </item>
-  <item>
-    <title>Mistral’s terminal coding assistant gave its name to the whole assistant</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-12-08/mistral-vibe-devstral-terminal-asistente.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-08/mistral-vibe-devstral-terminal-asistente.html</guid>
-    <pubDate>Wed, 09 Dec 2026 06:00:00 +0000</pubDate>
-    <category>A year ago</category>
-    <description>In December 2025, the French company Mistral launched an open model for coding and a tool for using it from the terminal. In May 2026, its assistant, Le Chat, was renamed after that tool: Vibe.</description>
-    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-12-08-mistral-vibe-devstral-terminal-asistente.svg" medium="image" type="image/svg+xml"><media:description>Diptych. On the left, labelled “Dec. 2025”, a terminal window labelled “Vibe CLI”. On the right, labelled “Today”, a blue window with two tabs, one for work and one for code, and the label “Vibe”.</media:description></media:content>
-  </item>
-  <item>
-    <title>Suno, a service that creates songs with AI, published its principles on music and human creativity on 7…</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-12-08/breve-1.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-08/breve-1.html</guid>
-    <pubDate>Wed, 09 Dec 2026 06:00:00 +0000</pubDate>
-    <category>In brief</category>
-    <description>Suno, a service that creates songs with AI, published its principles on music and human creativity on 7 December: an optional human-authorship badge and “Liner Notes”, private links showing how much human effort went into a song, due in the coming weeks. It says it agrees with the spirit of YouTube’s decision not to pay for music made entirely with AI, and argues that getting paid should depend on human effort and intention, not just on the tools.</description>
   </item>
 </channel>
 </rss>

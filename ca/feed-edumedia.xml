@@ -9,6 +9,15 @@
   <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Diari d&#x27;IA Educativa · EduMedia-IAG</title><link>https://diarioiaeducativa.github.io/ca/</link></image>
   <item>
+    <title>Un periodista va aconseguir que Nano Banana 3 deixés quasi nu el seu selfi sense escriure res</title>
+    <link>https://diarioiaeducativa.github.io/ca/2026-12-20/nano-banana-3-selfi-wired.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-20/nano-banana-3-selfi-wired.html</guid>
+    <pubDate>Mon, 21 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Multimèdia</category>
+    <description>Google reconeix que els seus filtres «no sempre l&#x27;encerten». El cas és una sola prova, però afecta allò que convé fer amb fotos de l&#x27;alumnat.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-12-20-nano-banana-3-selfi-wired.svg" medium="image" type="image/svg+xml"><media:description>Una foto amb el rètol «Foto de l&#x27;alumnat», un símbol de prohibit en vermell amb el rètol «No pujar-la» i una pantalla amb el rètol «Editor d&#x27;IA».</media:description></media:content>
+  </item>
+  <item>
     <title>OpenAI estrena GPT-Live-1.2, una veu de ChatGPT que usa la càmera mentre parla</title>
     <link>https://diarioiaeducativa.github.io/ca/2026-12-19/gpt-live-1-2-video.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-19/gpt-live-1-2-video.html</guid>
@@ -439,15 +448,6 @@
     <pubDate>Tue, 17 Nov 2026 06:00:00 +0000</pubDate>
     <category>Breus</category>
     <description>La pàgina del traductor de vídeo d&#x27;ElevenLabs anuncia més de 90 idiomes, tot i que la secció de preguntes en esmenta més de 29 i no hi menciona el català. Indica un límit d&#x27;un minut o 50 MB per arxiu.</description>
-  </item>
-  <item>
-    <title>Seedream 5.5 promet mantenir una imatge estable en 100 rondes d&#x27;edició</title>
-    <link>https://diarioiaeducativa.github.io/ca/2026-11-15/seedream-55.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-11-15/seedream-55.html</guid>
-    <pubDate>Mon, 16 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Multimèdia</category>
-    <description>ByteDance presenta una versió del seu generador d&#x27;imatges pensada per continuar retocant la mateixa imatge sense que canviï el que no es toca, i que genera fons transparents.</description>
-    <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-11-15-seedream-55.svg" medium="image" type="image/svg+xml"><media:description>Sota el títol «Seedream 5.5», una imatge passa per fletxes circulars, amb el rètol «100 rondes», i en surt igual que hi ha entrat. A la dreta, un cercle blau sobre un fons de quadrats alternats, rotulat «Fons transparent».</media:description></media:content>
   </item>
 </channel>
 </rss>

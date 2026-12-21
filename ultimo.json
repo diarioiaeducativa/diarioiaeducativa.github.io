@@ -1,31 +1,31 @@
 {
- "numero": 49,
- "sale": "2026-12-20",
+ "numero": 50,
+ "sale": "2026-12-21",
  "idiomas": {
   "es": {
    "url": "https://diarioiaeducativa.github.io/",
    "titulo": "Diario de IA Educativa",
-   "titular": "Nueva York da 90 minutos de formación en IA al alumnado y un estudio duda de que basten"
+   "titular": "Claude amplía su voz: dictar en el ordenador, encargar tareas y traducir en directo"
   },
   "ca": {
    "url": "https://diarioiaeducativa.github.io/ca/",
    "titulo": "Diari d'IA Educativa",
-   "titular": "Nova York dona 90 minuts de formació en IA a l'alumnat i un estudi dubta que bastin"
+   "titular": "Claude amplia la veu: dictar a l'ordinador, encarregar tasques i traduir en directe"
   },
   "gl": {
    "url": "https://diarioiaeducativa.github.io/gl/",
    "titulo": "Diario de IA Educativa",
-   "titular": "Nova York dá 90 minutos de formación en IA ao alumnado e un estudo dubida de que cheguen"
+   "titular": "Claude amplía a súa voz: ditar no ordenador, encargar tarefas e traducir en directo"
   },
   "eu": {
    "url": "https://diarioiaeducativa.github.io/eu/",
    "titulo": "Hezkuntzako AA Egunkaria",
-   "titular": "New Yorkek 90 minutuko AA prestakuntza ematen die ikasleei, eta ikerketa batek zalantzan jartzen du aski izatea"
+   "titular": "Claudek ahotsa zabaldu du: ordenagailuan diktatu, zereginak eskatu eta zuzenean itzuli"
   },
   "en": {
    "url": "https://diarioiaeducativa.github.io/en/",
    "titulo": "Educational AI Daily",
-   "titular": "New York gives students 90 minutes of AI training, and a study doubts it is enough"
+   "titular": "Claude expands its voice features: dictate on the computer, hand over tasks and translate live"
   }
  }
 }

@@ -9,6 +9,23 @@
   <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Educational AI Daily · Vibe Coding Educativo</title><link>https://diarioiaeducativa.github.io/en/</link></image>
   <item>
+    <title>An interactive guide for students to work out the GCD and LCM by breaking numbers into prime factors</title>
+    <link>https://diarioiaeducativa.github.io/en/2026-12-20/mcd-y-mcm-guia-interactiva-de-aprendizaj.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-20/mcd-y-mcm-guia-interactiva-de-aprendizaj.html</guid>
+    <pubDate>Mon, 21 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>“MCD · mcm” asks students to drag prime factors to reach the greatest common divisor and the least common multiple. It opens in the browser, needs no account, and is in Catalan.</description>
+    <media:content url="https://diarioiaeducativa.github.io/capturas/2026-12-20-mcd-y-mcm-guia-interactiva-de-aprendizaj.jpg" medium="image" type="image/png"><media:description>Opening screen of “MCD · mcm” with three tabs (Mode lliure, Pràctica, Problemes), two boxes for numbers and the buttons “+ Afegeix nombre” and “Comença”.</media:description></media:content>
+  </item>
+  <item>
+    <title>Josep Painous gathers on a links page seven language resources made with AI (activities and guides), among…</title>
+    <link>https://diarioiaeducativa.github.io/en/2026-12-20/breve-3.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-20/breve-3.html</guid>
+    <pubDate>Mon, 21 Dec 2026 06:00:00 +0000</pubDate>
+    <category>In brief</category>
+    <description>Josep Painous gathers on a links page seven language resources made with AI (activities and guides), among them those from his previous article. The page gives neither the date nor the author.</description>
+  </item>
+  <item>
     <title>With agents, building apps got easier, but dearer and more of a responsibility</title>
     <link>https://diarioiaeducativa.github.io/en/2026-12-19/balance-2026-vibe-coding-educativo.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-19/balance-2026-vibe-coding-educativo.html</guid>
@@ -427,22 +444,6 @@
     <category>A year ago</category>
     <description>In December 2025, people were looking for tricks to give a Gemini assistant more documents than it would accept. Skills, which replace it, count the limit in megabytes and accept files from Drive, Gemini Notebook and Google Photos.</description>
     <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-11-30-gems-diez-archivos-habilidades.svg" medium="image" type="image/svg+xml"><media:description>Diptych split by a vertical line. On the left, “Nov. 2025”: ten loose sheets in two rows of five, with the label “10 files”. On the right, “Today”: a blue box with a folder, a document and an image, with the label “100 MB”.</media:description></media:content>
-  </item>
-  <item>
-    <title>Felip Sarroca, author of the Traces extension, has announced that version 2.1 will be available in…</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-11-30/breve-1.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-11-30/breve-1.html</guid>
-    <pubDate>Tue, 01 Dec 2026 06:00:00 +0000</pubDate>
-    <category>In brief</category>
-    <description>Felip Sarroca, author of the Traces extension, has announced that version 2.1 will be available in English, Spanish, Italian, French, Basque and Portuguese once its review is approved.</description>
-  </item>
-  <item>
-    <title>On a podcast with Lenny Rachitsky, Simon Willison argues that what disappears with coding agents is…</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-11-30/breve-2.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-11-30/breve-2.html</guid>
-    <pubDate>Tue, 01 Dec 2026 06:00:00 +0000</pubDate>
-    <category>In brief</category>
-    <description>On a podcast with Lenny Rachitsky, Simon Willison argues that what disappears with coding agents is writing code by hand, not the engineering judgement needed to decide what to build.</description>
   </item>
 </channel>
 </rss>

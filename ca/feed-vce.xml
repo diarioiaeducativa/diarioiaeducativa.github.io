@@ -9,6 +9,23 @@
   <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Diari d&#x27;IA Educativa · Vibe Coding Educativo</title><link>https://diarioiaeducativa.github.io/ca/</link></image>
   <item>
+    <title>Una guia interactiva perquè l&#x27;alumnat calculi el MCD i el mcm descomponent en factors primers</title>
+    <link>https://diarioiaeducativa.github.io/ca/2026-12-20/mcd-y-mcm-guia-interactiva-de-aprendizaj.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-20/mcd-y-mcm-guia-interactiva-de-aprendizaj.html</guid>
+    <pubDate>Mon, 21 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>«MCD · mcm» proposa arrossegar factors primers per arribar al màxim comú divisor i al mínim comú múltiple. S&#x27;obre al navegador, sense compte, i està en català.</description>
+    <media:content url="https://diarioiaeducativa.github.io/capturas/2026-12-20-mcd-y-mcm-guia-interactiva-de-aprendizaj.jpg" medium="image" type="image/png"><media:description>Pantalla inicial de «MCD · mcm» amb tres pestanyes (Mode lliure, Pràctica, Problemes), dues caselles per a nombres i els botons «+ Afegeix nombre» i «Comença».</media:description></media:content>
+  </item>
+  <item>
+    <title>Josep Painous reuneix en una pàgina d&#x27;enllaços set recursos de llengua fets amb IA (activitats i guies),…</title>
+    <link>https://diarioiaeducativa.github.io/ca/2026-12-20/breve-3.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-20/breve-3.html</guid>
+    <pubDate>Mon, 21 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Breus</category>
+    <description>Josep Painous reuneix en una pàgina d&#x27;enllaços set recursos de llengua fets amb IA (activitats i guies), entre ells els del seu article anterior. La pàgina no indica la data ni l&#x27;autor.</description>
+  </item>
+  <item>
     <title>Amb els agents, crear aplicacions va ser més fàcil, però més car i de més responsabilitat</title>
     <link>https://diarioiaeducativa.github.io/ca/2026-12-19/balance-2026-vibe-coding-educativo.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-19/balance-2026-vibe-coding-educativo.html</guid>
@@ -427,22 +444,6 @@
     <category>Fa un any</category>
     <description>Al desembre de 2025 es buscaven trucs per donar a un assistent de Gemini més documents dels que admetia. Les habilitats, que el substitueixen, compten el límit en megabytes i admeten fitxers de Drive, Gemini Notebook i Google Fotos.</description>
     <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-11-30-gems-diez-archivos-habilidades.svg" medium="image" type="image/svg+xml"><media:description>Díptic partit per una línia vertical. A l&#x27;esquerra, rotulat «Nov. 2025», deu fulls solts en dues files de cinc, amb el rètol «10 fitxers». A la dreta, rotulat «Avui», una caixa blava amb una carpeta, un document i una imatge, amb el rètol «100 MB».</media:description></media:content>
-  </item>
-  <item>
-    <title>Felip Sarroca, autor de l&#x27;extensió Traces, ha anunciat que la seva versió 2.1 serà en anglès, castellà,…</title>
-    <link>https://diarioiaeducativa.github.io/ca/2026-11-30/breve-1.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-11-30/breve-1.html</guid>
-    <pubDate>Tue, 01 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Breus</category>
-    <description>Felip Sarroca, autor de l&#x27;extensió Traces, ha anunciat que la seva versió 2.1 serà en anglès, castellà, italià, francès, basc i portuguès quan s&#x27;aprovi la seva revisió.</description>
-  </item>
-  <item>
-    <title>En un pòdcast amb Lenny Rachitsky, Simon Willison sosté que el que desapareix amb els agents de…</title>
-    <link>https://diarioiaeducativa.github.io/ca/2026-11-30/breve-2.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-11-30/breve-2.html</guid>
-    <pubDate>Tue, 01 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Breus</category>
-    <description>En un pòdcast amb Lenny Rachitsky, Simon Willison sosté que el que desapareix amb els agents de programació és escriure el codi a mà, no el criteri d&#x27;enginyeria per decidir què construir.</description>
   </item>
 </channel>
 </rss>

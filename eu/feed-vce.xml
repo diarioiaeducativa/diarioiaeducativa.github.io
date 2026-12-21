@@ -9,6 +9,23 @@
   <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Hezkuntzako AA Egunkaria · Vibe Coding Educativo</title><link>https://diarioiaeducativa.github.io/eu/</link></image>
   <item>
+    <title>Gida interaktibo bat ikasleek BKH eta MKT faktore lehenetan deskonposatuz kalkula ditzaten</title>
+    <link>https://diarioiaeducativa.github.io/eu/2026-12-20/mcd-y-mcm-guia-interactiva-de-aprendizaj.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/eu/2026-12-20/mcd-y-mcm-guia-interactiva-de-aprendizaj.html</guid>
+    <pubDate>Mon, 21 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>«MCD · mcm» aplikazioak faktore lehenak arrastatzea proposatzen du, zatitzaile komun handienera eta multiplo komun txikienera iristeko. Nabigatzailean irekitzen da, konturik gabe, eta katalanez dago.</description>
+    <media:content url="https://diarioiaeducativa.github.io/capturas/2026-12-20-mcd-y-mcm-guia-interactiva-de-aprendizaj.jpg" medium="image" type="image/png"><media:description>«MCD · mcm» aplikazioaren hasierako pantaila, hiru fitxarekin (Mode lliure, Pràctica, Problemes), zenbakietarako bi laukirekin eta «+ Afegeix nombre» eta «Comença» botoiekin.</media:description></media:content>
+  </item>
+  <item>
+    <title>Josep Painousek esteka-orri batean bildu ditu AArekin egindako zazpi hizkuntza-baliabide (jarduerak eta…</title>
+    <link>https://diarioiaeducativa.github.io/eu/2026-12-20/breve-3.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/eu/2026-12-20/breve-3.html</guid>
+    <pubDate>Mon, 21 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Laburrak</category>
+    <description>Josep Painousek esteka-orri batean bildu ditu AArekin egindako zazpi hizkuntza-baliabide (jarduerak eta gidak), tartean bere aurreko artikuluko baliabideak. Orriak ez du data ez egilea adierazten.</description>
+  </item>
+  <item>
     <title>Agenteekin, aplikazioak sortzea errazagoa izan zen, baina garestiagoa eta erantzukizun handiagokoa</title>
     <link>https://diarioiaeducativa.github.io/eu/2026-12-19/balance-2026-vibe-coding-educativo.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/eu/2026-12-19/balance-2026-vibe-coding-educativo.html</guid>
@@ -427,22 +444,6 @@
     <category>Duela urtebete</category>
     <description>2025eko abenduan, Geminiren laguntzaile bati onartzen zuena baino dokumentu gehiago emateko trikimailuak bilatzen ziren. Ordezkatu dituzten trebetasunek muga megabytetan neurtzen dute, eta Drive, Gemini Notebook eta Google Photoseko fitxategiak onartzen dituzte.</description>
     <media:content url="https://diarioiaeducativa.github.io/eu/ilustraciones/2026-11-30-gems-diez-archivos-habilidades.svg" medium="image" type="image/svg+xml"><media:description>Marra bertikal batek zatitutako diptikoa. Ezkerrean, «2025 aza.»: bi lerrotan, bost-bost, hamar orri solte, «10 fitxategi» errotuluarekin. Eskuinean, «Gaur»: kutxa urdin bat, karpeta bat, dokumentu bat eta irudi bat dituena, «100 MB» errotuluarekin.</media:description></media:content>
-  </item>
-  <item>
-    <title>Felip Sarrocak, Traces luzapenaren egileak, jakinarazi du 2.1 bertsioa ingelesez, gaztelaniaz, italieraz,…</title>
-    <link>https://diarioiaeducativa.github.io/eu/2026-11-30/breve-1.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/eu/2026-11-30/breve-1.html</guid>
-    <pubDate>Tue, 01 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Laburrak</category>
-    <description>Felip Sarrocak, Traces luzapenaren egileak, jakinarazi du 2.1 bertsioa ingelesez, gaztelaniaz, italieraz, frantsesez, euskaraz eta portugesez egongo dela berrikuspena onartzen denean.</description>
-  </item>
-  <item>
-    <title>Lenny Rachitskyrekin izandako podcast batean, Simon Willisonek dio programazio-agenteekin desagertzen dena…</title>
-    <link>https://diarioiaeducativa.github.io/eu/2026-11-30/breve-2.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/eu/2026-11-30/breve-2.html</guid>
-    <pubDate>Tue, 01 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Laburrak</category>
-    <description>Lenny Rachitskyrekin izandako podcast batean, Simon Willisonek dio programazio-agenteekin desagertzen dena kodea eskuz idaztea dela, ez zer eraiki erabakitzeko ingeniaritza-irizpidea.</description>
   </item>
 </channel>
 </rss>

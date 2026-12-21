@@ -9,6 +9,15 @@
   <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Diari d&#x27;IA Educativa · Vibe coding</title><link>https://diarioiaeducativa.github.io/ca/</link></image>
   <item>
+    <title>Una guia interactiva perquè l&#x27;alumnat calculi el MCD i el mcm descomponent en factors primers</title>
+    <link>https://diarioiaeducativa.github.io/ca/2026-12-20/mcd-y-mcm-guia-interactiva-de-aprendizaj.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-20/mcd-y-mcm-guia-interactiva-de-aprendizaj.html</guid>
+    <pubDate>Mon, 21 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>«MCD · mcm» proposa arrossegar factors primers per arribar al màxim comú divisor i al mínim comú múltiple. S&#x27;obre al navegador, sense compte, i està en català.</description>
+    <media:content url="https://diarioiaeducativa.github.io/capturas/2026-12-20-mcd-y-mcm-guia-interactiva-de-aprendizaj.jpg" medium="image" type="image/png"><media:description>Pantalla inicial de «MCD · mcm» amb tres pestanyes (Mode lliure, Pràctica, Problemes), dues caselles per a nombres i els botons «+ Afegeix nombre» i «Comença».</media:description></media:content>
+  </item>
+  <item>
     <title>Un docent crea amb IA activitats en català per a l&#x27;aula i comparteix les instruccions</title>
     <link>https://diarioiaeducativa.github.io/ca/2026-12-19/painous-actividades-html.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-19/painous-actividades-html.html</guid>
@@ -447,15 +456,6 @@
     <category>Vibe coding</category>
     <description>L&#x27;alumnat col·loca peces sobre un tauler, posa en marxa la cadena i revisa el punt de suport, la càrrega i la força de cada màquina simple. Està en català.</description>
     <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-11-21-maquina-rube-goldberg-simple.svg" medium="image" type="image/svg+xml"><media:description>Una palanca sobre un punt de suport triangular, amb el rètol «Suport»; a l&#x27;esquerra, una fletxa vermella cap avall amb el rètol «Força», i a la dreta, un bloc sobre la palanca amb el rètol «Càrrega».</media:description></media:content>
-  </item>
-  <item>
-    <title>Un trencaclosques de trens en català per planificar maniobres, nou al repositori</title>
-    <link>https://diarioiaeducativa.github.io/ca/2026-11-20/semana-del-repositorio.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-11-20/semana-del-repositorio.html</guid>
-    <pubDate>Sat, 21 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>El Repositori de recursos de Vibe Coding Educativo suma a la setmana que acaba el 20 de novembre vuit recursos: un es presenta aquí i set ja van tenir el seu article.</description>
-    <media:content url="https://diarioiaeducativa.github.io/capturas/2026-11-20-maniobres-cada-moviment-compta.jpg" medium="image" type="image/png"><media:description>Pantalla de benvinguda del joc sobre un tauler de vies amb vagons numerats de colors, amb un camp per escriure el nom de jugador.</media:description></media:content>
   </item>
 </channel>
 </rss>

@@ -9,6 +9,15 @@
   <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Diario de IA Educativa · EduMedia-IAG</title><link>https://diarioiaeducativa.github.io/</link></image>
   <item>
+    <title>Un periodista logró que Nano Banana 3 dejara casi desnuda su selfi sin escribir nada</title>
+    <link>https://diarioiaeducativa.github.io/2026-12-20/nano-banana-3-selfi-wired.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-20/nano-banana-3-selfi-wired.html</guid>
+    <pubDate>Mon, 21 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Multimedia</category>
+    <description>Google reconoce que sus filtros «no siempre aciertan». El caso es una sola prueba, pero afecta a lo que conviene hacer con fotos del alumnado.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-12-20-nano-banana-3-selfi-wired.svg" medium="image" type="image/svg+xml"><media:description>Una foto con el rótulo «Foto del alumnado», un símbolo de prohibido en rojo con el rótulo «No subirla» y una pantalla con el rótulo «Editor de IA».</media:description></media:content>
+  </item>
+  <item>
     <title>OpenAI estrena GPT-Live-1.2, una voz de ChatGPT que usa la cámara mientras habla</title>
     <link>https://diarioiaeducativa.github.io/2026-12-19/gpt-live-1-2-video.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-19/gpt-live-1-2-video.html</guid>
@@ -439,15 +448,6 @@
     <pubDate>Tue, 17 Nov 2026 06:00:00 +0000</pubDate>
     <category>Breves</category>
     <description>La página del traductor de vídeo de ElevenLabs anuncia más de 90 idiomas, aunque su sección de preguntas habla de más de 29 y no menciona el catalán. Indica un límite de un minuto o 50 MB por archivo.</description>
-  </item>
-  <item>
-    <title>Seedream 5.5 promete mantener una imagen estable en 100 rondas de edición</title>
-    <link>https://diarioiaeducativa.github.io/2026-11-15/seedream-55.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-11-15/seedream-55.html</guid>
-    <pubDate>Mon, 16 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Multimedia</category>
-    <description>ByteDance presenta una versión de su generador de imágenes pensada para seguir retocando la misma imagen sin que cambie lo que no se toca, y que genera fondos transparentes.</description>
-    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-11-15-seedream-55.svg" medium="image" type="image/svg+xml"><media:description>Bajo el título «Seedream 5.5», una imagen pasa por flechas circulares, con el rótulo «100 rondas», y sale igual que entró. A la derecha, un círculo azul sobre un fondo de cuadrados alternados, rotulado «Fondo transparente».</media:description></media:content>
   </item>
 </channel>
 </rss>

@@ -9,6 +9,30 @@
   <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Educational AI Daily · In brief</title><link>https://diarioiaeducativa.github.io/en/</link></image>
   <item>
+    <title>OpenAI offers Skydive, a feature with which ChatGPT receives, as video, what is on the computer screen and…</title>
+    <link>https://diarioiaeducativa.github.io/en/2026-12-20/breve-1.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-20/breve-1.html</guid>
+    <pubDate>Mon, 21 Dec 2026 06:00:00 +0000</pubDate>
+    <category>In brief</category>
+    <description>OpenAI offers Skydive, a feature with which ChatGPT receives, as video, what is on the computer screen and clicks and types in place of the user. According to the website The Decoder, people on ChatGPT’s Plus or Business Standard plans can try it on Windows and macOS, for a maximum of one hour a week, until 2 January. At launch it does not reach people on the Pro plan in Europe.</description>
+  </item>
+  <item>
+    <title>Google presents Cogentic, a system in which several programs based on Gemini, Google’s AI, search for…</title>
+    <link>https://diarioiaeducativa.github.io/en/2026-12-20/breve-2.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-20/breve-2.html</guid>
+    <pubDate>Mon, 21 Dec 2026 06:00:00 +0000</pubDate>
+    <category>In brief</category>
+    <description>Google presents Cogentic, a system in which several programs based on Gemini, Google’s AI, search for mathematical proofs. According to Google, the results were verified by specialists or by the program Lean 4, which checks proofs. Also according to Google, the factorisation algorithm obtained by the system is much slower than current ones.</description>
+  </item>
+  <item>
+    <title>Josep Painous gathers on a links page seven language resources made with AI (activities and guides), among…</title>
+    <link>https://diarioiaeducativa.github.io/en/2026-12-20/breve-3.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-20/breve-3.html</guid>
+    <pubDate>Mon, 21 Dec 2026 06:00:00 +0000</pubDate>
+    <category>In brief</category>
+    <description>Josep Painous gathers on a links page seven language resources made with AI (activities and guides), among them those from his previous article. The page gives neither the date nor the author.</description>
+  </item>
+  <item>
     <title>The University of Salamanca held the second edition of its Meeting on Good Teaching Practices with…</title>
     <link>https://diarioiaeducativa.github.io/en/2026-12-19/breve-1.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-19/breve-1.html</guid>
@@ -383,30 +407,6 @@
     <pubDate>Fri, 27 Nov 2026 06:00:00 +0000</pubDate>
     <category>In brief</category>
     <description>The conversation continued in Vibe Coding Educativo about whether it is better to program with AI agents from the console or from the desktop app. One view held that the power is the same and the difference lies in autonomy: tasks that run on their own, without anyone requesting them; another replied that you can also automate from the app, in the cloud or with a computer left on, although it was admitted that for more advanced use of agents the console seems the better option. It was covered in the article Console or app: teachers compare how to work with a programming agent.</description>
-  </item>
-  <item>
-    <title>The ja.cat link shortener failed to load on the morning of Wednesday 25th and, according to a comment in…</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-11-25/breve-1.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-11-25/breve-1.html</guid>
-    <pubDate>Thu, 26 Nov 2026 06:00:00 +0000</pubDate>
-    <category>In brief</category>
-    <description>The ja.cat link shortener failed to load on the morning of Wednesday 25th and, according to a comment in the group, the cause was an incident at its DNS provider, Dinahosting. A temporary workaround was suggested in the group, but it only works on the computer where it is applied.</description>
-  </item>
-  <item>
-    <title>A first trial of Project Genie, Google’s tool for creating interactive worlds, has been shared in…</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-11-24/breve-1.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-11-24/breve-1.html</guid>
-    <pubDate>Wed, 25 Nov 2026 06:00:00 +0000</pubDate>
-    <category>In brief</category>
-    <description>A first trial of Project Genie, Google’s tool for creating interactive worlds, has been shared in EduMedia-IAG: the controls took some getting used to. The paper has already published an article on Genie 4 in Project Genie.</description>
-  </item>
-  <item>
-    <title>According to what was explained in the Vibe Coding Educativo group, the privacy guide that uses a traffic…</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-11-24/breve-2.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-11-24/breve-2.html</guid>
-    <pubDate>Wed, 25 Nov 2026 06:00:00 +0000</pubDate>
-    <category>In brief</category>
-    <description>According to what was explained in the Vibe Coding Educativo group, the privacy guide that uses a traffic light to classify the tools analysed by the INTEF (Spain’s National Institute of Educational Technologies and Teacher Training) no longer shows the apps from the group’s repository, because that information is now in the repository itself. Background: the guide, published as a website with search.</description>
   </item>
 </channel>
 </rss>

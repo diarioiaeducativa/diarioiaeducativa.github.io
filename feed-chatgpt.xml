@@ -9,6 +9,58 @@
   <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Diario de IA Educativa · ChatGPT-IA-edu</title><link>https://diarioiaeducativa.github.io/</link></image>
   <item>
+    <title>Claude amplía su voz: dictar en el ordenador, encargar tareas y traducir en directo</title>
+    <link>https://diarioiaeducativa.github.io/2026-12-20/claude-voz-dictado-traduccion.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-20/claude-voz-dictado-traduccion.html</guid>
+    <pubDate>Mon, 21 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Herramientas</category>
+    <description>Anthropic, la empresa de Claude, anuncia más funciones de voz y más idiomas para dictar. El dictado en el ordenador llega también al plan gratuito; la traducción en directo, solo a los de pago.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-12-20-claude-voz-dictado-traduccion.svg" medium="image" type="image/svg+xml"><media:description>Tres iconos en fila: un micrófono con el rótulo «Dictar», el símbolo de los idiomas con el rótulo «Traducir en directo» y un candado con el rótulo «Audio no guardado».</media:description></media:content>
+  </item>
+  <item>
+    <title>Una organización de derechos digitales lanza una extensión que oculta los resúmenes de IA</title>
+    <link>https://diarioiaeducativa.github.io/2026-12-20/eff-just-the-links.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-20/eff-just-the-links.html</guid>
+    <pubDate>Mon, 21 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Herramientas</category>
+    <description>La extensión, un complemento que se añade al navegador, se llama Just the Links. Los centros pueden instalarla en sus equipos de forma que nadie vuelva a activar los resúmenes.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-12-20-eff-just-the-links.svg" medium="image" type="image/svg+xml"><media:description>Una ventana de navegador con un recuadro superior tachado en rojo, señalado con el rótulo «Resumen de IA», y debajo tres líneas de enlaces, señaladas con el rótulo «Solo enlaces».</media:description></media:content>
+  </item>
+  <item>
+    <title>Siete de cada diez docentes catalanes de un estudio conocen y usan poco la IA</title>
+    <link>https://diarioiaeducativa.github.io/2026-12-20/perfiles-docentes-catalunya.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-20/perfiles-docentes-catalunya.html</guid>
+    <pubDate>Mon, 21 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Instituciones y empresas</category>
+    <description>Una investigación de la Universitat Oberta de Catalunya y de La Salle agrupa a 372 docentes de secundaria en cinco perfiles. Los autores la presentan como una descripción inicial, no como una medida de toda la población docente.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-12-20-perfiles-docentes-catalunya.svg" medium="image" type="image/svg+xml"><media:description>A la izquierda, un grupo de personas con el rótulo «Perfil mayoritario»; a la derecha, separadas por una línea, cuatro personas sueltas con el rótulo «Otros cuatro perfiles».</media:description></media:content>
+  </item>
+  <item>
+    <title>Los modelos entrenados solo con textos de antes de 1913 siguen sin descarga pública</title>
+    <link>https://diarioiaeducativa.github.io/2026-12-20/modelos-historicos-1913-ranke.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-20/modelos-historicos-1913-ranke.html</guid>
+    <pubDate>Mon, 21 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Hace un año</category>
+    <description>En diciembre de 2025 se preguntaba si alguien había probado unos modelos de lenguaje entrenados solo con textos antiguos. Un año después, su proyecto va por la segunda versión, pero el equipo aún no tiene ningún modelo público en Hugging Face.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-12-20-modelos-historicos-1913-ranke.svg" medium="image" type="image/svg+xml"><media:description>Díptico partido por una línea vertical. A la izquierda, «Dic. 2025»: un libro con un candado y el rótulo «Ranke v1». A la derecha, «Hoy»: el mismo libro con candado en azul, con los rótulos «Ranke v2» y «Sin descarga».</media:description></media:content>
+  </item>
+  <item>
+    <title>OpenAI ofrece Skydive, una función con la que ChatGPT recibe en vídeo lo que hay en la pantalla del…</title>
+    <link>https://diarioiaeducativa.github.io/2026-12-20/breve-1.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-20/breve-1.html</guid>
+    <pubDate>Mon, 21 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Breves</category>
+    <description>OpenAI ofrece Skydive, una función con la que ChatGPT recibe en vídeo lo que hay en la pantalla del ordenador y hace clic y escribe en lugar de la persona usuaria. Según la web The Decoder, las personas con los planes Plus o Business Standard de ChatGPT pueden probarlo en Windows y macOS, una hora por semana como máximo, hasta el 2 de enero. En el lanzamiento no llega a las personas con el plan Pro en Europa.</description>
+  </item>
+  <item>
+    <title>Google presenta Cogentic, un sistema en el que varios programas de Gemini, la IA de Google, buscan…</title>
+    <link>https://diarioiaeducativa.github.io/2026-12-20/breve-2.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-20/breve-2.html</guid>
+    <pubDate>Mon, 21 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Breves</category>
+    <description>Google presenta Cogentic, un sistema en el que varios programas de Gemini, la IA de Google, buscan demostraciones matemáticas. Según Google, los resultados los verificaron especialistas o el programa Lean 4, que comprueba demostraciones. También según Google, el algoritmo de factorización obtenido por el sistema es mucho más lento que los actuales.</description>
+  </item>
+  <item>
     <title>Nueva York da 90 minutos de formación en IA al alumnado y un estudio duda de que basten</title>
     <link>https://diarioiaeducativa.github.io/2026-12-19/nueva-york-90-minutos-60-horas.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-19/nueva-york-90-minutos-60-horas.html</guid>
@@ -386,60 +438,6 @@
     <category>Biblioteca</category>
     <description>El marco de competencias para estudiantes cruza cuatro ámbitos con tres niveles de dominio y propone cómo adaptarlo a un currículo, un centro o un grupo. La edición en castellano es de 2025.</description>
     <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-12-11-unesco-marco-competencias-estudiantes-ia.svg" medium="image" type="image/svg+xml"><media:description>Una cuadrícula de doce casillas, cuatro filas bajo la llave «4 ámbitos» y tres columnas, con una casilla central resaltada y una flecha de izquierda a derecha debajo; las columnas se rotulan «Comprender», «Aplicar» y «Crear».</media:description></media:content>
-  </item>
-  <item>
-    <title>Euria, la IA suiza que se decía ética, suma Apertus, un modelo abierto suizo</title>
-    <link>https://diarioiaeducativa.github.io/2026-12-11/euria-ia-suiza-apertus.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-11/euria-ia-suiza-apertus.html</guid>
-    <pubDate>Sat, 12 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Hace un año</category>
-    <description>En diciembre de 2025, una empresa suiza estrenaba un asistente gratuito que prometía privacidad y calentar viviendas, y se dudaba de que una IA ética pudiera competir. Un año después, el asistente deja elegir un modelo abierto de universidades suizas.</description>
-    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-12-11-euria-ia-suiza-apertus.svg" medium="image" type="image/svg+xml"><media:description>Díptico. A la izquierda, «Dic. 2025»: el asistente «Euria», un robot de charla, solo. A la derecha, «Hoy»: el mismo asistente «Euria» con una flecha azul hacia un chip, «Apertus», el modelo abierto suizo que ahora se puede elegir.</media:description></media:content>
-  </item>
-  <item>
-    <title>Nueva York publica la encuesta que influyó en vetar la IA al alumnado hasta 8.º curso</title>
-    <link>https://diarioiaeducativa.github.io/2026-12-10/nueva-york-encuesta-ia.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-10/nueva-york-encuesta-ia.html</guid>
-    <pubDate>Fri, 11 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Debates</category>
-    <description>Las escuelas públicas de Nueva York han dado a conocer las respuestas de unas 6.500 personas. Los adultos se preocupan por el desarrollo cognitivo; el alumnado, por su bienestar.</description>
-    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-12-10-nueva-york-encuesta-ia.svg" medium="image" type="image/svg+xml"><media:description>Una balanza entre un engranaje y un corazón. Rótulos: «Adultos», «Alumnado», «Desarrollo cognitivo», «Miedos distintos» y «Bienestar».</media:description></media:content>
-  </item>
-  <item>
-    <title>Crece la protesta porque Google ata el buscador escolar a sus resúmenes de IA</title>
-    <link>https://diarioiaeducativa.github.io/2026-12-10/google-buscador-ia-escuelas.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-10/google-buscador-ia-escuelas.html</guid>
-    <pubDate>Fri, 11 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Instituciones y empresas</category>
-    <description>Si un centro activa la Búsqueda de Google para el alumnado, recibe también las funciones de IA, sin poder quitarlas por separado.</description>
-    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-12-10-google-buscador-ia-escuelas.svg" medium="image" type="image/svg+xml"><media:description>Una lupa unida por un eslabón de cadena a unas chispas de IA. Rótulos: «Búsqueda», «Van juntos» y «Resúmenes de IA».</media:description></media:content>
-  </item>
-  <item>
-    <title>Cataluña publica la actualización de sus orientaciones sobre IA en los centros</title>
-    <link>https://diarioiaeducativa.github.io/2026-12-10/cataluna-orientaciones-ia-actualizacion.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-10/cataluna-orientaciones-ia-actualizacion.html</guid>
-    <pubDate>Fri, 11 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Instituciones y empresas</category>
-    <description>La web de XTEC presenta el documento renovado, que recomienda que el alumnado menor de 14 años no use IA general sin acompañamiento adulto.</description>
-    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-12-10-cataluna-orientaciones-ia-actualizacion.svg" medium="image" type="image/svg+xml"><media:description>Un documento, un bebé y un grupo de personas. Rótulos: «Orientaciones nuevas», «Menos de 14 años» y «Con acompañamiento».</media:description></media:content>
-  </item>
-  <item>
-    <title>Se envidiaba el plan turco de IA en las aulas; España ha anunciado una IA propia</title>
-    <link>https://diarioiaeducativa.github.io/2026-12-10/plan-turco-ia-educacion-espana.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-10/plan-turco-ia-educacion-espana.html</guid>
-    <pubDate>Fri, 11 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Hace un año</category>
-    <description>En diciembre de 2025, el plan de Turquía para la IA en sus aulas hasta 2029 se leía con envidia desde España, donde se echaba en falta debate. Un año después, el Gobierno ha anunciado una inteligencia artificial propia para Educación y cambios en el currículo.</description>
-    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-12-10-plan-turco-ia-educacion-espana.svg" medium="image" type="image/svg+xml"><media:description>Díptico partido por una línea vertical. A la izquierda, rotulado «Dic. 2025», un documento con el rótulo «Plan turco». A la derecha, rotulado «Hoy», en azul, un edificio institucional con el rótulo «IA propia» y un birrete con el rótulo «Plan IA360».</media:description></media:content>
-  </item>
-  <item>
-    <title>Una tipografía de RMIT promete ocultar el texto a las máquinas, pero se descifra</title>
-    <link>https://diarioiaeducativa.github.io/2026-12-09/sans-ai-tipografia.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-09/sans-ai-tipografia.html</guid>
-    <pubDate>Thu, 10 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Herramientas</category>
-    <description>Sans AI cambia el código de cada letra para despistar a los programas que copian páginas. Una prueba independiente de la extensión recuperó el texto sin usar IA.</description>
-    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-12-09-sans-ai-tipografia.svg" medium="image" type="image/svg+xml"><media:description>Un ojo con el rótulo «La persona lee» y una flecha hacia una página de texto; otra flecha lleva a un recuadro de líneas onduladas con el rótulo «Signos sin sentido». Una flecha roja vuelve del recuadro a la página con el rótulo «Se descifra sin IA».</media:description></media:content>
   </item>
 </channel>
 </rss>
