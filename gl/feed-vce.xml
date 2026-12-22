@@ -9,6 +9,24 @@
   <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Diario de IA Educativa · Vibe Coding Educativo</title><link>https://diarioiaeducativa.github.io/gl/</link></image>
   <item>
+    <title>Google permite usar na nube o seu asistente de programación Antigravity cunha conta gratuíta</title>
+    <link>https://diarioiaeducativa.github.io/gl/2026-12-21/antigravity-agentes-nube-gratis.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/gl/2026-12-21/antigravity-agentes-nube-gratis.html</guid>
+    <pubDate>Tue, 22 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>Cunha conta persoal, dáse unha orde desde o navegador e o asistente traballa nun ordenador de Google, aínda que se apague o ordenador propio. As tarefas programadas e as contas de traballo teñen condicións distintas.</description>
+    <media:content url="https://diarioiaeducativa.github.io/gl/ilustraciones/2026-12-21-antigravity-agentes-nube-gratis.svg" medium="image" type="image/svg+xml"><media:description>Esquema de tres pasos con frechas: unha pantalla co rótulo «Orde no navegador», unha nube con engrenaxes co rótulo «Traballa na nube» e un reloxo co rótulo «Aínda que se apague».</media:description></media:content>
+  </item>
+  <item>
+    <title>Unha aplicación en catalán adestra a velocidade lectora en Infantil e ciclo inicial</title>
+    <link>https://diarioiaeducativa.github.io/gl/2026-12-21/painous-velocidad-lectora.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/gl/2026-12-21/painous-velocidad-lectora.html</guid>
+    <pubDate>Tue, 22 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>Josep Painous comparte unha versión dun exercicio que usaba co seu alumnado: amosa palabras unha a unha e permite axustar o ritmo. Hai tamén un manual para o profesorado.</description>
+    <media:content url="https://diarioiaeducativa.github.io/gl/ilustraciones/2026-12-21-painous-velocidad-lectora.svg" medium="image" type="image/svg+xml"><media:description>Esquema de tres pasos con frechas: un libro aberto co rótulo «Palabras unha a unha», un cronómetro co rótulo «Ritmo axustable» e un triángulo de aviso en vermello co rótulo «Datos sen explicar».</media:description></media:content>
+  </item>
+  <item>
     <title>Unha guía interactiva para que o alumnado calcule o MCD e o mcm descompoñendo en factores primos</title>
     <link>https://diarioiaeducativa.github.io/gl/2026-12-20/mcd-y-mcm-guia-interactiva-de-aprendizaj.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/gl/2026-12-20/mcd-y-mcm-guia-interactiva-de-aprendizaj.html</guid>
@@ -427,23 +445,6 @@
     <pubDate>Tue, 01 Dec 2026 06:00:00 +0000</pubDate>
     <category>Breves</category>
     <description>Felip Sarroca, autor da extensión Traces, anunciou que a súa versión 2.1 estará en inglés, castelán, italiano, francés, éuscaro e portugués cando se aprobe a súa revisión.</description>
-  </item>
-  <item>
-    <title>Nun pódcast con Lenny Rachitsky, Simon Willison sostén que o que desaparece cos axentes de programación é…</title>
-    <link>https://diarioiaeducativa.github.io/gl/2026-11-30/breve-2.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/gl/2026-11-30/breve-2.html</guid>
-    <pubDate>Tue, 01 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Breves</category>
-    <description>Nun pódcast con Lenny Rachitsky, Simon Willison sostén que o que desaparece cos axentes de programación é escribir o código a man, non o criterio de enxeñaría para decidir que construír.</description>
-  </item>
-  <item>
-    <title>Traces amosa como se escribiu un documento de Google para comentalo co alumnado</title>
-    <link>https://diarioiaeducativa.github.io/gl/2026-11-29/traces-proceso-escritura.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/gl/2026-11-29/traces-proceso-escritura.html</guid>
-    <pubDate>Mon, 30 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>A extensión de Chrome de Felip Sarroca ensina canto tempo e en que días se traballou un documento e que partes se escribiron ou se pegaron. A súa páxina aclara que non é un detector de IA.</description>
-    <media:content url="https://diarioiaeducativa.github.io/gl/ilustraciones/2026-11-29-traces-proceso-escritura.svg" medium="image" type="image/svg+xml"><media:description>Unha barra que representa o documento, con trazos de escritura paso a paso e un bloque pegado no medio, baixo unha lupa, e debaixo dúas persoas conversando. Rótulos: «Escrito paso a paso», «Pegado», «Conversar sobre o proceso».</media:description></media:content>
   </item>
 </channel>
 </rss>

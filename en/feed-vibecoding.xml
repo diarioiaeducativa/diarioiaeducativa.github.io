@@ -9,6 +9,24 @@
   <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Educational AI Daily · Vibe coding</title><link>https://diarioiaeducativa.github.io/en/</link></image>
   <item>
+    <title>Google lets people use its Antigravity coding assistant in the cloud with a free account</title>
+    <link>https://diarioiaeducativa.github.io/en/2026-12-21/antigravity-agentes-nube-gratis.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-21/antigravity-agentes-nube-gratis.html</guid>
+    <pubDate>Tue, 22 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>With a personal account, you give an order from the browser and the assistant works on a Google computer, even if your own computer is switched off. Scheduled tasks and work accounts have different conditions.</description>
+    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-12-21-antigravity-agentes-nube-gratis.svg" medium="image" type="image/svg+xml"><media:description>Diagram in three steps with arrows: a screen labelled “Order in the browser”, a cloud with cogs labelled “Works in the cloud” and a clock labelled “Even when switched off”.</media:description></media:content>
+  </item>
+  <item>
+    <title>A Catalan-language app trains reading speed in early childhood education and the first years of primary school</title>
+    <link>https://diarioiaeducativa.github.io/en/2026-12-21/painous-velocidad-lectora.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-21/painous-velocidad-lectora.html</guid>
+    <pubDate>Tue, 22 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>Josep Painous shares a version of an exercise he used with his pupils: it shows words one at a time and lets the user adjust the pace. There is also a manual for teachers.</description>
+    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-12-21-painous-velocidad-lectora.svg" medium="image" type="image/svg+xml"><media:description>Diagram in three steps with arrows: an open book labelled “One word at a time”, a stopwatch labelled “Adjustable pace” and a red warning triangle labelled “Data unexplained”.</media:description></media:content>
+  </item>
+  <item>
     <title>An interactive guide for students to work out the GCD and LCM by breaking numbers into prime factors</title>
     <link>https://diarioiaeducativa.github.io/en/2026-12-20/mcd-y-mcm-guia-interactiva-de-aprendizaj.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-20/mcd-y-mcm-guia-interactiva-de-aprendizaj.html</guid>
@@ -438,24 +456,6 @@
     <category>Vibe coding</category>
     <description>María Teresa González created a simple music editor: you type the melody as text, the score appears and you can listen to it, with nothing to install.</description>
     <media:content url="https://diarioiaeducativa.github.io/capturas/2026-11-22-editor-musical-interactivo-con-audio.jpg" medium="image" type="image/png"><media:description>Editor with a text box in ABC notation on the left and, on the right, the audio controls and the score of a C major scale.</media:description></media:content>
-  </item>
-  <item>
-    <title>Android lets you share your own app with up to 50 devices without Google Play</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-11-21/android-distribucion-limitada-50.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-11-21/android-distribucion-limitada-50.html</guid>
-    <pubDate>Sun, 22 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>The limited distribution account is free and is intended for people who build apps for a class or a small group.</description>
-    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-11-21-android-distribucion-limitada-50.svg" medium="image" type="image/svg+xml"><media:description>A QR code, labelled “QR code”, with an arrow towards a grid of phones followed by an ellipsis and the label “Up to 50 devices”; below, a red cross and the label “No Google Play”.</media:description></media:content>
-  </item>
-  <item>
-    <title>A simulator lets you build Rube Goldberg machines and analyse their levers</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-11-21/maquina-rube-goldberg-simple.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-11-21/maquina-rube-goldberg-simple.html</guid>
-    <pubDate>Sun, 22 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>Students place pieces on a board, set the chain going and check the fulcrum, load and force of each simple machine. It is in Catalan.</description>
-    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-11-21-maquina-rube-goldberg-simple.svg" medium="image" type="image/svg+xml"><media:description>A lever on a triangular fulcrum, labelled “Fulcrum”; on the left, a red downward arrow labelled “Force”, and on the right, a block on the lever labelled “Load”.</media:description></media:content>
   </item>
 </channel>
 </rss>

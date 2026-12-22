@@ -9,6 +9,24 @@
   <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Diario de IA Educativa · Vibe Coding Educativo</title><link>https://diarioiaeducativa.github.io/</link></image>
   <item>
+    <title>Google deja usar en la nube su asistente de programación Antigravity con cuenta gratuita</title>
+    <link>https://diarioiaeducativa.github.io/2026-12-21/antigravity-agentes-nube-gratis.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-21/antigravity-agentes-nube-gratis.html</guid>
+    <pubDate>Tue, 22 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>Con una cuenta personal, se da una orden desde el navegador y el asistente trabaja en un ordenador de Google, aunque se apague el ordenador propio. Las tareas programadas y las cuentas de trabajo tienen condiciones distintas.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-12-21-antigravity-agentes-nube-gratis.svg" medium="image" type="image/svg+xml"><media:description>Esquema de tres pasos con flechas: una pantalla con el rótulo «Orden en el navegador», una nube con engranajes con el rótulo «Trabaja en la nube» y un reloj con el rótulo «Aunque se apague».</media:description></media:content>
+  </item>
+  <item>
+    <title>Una aplicación en catalán entrena la velocidad lectora en Infantil y ciclo inicial</title>
+    <link>https://diarioiaeducativa.github.io/2026-12-21/painous-velocidad-lectora.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-21/painous-velocidad-lectora.html</guid>
+    <pubDate>Tue, 22 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>Josep Painous comparte una versión de un ejercicio que usaba con su alumnado: muestra palabras una a una y deja ajustar el ritmo. Hay también un manual para el profesorado.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-12-21-painous-velocidad-lectora.svg" medium="image" type="image/svg+xml"><media:description>Esquema de tres pasos con flechas: un libro abierto con el rótulo «Palabras una a una», un cronómetro con el rótulo «Ritmo ajustable» y un triángulo de aviso en rojo con el rótulo «Datos sin explicar».</media:description></media:content>
+  </item>
+  <item>
     <title>Una guía interactiva para que el alumnado calcule el MCD y el mcm descomponiendo en factores primos</title>
     <link>https://diarioiaeducativa.github.io/2026-12-20/mcd-y-mcm-guia-interactiva-de-aprendizaj.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-20/mcd-y-mcm-guia-interactiva-de-aprendizaj.html</guid>
@@ -426,24 +444,6 @@
     <category>Vibe coding</category>
     <description>Dmitry Kudryavtsev describe en su blog cómo pone a trabajar agentes de Claude Code, la herramienta de programación de Anthropic, en un miniordenador, con una máquina virtual por proyecto y las claves fuera de su alcance.</description>
     <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-11-30-fabrica-software-agentes.svg" medium="image" type="image/svg+xml"><media:description>Tres ordenadores, uno por proyecto, rotulados «Una máquina por proyecto», que no llevan claves («Sin claves»), se comunican con una caja fuerte rotulada «Claves y código» solo a través de un hueco en un muro, la «Ventanilla».</media:description></media:content>
-  </item>
-  <item>
-    <title>Gestor de Patis asigna los turnos de patio según las restricciones de cada docente</title>
-    <link>https://diarioiaeducativa.github.io/2026-11-30/gestor-de-patis-herramienta-de-organizac.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-11-30/gestor-de-patis-herramienta-de-organizac.html</guid>
-    <pubDate>Tue, 01 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>Según su página, esta aplicación web de Marc Gúdel Téllez asigna a los maestros a los turnos de vigilancia, gestiona los festivos e imprime los horarios, y se ejecuta en el navegador sin enviar datos a ningún servidor.</description>
-    <media:content url="https://diarioiaeducativa.github.io/capturas/2026-11-30-gestor-de-patis-herramienta-de-organizac.jpg" medium="image" type="image/png"><media:description>Página principal de Gestor de Patis, con una foto aérea de un patio escolar lleno de alumnado y el texto «Què és el Gestor de Patis?» en catalán.</media:description></media:content>
-  </item>
-  <item>
-    <title>Los Gems admitían diez archivos; un año después, Google los sustituye por habilidades</title>
-    <link>https://diarioiaeducativa.github.io/2026-11-30/gems-diez-archivos-habilidades.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-11-30/gems-diez-archivos-habilidades.html</guid>
-    <pubDate>Tue, 01 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Hace un año</category>
-    <description>En diciembre de 2025 se buscaban trucos para dar a un asistente de Gemini más documentos de los que admitía. Las habilidades, que lo sustituyen, cuentan el límite en megabytes y admiten archivos de Drive, Gemini Notebook y Google Fotos.</description>
-    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-11-30-gems-diez-archivos-habilidades.svg" medium="image" type="image/svg+xml"><media:description>Díptico partido por una línea vertical. A la izquierda, rotulado «Nov. 2025», diez hojas sueltas en dos filas de cinco, con el rótulo «10 archivos». A la derecha, rotulado «Hoy», una caja azul con una carpeta, un documento y una imagen, con el rótulo «100 MB».</media:description></media:content>
   </item>
 </channel>
 </rss>

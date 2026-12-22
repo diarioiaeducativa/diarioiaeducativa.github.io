@@ -9,6 +9,24 @@
   <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Diario de IA Educativa · Vibe coding</title><link>https://diarioiaeducativa.github.io/gl/</link></image>
   <item>
+    <title>Google permite usar na nube o seu asistente de programación Antigravity cunha conta gratuíta</title>
+    <link>https://diarioiaeducativa.github.io/gl/2026-12-21/antigravity-agentes-nube-gratis.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/gl/2026-12-21/antigravity-agentes-nube-gratis.html</guid>
+    <pubDate>Tue, 22 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>Cunha conta persoal, dáse unha orde desde o navegador e o asistente traballa nun ordenador de Google, aínda que se apague o ordenador propio. As tarefas programadas e as contas de traballo teñen condicións distintas.</description>
+    <media:content url="https://diarioiaeducativa.github.io/gl/ilustraciones/2026-12-21-antigravity-agentes-nube-gratis.svg" medium="image" type="image/svg+xml"><media:description>Esquema de tres pasos con frechas: unha pantalla co rótulo «Orde no navegador», unha nube con engrenaxes co rótulo «Traballa na nube» e un reloxo co rótulo «Aínda que se apague».</media:description></media:content>
+  </item>
+  <item>
+    <title>Unha aplicación en catalán adestra a velocidade lectora en Infantil e ciclo inicial</title>
+    <link>https://diarioiaeducativa.github.io/gl/2026-12-21/painous-velocidad-lectora.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/gl/2026-12-21/painous-velocidad-lectora.html</guid>
+    <pubDate>Tue, 22 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>Josep Painous comparte unha versión dun exercicio que usaba co seu alumnado: amosa palabras unha a unha e permite axustar o ritmo. Hai tamén un manual para o profesorado.</description>
+    <media:content url="https://diarioiaeducativa.github.io/gl/ilustraciones/2026-12-21-painous-velocidad-lectora.svg" medium="image" type="image/svg+xml"><media:description>Esquema de tres pasos con frechas: un libro aberto co rótulo «Palabras unha a unha», un cronómetro co rótulo «Ritmo axustable» e un triángulo de aviso en vermello co rótulo «Datos sen explicar».</media:description></media:content>
+  </item>
+  <item>
     <title>Unha guía interactiva para que o alumnado calcule o MCD e o mcm descompoñendo en factores primos</title>
     <link>https://diarioiaeducativa.github.io/gl/2026-12-20/mcd-y-mcm-guia-interactiva-de-aprendizaj.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/gl/2026-12-20/mcd-y-mcm-guia-interactiva-de-aprendizaj.html</guid>
@@ -438,24 +456,6 @@
     <category>Vibe coding</category>
     <description>O alumnado coloca pezas sobre un taboleiro, pon en marcha a cadea e revisa o punto de apoio, a carga e a forza de cada máquina simple. Está en catalán.</description>
     <media:content url="https://diarioiaeducativa.github.io/gl/ilustraciones/2026-11-21-maquina-rube-goldberg-simple.svg" medium="image" type="image/svg+xml"><media:description>Unha panca sobre un punto de apoio triangular, rotulado «Apoio»; á esquerda, unha frecha vermella cara abaixo co rótulo «Forza», e á dereita, un bloque sobre a panca co rótulo «Carga».</media:description></media:content>
-  </item>
-  <item>
-    <title>Un crebacabezas de trens en catalán para planificar manobras, novo no repositorio</title>
-    <link>https://diarioiaeducativa.github.io/gl/2026-11-20/semana-del-repositorio.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/gl/2026-11-20/semana-del-repositorio.html</guid>
-    <pubDate>Sat, 21 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>O Repositorio de recursos de Vibe Coding Educativo suma na semana que remata o 20 de novembro oito recursos: un preséntase aquí e sete xa tiveron o seu artigo.</description>
-    <media:content url="https://diarioiaeducativa.github.io/capturas/2026-11-20-maniobres-cada-moviment-compta.jpg" medium="image" type="image/png"><media:description>Pantalla de benvida do xogo sobre un taboleiro de vías con vagóns numerados de cores, cun campo para escribir o nome de xogador.</media:description></media:content>
-  </item>
-  <item>
-    <title>Trama engade lecturas agrupadas por «universos» e versións de distinta dificultade</title>
-    <link>https://diarioiaeducativa.github.io/gl/2026-11-20/trama-universos-variantes.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/gl/2026-11-20/trama-universos-variantes.html</guid>
-    <pubDate>Sat, 21 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>O catálogo de comprensión lectora permite elixir lecturas que comparten un mesmo mundo e versións do mesmo texto con distinto nivel. O seu autor pide axuda para traducilo ao galego, ao éuscaro e ao aranés.</description>
-    <media:content url="https://diarioiaeducativa.github.io/gl/ilustraciones/2026-11-20-trama-universos-variantes.svg" medium="image" type="image/svg+xml"><media:description>Á esquerda, tres libros abertos dentro dun círculo de puntos, «Universo»; á dereita, tres follas apiladas con liñas de texto de distinta lonxitude, «Variantes».</media:description></media:content>
   </item>
 </channel>
 </rss>

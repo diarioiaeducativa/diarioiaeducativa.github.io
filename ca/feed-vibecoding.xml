@@ -9,6 +9,24 @@
   <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Diari d&#x27;IA Educativa · Vibe coding</title><link>https://diarioiaeducativa.github.io/ca/</link></image>
   <item>
+    <title>Google deixa fer servir al núvol el seu assistent de programació Antigravity amb un compte gratuït</title>
+    <link>https://diarioiaeducativa.github.io/ca/2026-12-21/antigravity-agentes-nube-gratis.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-21/antigravity-agentes-nube-gratis.html</guid>
+    <pubDate>Tue, 22 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>Amb un compte personal, es dona una ordre des del navegador i l&#x27;assistent treballa en un ordinador de Google, encara que s&#x27;apagui l&#x27;ordinador propi. Les tasques programades i els comptes de treball tenen condicions diferents.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-12-21-antigravity-agentes-nube-gratis.svg" medium="image" type="image/svg+xml"><media:description>Esquema de tres passos amb fletxes: una pantalla amb el rètol «Ordre al navegador», un núvol amb engranatges amb el rètol «Treballa al núvol» i un rellotge amb el rètol «Encara que s&#x27;apagui».</media:description></media:content>
+  </item>
+  <item>
+    <title>Una aplicació en català entrena la velocitat lectora a educació infantil i cicle inicial</title>
+    <link>https://diarioiaeducativa.github.io/ca/2026-12-21/painous-velocidad-lectora.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-21/painous-velocidad-lectora.html</guid>
+    <pubDate>Tue, 22 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>Josep Painous comparteix una versió d&#x27;un exercici que feia servir amb el seu alumnat: mostra paraules d&#x27;una en una i deixa ajustar el ritme. Hi ha també un manual per al professorat.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-12-21-painous-velocidad-lectora.svg" medium="image" type="image/svg+xml"><media:description>Esquema de tres passos amb fletxes: un llibre obert amb el rètol «Paraules d&#x27;una en una», un cronòmetre amb el rètol «Ritme ajustable» i un triangle d&#x27;avís en vermell amb el rètol «Dades sense explicar».</media:description></media:content>
+  </item>
+  <item>
     <title>Una guia interactiva perquè l&#x27;alumnat calculi el MCD i el mcm descomponent en factors primers</title>
     <link>https://diarioiaeducativa.github.io/ca/2026-12-20/mcd-y-mcm-guia-interactiva-de-aprendizaj.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-20/mcd-y-mcm-guia-interactiva-de-aprendizaj.html</guid>
@@ -438,24 +456,6 @@
     <category>Vibe coding</category>
     <description>María Teresa González va crear un editor musical senzill: s&#x27;escriu la melodia com a text, apareix la partitura i es pot escoltar, sense instal·lar res.</description>
     <media:content url="https://diarioiaeducativa.github.io/capturas/2026-11-22-editor-musical-interactivo-con-audio.jpg" medium="image" type="image/png"><media:description>Editor amb un quadre de text en notació ABC a l&#x27;esquerra i, a la dreta, els controls d&#x27;àudio i la partitura d&#x27;una escala de Do major.</media:description></media:content>
-  </item>
-  <item>
-    <title>Android permet compartir una aplicació pròpia amb fins a 50 dispositius sense Google Play</title>
-    <link>https://diarioiaeducativa.github.io/ca/2026-11-21/android-distribucion-limitada-50.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-11-21/android-distribucion-limitada-50.html</guid>
-    <pubDate>Sun, 22 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>El compte de distribució limitada és gratuït i està pensat per a les persones que creen aplicacions per a classe o per a un grup petit.</description>
-    <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-11-21-android-distribucion-limitada-50.svg" medium="image" type="image/svg+xml"><media:description>Un codi QR, amb el rètol «Codi QR», amb una fletxa cap a una quadrícula de mòbils seguida de punts suspensius i el rètol «Fins a 50 dispositius»; a sota, una creu vermella i el rètol «Sense Google Play».</media:description></media:content>
-  </item>
-  <item>
-    <title>Un simulador permet construir màquines de Rube Goldberg i analitzar-ne les palanques</title>
-    <link>https://diarioiaeducativa.github.io/ca/2026-11-21/maquina-rube-goldberg-simple.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-11-21/maquina-rube-goldberg-simple.html</guid>
-    <pubDate>Sun, 22 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>L&#x27;alumnat col·loca peces sobre un tauler, posa en marxa la cadena i revisa el punt de suport, la càrrega i la força de cada màquina simple. Està en català.</description>
-    <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-11-21-maquina-rube-goldberg-simple.svg" medium="image" type="image/svg+xml"><media:description>Una palanca sobre un punt de suport triangular, amb el rètol «Suport»; a l&#x27;esquerra, una fletxa vermella cap avall amb el rètol «Força», i a la dreta, un bloc sobre la palanca amb el rètol «Càrrega».</media:description></media:content>
   </item>
 </channel>
 </rss>

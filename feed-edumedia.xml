@@ -9,6 +9,23 @@
   <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Diario de IA Educativa · EduMedia-IAG</title><link>https://diarioiaeducativa.github.io/</link></image>
   <item>
+    <title>ElevenLabs presentó el 17 de diciembre Eleven Lipsync, que adapta la boca al doblaje</title>
+    <link>https://diarioiaeducativa.github.io/2026-12-21/eleven-lipsync.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-21/eleven-lipsync.html</guid>
+    <pubDate>Tue, 22 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Multimedia</category>
+    <description>El programa recibe un vídeo y una voz nueva. Ajusta la boca de las personas que hablan para que coincida con lo que se oye.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-12-21-eleven-lipsync.svg" medium="image" type="image/svg+xml"><media:description>Esquema de tres pasos con flechas: una cámara de vídeo con el rótulo «Vídeo original», una onda de sonido con el rótulo «Voz nueva» y otra cámara de vídeo con el rótulo «Boca ajustada».</media:description></media:content>
+  </item>
+  <item>
+    <title>OpenAI presentó el 21 de diciembre GPT-Ada, un programa para crear mundos 3D editables con el que hizo dos…</title>
+    <link>https://diarioiaeducativa.github.io/2026-12-21/breve-3.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-21/breve-3.html</guid>
+    <pubDate>Tue, 22 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Breves</category>
+    <description>OpenAI presentó el 21 de diciembre GPT-Ada, un programa para crear mundos 3D editables con el que hizo dos videojuegos. No está abierto al público: lo ofrece en acceso anticipado a empresas y centros de investigación mediante su programa OpenAI Voyager.</description>
+  </item>
+  <item>
     <title>Un periodista logró que Nano Banana 3 dejara casi desnuda su selfi sin escribir nada</title>
     <link>https://diarioiaeducativa.github.io/2026-12-20/nano-banana-3-selfi-wired.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-20/nano-banana-3-selfi-wired.html</guid>
@@ -431,23 +448,6 @@
     <category>Multimedia</category>
     <description>La ayuda de Flow recomienda pasar a Omni Flash 1.2 o a Veo 3.1 Lite para los proyectos futuros.</description>
     <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-11-17-flow-retirada-veo-omni.svg" medium="image" type="image/svg+xml"><media:description>Un calendario tachado en rojo con el rótulo «5 dic» encabeza dos grupos de claquetas: a la izquierda, tres con el rótulo «Se retiran»; a la derecha, dos rotuladas «Omni Flash 1.2» y «Veo 3.1 Lite», bajo el rótulo «Se mantienen».</media:description></media:content>
-  </item>
-  <item>
-    <title>EyeJack Creator: dar movimiento a una imagen en el móvil con realidad aumentada</title>
-    <link>https://diarioiaeducativa.github.io/2026-11-16/eyejack-creator-realidad-aumentada.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-11-16/eyejack-creator-realidad-aumentada.html</guid>
-    <pubDate>Tue, 17 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Multimedia</category>
-    <description>Una web permite asociar un vídeo o una animación a una imagen y verlos con el móvil al apuntar a ella. La versión gratuita limita las visualizaciones, la duración y el tamaño.</description>
-    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-11-16-eyejack-creator-realidad-aumentada.svg" medium="image" type="image/svg+xml"><media:description>Esquema en dos mitades. A la izquierda, «Antes»: un cartel con un sol y una montaña dibujados, un código QR y un móvil que lo apunta, con el rótulo «Cartel». A la derecha, «Después»: el mismo cartel con líneas de movimiento y un móvil que muestra el dibujo animado, con el rótulo «En movimiento».</media:description></media:content>
-  </item>
-  <item>
-    <title>La página del traductor de vídeo de ElevenLabs anuncia más de 90 idiomas, aunque su sección de preguntas…</title>
-    <link>https://diarioiaeducativa.github.io/2026-11-16/breve-1.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-11-16/breve-1.html</guid>
-    <pubDate>Tue, 17 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Breves</category>
-    <description>La página del traductor de vídeo de ElevenLabs anuncia más de 90 idiomas, aunque su sección de preguntas habla de más de 29 y no menciona el catalán. Indica un límite de un minuto o 50 MB por archivo.</description>
   </item>
 </channel>
 </rss>
