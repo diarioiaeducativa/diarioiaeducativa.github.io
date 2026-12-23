@@ -9,6 +9,15 @@
   <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Hezkuntzako AA Egunkaria · EduMedia-IAG</title><link>https://diarioiaeducativa.github.io/eu/</link></image>
   <item>
+    <title>Claudek objektu bat deskribatzen, doitzen eta 3Dn inprimatzeko esportatzen uzten du</title>
+    <link>https://diarioiaeducativa.github.io/eu/2026-12-22/claude-3d-builds.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/eu/2026-12-22/claude-3d-builds.html</guid>
+    <pubDate>Wed, 23 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Multimedia</category>
+    <description>Anthropicek bere eredu berriekin batera funtzio berri bat aurkezten du, Claude 3D Builds, deskribapen batetik hiru dimentsioko objektuak diseinatzeko.</description>
+    <media:content url="https://diarioiaeducativa.github.io/eu/ilustraciones/2026-12-22-claude-3d-builds.svg" medium="image" type="image/svg+xml"><media:description>Testu-burbuila bat lerroekin, gezi bat, 3Dko kubo bat eta beste gezi bat inprimagailu batera, «Deskribatu», «Doitu» eta «Inprimatu» errotuluekin.</media:description></media:content>
+  </item>
+  <item>
     <title>ElevenLabsek abenduaren 17an aurkeztu zuen Eleven Lipsync, ahoa bikoizketara egokitzen duena</title>
     <link>https://diarioiaeducativa.github.io/eu/2026-12-21/eleven-lipsync.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/eu/2026-12-21/eleven-lipsync.html</guid>
@@ -439,15 +448,6 @@
     <pubDate>Thu, 19 Nov 2026 06:00:00 +0000</pubDate>
     <category>Laburrak</category>
     <description>Kling AIk Kling Image 4.0 iragarri du, zuzenean 8K bereizmenean sortutako irudiekin, hainbat hizkuntzatako testuarekin eta eskaera bakoitzean elkarren artean koherenteak diren 10 irudirekin, azaroaren 17ko komunikatuaren arabera; ez du adierazten eskuragarritasunik ezta prezioik ere.</description>
-  </item>
-  <item>
-    <title>Google Flow-k abenduaren 5ean kenduko ditu Veo 3.1 Fast, Veo 3.1 Quality eta Omni Flash 1.1</title>
-    <link>https://diarioiaeducativa.github.io/eu/2026-11-17/flow-retirada-veo-omni.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/eu/2026-11-17/flow-retirada-veo-omni.html</guid>
-    <pubDate>Wed, 18 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Multimedia</category>
-    <description>Flow-ren laguntza-orriak etorkizuneko proiektuetarako Omni Flash 1.2ra edo Veo 3.1 Litera pasatzea gomendatzen du.</description>
-    <media:content url="https://diarioiaeducativa.github.io/eu/ilustraciones/2026-11-17-flow-retirada-veo-omni.svg" medium="image" type="image/svg+xml"><media:description>Gorriz marraztutako egutegi batek, «Abe 5» errotulua duenak, bi klaketa-multzo gidatzen ditu: ezkerrean, hiru, «Kentzen dira» errotulua dutenak; eskuinean, bi, «Omni Flash 1.2» eta «Veo 3.1 Lite» errotuluak dituztenak, «Mantentzen dira» errotuluaren azpian.</media:description></media:content>
   </item>
 </channel>
 </rss>

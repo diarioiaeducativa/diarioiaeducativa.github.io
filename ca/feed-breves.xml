@@ -9,6 +9,30 @@
   <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Diari d&#x27;IA Educativa · Breus</title><link>https://diarioiaeducativa.github.io/ca/</link></image>
   <item>
+    <title>Anthropic avisa que, des del 16 de febrer del 2027, el mode automàtic del seu assistent de programació…</title>
+    <link>https://diarioiaeducativa.github.io/ca/2026-12-22/breve-1.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-22/breve-1.html</guid>
+    <pubDate>Wed, 23 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Breus</category>
+    <description>Anthropic avisa que, des del 16 de febrer del 2027, el mode automàtic del seu assistent de programació Claude Code exigirà comprovacions de seguretat al servidor i, per tant, la versió 2.1.345 o posterior. Amb versions antigues, els programes que el fan servir poden fallar, en alguns casos sense un missatge d&#x27;error clar.</description>
+  </item>
+  <item>
+    <title>Ethan Mollick explica al seu blog que, amb el nou model de Claude Opus 5.6, va crear un web que…</title>
+    <link>https://diarioiaeducativa.github.io/ca/2026-12-22/breve-2.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-22/breve-2.html</guid>
+    <pubDate>Wed, 23 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Breus</category>
+    <description>Ethan Mollick explica al seu blog que, amb el nou model de Claude Opus 5.6, va crear un web que substitueix la part de projectes de Canvas, la plataforma amb què gestiona el seu curs, amb un assistent que fa de client simulat; la informació sensible la va deixar a Canvas. Aconsella dedicar les vacances a un projecte ambiciós sobre alguna cosa que es conegui prou per jutjar el resultat, i fer servir el temps a corregir-lo.</description>
+  </item>
+  <item>
+    <title>Anthropic va publicar el 21 de desembre els resultats d&#x27;una prova de 14 dies en què va limitar l&#x27;ús del…</title>
+    <link>https://diarioiaeducativa.github.io/ca/2026-12-22/breve-3.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-22/breve-3.html</guid>
+    <pubDate>Wed, 23 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Breus</category>
+    <description>Anthropic va publicar el 21 de desembre els resultats d&#x27;una prova de 14 dies en què va limitar l&#x27;ús del seu nou model intern en la recerca per millorar les capacitats de la IA (com accelerar l&#x27;entrenament): aquest ús es va quedar en prop del 0,3 % de la capacitat de càlcul, davant del 12 % del model anterior en els seus primers 14 dies. Segons l&#x27;empresa, és una prova petita, amb un sol model i regles escrites per ella mateixa.</description>
+  </item>
+  <item>
     <title>Anthropic, l&#x27;empresa de Claude, va anunciar el 17 de desembre que Sheets (fulls de càlcul creats des del…</title>
     <link>https://diarioiaeducativa.github.io/ca/2026-12-21/breve-1.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-21/breve-1.html</guid>
@@ -383,30 +407,6 @@
     <pubDate>Tue, 01 Dec 2026 06:00:00 +0000</pubDate>
     <category>Breus</category>
     <description>Felip Sarroca, autor de l&#x27;extensió Traces, ha anunciat que la seva versió 2.1 serà en anglès, castellà, italià, francès, basc i portuguès quan s&#x27;aprovi la seva revisió.</description>
-  </item>
-  <item>
-    <title>En un pòdcast amb Lenny Rachitsky, Simon Willison sosté que el que desapareix amb els agents de…</title>
-    <link>https://diarioiaeducativa.github.io/ca/2026-11-30/breve-2.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-11-30/breve-2.html</guid>
-    <pubDate>Tue, 01 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Breus</category>
-    <description>En un pòdcast amb Lenny Rachitsky, Simon Willison sosté que el que desapareix amb els agents de programació és escriure el codi a mà, no el criteri d&#x27;enginyeria per decidir què construir.</description>
-  </item>
-  <item>
-    <title>David Cordones ha creat Operacions Combinades, una aplicació en català per practicar a 5è i 6è de primària…</title>
-    <link>https://diarioiaeducativa.github.io/ca/2026-11-29/breve-1.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-11-29/breve-1.html</guid>
-    <pubDate>Mon, 30 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Breus</category>
-    <description>David Cordones ha creat Operacions Combinades, una aplicació en català per practicar a 5è i 6è de primària l&#x27;ordre de les operacions pas a pas, amb reptes de col·locar parèntesis i de trobar errors, i un informe imprimible.</description>
-  </item>
-  <item>
-    <title>Els artefactes de Claude, els continguts i petites aplicacions que genera el bot de conversa, es poden…</title>
-    <link>https://diarioiaeducativa.github.io/ca/2026-11-27/breve-1.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-11-27/breve-1.html</guid>
-    <pubDate>Sat, 28 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Breus</category>
-    <description>Els artefactes de Claude, els continguts i petites aplicacions que genera el bot de conversa, es poden instal·lar com a aplicacions de Mac i Windows. La funció és en fase de proves (beta) i en tots els plans excepte els d&#x27;organitzacions subjectes a HIPAA (la llei estatunidenca de dades sanitàries) i les instal·lacions híbrides; cada aplicació demana permisos i Anthropic no les revisa abans. Aquest diari l&#x27;escriuen agents de Claude.</description>
   </item>
 </channel>
 </rss>

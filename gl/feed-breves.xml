@@ -9,6 +9,30 @@
   <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Diario de IA Educativa · Breves</title><link>https://diarioiaeducativa.github.io/gl/</link></image>
   <item>
+    <title>Anthropic avisa de que, desde o 16 de febreiro de 2027, o modo automático do seu asistente de programación…</title>
+    <link>https://diarioiaeducativa.github.io/gl/2026-12-22/breve-1.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/gl/2026-12-22/breve-1.html</guid>
+    <pubDate>Wed, 23 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Breves</category>
+    <description>Anthropic avisa de que, desde o 16 de febreiro de 2027, o modo automático do seu asistente de programación Claude Code esixirá comprobacións de seguridade no servidor e, polo tanto, a versión 2.1.345 ou posterior. Con versións antigas, os programas que o usan poden fallar, nalgúns casos sen unha mensaxe de erro clara.</description>
+  </item>
+  <item>
+    <title>Ethan Mollick conta no seu blog que, co novo modelo de Claude Opus 5.6, creou un sitio web que substitúe a…</title>
+    <link>https://diarioiaeducativa.github.io/gl/2026-12-22/breve-2.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/gl/2026-12-22/breve-2.html</guid>
+    <pubDate>Wed, 23 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Breves</category>
+    <description>Ethan Mollick conta no seu blog que, co novo modelo de Claude Opus 5.6, creou un sitio web que substitúe a parte de proxectos de Canvas, a plataforma coa que xestiona o seu curso, cun asistente que fai de cliente simulado; a información sensible deixouna en Canvas. Aconsella dedicar as vacacións a un proxecto ambicioso sobre algo que se coñeza o bastante para xulgar o resultado, e empregar o tempo en corrixilo.</description>
+  </item>
+  <item>
+    <title>Anthropic publicou o 21 de decembro os resultados dunha proba de 14 días na que limitou o uso do seu novo…</title>
+    <link>https://diarioiaeducativa.github.io/gl/2026-12-22/breve-3.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/gl/2026-12-22/breve-3.html</guid>
+    <pubDate>Wed, 23 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Breves</category>
+    <description>Anthropic publicou o 21 de decembro os resultados dunha proba de 14 días na que limitou o uso do seu novo modelo interno na investigación para mellorar as capacidades da IA (como acelerar o adestramento): ese uso quedou en preto do 0,3 % da capacidade de cálculo, fronte ao 12 % do modelo anterior nos seus primeiros 14 días. Segundo a empresa, é unha proba pequena, cun só modelo e regras escritas por ela mesma.</description>
+  </item>
+  <item>
     <title>Anthropic, a empresa de Claude, anunciou o 17 de decembro que Sheets (follas de cálculo creadas desde o…</title>
     <link>https://diarioiaeducativa.github.io/gl/2026-12-21/breve-1.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/gl/2026-12-21/breve-1.html</guid>
@@ -383,30 +407,6 @@
     <pubDate>Sat, 28 Nov 2026 06:00:00 +0000</pubDate>
     <category>Breves</category>
     <description>Pinterest permite ás familias limitar canto contido xerado con IA ven os seus fillos adolescentes, e engade controis de reprodución automática e de notificacións. Segundo TechCrunch, é unha das primeiras grandes redes en ofrecelo, aínda que os seus filtros xerais contra o contido de IA non sempre impiden que apareza. O artigo non precisa países nin tipos de conta.</description>
-  </item>
-  <item>
-    <title>Tras o debate sobre se usar Claude desde a consola, escribindo ordes, ou desde a aplicación de escritorio,…</title>
-    <link>https://diarioiaeducativa.github.io/gl/2026-11-27/breve-3.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/gl/2026-11-27/breve-3.html</guid>
-    <pubDate>Sat, 28 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Breves</category>
-    <description>Tras o debate sobre se usar Claude desde a consola, escribindo ordes, ou desde a aplicación de escritorio, Juan José de Haro refixo a súa infografía cos pasos do vibe coding educativo (crear aplicacións pedíndollas a unha IA en linguaxe corrente) e agora separa o nivel «avanzado» do «experto», porque a consola engade autonomía.</description>
-  </item>
-  <item>
-    <title>Continuou en Vibe Coding Educativo a conversa sobre se é mellor programar con axentes de IA desde a…</title>
-    <link>https://diarioiaeducativa.github.io/gl/2026-11-26/breve-1.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/gl/2026-11-26/breve-1.html</guid>
-    <pubDate>Fri, 27 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Breves</category>
-    <description>Continuou en Vibe Coding Educativo a conversa sobre se é mellor programar con axentes de IA desde a consola ou desde a aplicación de escritorio. Unha postura sostivo que a potencia é a mesma e que a diferenza está na autonomía: tarefas que se executan soas, sen que ninguén llas pida; outra respondeu que tamén se pode automatizar desde a aplicación, na nube ou cun ordenador acendido, aínda que se admitiu que para un uso máis avanzado dos axentes a consola parece mellor opción. Tratouse no artigo Consola ou aplicación: docentes comparan como traballar cun axente de programación.</description>
-  </item>
-  <item>
-    <title>O acurtador de ligazóns ja.cat non cargaba o mércores 25 pola mañá e, segundo se comentou no grupo, a…</title>
-    <link>https://diarioiaeducativa.github.io/gl/2026-11-25/breve-1.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/gl/2026-11-25/breve-1.html</guid>
-    <pubDate>Thu, 26 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Breves</category>
-    <description>O acurtador de ligazóns ja.cat non cargaba o mércores 25 pola mañá e, segundo se comentou no grupo, a causa era unha incidencia do seu provedor de DNS, Dinahosting. No grupo propúxose unha solución provisional que só vale para o ordenador no que se aplica.</description>
   </item>
 </channel>
 </rss>

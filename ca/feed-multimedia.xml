@@ -9,6 +9,15 @@
   <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Diari d&#x27;IA Educativa · Multimèdia</title><link>https://diarioiaeducativa.github.io/ca/</link></image>
   <item>
+    <title>Claude permet descriure un objecte, retocar-lo i exportar-lo per imprimir-lo en 3D</title>
+    <link>https://diarioiaeducativa.github.io/ca/2026-12-22/claude-3d-builds.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-22/claude-3d-builds.html</guid>
+    <pubDate>Wed, 23 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Multimèdia</category>
+    <description>Anthropic presenta amb els seus nous models una funció nova, Claude 3D Builds, per dissenyar objectes en tres dimensions a partir d&#x27;una descripció.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-12-22-claude-3d-builds.svg" medium="image" type="image/svg+xml"><media:description>Una bafarada de text amb línies, una fletxa, un cub en 3D i una altra fletxa fins a una impressora, amb els rètols «Descriure», «Retocar» i «Imprimir».</media:description></media:content>
+  </item>
+  <item>
     <title>ElevenLabs va presentar el 17 de desembre Eleven Lipsync, que adapta la boca al doblatge</title>
     <link>https://diarioiaeducativa.github.io/ca/2026-12-21/eleven-lipsync.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-21/eleven-lipsync.html</guid>
@@ -448,15 +457,6 @@
     <category>Multimèdia</category>
     <description>MotionVideo ofereix vídeos fets amb IA acompanyats del prompt, i skills que ensenyen un agent de programació a fer disseny en moviment.</description>
     <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-11-02-motionvideo-skills.svg" medium="image" type="image/svg+xml"><media:description>Tres quadres enllaçats per fletxes: un prompt escrit, una skill amb forma de finestra de terminal i un vídeo amb botó de reproducció i una trajectòria de moviment vermella a sota.</media:description></media:content>
-  </item>
-  <item>
-    <title>Una websèrie de terror feta amb IA documenta pas a pas el seu flux de treball</title>
-    <link>https://diarioiaeducativa.github.io/ca/2026-10-31/webserie-never-sleep-again.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-10-31/webserie-never-sleep-again.html</guid>
-    <pubDate>Sun, 01 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Multimèdia</category>
-    <description>«Never Sleep Again», set episodis publicats entre el 25 i el 31 d&#x27;octubre, explica al seu web com combina Blender, Claude, un generador de vídeo i DaVinci Resolve.</description>
-    <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-10-31-webserie-never-sleep-again.svg" medium="image" type="image/svg+xml"><media:description>Esquema horitzontal de cinc passos: «Casa 3D», una casa modelada en 3D; «Referència», un clip gris amb el recorregut de càmera; «Vídeo IA», la generació de vídeo; «Revisió», amb una fletxa que torna enrere, i «Muntatge», una línia de temps; a sota, una figura humana unida a tots els passos.</media:description></media:content>
   </item>
 </channel>
 </rss>

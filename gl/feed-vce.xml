@@ -9,6 +9,32 @@
   <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Diario de IA Educativa · Vibe Coding Educativo</title><link>https://diarioiaeducativa.github.io/gl/</link></image>
   <item>
+    <title>Un simulador de ecosistemas ofrece catro actividades para Bioloxía e Xeoloxía da ESO</title>
+    <link>https://diarioiaeducativa.github.io/gl/2026-12-22/simulador-ecosistema-biologia.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/gl/2026-12-22/simulador-ecosistema-biologia.html</guid>
+    <pubDate>Wed, 23 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>Unha persoa recén chegada ao grupo Vibe Coding Educativo comparte un simulador en liña de plantas, herbívoros e carnívoros, con actividades para a aula.</description>
+    <media:content url="https://diarioiaeducativa.github.io/gl/ilustraciones/2026-12-22-simulador-ecosistema-biologia.svg" medium="image" type="image/svg+xml"><media:description>Unha cadea de catro debuxos unidos por frechas: unha nube con chuvia, unha planta que agroma, un coello e un gato, cos rótulos «Chuvia», «Plantas», «Herbívoros» e «Carnívoros».</media:description></media:content>
+  </item>
+  <item>
+    <title>Dubidábase se pagar Gemini ampliaba a súa API; en 2026, AI Pro achega 10 dólares en créditos</title>
+    <link>https://diarioiaeducativa.github.io/gl/2026-12-22/api-gemini-20-peticiones-creditos-ai-pro.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/gl/2026-12-22/api-gemini-20-peticiones-creditos-ai-pro.html</guid>
+    <pubDate>Wed, 23 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Hai un ano</category>
+    <description>En decembro de 2025, un chatbot feito coa API gratuíta de Gemini chocaba, segundo se contou, cun límite de 20 peticións ao día, e non se sabía se a subscrición o ampliaba. Desde xaneiro de 2026, Google AI Pro inclúe créditos mensuais para esa API.</description>
+    <media:content url="https://diarioiaeducativa.github.io/gl/ilustraciones/2026-12-22-api-gemini-20-peticiones-creditos-ai-pro.svg" medium="image" type="image/svg+xml"><media:description>Díptico. Á esquerda, «Dec. 2025»: un chat cun límite de dúas filas de dez puntos, «20 ao día», e outro chat coa dúbida «Sobe?». Á dereita, «Hoxe»: o chat xunto a unha tarxeta de pagamento e unha barra de crédito azul, «10 $ ao mes».</media:description></media:content>
+  </item>
+  <item>
+    <title>Anthropic avisa de que, desde o 16 de febreiro de 2027, o modo automático do seu asistente de programación…</title>
+    <link>https://diarioiaeducativa.github.io/gl/2026-12-22/breve-1.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/gl/2026-12-22/breve-1.html</guid>
+    <pubDate>Wed, 23 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Breves</category>
+    <description>Anthropic avisa de que, desde o 16 de febreiro de 2027, o modo automático do seu asistente de programación Claude Code esixirá comprobacións de seguridade no servidor e, polo tanto, a versión 2.1.345 ou posterior. Con versións antigas, os programas que o usan poden fallar, nalgúns casos sen unha mensaxe de erro clara.</description>
+  </item>
+  <item>
     <title>Google permite usar na nube o seu asistente de programación Antigravity cunha conta gratuíta</title>
     <link>https://diarioiaeducativa.github.io/gl/2026-12-21/antigravity-agentes-nube-gratis.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/gl/2026-12-21/antigravity-agentes-nube-gratis.html</guid>
@@ -419,32 +445,6 @@
     <category>Vibe coding</category>
     <description>Dmitry Kudryavtsev describe no seu blog como pon a traballar axentes de Claude Code, a ferramenta de programación de Anthropic, nun miniordenador, cunha máquina virtual por proxecto e as chaves fóra do seu alcance.</description>
     <media:content url="https://diarioiaeducativa.github.io/gl/ilustraciones/2026-11-30-fabrica-software-agentes.svg" medium="image" type="image/svg+xml"><media:description>Tres ordenadores, un por proxecto, rotulados «Unha máquina por proxecto», que non levan chaves («Sen chaves»), comunícanse cunha caixa forte rotulada «Chaves e código» só a través dun oco nun muro, a «Ventaniña».</media:description></media:content>
-  </item>
-  <item>
-    <title>Gestor de Patis asigna os quendas de recreo segundo as restricións de cada docente</title>
-    <link>https://diarioiaeducativa.github.io/gl/2026-11-30/gestor-de-patis-herramienta-de-organizac.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/gl/2026-11-30/gestor-de-patis-herramienta-de-organizac.html</guid>
-    <pubDate>Tue, 01 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>Segundo a súa páxina, esta aplicación web de Marc Gúdel Téllez asigna o profesorado aos quendas de vixilancia, xestiona os festivos e imprime os horarios, e execútase no navegador sen enviar datos a ningún servidor.</description>
-    <media:content url="https://diarioiaeducativa.github.io/capturas/2026-11-30-gestor-de-patis-herramienta-de-organizac.jpg" medium="image" type="image/png"><media:description>Páxina principal de Gestor de Patis, cunha foto aérea dun patio escolar cheo de alumnado e o texto «Què és el Gestor de Patis?» en catalán.</media:description></media:content>
-  </item>
-  <item>
-    <title>Os Gems admitían dez arquivos; un ano despois, Google substitúeos por habilidades</title>
-    <link>https://diarioiaeducativa.github.io/gl/2026-11-30/gems-diez-archivos-habilidades.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/gl/2026-11-30/gems-diez-archivos-habilidades.html</guid>
-    <pubDate>Tue, 01 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Hai un ano</category>
-    <description>En decembro de 2025 buscábanse trucos para dar a un asistente de Gemini máis documentos dos que admitía. As habilidades, que o substitúen, contan o límite en megabytes e admiten arquivos de Drive, Gemini Notebook e Google Fotos.</description>
-    <media:content url="https://diarioiaeducativa.github.io/gl/ilustraciones/2026-11-30-gems-diez-archivos-habilidades.svg" medium="image" type="image/svg+xml"><media:description>Díptico partido por unha liña vertical. Á esquerda, rotulado «nov. 2025», dez follas soltas en dúas filas de cinco, co rótulo «10 arquivos». Á dereita, rotulado «Hoxe», unha caixa azul cun cartafol, un documento e unha imaxe, co rótulo «100 MB».</media:description></media:content>
-  </item>
-  <item>
-    <title>Felip Sarroca, autor da extensión Traces, anunciou que a súa versión 2.1 estará en inglés, castelán,…</title>
-    <link>https://diarioiaeducativa.github.io/gl/2026-11-30/breve-1.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/gl/2026-11-30/breve-1.html</guid>
-    <pubDate>Tue, 01 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Breves</category>
-    <description>Felip Sarroca, autor da extensión Traces, anunciou que a súa versión 2.1 estará en inglés, castelán, italiano, francés, éuscaro e portugués cando se aprobe a súa revisión.</description>
   </item>
 </channel>
 </rss>

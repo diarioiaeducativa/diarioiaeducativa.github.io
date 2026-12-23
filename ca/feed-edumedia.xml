@@ -9,6 +9,15 @@
   <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Diari d&#x27;IA Educativa · EduMedia-IAG</title><link>https://diarioiaeducativa.github.io/ca/</link></image>
   <item>
+    <title>Claude permet descriure un objecte, retocar-lo i exportar-lo per imprimir-lo en 3D</title>
+    <link>https://diarioiaeducativa.github.io/ca/2026-12-22/claude-3d-builds.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-22/claude-3d-builds.html</guid>
+    <pubDate>Wed, 23 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Multimèdia</category>
+    <description>Anthropic presenta amb els seus nous models una funció nova, Claude 3D Builds, per dissenyar objectes en tres dimensions a partir d&#x27;una descripció.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-12-22-claude-3d-builds.svg" medium="image" type="image/svg+xml"><media:description>Una bafarada de text amb línies, una fletxa, un cub en 3D i una altra fletxa fins a una impressora, amb els rètols «Descriure», «Retocar» i «Imprimir».</media:description></media:content>
+  </item>
+  <item>
     <title>ElevenLabs va presentar el 17 de desembre Eleven Lipsync, que adapta la boca al doblatge</title>
     <link>https://diarioiaeducativa.github.io/ca/2026-12-21/eleven-lipsync.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-21/eleven-lipsync.html</guid>
@@ -439,15 +448,6 @@
     <pubDate>Thu, 19 Nov 2026 06:00:00 +0000</pubDate>
     <category>Breus</category>
     <description>Kling AI anuncia Kling Image 4.0, amb imatges generades directament en resolució 8K, text en diversos idiomes i fins a 10 imatges coherents entre elles a cada petició, segons el seu comunicat del 17 de novembre; no indica disponibilitat ni preus.</description>
-  </item>
-  <item>
-    <title>Google Flow retirarà el 5 de desembre Veo 3.1 Fast, Veo 3.1 Quality i Omni Flash 1.1</title>
-    <link>https://diarioiaeducativa.github.io/ca/2026-11-17/flow-retirada-veo-omni.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-11-17/flow-retirada-veo-omni.html</guid>
-    <pubDate>Wed, 18 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Multimèdia</category>
-    <description>L&#x27;ajuda de Flow recomana passar a Omni Flash 1.2 o a Veo 3.1 Lite per als projectes futurs.</description>
-    <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-11-17-flow-retirada-veo-omni.svg" medium="image" type="image/svg+xml"><media:description>Un calendari ratllat en vermell amb el rètol «5 des.» encapçala dos grups de claquetes: a l&#x27;esquerra, tres amb el rètol «Es retiren»; a la dreta, dues amb els rètols «Omni Flash 1.2» i «Veo 3.1 Lite», sota el rètol «Es mantenen».</media:description></media:content>
   </item>
 </channel>
 </rss>

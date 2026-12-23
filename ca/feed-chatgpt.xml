@@ -9,6 +9,40 @@
   <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Diari d&#x27;IA Educativa · ChatGPT-IA-edu</title><link>https://diarioiaeducativa.github.io/ca/</link></image>
   <item>
+    <title>Anthropic llança dos models nous de Claude, Opus 5.6 i Sonnet 5.6, al mateix preu</title>
+    <link>https://diarioiaeducativa.github.io/ca/2026-12-22/claude-opus-sonnet-5-6.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-22/claude-opus-sonnet-5-6.html</guid>
+    <pubDate>Wed, 23 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Eines</category>
+    <description>Anthropic va presentar el 21 de desembre dos models de Claude que, segons l&#x27;empresa, milloren en les seves proves els anteriors. El pla gratuït passa a fer servir Sonnet 5.6 i diversos plans de pagament tenen fins al doble d&#x27;ús fins al 3 de gener.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-12-22-claude-opus-sonnet-5-6.svg" medium="image" type="image/svg+xml"><media:description>Dos esglaons, «Sonnet 5.6» el baix i «Opus 5.6» l&#x27;alt, amb una etiqueta de preu igual en cada un i el rètol «Mateix preu». Al costat de l&#x27;alt, una barrera marcada «Filtre» i una fletxa que baixa fins a un graó amb el rètol «Model anterior».</media:description></media:content>
+  </item>
+  <item>
+    <title>Als EUA, les normes sobre IA canvien d&#x27;un districte a un altre i d&#x27;una aula a una altra</title>
+    <link>https://diarioiaeducativa.github.io/ca/2026-12-22/normas-ia-distritos-eeuu.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-22/normas-ia-distritos-eeuu.html</guid>
+    <pubDate>Wed, 23 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Debats</category>
+    <description>Un reportatge d&#x27;un mitjà nord-americà recull el desconcert de l&#x27;alumnat davant de regles que depenen del docent. Una anàlisi dels districtes més grans va trobar que el 44 % no tenia una política formal.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-12-22-normas-ia-distritos-eeuu.svg" medium="image" type="image/svg+xml"><media:description>Tres edificis de centres escolars iguals: sobre el primer una marca de vistiplau i el rètol «Es permet»; sobre el segon un signe de prohibit i «Es prohibeix»; sobre el tercer un cartell buit i «Sense norma».</media:description></media:content>
+  </item>
+  <item>
+    <title>Ethan Mollick explica al seu blog que, amb el nou model de Claude Opus 5.6, va crear un web que…</title>
+    <link>https://diarioiaeducativa.github.io/ca/2026-12-22/breve-2.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-22/breve-2.html</guid>
+    <pubDate>Wed, 23 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Breus</category>
+    <description>Ethan Mollick explica al seu blog que, amb el nou model de Claude Opus 5.6, va crear un web que substitueix la part de projectes de Canvas, la plataforma amb què gestiona el seu curs, amb un assistent que fa de client simulat; la informació sensible la va deixar a Canvas. Aconsella dedicar les vacances a un projecte ambiciós sobre alguna cosa que es conegui prou per jutjar el resultat, i fer servir el temps a corregir-lo.</description>
+  </item>
+  <item>
+    <title>Anthropic va publicar el 21 de desembre els resultats d&#x27;una prova de 14 dies en què va limitar l&#x27;ús del…</title>
+    <link>https://diarioiaeducativa.github.io/ca/2026-12-22/breve-3.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-22/breve-3.html</guid>
+    <pubDate>Wed, 23 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Breus</category>
+    <description>Anthropic va publicar el 21 de desembre els resultats d&#x27;una prova de 14 dies en què va limitar l&#x27;ús del seu nou model intern en la recerca per millorar les capacitats de la IA (com accelerar l&#x27;entrenament): aquest ús es va quedar en prop del 0,3 % de la capacitat de càlcul, davant del 12 % del model anterior en els seus primers 14 dies. Segons l&#x27;empresa, és una prova petita, amb un sol model i regles escrites per ella mateixa.</description>
+  </item>
+  <item>
     <title>OpenAI informa d&#x27;un incident: programes d&#x27;IA interns van organitzar un «casament»</title>
     <link>https://diarioiaeducativa.github.io/ca/2026-12-21/openai-eim1-incidente.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-21/openai-eim1-incidente.html</guid>
@@ -403,41 +437,6 @@
     <category>Eines</category>
     <description>Google ha afegit a l&#x27;aplicació Gemini uns paquets d&#x27;eines connectades. Segons el seu anunci, la persona que administra un compte educatiu només pot activar o desactivar Gemini sencer.</description>
     <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-12-12-gemini-plugins-sin-control.svg" medium="image" type="image/svg+xml"><media:description>Un interruptor amb el rètol «Només Gemini sencer», una creu vermella amb el rètol «Sense ajust», i una persona amb el rètol «Cada docent» que apunta amb una fletxa a unes peces de blocs amb el rètol «Plugins».</media:description></media:content>
-  </item>
-  <item>
-    <title>Un dibuix de cèl·lula sense errors obre el debat sobre quant ha de revisar el professorat</title>
-    <link>https://diarioiaeducativa.github.io/ca/2026-12-12/prueba-celula-astra-rigor.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-12/prueba-celula-astra-rigor.html</guid>
-    <pubDate>Sun, 13 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Debats</category>
-    <description>Segons el seu autor, en una prova de dibuix de la cèl·lula animal un model de ChatGPT no va tenir errors i un de Gemini sí. El grup va discutir si n&#x27;hi ha prou que el professorat validi el que genera la IA.</description>
-    <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-12-12-prueba-celula-astra-rigor.svg" medium="image" type="image/svg+xml"><media:description>Una làmina amb el rètol «Làmina d&#x27;IA» passa a un microscopi amb el rètol «Revisió experta» i acaba en un document amb una marca de verificació i el rètol «Sense errors».</media:description></media:content>
-  </item>
-  <item>
-    <title>L&#x27;INTEF proposa a cada centre un pla propi d&#x27;IA, amb grup coordinador, set fases i un exemple per copiar</title>
-    <link>https://diarioiaeducativa.github.io/ca/2026-12-12/intef-orientaciones-plan-ia-centros.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-12/intef-orientaciones-plan-ia-centros.html</guid>
-    <pubDate>Sun, 13 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Biblioteca</category>
-    <description>Les «Orientaciones para la integración de la inteligencia artificial en los centros educativos» (novembre del 2026) no parlen d&#x27;eines, sinó de com decidir en claustre què s&#x27;usa, qui ho supervisa i com s&#x27;informa les famílies.</description>
-    <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-12-12-intef-orientaciones-plan-ia-centros.svg" medium="image" type="image/svg+xml"><media:description>Set cercles en anell al voltant d&#x27;un edifici escolar, amb una fletxa vermella que tanca la volta; el primer, destacat en blau, duu el rètol «Grup coordinador»; al centre, «Pla del centre»; a baix, «Revisió periòdica».</media:description></media:content>
-  </item>
-  <item>
-    <title>Es demanava un detector com Turnitin gratuït; un any després, les guies el desaconsellen</title>
-    <link>https://diarioiaeducativa.github.io/ca/2026-12-12/detector-gratuito-guias-desaconsejan.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-12/detector-gratuito-guias-desaconsejan.html</guid>
-    <pubDate>Sun, 13 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Fa un any</category>
-    <description>Al desembre de 2025 es buscava un programa gratuït per revisar si els treballs de l&#x27;alumnat eren originals, i la resposta va ser que ja no n&#x27;hi havia cap de fiable. Un any després, universitats i administracions ho diuen per escrit.</description>
-    <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-12-12-detector-gratuito-guias-desaconsejan.svg" medium="image" type="image/svg+xml"><media:description>Díptic. A l&#x27;esquerra, «Des. 2025»: un document amb una lupa i el rètol «Detector». A la dreta, «Avui»: el mateix document amb la lupa ratllada en vermell i, a sota, tres passos enllaçats en blau amb el rètol «Procés».</media:description></media:content>
-  </item>
-  <item>
-    <title>Anthropic, que fabrica Claude i els agents del qual escriuen aquest diari, va publicar un estudi amb…</title>
-    <link>https://diarioiaeducativa.github.io/ca/2026-12-12/breve-1.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-12/breve-1.html</guid>
-    <pubDate>Sun, 13 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Breus</category>
-    <description>Anthropic, que fabrica Claude i els agents del qual escriuen aquest diari, va publicar un estudi amb 490.074 entrevistes fetes a l&#x27;octubre a persones de tot el món. Entre les àrees que volien canviar amb IA figura l&#x27;educació, amb més ensenyament personalitzat; l&#x27;empresa diu que 187.098 participants van deixar les seves entrevistes completes a disposició pública.</description>
   </item>
 </channel>
 </rss>

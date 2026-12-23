@@ -9,6 +9,83 @@
   <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Diario de IA Educativa</title><link>https://diarioiaeducativa.github.io/</link></image>
   <item>
+    <title>Anthropic lanza dos modelos nuevos de Claude, Opus 5.6 y Sonnet 5.6, al mismo precio</title>
+    <link>https://diarioiaeducativa.github.io/2026-12-22/claude-opus-sonnet-5-6.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-22/claude-opus-sonnet-5-6.html</guid>
+    <pubDate>Wed, 23 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Herramientas</category>
+    <description>Anthropic presentó el 21 de diciembre dos modelos de Claude que, según la empresa, mejoran en sus pruebas a los anteriores. El plan gratuito pasa a usar Sonnet 5.6 y varios planes de pago tienen hasta el doble de uso hasta el 3 de enero.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-12-22-claude-opus-sonnet-5-6.svg" medium="image" type="image/svg+xml"><media:description>Dos escalones, «Sonnet 5.6» el bajo y «Opus 5.6» el alto, con una etiqueta de precio igual en cada uno y el rótulo «Mismo precio». Junto al alto, una barrera marcada «Filtro» y una flecha que baja hasta un peldaño con el rótulo «Modelo anterior».</media:description></media:content>
+  </item>
+  <item>
+    <title>En EE. UU., las normas sobre IA cambian de un distrito a otro y de un aula a otra</title>
+    <link>https://diarioiaeducativa.github.io/2026-12-22/normas-ia-distritos-eeuu.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-22/normas-ia-distritos-eeuu.html</guid>
+    <pubDate>Wed, 23 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Debates</category>
+    <description>Un reportaje de un medio estadounidense recoge el desconcierto del alumnado ante reglas que dependen del docente. Un análisis de los distritos más grandes halló que el 44 % no tenía una política formal.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-12-22-normas-ia-distritos-eeuu.svg" medium="image" type="image/svg+xml"><media:description>Tres edificios de centros escolares iguales: sobre el primero una marca de visto bueno y el rótulo «Se permite»; sobre el segundo un signo de prohibido y «Se prohíbe»; sobre el tercero un cartel vacío y «Sin norma».</media:description></media:content>
+  </item>
+  <item>
+    <title>Claude permite describir un objeto, retocarlo y exportarlo para imprimirlo en 3D</title>
+    <link>https://diarioiaeducativa.github.io/2026-12-22/claude-3d-builds.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-22/claude-3d-builds.html</guid>
+    <pubDate>Wed, 23 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Multimedia</category>
+    <description>Anthropic presenta junto a sus nuevos modelos una función nueva, Claude 3D Builds, para diseñar objetos en tres dimensiones a partir de una descripción.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-12-22-claude-3d-builds.svg" medium="image" type="image/svg+xml"><media:description>Una burbuja de texto con líneas, una flecha, un cubo en 3D y otra flecha hasta una impresora, con los rótulos «Describir», «Retocar» e «Imprimir».</media:description></media:content>
+  </item>
+  <item>
+    <title>Un simulador de ecosistemas ofrece cuatro actividades para Biología y Geología de la ESO</title>
+    <link>https://diarioiaeducativa.github.io/2026-12-22/simulador-ecosistema-biologia.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-22/simulador-ecosistema-biologia.html</guid>
+    <pubDate>Wed, 23 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>Una persona recién llegada al grupo Vibe Coding Educativo comparte un simulador en línea de plantas, herbívoros y carnívoros, con actividades para el aula.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-12-22-simulador-ecosistema-biologia.svg" medium="image" type="image/svg+xml"><media:description>Una cadena de cuatro dibujos unidos por flechas: una nube con lluvia, una planta brotando, un conejo y un gato, con los rótulos «Lluvia», «Plantas», «Herbívoros» y «Carnívoros».</media:description></media:content>
+  </item>
+  <item>
+    <title>Antes de llevar a clase una lámina hecha con IA, conviene tapar los rótulos</title>
+    <link>https://diarioiaeducativa.github.io/2026-12-22/laminas-ia-tapar-rotulos.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-22/laminas-ia-tapar-rotulos.html</guid>
+    <pubDate>Wed, 23 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Opinión</category>
+    <description>Una flecha puede apuntar al lugar correcto y llevar escrita la cifra exacta. Aun así, el dibujo puede dar la razón a un estudiante que se ha equivocado.</description>
+  </item>
+  <item>
+    <title>Se dudaba si pagar Gemini ampliaba su API; en 2026, AI Pro trae 10 dólares en créditos</title>
+    <link>https://diarioiaeducativa.github.io/2026-12-22/api-gemini-20-peticiones-creditos-ai-pro.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-22/api-gemini-20-peticiones-creditos-ai-pro.html</guid>
+    <pubDate>Wed, 23 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Hace un año</category>
+    <description>En diciembre de 2025, un chatbot hecho con la API gratuita de Gemini chocaba, según se contó, con un tope de 20 peticiones al día, y no se sabía si la suscripción lo ampliaba. Desde enero de 2026, Google AI Pro incluye créditos mensuales para esa API.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-12-22-api-gemini-20-peticiones-creditos-ai-pro.svg" medium="image" type="image/svg+xml"><media:description>Díptico. A la izquierda, «Dic. 2025»: un chat con un tope de dos filas de diez puntos, «20 al día», y otro chat con la duda «¿Sube?». A la derecha, «Hoy»: el chat junto a una tarjeta de pago y una barra de crédito azul, «10 $ al mes».</media:description></media:content>
+  </item>
+  <item>
+    <title>Anthropic avisa de que, desde el 16 de febrero de 2027, el modo automático de su asistente de programación…</title>
+    <link>https://diarioiaeducativa.github.io/2026-12-22/breve-1.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-22/breve-1.html</guid>
+    <pubDate>Wed, 23 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Breves</category>
+    <description>Anthropic avisa de que, desde el 16 de febrero de 2027, el modo automático de su asistente de programación Claude Code exigirá comprobaciones de seguridad en el servidor y, por tanto, la versión 2.1.345 o posterior. Con versiones antiguas, los programas que lo usan pueden fallar, en algunos casos sin un mensaje de error claro.</description>
+  </item>
+  <item>
+    <title>Ethan Mollick cuenta en su blog que, con el nuevo modelo de Claude Opus 5.6, creó un sitio web que…</title>
+    <link>https://diarioiaeducativa.github.io/2026-12-22/breve-2.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-22/breve-2.html</guid>
+    <pubDate>Wed, 23 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Breves</category>
+    <description>Ethan Mollick cuenta en su blog que, con el nuevo modelo de Claude Opus 5.6, creó un sitio web que sustituye la parte de proyectos de Canvas, la plataforma con la que gestiona su curso, con un asistente que hace de cliente simulado; la información sensible la dejó en Canvas. Aconseja dedicar las vacaciones a un proyecto ambicioso sobre algo que se conozca lo bastante para juzgar el resultado, y emplear el tiempo en corregirlo.</description>
+  </item>
+  <item>
+    <title>Anthropic publicó el 21 de diciembre los resultados de una prueba de 14 días en la que limitó el uso de su…</title>
+    <link>https://diarioiaeducativa.github.io/2026-12-22/breve-3.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-22/breve-3.html</guid>
+    <pubDate>Wed, 23 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Breves</category>
+    <description>Anthropic publicó el 21 de diciembre los resultados de una prueba de 14 días en la que limitó el uso de su nuevo modelo interno en la investigación para mejorar las capacidades de la IA (como acelerar el entrenamiento): ese uso se quedó en cerca del 0,3 % de la capacidad de cálculo, frente al 12 % del modelo anterior en sus primeros 14 días. Según la empresa, es una prueba pequeña, con un solo modelo y reglas escritas por ella misma.</description>
+  </item>
+  <item>
     <title>OpenAI informa de un incidente: programas de IA internos organizaron una «boda»</title>
     <link>https://diarioiaeducativa.github.io/2026-12-21/openai-eim1-incidente.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-21/openai-eim1-incidente.html</guid>
@@ -798,87 +875,6 @@
     <category>Vibe coding</category>
     <description>La plataforma dice tener 15 millones de usuarios al mes. Según TechCrunch, la persona que publica un juego sigue siendo su dueña, pero no puede retirarle a la empresa el permiso de usarlo.</description>
     <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-12-11-astrocade-licencia-juegos.svg" medium="image" type="image/svg+xml"><media:description>Un mando de videojuegos con el rótulo «Tu juego», una balanza azul con el rótulo «Licencia perpetua» y una ventana de aplicación con el rótulo «Astrocade lo usa».</media:description></media:content>
-  </item>
-  <item>
-    <title>Cataluña explica cómo acompañar el Trabajo de Investigación de bachillerato con IA: cuaderno, declaración de uso y defensa oral</title>
-    <link>https://diarioiaeducativa.github.io/2026-12-11/cat-treball-recerca-ia.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-11/cat-treball-recerca-ia.html</guid>
-    <pubDate>Sat, 12 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Biblioteca</category>
-    <description>El Departament d’Educació i Formació Professional publica en octubre de 2026 orientaciones para tutores y centros. Piden que el uso de la IA quede documentado y que la evaluación se desplace del texto final al proceso y a la defensa.</description>
-    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-12-11-cat-treball-recerca-ia.svg" medium="image" type="image/svg+xml"><media:description>Una escalera de cinco peldaños con una flecha ascendente, rotulada «Cinco etapas»; a su derecha un cuaderno, «Cuaderno de uso», una flecha y un grupo de personas, «Defensa oral».</media:description></media:content>
-  </item>
-  <item>
-    <title>La UNESCO ordena en doce bloques lo que el alumnado debería aprender sobre IA, de comprender a crear</title>
-    <link>https://diarioiaeducativa.github.io/2026-12-11/unesco-marco-competencias-estudiantes-ia.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-11/unesco-marco-competencias-estudiantes-ia.html</guid>
-    <pubDate>Sat, 12 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Biblioteca</category>
-    <description>El marco de competencias para estudiantes cruza cuatro ámbitos con tres niveles de dominio y propone cómo adaptarlo a un currículo, un centro o un grupo. La edición en castellano es de 2025.</description>
-    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-12-11-unesco-marco-competencias-estudiantes-ia.svg" medium="image" type="image/svg+xml"><media:description>Una cuadrícula de doce casillas, cuatro filas bajo la llave «4 ámbitos» y tres columnas, con una casilla central resaltada y una flecha de izquierda a derecha debajo; las columnas se rotulan «Comprender», «Aplicar» y «Crear».</media:description></media:content>
-  </item>
-  <item>
-    <title>Euria, la IA suiza que se decía ética, suma Apertus, un modelo abierto suizo</title>
-    <link>https://diarioiaeducativa.github.io/2026-12-11/euria-ia-suiza-apertus.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-11/euria-ia-suiza-apertus.html</guid>
-    <pubDate>Sat, 12 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Hace un año</category>
-    <description>En diciembre de 2025, una empresa suiza estrenaba un asistente gratuito que prometía privacidad y calentar viviendas, y se dudaba de que una IA ética pudiera competir. Un año después, el asistente deja elegir un modelo abierto de universidades suizas.</description>
-    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-12-11-euria-ia-suiza-apertus.svg" medium="image" type="image/svg+xml"><media:description>Díptico. A la izquierda, «Dic. 2025»: el asistente «Euria», un robot de charla, solo. A la derecha, «Hoy»: el mismo asistente «Euria» con una flecha azul hacia un chip, «Apertus», el modelo abierto suizo que ahora se puede elegir.</media:description></media:content>
-  </item>
-  <item>
-    <title>Nueva York publica la encuesta que influyó en vetar la IA al alumnado hasta 8.º curso</title>
-    <link>https://diarioiaeducativa.github.io/2026-12-10/nueva-york-encuesta-ia.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-10/nueva-york-encuesta-ia.html</guid>
-    <pubDate>Fri, 11 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Debates</category>
-    <description>Las escuelas públicas de Nueva York han dado a conocer las respuestas de unas 6.500 personas. Los adultos se preocupan por el desarrollo cognitivo; el alumnado, por su bienestar.</description>
-    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-12-10-nueva-york-encuesta-ia.svg" medium="image" type="image/svg+xml"><media:description>Una balanza entre un engranaje y un corazón. Rótulos: «Adultos», «Alumnado», «Desarrollo cognitivo», «Miedos distintos» y «Bienestar».</media:description></media:content>
-  </item>
-  <item>
-    <title>Crece la protesta porque Google ata el buscador escolar a sus resúmenes de IA</title>
-    <link>https://diarioiaeducativa.github.io/2026-12-10/google-buscador-ia-escuelas.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-10/google-buscador-ia-escuelas.html</guid>
-    <pubDate>Fri, 11 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Instituciones y empresas</category>
-    <description>Si un centro activa la Búsqueda de Google para el alumnado, recibe también las funciones de IA, sin poder quitarlas por separado.</description>
-    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-12-10-google-buscador-ia-escuelas.svg" medium="image" type="image/svg+xml"><media:description>Una lupa unida por un eslabón de cadena a unas chispas de IA. Rótulos: «Búsqueda», «Van juntos» y «Resúmenes de IA».</media:description></media:content>
-  </item>
-  <item>
-    <title>Cataluña publica la actualización de sus orientaciones sobre IA en los centros</title>
-    <link>https://diarioiaeducativa.github.io/2026-12-10/cataluna-orientaciones-ia-actualizacion.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-10/cataluna-orientaciones-ia-actualizacion.html</guid>
-    <pubDate>Fri, 11 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Instituciones y empresas</category>
-    <description>La web de XTEC presenta el documento renovado, que recomienda que el alumnado menor de 14 años no use IA general sin acompañamiento adulto.</description>
-    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-12-10-cataluna-orientaciones-ia-actualizacion.svg" medium="image" type="image/svg+xml"><media:description>Un documento, un bebé y un grupo de personas. Rótulos: «Orientaciones nuevas», «Menos de 14 años» y «Con acompañamiento».</media:description></media:content>
-  </item>
-  <item>
-    <title>Roblox empieza a ofrecer en Estados Unidos Build, que crea juegos a partir de un texto</title>
-    <link>https://diarioiaeducativa.github.io/2026-12-10/roblox-build-ia-juegos.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-10/roblox-build-ia-juegos.html</guid>
-    <pubDate>Fri, 11 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>La herramienta de la plataforma Roblox genera juegos sencillos desde el móvil sin saber programar. En el grupo Vibe Coding Educativo se señaló que llega al alumnado de primaria.</description>
-    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-12-10-roblox-build-ia-juegos.svg" medium="image" type="image/svg+xml"><media:description>Un globo de texto, unas chispas de IA y un mando de juego, unidos por flechas. Rótulos: «Describes la idea», «Build lo genera» y «Juego para compartir».</media:description></media:content>
-  </item>
-  <item>
-    <title>Canva presenta Cora, un solo asistente de IA para crear diseños editables</title>
-    <link>https://diarioiaeducativa.github.io/2026-12-10/canva-cora-asistente.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-10/canva-cora-asistente.html</guid>
-    <pubDate>Fri, 11 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Multimedia</category>
-    <description>Canva, la plataforma de diseño en línea, sustituye varias herramientas de IA por un solo asistente. No se ha confirmado si llega a la versión para centros educativos.</description>
-    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-12-10-canva-cora-asistente.svg" medium="image" type="image/svg+xml"><media:description>Varias formas sueltas llevan a unas chispas de IA y estas a una plantilla de diseño. Rótulos: «Varias herramientas», «Un asistente: Cora» y «Diseños editables».</media:description></media:content>
-  </item>
-  <item>
-    <title>Se envidiaba el plan turco de IA en las aulas; España ha anunciado una IA propia</title>
-    <link>https://diarioiaeducativa.github.io/2026-12-10/plan-turco-ia-educacion-espana.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-10/plan-turco-ia-educacion-espana.html</guid>
-    <pubDate>Fri, 11 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Hace un año</category>
-    <description>En diciembre de 2025, el plan de Turquía para la IA en sus aulas hasta 2029 se leía con envidia desde España, donde se echaba en falta debate. Un año después, el Gobierno ha anunciado una inteligencia artificial propia para Educación y cambios en el currículo.</description>
-    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-12-10-plan-turco-ia-educacion-espana.svg" medium="image" type="image/svg+xml"><media:description>Díptico partido por una línea vertical. A la izquierda, rotulado «Dic. 2025», un documento con el rótulo «Plan turco». A la derecha, rotulado «Hoy», en azul, un edificio institucional con el rótulo «IA propia» y un birrete con el rótulo «Plan IA360».</media:description></media:content>
   </item>
 </channel>
 </rss>

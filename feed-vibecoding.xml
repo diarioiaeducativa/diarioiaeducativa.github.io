@@ -9,6 +9,15 @@
   <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Diario de IA Educativa · Vibe coding</title><link>https://diarioiaeducativa.github.io/</link></image>
   <item>
+    <title>Un simulador de ecosistemas ofrece cuatro actividades para Biología y Geología de la ESO</title>
+    <link>https://diarioiaeducativa.github.io/2026-12-22/simulador-ecosistema-biologia.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-22/simulador-ecosistema-biologia.html</guid>
+    <pubDate>Wed, 23 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>Una persona recién llegada al grupo Vibe Coding Educativo comparte un simulador en línea de plantas, herbívoros y carnívoros, con actividades para el aula.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-12-22-simulador-ecosistema-biologia.svg" medium="image" type="image/svg+xml"><media:description>Una cadena de cuatro dibujos unidos por flechas: una nube con lluvia, una planta brotando, un conejo y un gato, con los rótulos «Lluvia», «Plantas», «Herbívoros» y «Carnívoros».</media:description></media:content>
+  </item>
+  <item>
     <title>Google deja usar en la nube su asistente de programación Antigravity con cuenta gratuita</title>
     <link>https://diarioiaeducativa.github.io/2026-12-21/antigravity-agentes-nube-gratis.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-21/antigravity-agentes-nube-gratis.html</guid>
@@ -447,15 +456,6 @@
     <category>Vibe coding</category>
     <description>«Informes a viva voz», de Ernesto Boixader, pide al docente que responda a tres o a siete preguntas sobre cada estudiante, y con esas respuestas la IA redacta el informe.</description>
     <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-11-22-informes-a-viva-voz.svg" medium="image" type="image/svg+xml"><media:description>Un micrófono rotulado «Voz», con el rótulo «3 o 7 preguntas», una flecha hacia un robot rotulado «IA redacta» y otra hacia un documento rotulado «Informe»; debajo, una persona con el rótulo «Docente revisa».</media:description></media:content>
-  </item>
-  <item>
-    <title>Un editor que convierte la notación ABC en partitura y la reproduce en el navegador</title>
-    <link>https://diarioiaeducativa.github.io/2026-11-22/editor-musical-interactivo-con-audio.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-11-22/editor-musical-interactivo-con-audio.html</guid>
-    <pubDate>Mon, 23 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>María Teresa González creó un editor musical sencillo: se escribe la melodía como texto, aparece la partitura y se puede escuchar, sin instalar nada.</description>
-    <media:content url="https://diarioiaeducativa.github.io/capturas/2026-11-22-editor-musical-interactivo-con-audio.jpg" medium="image" type="image/png"><media:description>Editor con un cuadro de texto en notación ABC a la izquierda y, a la derecha, los controles de audio y la partitura de una escala de Do mayor.</media:description></media:content>
   </item>
 </channel>
 </rss>

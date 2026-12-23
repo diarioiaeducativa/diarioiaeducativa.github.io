@@ -9,6 +9,15 @@
   <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Hezkuntzako AA Egunkaria · Vibe coding</title><link>https://diarioiaeducativa.github.io/eu/</link></image>
   <item>
+    <title>Ekosistema-simulatzaile batek lau jarduera eskaintzen ditu DBHko Biologia eta Geologiarako</title>
+    <link>https://diarioiaeducativa.github.io/eu/2026-12-22/simulador-ecosistema-biologia.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/eu/2026-12-22/simulador-ecosistema-biologia.html</guid>
+    <pubDate>Wed, 23 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>Vibe Coding Educativo taldera iritsi berri den pertsona batek landareen, belarjaleen eta haragijaleen lineako simulatzaile bat partekatzen du, ikasgelarako jarduerekin.</description>
+    <media:content url="https://diarioiaeducativa.github.io/eu/ilustraciones/2026-12-22-simulador-ecosistema-biologia.svg" medium="image" type="image/svg+xml"><media:description>Lau marrazkiren kate bat geziz lotuak: euri-hodei bat, landare bat ernetzen, untxi bat eta katu bat, «Euria», «Landareak», «Belarjaleak» eta «Haragijaleak» errotuluekin.</media:description></media:content>
+  </item>
+  <item>
     <title>Googlek Antigravity programazio-laguntzailea hodeian erabiltzen utziko du doako kontuarekin</title>
     <link>https://diarioiaeducativa.github.io/eu/2026-12-21/antigravity-agentes-nube-gratis.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/eu/2026-12-21/antigravity-agentes-nube-gratis.html</guid>
@@ -447,15 +456,6 @@
     <category>Vibe coding</category>
     <description>Ernesto Boixaderren «Informes a viva voz» aplikazioak irakasleari ikasle bakoitzari buruzko hiru edo zazpi galderari erantzuteko eskatzen dio, eta erantzun horiekin AAk txostena idazten du.</description>
     <media:content url="https://diarioiaeducativa.github.io/eu/ilustraciones/2026-11-22-informes-a-viva-voz.svg" medium="image" type="image/svg+xml"><media:description>«Ahotsa» errotulua duen mikrofono bat, «3 edo 7 galdera» errotuluarekin, «AAk idazten du» errotulua duen robot batera doan gezi bat eta «Txostena» errotulua duen dokumentu batera doan beste bat; behean, pertsona bat, «Irakasleak berrikusten du» errotuluarekin.</media:description></media:content>
-  </item>
-  <item>
-    <title>ABC notazioa partitura bihurtzen duen eta nabigatzailean erreproduzitzen duen editore bat</title>
-    <link>https://diarioiaeducativa.github.io/eu/2026-11-22/editor-musical-interactivo-con-audio.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/eu/2026-11-22/editor-musical-interactivo-con-audio.html</guid>
-    <pubDate>Mon, 23 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>María Teresa Gonzálezek editore musikal xume bat sortu du: melodia testu gisa idazten da, partitura agertzen da eta entzun egin daiteke, ezer instalatu gabe.</description>
-    <media:content url="https://diarioiaeducativa.github.io/capturas/2026-11-22-editor-musical-interactivo-con-audio.jpg" medium="image" type="image/png"><media:description>Editorea: ezkerrean ABC notazioko testu-koadro bat eta, eskuinean, audio-kontrolak eta Do maiorreko eskala baten partitura.</media:description></media:content>
   </item>
 </channel>
 </rss>

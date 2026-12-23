@@ -9,6 +9,15 @@
   <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Educational AI Daily · EduMedia-IAG</title><link>https://diarioiaeducativa.github.io/en/</link></image>
   <item>
+    <title>Claude lets you describe an object, tweak it and export it for 3D printing</title>
+    <link>https://diarioiaeducativa.github.io/en/2026-12-22/claude-3d-builds.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-22/claude-3d-builds.html</guid>
+    <pubDate>Wed, 23 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Multimedia</category>
+    <description>Alongside its new models, Anthropic is introducing a new feature, Claude 3D Builds, for designing three-dimensional objects from a description.</description>
+    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-12-22-claude-3d-builds.svg" medium="image" type="image/svg+xml"><media:description>A speech bubble with lines, an arrow, a 3D cube and another arrow to a printer, labelled “Describe”, “Tweak” and “Print”.</media:description></media:content>
+  </item>
+  <item>
     <title>ElevenLabs unveiled Eleven Lipsync on 17 December, which matches mouths to dubbing</title>
     <link>https://diarioiaeducativa.github.io/en/2026-12-21/eleven-lipsync.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-21/eleven-lipsync.html</guid>
@@ -439,15 +448,6 @@
     <pubDate>Thu, 19 Nov 2026 06:00:00 +0000</pubDate>
     <category>In brief</category>
     <description>Kling AI announces Kling Image 4.0, with images generated directly in 8K resolution, text in several languages and up to 10 mutually consistent images per request, according to its statement of 17 November; it does not state availability or prices.</description>
-  </item>
-  <item>
-    <title>Google Flow will retire Veo 3.1 Fast, Veo 3.1 Quality and Omni Flash 1.1 on 5 December</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-11-17/flow-retirada-veo-omni.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-11-17/flow-retirada-veo-omni.html</guid>
-    <pubDate>Wed, 18 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Multimedia</category>
-    <description>Flow’s help page recommends moving to Omni Flash 1.2 or Veo 3.1 Lite for future projects.</description>
-    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-11-17-flow-retirada-veo-omni.svg" medium="image" type="image/svg+xml"><media:description>A calendar crossed out in red, labelled “5 Dec”, heads two groups of clapperboards: on the left, three labelled “Being retired”; on the right, two labelled “Omni Flash 1.2” and “Veo 3.1 Lite”, under the label “Staying”.</media:description></media:content>
   </item>
 </channel>
 </rss>
