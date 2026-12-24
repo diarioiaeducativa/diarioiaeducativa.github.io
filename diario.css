@@ -1387,6 +1387,25 @@ html.con-lector body { padding-bottom: 4.5rem; }
 .espumillon .guirnalda { display: block; width: 100%; height: 2.4rem; overflow: visible; }
 .espumillon .bola-cabecera { position: absolute; overflow: visible; transform-origin: 50% 0; }
 @media (max-width: 40rem) { .cabecera.navidad { padding-top: 3.5rem; } }
+/* La nieve de los números del 24 y el 25 de diciembre (ADR 0117): cae por detrás del texto de la cabecera y de la felicitación, y cuaja
+   sobre el filete. Azulada en el tema claro, donde la blanca no se vería. Cada capa baja justo una baldosa de su dibujo */
+.cabecera.navidad, .fiesta-franja { position: relative; isolation: isolate; }
+:root { --copo: #9dbfe0; --cuajada: #cfe1f3; }
+.nieve { position: absolute; inset: 0; z-index: -1; overflow: hidden; pointer-events: none; }
+.nevada { position: relative; height: 0; pointer-events: none; }   /* a la altura del filete, como las orejas; lo que sobra por arriba queda fuera de la página */
+.nevada .nieve { inset: auto 0 calc(-0.8rem + 6px); height: 30rem; }
+.nevada .cuajada { position: absolute; left: 0; bottom: calc(-0.8rem + 6px); width: 100%; height: 0.95rem; fill: var(--cuajada); }
+:root[data-theme="dark"] { --copo: #dfe8f7; --cuajada: #c3d0e6; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --copo: #dfe8f7; --cuajada: #c3d0e6; } }
+.nieve .copos { position: absolute; left: 0; top: calc(-1 * var(--baja)); width: 100%; height: calc(100% + var(--baja)); fill: var(--copo); }
+.nieve .copos-1 { --baja: 170px; opacity: 0.7; }
+.nieve .copos-2 { --baja: 230px; }
+@media (prefers-reduced-motion: no-preference) {
+  .nieve .copos-1 { animation: nieva 13s linear infinite; }
+  .nieve .copos-2 { animation: nieva 9s linear infinite; }
+}
+@keyframes nieva { to { transform: translateY(var(--baja)); } }
+@media print { .nieve, .nevada { display: none; } }
 /* La inocentada del 28 de diciembre (ADR 0118): una noticia más; desde el día siguiente, con su rótulo discreto */
 .inocentada .fiesta-ilu { align-self: center; }
 .inocentada-marca { margin: 0 0 0.3rem; font-size: 0.85rem; font-style: italic; color: var(--tinta-2); }
