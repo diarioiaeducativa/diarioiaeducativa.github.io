@@ -9,6 +9,24 @@
   <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Diario de IA Educativa · EduMedia-IAG</title><link>https://diarioiaeducativa.github.io/gl/</link></image>
   <item>
+    <title>Google Flow dá 50 créditos ao día sen pagar para crear vídeo con IA a maiores de 18 anos</title>
+    <link>https://diarioiaeducativa.github.io/gl/2026-12-23/flow-creditos-diarios.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/gl/2026-12-23/flow-creditos-diarios.html</guid>
+    <pubDate>Thu, 24 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Multimedia</category>
+    <description>Flow, o estudo de Google para crear vídeo e imaxes con intelixencia artificial, pódese probar sen subscrición. Pide ter máis de 18 anos e estar nun país admitido, así que o usa o profesorado e non o alumnado.</description>
+    <media:content url="https://diarioiaeducativa.github.io/gl/ilustraciones/2026-12-23-flow-creditos-diarios.svg" medium="image" type="image/svg+xml"><media:description>Un caderno coa descrición escrita (rótulo «Descrición») e unha frecha cara a unha tira de fotogramas dunha escena animada (rótulo «Vídeo curto»); debaixo, cinco fichas de créditos (rótulo «Uns cinco vídeos ao día»).</media:description></media:content>
+  </item>
+  <item>
+    <title>Agardábase Veo 4 para pechar 2025; Google presentou Gemini Omni para substituír Veo</title>
+    <link>https://diarioiaeducativa.github.io/gl/2026-12-23/veo-4-rumor-gemini-omni.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/gl/2026-12-23/veo-4-rumor-gemini-omni.html</guid>
+    <pubDate>Thu, 24 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Hai un ano</category>
+    <description>En decembro de 2025 circulaban rumores dun novo modelo de vídeo de Google para despedir o ano. Google non presentou ningún Veo 4; segundo a empresa, outra familia de modelos substituirá Veo na aplicación de Gemini.</description>
+    <media:content url="https://diarioiaeducativa.github.io/gl/ilustraciones/2026-12-23-veo-4-rumor-gemini-omni.svg" medium="image" type="image/svg+xml"><media:description>Díptico. Á esquerda, «Dec. 2025»: unha cámara de vídeo cun signo de interrogación e o rótulo «Veo 4?». Á dereita, «Hoxe»: a mesma cámara en azul cunha icona de substitución e o rótulo «Gemini Omni».</media:description></media:content>
+  </item>
+  <item>
     <title>Claude permite describir un obxecto, retocalo e exportalo para imprimilo en 3D</title>
     <link>https://diarioiaeducativa.github.io/gl/2026-12-22/claude-3d-builds.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/gl/2026-12-22/claude-3d-builds.html</guid>
@@ -430,24 +448,6 @@
     <pubDate>Thu, 19 Nov 2026 06:00:00 +0000</pubDate>
     <category>Breves</category>
     <description>Kling AI anuncia Kling Image 4.0, con imaxes xeradas directamente en resolución 8K, texto en varios idiomas e ata 10 imaxes coherentes entre si en cada petición, segundo o seu comunicado do 17 de novembro; non indica dispoñibilidade nin prezos.</description>
-  </item>
-  <item>
-    <title>Google Flow retirará o 5 de decembro Veo 3.1 Fast, Veo 3.1 Quality e Omni Flash 1.1</title>
-    <link>https://diarioiaeducativa.github.io/gl/2026-11-17/flow-retirada-veo-omni.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/gl/2026-11-17/flow-retirada-veo-omni.html</guid>
-    <pubDate>Wed, 18 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Multimedia</category>
-    <description>A axuda de Flow recomenda pasar a Omni Flash 1.2 ou a Veo 3.1 Lite para os proxectos futuros.</description>
-    <media:content url="https://diarioiaeducativa.github.io/gl/ilustraciones/2026-11-17-flow-retirada-veo-omni.svg" medium="image" type="image/svg+xml"><media:description>Un calendario riscado en vermello co rótulo «5 dec.» encabeza dous grupos de claquetas: á esquerda, tres co rótulo «Retíranse»; á dereita, dúas rotuladas «Omni Flash 1.2» e «Veo 3.1 Lite», baixo o rótulo «Mantéñense».</media:description></media:content>
-  </item>
-  <item>
-    <title>EyeJack Creator: dar movemento a unha imaxe no móbil con realidade aumentada</title>
-    <link>https://diarioiaeducativa.github.io/gl/2026-11-16/eyejack-creator-realidad-aumentada.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/gl/2026-11-16/eyejack-creator-realidad-aumentada.html</guid>
-    <pubDate>Tue, 17 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Multimedia</category>
-    <description>Unha web permite asociar un vídeo ou unha animación a unha imaxe e velos co móbil ao apuntar a ela. A versión gratuíta limita as visualizacións, a duración e o tamaño.</description>
-    <media:content url="https://diarioiaeducativa.github.io/gl/ilustraciones/2026-11-16-eyejack-creator-realidad-aumentada.svg" medium="image" type="image/svg+xml"><media:description>Esquema en dúas metades. Á esquerda, «Antes»: un cartel cun sol e unha montaña debuxados, un código QR e un móbil que o apunta, co rótulo «Cartel». Á dereita, «Despois»: o mesmo cartel con liñas de movemento e un móbil que amosa o debuxo animado, co rótulo «En movemento».</media:description></media:content>
   </item>
 </channel>
 </rss>

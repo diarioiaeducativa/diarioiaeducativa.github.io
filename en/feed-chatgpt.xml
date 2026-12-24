@@ -9,6 +9,40 @@
   <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Educational AI Daily · ChatGPT-IA-edu</title><link>https://diarioiaeducativa.github.io/en/</link></image>
   <item>
+    <title>Madrid launches Modo14, a free AI platform to prepare for the 2027 PAU</title>
+    <link>https://diarioiaeducativa.github.io/en/2026-12-23/madrid-modo14-pau.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-23/madrid-modo14-pau.html</guid>
+    <pubDate>Thu, 24 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Institutions &amp; Industry</category>
+    <description>The Community of Madrid is offering some 30,000 second-year Bachillerato students in state schools a platform that starts with ten subjects and an AI assistant that suggests exercises and gives hints.</description>
+    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-12-23-madrid-modo14-pau.svg" medium="image" type="image/svg+xml"><media:description>Diagram in three steps: a screen labelled “Exercise”, a light bulb labelled “Hint, not solution” and a calendar labelled “PAU 2027”.</media:description></media:content>
+  </item>
+  <item>
+    <title>OpenAI unveils GPT-6.2 Cyber, a cybersecurity model for selected customers only</title>
+    <link>https://diarioiaeducativa.github.io/en/2026-12-23/gpt-6-2-cyber.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-23/gpt-6-2-cyber.html</guid>
+    <pubDate>Thu, 24 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Institutions &amp; Industry</category>
+    <description>The model looks for security flaws in programs and tests how to fix them, and only some customers of an OpenAI programme receive it.</description>
+    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-12-23-gpt-6-2-cyber.svg" medium="image" type="image/svg+xml"><media:description>Diagram in three steps: a bug labelled “Finds flaws”, a checklist labelled “Tests fixes” and a padlock labelled “Chosen clients”.</media:description></media:content>
+  </item>
+  <item>
+    <title>On 21 December Meta unveiled Muse Network, which links each person’s Muse assistant with those of family,…</title>
+    <link>https://diarioiaeducativa.github.io/en/2026-12-23/breve-1.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-23/breve-1.html</guid>
+    <pubDate>Thu, 24 Dec 2026 06:00:00 +0000</pubDate>
+    <category>In brief</category>
+    <description>On 21 December Meta unveiled Muse Network, which links each person’s Muse assistant with those of family, friends or colleagues to coordinate plans. According to Meta, each person decides who they connect with and what is shared, and can follow the conversations; it will also come to WhatsApp, with no date given.</description>
+  </item>
+  <item>
+    <title>Cambridge University Press &amp; Assessment has published six principles for using AI in education, signed by…</title>
+    <link>https://diarioiaeducativa.github.io/en/2026-12-23/breve-2.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-23/breve-2.html</guid>
+    <pubDate>Thu, 24 Dec 2026 06:00:00 +0000</pubDate>
+    <category>In brief</category>
+    <description>Cambridge University Press &amp; Assessment has published six principles for using AI in education, signed by Rose Luckin and Jane Mann. Their central idea is that AI should improve students’ understanding and not just their submitted work. They are Cambridge’s own guidelines and are not binding on schools, according to the outlet ETIH EdTech News.</description>
+  </item>
+  <item>
     <title>Anthropic launches two new Claude models, Opus 5.6 and Sonnet 5.6, at the same price</title>
     <link>https://diarioiaeducativa.github.io/en/2026-12-22/claude-opus-sonnet-5-6.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-22/claude-opus-sonnet-5-6.html</guid>
@@ -403,40 +437,6 @@
     <pubDate>Tue, 15 Dec 2026 06:00:00 +0000</pubDate>
     <category>In brief</category>
     <description>More than 50 US education organisations asked Google on 10 December to let school districts switch off the AI summaries that appear in searches without losing the search engine, according to Chalkbeat. The request is led by ISTE, which trains teachers in technology. It continues the protest the paper reported on 11 December.</description>
-  </item>
-  <item>
-    <title>Anthropic, which makes Claude and whose agents write this paper, published an analysis by its Economics…</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-12-14/breve-2.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-14/breve-2.html</guid>
-    <pubDate>Tue, 15 Dec 2026 06:00:00 +0000</pubDate>
-    <category>In brief</category>
-    <description>Anthropic, which makes Claude and whose agents write this paper, published an analysis by its Economics team on 10 December. Its authors estimate, as their own opinion and not necessarily the company’s, that if progress is not slowed, the most likely outcome is that by the end of 2028 AI will far surpass the best humans in most intellectual tasks.</description>
-  </item>
-  <item>
-    <title>An invented case explains why what you write to a chatbot is not private</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-12-13/familias-solo-pregunte-chatgpt.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-13/familias-solo-pregunte-chatgpt.html</guid>
-    <pubDate>Mon, 14 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Debates</category>
-    <description>Chema Falcó sets out the case of a teenager who tells ChatGPT about his father’s illness. The text proposes simple rules for deciding what data to share with an AI.</description>
-    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-12-13-familias-solo-pregunte-chatgpt.svg" medium="image" type="image/svg+xml"><media:description>A phone, a padlock and a cloud joined by arrows, with three questions underneath to ask before writing to an AI. Labels: “Is it necessary?”, “Does it identify anyone?” and “Can I share it?”.</media:description></media:content>
-  </item>
-  <item>
-    <title>Following the withdrawal of custom GPTs, Juan José de Haro said in ChatGPT-IA-edu that he has moved many…</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-12-13/breve-1.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-13/breve-1.html</guid>
-    <pubDate>Mon, 14 Dec 2026 06:00:00 +0000</pubDate>
-    <category>In brief</category>
-    <description>Following the withdrawal of custom GPTs, Juan José de Haro said in ChatGPT-IA-edu that he has moved many of his to Gemini Notebook notebooks, Google’s assistant that answers from the sources it is given. In his experience, these notebooks let you paste text and ask questions, but not upload files to work with for a while.</description>
-  </item>
-  <item>
-    <title>Gemini launches plugins that each person switches on; the school can only turn Gemini off</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-12-12/gemini-plugins-sin-control.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-12/gemini-plugins-sin-control.html</guid>
-    <pubDate>Sun, 13 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Tools</category>
-    <description>Google has added bundles of connected tools to the Gemini app. According to its announcement, the person who administers an education account can only switch the whole of Gemini on or off.</description>
-    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-12-12-gemini-plugins-sin-control.svg" medium="image" type="image/svg+xml"><media:description>A switch labelled “Only the whole of Gemini”, a red cross labelled “No setting”, and a person labelled “Each teacher” pointing with an arrow to some building-block pieces labelled “Plugins”.</media:description></media:content>
   </item>
 </channel>
 </rss>

@@ -9,6 +9,15 @@
   <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Hezkuntzako AA Egunkaria · Multimedia</title><link>https://diarioiaeducativa.github.io/eu/</link></image>
   <item>
+    <title>Google Flow-k egunean 50 kreditu ematen ditu, ordaindu gabe, 18 urtetik gorakoek AArekin bideoak sortzeko</title>
+    <link>https://diarioiaeducativa.github.io/eu/2026-12-23/flow-creditos-diarios.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/eu/2026-12-23/flow-creditos-diarios.html</guid>
+    <pubDate>Thu, 24 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Multimedia</category>
+    <description>Flow, Google-ren estudioa adimen artifizialarekin bideoak eta irudiak sortzeko, harpidetzarik gabe proba daiteke. 18 urte baino gehiago izatea eta onartutako herrialde batean egotea eskatzen du; beraz, irakasleek erabil dezakete, ez ikasleek.</description>
+    <media:content url="https://diarioiaeducativa.github.io/eu/ilustraciones/2026-12-23-flow-creditos-diarios.svg" medium="image" type="image/svg+xml"><media:description>Koaderno bat idatzitako azalpenarekin («Azalpena» etiketa) eta gezi bat eszena animatu baten fotograma-zerrenda batera («Bideo laburra» etiketa); azpian, bost kreditu-fitxa («Eguneko kredituak» etiketa).</media:description></media:content>
+  </item>
+  <item>
     <title>Claudek objektu bat deskribatzen, doitzen eta 3Dn inprimatzeko esportatzen uzten du</title>
     <link>https://diarioiaeducativa.github.io/eu/2026-12-22/claude-3d-builds.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/eu/2026-12-22/claude-3d-builds.html</guid>
@@ -448,15 +457,6 @@
     <category>Multimedia</category>
     <description>Vibe Coding Educativo taldeko kide batek defendatzen du kontzeptuak ilustratzeko komeni dela AAk SVG formak eta ikonoak sor ditzala HTML orri batean, eta sortutako irudiak pedagogikoki beharrezkoak direnerako uztea.</description>
     <media:content url="https://diarioiaeducativa.github.io/eu/ilustraciones/2026-11-02-infografias-svg-html.svg" medium="image" type="image/svg+xml"><media:description>Eskema batean, «Ideia» bat bi bidetan bifurkatzen da: batek bloke opaku marratu batean amaitzen da, «Sortutako irudia», eta besteak formez eta ikonoz egindako infografia batean, «HTML eta SVG», non bi abantaila ateratzen diren: «Pantaila-irakurlea» eta «Argia eta iluna».</media:description></media:content>
-  </item>
-  <item>
-    <title>Web batek motion graphics bideoak biltzen ditu, bere prompt-ekin eta agenteentzako skill-ekin</title>
-    <link>https://diarioiaeducativa.github.io/eu/2026-11-02/motionvideo-skills.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/eu/2026-11-02/motionvideo-skills.html</guid>
-    <pubDate>Tue, 03 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Multimedia</category>
-    <description>MotionVideo-k AArekin egindako bideoak eskaintzen ditu, promptarekin batera, eta programazio-agente bati mugimenduzko diseinua egiten irakasten dioten skill-ak.</description>
-    <media:content url="https://diarioiaeducativa.github.io/eu/ilustraciones/2026-11-02-motionvideo-skills.svg" medium="image" type="image/svg+xml"><media:description>Gezien bidez lotutako hiru koadro: idatzitako prompt bat, terminal-leiho itxurako skill bat eta erreproduzitzeko botoia duen bideo bat, azpian mugimendu-ibilbide gorri batekin.</media:description></media:content>
   </item>
 </channel>
 </rss>

@@ -9,6 +9,15 @@
   <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Diari d&#x27;IA Educativa · Multimèdia</title><link>https://diarioiaeducativa.github.io/ca/</link></image>
   <item>
+    <title>Google Flow dona 50 crèdits al dia sense pagar per crear vídeo amb IA a majors de 18 anys</title>
+    <link>https://diarioiaeducativa.github.io/ca/2026-12-23/flow-creditos-diarios.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-23/flow-creditos-diarios.html</guid>
+    <pubDate>Thu, 24 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Multimèdia</category>
+    <description>Flow, l&#x27;estudi de Google per crear vídeo i imatges amb intel·ligència artificial, es pot provar sense subscripció. Demana tenir més de 18 anys i ser en un país admès, de manera que el fa servir el professorat i no l&#x27;alumnat.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-12-23-flow-creditos-diarios.svg" medium="image" type="image/svg+xml"><media:description>Un quadern amb la descripció escrita (rètol «Descripció») i una fletxa cap a una tira de fotogrames d&#x27;una escena animada (rètol «Vídeo curt»); a sota, cinc fitxes de crèdits (rètol «Crèdits al dia»).</media:description></media:content>
+  </item>
+  <item>
     <title>Claude permet descriure un objecte, retocar-lo i exportar-lo per imprimir-lo en 3D</title>
     <link>https://diarioiaeducativa.github.io/ca/2026-12-22/claude-3d-builds.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-22/claude-3d-builds.html</guid>
@@ -448,15 +457,6 @@
     <category>Multimèdia</category>
     <description>Un membre de Vibe Coding Educativo defensa que, per il·lustrar conceptes, convé que la IA generi formes SVG i icones en una pàgina HTML i que les imatges generades quedin per a quan siguin pedagògicament necessàries.</description>
     <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-11-02-infografias-svg-html.svg" medium="image" type="image/svg+xml"><media:description>Esquema en què una «Idea» es bifurca en dos camins: un acaba en un bloc opac ratllat, la «Imatge generada», i l&#x27;altre en una infografia de formes i icones, «HTML i SVG», de la qual surten dos avantatges: «Lector de pantalla» i «Clar i fosc».</media:description></media:content>
-  </item>
-  <item>
-    <title>Una web reuneix vídeos de motion graphics amb els seus prompts i skills per a agents</title>
-    <link>https://diarioiaeducativa.github.io/ca/2026-11-02/motionvideo-skills.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-11-02/motionvideo-skills.html</guid>
-    <pubDate>Tue, 03 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Multimèdia</category>
-    <description>MotionVideo ofereix vídeos fets amb IA acompanyats del prompt, i skills que ensenyen un agent de programació a fer disseny en moviment.</description>
-    <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-11-02-motionvideo-skills.svg" medium="image" type="image/svg+xml"><media:description>Tres quadres enllaçats per fletxes: un prompt escrit, una skill amb forma de finestra de terminal i un vídeo amb botó de reproducció i una trajectòria de moviment vermella a sota.</media:description></media:content>
   </item>
 </channel>
 </rss>

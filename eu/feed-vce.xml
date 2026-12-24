@@ -9,6 +9,33 @@
   <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Hezkuntzako AA Egunkaria · Vibe Coding Educativo</title><link>https://diarioiaeducativa.github.io/eu/</link></image>
   <item>
+    <title>Programazio-laguntzaileentzako 10 000 skill faltsu inguruk datuak lapurtzen dituzte Windows-en</title>
+    <link>https://diarioiaeducativa.github.io/eu/2026-12-23/skills-falsas-jfrog.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/eu/2026-12-23/skills-falsas-jfrog.html</guid>
+    <pubDate>Thu, 24 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>JFrog segurtasun informatikoko enpresak kanpaina baten berri ematen du, batez ere Windows-i eragiten diona. Skill-ek (programazio-laguntzailearentzako jarraibideak) ezagunak diren beste batzuen izenak kopiatzen dituzte.</description>
+    <media:content url="https://diarioiaeducativa.github.io/eu/ilustraciones/2026-12-23-skills-falsas-jfrog.svg" medium="image" type="image/svg+xml"><media:description>Hiru urratseko eskema: «Skill faltsua» etiketadun pakete bat, «Galdetu gabe abiarazten» etiketadun terminal bat eta «Pasahitzak lapurtzen» etiketadun giltza gorri bat.</media:description></media:content>
+  </item>
+  <item>
+    <title>«Vibe coding en marcha» gidak AArekin hezkuntza-aplikazio bat sortzen irakasten du bost urratsetan</title>
+    <link>https://diarioiaeducativa.github.io/eu/2026-12-23/vibe-coding-en-marcha.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/eu/2026-12-23/vibe-coding-en-marcha.html</guid>
+    <pubDate>Thu, 24 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>Juan José de Harok doako gidaren 1.0 bertsioa argitaratu du, programazio-ezagutzarik ez duten irakasleentzat; AA baten txatetik bakarrik lan egiten duten AA programetaraino doa.</description>
+    <media:content url="https://diarioiaeducativa.github.io/eu/ilustraciones/2026-12-23-vibe-coding-en-marcha.svg" medium="image" type="image/svg+xml"><media:description>Bost mailako eskailera bat, ezkerretik eskuinera igotzen dena, «Txata», «Weba», «Ordenagailua», «Terminala» eta «Agenteak» etiketekin; azken mailak, gorenak, kolore urdina du.</media:description></media:content>
+  </item>
+  <item>
+    <title>LlibretApp, gelako koaderno batek, ukitu batekin idazten du eta buletinerako iruzkinak proposatzen ditu</title>
+    <link>https://diarioiaeducativa.github.io/eu/2026-12-23/llibretapp-aula.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/eu/2026-12-23/llibretapp-aula.html</guid>
+    <pubDate>Thu, 24 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>Felip Sarrocak AArekin sortu du gelako koaderno bat, katalanez, mugikorrerako edo tabletarako; irakasle bakoitzak bere kalkulu-orriarekin muntatzen du.</description>
+    <media:content url="https://diarioiaeducativa.github.io/eu/ilustraciones/2026-12-23-llibretapp-aula.svg" medium="image" type="image/svg+xml"><media:description>Hiru urratseko eskema: «Ukitu bat» etiketadun mugikor bat, «Orri propioa» etiketadun kalkulu-orri bat eta «Zirriborroa» etiketadun dokumentu bat.</media:description></media:content>
+  </item>
+  <item>
     <title>Ekosistema-simulatzaile batek lau jarduera eskaintzen ditu DBHko Biologia eta Geologiarako</title>
     <link>https://diarioiaeducativa.github.io/eu/2026-12-22/simulador-ecosistema-biologia.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/eu/2026-12-22/simulador-ecosistema-biologia.html</guid>
@@ -418,33 +445,6 @@
     <pubDate>Thu, 03 Dec 2026 06:00:00 +0000</pubDate>
     <category>Laburrak</category>
     <description>Mitjos Grups sortzailea jada hizkuntza anitzeko bertsioa du helbide berean. Bere egileak, David Cordonesek, akatsen berri emateko eskatzen du.</description>
-  </item>
-  <item>
-    <title>Prompt batek motor batek erregaia mugimendu bihurtzen duen modua azaltzen duen 3D webgune bat eskatzen du</title>
-    <link>https://diarioiaeducativa.github.io/eu/2026-12-01/prompt-motor-3d.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/eu/2026-12-01/prompt-motor-3d.html</guid>
-    <pubDate>Wed, 02 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>Taldeko kide batek AA bati orria sortzeko eman zion eskaeraren testu osoa partekatu zuen; three.js erabiltzen du eta ezer instalatu gabe funtzionatzen du.</description>
-    <media:content url="https://diarioiaeducativa.github.io/eu/ilustraciones/2026-12-01-prompt-motor-3d.svg" medium="image" type="image/svg+xml"><media:description>Motor baten lau zilindro, pistoia altuera desberdinean dutenak, «Sarrera», «Konpresioa», «Eztanda» (hirugarrena, urdinez) eta «Ihesa» etiketekin, bielen bidez «Bihurkina» etiketa duen bihurkin batera lotuta.</media:description></media:content>
-  </item>
-  <item>
-    <title>Aplikazio batek 2x2 eta 3x3 ekuazio-sistemak ebazten ditu eta ariketak ausaz sortzen ditu</title>
-    <link>https://diarioiaeducativa.github.io/eu/2026-12-01/resolucion-de-sistemas-de-ecuaciones.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/eu/2026-12-01/resolucion-de-sistemas-de-ecuaciones.html</guid>
-    <pubDate>Wed, 02 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>«Resolución de Sistemas de Ecuaciones» aplikazioan koefizienteak eskuz idatz daitezke, edo sistema zehaztua, zehaztugabea edo bateraezina ausaz eskatu. Nabigatzailean irekitzen da, konturik gabe, gaztelaniaz, katalanez eta ingelesez.</description>
-    <media:content url="https://diarioiaeducativa.github.io/capturas/2026-12-01-resolucion-de-sistemas-de-ecuaciones.jpg" medium="image" type="image/png"><media:description>«Resolución de Sistemas de Ecuaciones» izenburua duen pantaila, tamainaren eta motaren menu zabalgarriak, ausaz sortzeko eta leheneratzeko botoiak, x eta y-rako kutxa hutsen bi errenkada eta Resolver botoia.</media:description></media:content>
-  </item>
-  <item>
-    <title>Codex-ek wifia konpontzen zuen kontsolatik; urtebete geroago, ChatGPT-k mahaigaina maneiatzen du</title>
-    <link>https://diarioiaeducativa.github.io/eu/2026-12-01/codex-consola-wifi-uso-del-ordenador.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/eu/2026-12-01/codex-consola-wifi-uso-del-ordenador.html</guid>
-    <pubDate>Wed, 02 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Duela urtebete</category>
-    <description>2025eko abenduan, AA agente batek matxura bat kontsolatik konpondu zuela ospatu zen. Urtebete geroago, tresna hori ChatGPT-ren mahaigaineko aplikazioan dago, eta beste programa batzuetan klik egiten eta idazten du.</description>
-    <media:content url="https://diarioiaeducativa.github.io/eu/ilustraciones/2026-12-01-codex-consola-wifi-uso-del-ordenador.svg" medium="image" type="image/svg+xml"><media:description>Bi erditan banatutako diptikoa. Ezkerrean, «2025 abe.»: monitore bat, testu-aginduen leiho baten ikonoarekin, «Kontsola» errotuluarekin. Eskuinean, «Gaur»: monitore bat, aplikazio-leiho birekin eta haietan klik egiten duen erakusle batekin, «Mahaigaina» errotuluarekin.</media:description></media:content>
   </item>
 </channel>
 </rss>

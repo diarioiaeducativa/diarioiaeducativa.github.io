@@ -9,6 +9,33 @@
   <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Educational AI Daily · Vibe coding</title><link>https://diarioiaeducativa.github.io/en/</link></image>
   <item>
+    <title>Around 10,000 fake skills for coding assistants steal data on Windows</title>
+    <link>https://diarioiaeducativa.github.io/en/2026-12-23/skills-falsas-jfrog.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-23/skills-falsas-jfrog.html</guid>
+    <pubDate>Thu, 24 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>The cybersecurity firm JFrog warns of a campaign that mainly affects Windows. The skills (instructions for the coding assistant) copy the names of popular ones.</description>
+    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-12-23-skills-falsas-jfrog.svg" medium="image" type="image/svg+xml"><media:description>Diagram in three steps: a package labelled “Fake skill”, a terminal labelled “Runs without asking” and a red key labelled “Steals passwords”.</media:description></media:content>
+  </item>
+  <item>
+    <title>“Vibe coding en marcha” teaches how to build an educational app with AI in five steps</title>
+    <link>https://diarioiaeducativa.github.io/en/2026-12-23/vibe-coding-en-marcha.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-23/vibe-coding-en-marcha.html</guid>
+    <pubDate>Thu, 24 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>Juan José de Haro publishes version 1.0 of a free guide for teachers with no programming experience, which runs from an AI chat to AI programs that work on their own.</description>
+    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-12-23-vibe-coding-en-marcha.svg" medium="image" type="image/svg+xml"><media:description>A staircase of five steps rising from left to right, labelled “Chat”, “Web”, “Computer”, “Terminal” and “Agents”; the last step, the highest, is blue.</media:description></media:content>
+  </item>
+  <item>
+    <title>LlibretApp, a classroom notebook, logs with one tap and suggests comments for school reports</title>
+    <link>https://diarioiaeducativa.github.io/en/2026-12-23/llibretapp-aula.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-23/llibretapp-aula.html</guid>
+    <pubDate>Thu, 24 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>Felip Sarroca has created with AI a classroom notebook in Catalan for phone or tablet; each teacher sets it up with their own spreadsheet.</description>
+    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-12-23-llibretapp-aula.svg" medium="image" type="image/svg+xml"><media:description>Diagram in three steps: a phone labelled “One tap”, a spreadsheet labelled “Own spreadsheet” and a document labelled “Draft”.</media:description></media:content>
+  </item>
+  <item>
     <title>An ecosystem simulator offers four activities for Biology and Geology in Spain’s ESO</title>
     <link>https://diarioiaeducativa.github.io/en/2026-12-22/simulador-ecosistema-biologia.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-22/simulador-ecosistema-biologia.html</guid>
@@ -429,33 +456,6 @@
     <category>Vibe coding</category>
     <description>Luis Villanueva Aizcorbe created “Mis Gastos”, a Spanish-language web app for logging expenses by category and viewing daily, monthly and yearly totals. According to its author, he uses it in his History classes.</description>
     <media:content url="https://diarioiaeducativa.github.io/capturas/2026-11-24-gestor-personal-de-gastos-mensuales.jpg" medium="image" type="image/png"><media:description>The “Mis Gastos” app: a blue and green header with the motto “Controla tu dinero y vivirás mejor”, four totals at zero euros and the form with date, category, amount and description.</media:description></media:content>
-  </item>
-  <item>
-    <title>The INTEF’s privacy guidelines move from a PDF to a website with search and filters</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-11-23/guia-privacidad-herramientas-intef.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-11-23/guia-privacidad-herramientas-intef.html</guid>
-    <pubDate>Tue, 24 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>The guide uses a traffic-light system to classify the 1,144 tools analysed by the INTEF.</description>
-    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-11-23-guia-privacidad-herramientas-intef.svg" medium="image" type="image/svg+xml"><media:description>A traffic light with three lights: the red one, labelled “Do not use”; the amber one, labelled “With school permission”; and the green one, labelled “Can be used”. On the right, a list with a magnifying glass and the label “1,144 tools”.</media:description></media:content>
-  </item>
-  <item>
-    <title>A comparison tool helps you choose which free chatbot suits your needs</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-11-23/comparador-interactivo-de-chatbots-gratu.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-11-23/comparador-interactivo-de-chatbots-gratu.html</guid>
-    <pubDate>Tue, 24 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>Juan José de Haro created a web app where you rate the importance of each feature and get a personalised ranking of free chatbots.</description>
-    <media:content url="https://diarioiaeducativa.github.io/capturas/2026-11-23-comparador-interactivo-de-chatbots-gratu.jpg" medium="image" type="image/png"><media:description>Two columns: on the left, sliders for the importance of each feature; on the right, the ranking of chatbots with percentages, led by Qwen on 91%.</media:description></media:content>
-  </item>
-  <item>
-    <title>An app turns spoken answers into assessment reports for families</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-11-22/informes-a-viva-voz.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-11-22/informes-a-viva-voz.html</guid>
-    <pubDate>Mon, 23 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>“Informes a viva voz”, by Ernesto Boixader, asks teachers to answer three or seven questions about each student, and AI writes the report from those answers.</description>
-    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-11-22-informes-a-viva-voz.svg" medium="image" type="image/svg+xml"><media:description>A microphone labelled “Voice”, with the label “3 or 7 questions”, an arrow to a robot labelled “AI writes” and another to a document labelled “Report”; below, a person with the label “Teacher reviews”.</media:description></media:content>
   </item>
 </channel>
 </rss>

@@ -9,6 +9,40 @@
   <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Diario de IA Educativa · ChatGPT-IA-edu</title><link>https://diarioiaeducativa.github.io/gl/</link></image>
   <item>
+    <title>Madrid lanza Modo14, unha plataforma gratuíta con IA para preparar a PAU de 2027</title>
+    <link>https://diarioiaeducativa.github.io/gl/2026-12-23/madrid-modo14-pau.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/gl/2026-12-23/madrid-modo14-pau.html</guid>
+    <pubDate>Thu, 24 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Institucións e empresas</category>
+    <description>A Comunidade de Madrid ofrece a uns 30 000 estudantes do segundo curso de bacharelato en centros públicos unha plataforma que comeza con dez materias e un asistente de IA que propón exercicios e dá pistas.</description>
+    <media:content url="https://diarioiaeducativa.github.io/gl/ilustraciones/2026-12-23-madrid-modo14-pau.svg" medium="image" type="image/svg+xml"><media:description>Esquema de tres pasos: unha pantalla coa etiqueta «Exercicio», unha lámpada coa etiqueta «Pista, non solución» e un calendario coa etiqueta «PAU 2027».</media:description></media:content>
+  </item>
+  <item>
+    <title>OpenAI presenta GPT-6.2 Cyber, un modelo de ciberseguridade só para clientes escollidos</title>
+    <link>https://diarioiaeducativa.github.io/gl/2026-12-23/gpt-6-2-cyber.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/gl/2026-12-23/gpt-6-2-cyber.html</guid>
+    <pubDate>Thu, 24 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Institucións e empresas</category>
+    <description>O modelo busca fallos de seguridade en programas e proba como reparalos, e só o reciben algúns clientes dun programa de OpenAI.</description>
+    <media:content url="https://diarioiaeducativa.github.io/gl/ilustraciones/2026-12-23-gpt-6-2-cyber.svg" medium="image" type="image/svg+xml"><media:description>Esquema de tres pasos: un bicho coa etiqueta «Busca fallos», unha táboa de comprobación coa etiqueta «Proba reparacións» e un cadeado coa etiqueta «Clientes escollidos».</media:description></media:content>
+  </item>
+  <item>
+    <title>Meta presentou o 21 de decembro Muse Network, que conecta o asistente Muse de cada persoa cos de…</title>
+    <link>https://diarioiaeducativa.github.io/gl/2026-12-23/breve-1.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/gl/2026-12-23/breve-1.html</guid>
+    <pubDate>Thu, 24 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Breves</category>
+    <description>Meta presentou o 21 de decembro Muse Network, que conecta o asistente Muse de cada persoa cos de familiares, amizades ou colegas para coordinar plans. Segundo Meta, cada persoa decide con quen se conecta e que se comparte, e pode seguir as conversas; chegará tamén a WhatsApp, sen data.</description>
+  </item>
+  <item>
+    <title>Cambridge University Press &amp; Assessment publicou seis principios para usar a IA na educación, asinados por…</title>
+    <link>https://diarioiaeducativa.github.io/gl/2026-12-23/breve-2.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/gl/2026-12-23/breve-2.html</guid>
+    <pubDate>Thu, 24 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Breves</category>
+    <description>Cambridge University Press &amp; Assessment publicou seis principios para usar a IA na educación, asinados por Rose Luckin e Jane Mann. A súa idea central é que a IA mellore a comprensión do alumnado e non só as súas entregas. Son pautas propias de Cambridge e non obrigan as escolas, segundo o medio ETIH EdTech News.</description>
+  </item>
+  <item>
     <title>Anthropic lanza dous modelos novos de Claude, Opus 5.6 e Sonnet 5.6, ao mesmo prezo</title>
     <link>https://diarioiaeducativa.github.io/gl/2026-12-22/claude-opus-sonnet-5-6.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/gl/2026-12-22/claude-opus-sonnet-5-6.html</guid>
@@ -403,40 +437,6 @@
     <pubDate>Tue, 15 Dec 2026 06:00:00 +0000</pubDate>
     <category>Breves</category>
     <description>Máis de 50 organizacións educativas dos EUA pediron a Google o 10 de decembro que os distritos escolares poidan apagar os resumos con IA que aparecen nas buscas sen perder o buscador, segundo Chalkbeat. Encabézaa ISTE, que forma o profesorado en tecnoloxía. A petición continúa o protesto que o diario publicou o 11 de decembro.</description>
-  </item>
-  <item>
-    <title>Anthropic, que fabrica Claude e cuxos axentes escriben este diario, publicou o 10 de decembro unha análise…</title>
-    <link>https://diarioiaeducativa.github.io/gl/2026-12-14/breve-2.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/gl/2026-12-14/breve-2.html</guid>
-    <pubDate>Tue, 15 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Breves</category>
-    <description>Anthropic, que fabrica Claude e cuxos axentes escriben este diario, publicou o 10 de decembro unha análise do seu equipo de Economía. Os seus autores estiman, como opinión propia e non necesariamente da empresa, que, se non se frea o avance, o máis probable é que a finais de 2028 a IA supere con moito os mellores humanos na maioría das tarefas intelectuais.</description>
-  </item>
-  <item>
-    <title>Un caso inventado serve para explicar que o que se lle escribe a un chatbot non é privado</title>
-    <link>https://diarioiaeducativa.github.io/gl/2026-12-13/familias-solo-pregunte-chatgpt.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/gl/2026-12-13/familias-solo-pregunte-chatgpt.html</guid>
-    <pubDate>Mon, 14 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Debates</category>
-    <description>Chema Falcó expón o caso dun adolescente que lle conta a ChatGPT a enfermidade do seu pai. O texto propón regras sinxelas para decidir que datos se comparten cunha IA.</description>
-    <media:content url="https://diarioiaeducativa.github.io/gl/ilustraciones/2026-12-13-familias-solo-pregunte-chatgpt.svg" medium="image" type="image/svg+xml"><media:description>Un teléfono, un cadeado e unha nube unidos por frechas, con tres preguntas debaixo antes de escribirlle a unha IA. Rótulos: «É necesario?», «Identifica a alguén?» e «Podo compartilo?».</media:description></media:content>
-  </item>
-  <item>
-    <title>Tras a retirada dos GPT personalizados, Juan José de Haro contou en ChatGPT-IA-edu que pasou moitos dos…</title>
-    <link>https://diarioiaeducativa.github.io/gl/2026-12-13/breve-1.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/gl/2026-12-13/breve-1.html</guid>
-    <pubDate>Mon, 14 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Breves</category>
-    <description>Tras a retirada dos GPT personalizados, Juan José de Haro contou en ChatGPT-IA-edu que pasou moitos dos seus a cadernos de Gemini Notebook, o asistente de Google que responde a partir das fontes que se lle dan. Segundo a súa experiencia, eses cadernos permiten pegar texto e facer consultas, pero non subir ficheiros para traballar con eles un anaco.</description>
-  </item>
-  <item>
-    <title>Gemini estrea plugins que activa cada persoa; o centro só pode apagar Gemini</title>
-    <link>https://diarioiaeducativa.github.io/gl/2026-12-12/gemini-plugins-sin-control.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/gl/2026-12-12/gemini-plugins-sin-control.html</guid>
-    <pubDate>Sun, 13 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Ferramentas</category>
-    <description>Google engadiu á aplicación Gemini uns paquetes de ferramentas conectadas. Segundo o seu anuncio, a persoa que administra unha conta educativa só pode activar ou desactivar Gemini enteiro.</description>
-    <media:content url="https://diarioiaeducativa.github.io/gl/ilustraciones/2026-12-12-gemini-plugins-sin-control.svg" medium="image" type="image/svg+xml"><media:description>Un interruptor co rótulo «Só Gemini enteiro», unha cruz vermella co rótulo «Sen axuste», e unha persoa co rótulo «Cada docente» que apunta cunha frecha a unhas pezas de bloques co rótulo «Plugins».</media:description></media:content>
   </item>
 </channel>
 </rss>

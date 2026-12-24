@@ -9,6 +9,33 @@
   <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Diari d&#x27;IA Educativa · Vibe coding</title><link>https://diarioiaeducativa.github.io/ca/</link></image>
   <item>
+    <title>Unes 10.000 skills falses per a assistents de programació roben dades a Windows</title>
+    <link>https://diarioiaeducativa.github.io/ca/2026-12-23/skills-falsas-jfrog.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-23/skills-falsas-jfrog.html</guid>
+    <pubDate>Thu, 24 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>L&#x27;empresa de seguretat informàtica JFrog avisa d&#x27;una campanya que afecta sobretot Windows. Les skills (instruccions per a l&#x27;assistent de programació) copien noms d&#x27;altres de populars.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-12-23-skills-falsas-jfrog.svg" medium="image" type="image/svg+xml"><media:description>Esquema de tres passos: un paquet amb el rètol «Skill falsa», una terminal amb el rètol «Executa sense preguntar» i una clau en vermell amb el rètol «Roba contrasenyes».</media:description></media:content>
+  </item>
+  <item>
+    <title>«Vibe coding en marcha» ensenya a crear una aplicació educativa amb IA en cinc passos</title>
+    <link>https://diarioiaeducativa.github.io/ca/2026-12-23/vibe-coding-en-marcha.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-23/vibe-coding-en-marcha.html</guid>
+    <pubDate>Thu, 24 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>Juan José de Haro publica la versió 1.0 d&#x27;una guia gratuïta, per a docents sense coneixements de programació, que va del xat d&#x27;una IA a programes d&#x27;IA que treballen sols.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-12-23-vibe-coding-en-marcha.svg" medium="image" type="image/svg+xml"><media:description>Una escala de cinc graons que puja d&#x27;esquerra a dreta, amb els rètols «Xat», «Web», «Ordinador», «Terminal» i «Agents»; l&#x27;últim graó, el més alt, va en blau.</media:description></media:content>
+  </item>
+  <item>
+    <title>LlibretApp, una llibreta d&#x27;aula, anota amb un toc i proposa comentaris per al butlletí</title>
+    <link>https://diarioiaeducativa.github.io/ca/2026-12-23/llibretapp-aula.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-23/llibretapp-aula.html</guid>
+    <pubDate>Thu, 24 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>Felip Sarroca ha creat amb IA una llibreta d&#x27;aula en català per al mòbil o la tauleta; cada docent la munta amb el seu propi full de càlcul.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-12-23-llibretapp-aula.svg" medium="image" type="image/svg+xml"><media:description>Esquema de tres passos: un mòbil amb el rètol «Un toc», un full de càlcul amb el rètol «Full propi» i un document amb el rètol «Esborrany».</media:description></media:content>
+  </item>
+  <item>
     <title>Un simulador d&#x27;ecosistemes ofereix quatre activitats per a biologia i geologia de l&#x27;ESO</title>
     <link>https://diarioiaeducativa.github.io/ca/2026-12-22/simulador-ecosistema-biologia.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-22/simulador-ecosistema-biologia.html</guid>
@@ -429,33 +456,6 @@
     <category>Vibe coding</category>
     <description>Luis Villanueva Aizcorbe va crear «Mis Gastos», una aplicació web en castellà per anotar despeses per categories i veure&#x27;n els totals diaris, mensuals i anuals. Segons el seu autor, la fa servir a les classes d&#x27;història.</description>
     <media:content url="https://diarioiaeducativa.github.io/capturas/2026-11-24-gestor-personal-de-gastos-mensuales.jpg" medium="image" type="image/png"><media:description>Aplicació «Mis Gastos»: capçalera blava i verda amb el lema «Controla tu dinero y vivirás mejor», quatre totals a zero euros i el formulari amb data, categoria, quantitat i descripció.</media:description></media:content>
-  </item>
-  <item>
-    <title>Les orientacions de privacitat de l&#x27;INTEF passen del PDF a una web amb cercador i filtres</title>
-    <link>https://diarioiaeducativa.github.io/ca/2026-11-23/guia-privacidad-herramientas-intef.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-11-23/guia-privacidad-herramientas-intef.html</guid>
-    <pubDate>Tue, 24 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>La guia classifica amb un semàfor les 1.144 eines analitzades per l&#x27;INTEF.</description>
-    <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-11-23-guia-privacidad-herramientas-intef.svg" medium="image" type="image/svg+xml"><media:description>Un semàfor amb tres llums: la vermella, amb el rètol «No utilitzar»; l&#x27;ambre, amb «Amb permís del centre»; i la verda, amb «Es pot utilitzar». A la dreta, una llista amb una lupa i el rètol «1.144 eines».</media:description></media:content>
-  </item>
-  <item>
-    <title>Un comparador permet triar quin bot de conversa gratuït convé segons el que es necessiti</title>
-    <link>https://diarioiaeducativa.github.io/ca/2026-11-23/comparador-interactivo-de-chatbots-gratu.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-11-23/comparador-interactivo-de-chatbots-gratu.html</guid>
-    <pubDate>Tue, 24 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>Juan José de Haro va crear una aplicació web en què es marca la importància de cada característica i s&#x27;obté una classificació personalitzada de bots de conversa gratuïts.</description>
-    <media:content url="https://diarioiaeducativa.github.io/capturas/2026-11-23-comparador-interactivo-de-chatbots-gratu.jpg" medium="image" type="image/png"><media:description>Dues columnes: a l&#x27;esquerra, lliscadors d&#x27;importància de cada característica; a la dreta, la classificació de bots de conversa amb percentatges, encapçalada per Qwen amb el 91 %.</media:description></media:content>
-  </item>
-  <item>
-    <title>Una aplicació converteix respostes parlades en informes d&#x27;avaluació per a les famílies</title>
-    <link>https://diarioiaeducativa.github.io/ca/2026-11-22/informes-a-viva-voz.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-11-22/informes-a-viva-voz.html</guid>
-    <pubDate>Mon, 23 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>«Informes a viva voz», d&#x27;Ernesto Boixader, demana al docent que respongui tres o set preguntes sobre cada estudiant, i amb aquestes respostes la IA redacta l&#x27;informe.</description>
-    <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-11-22-informes-a-viva-voz.svg" medium="image" type="image/svg+xml"><media:description>Un micròfon amb el rètol «Veu», amb el rètol «3 o 7 preguntes», una fletxa cap a un robot amb el rètol «La IA redacta» i una altra cap a un document amb el rètol «Informe»; a sota, una persona amb el rètol «El docent revisa».</media:description></media:content>
   </item>
 </channel>
 </rss>

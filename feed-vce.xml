@@ -9,6 +9,33 @@
   <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Diario de IA Educativa · Vibe Coding Educativo</title><link>https://diarioiaeducativa.github.io/</link></image>
   <item>
+    <title>Unas 10.000 skills falsas para asistentes de programación roban datos en Windows</title>
+    <link>https://diarioiaeducativa.github.io/2026-12-23/skills-falsas-jfrog.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-23/skills-falsas-jfrog.html</guid>
+    <pubDate>Thu, 24 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>La empresa de seguridad informática JFrog avisa de una campaña que afecta sobre todo a Windows. Las skills (instrucciones para el asistente de programación) copian nombres de otras populares.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-12-23-skills-falsas-jfrog.svg" medium="image" type="image/svg+xml"><media:description>Esquema de tres pasos: un paquete con la etiqueta «Skill falsa», una terminal con la etiqueta «Ejecuta sin preguntar» y una llave en rojo con la etiqueta «Roba contraseñas».</media:description></media:content>
+  </item>
+  <item>
+    <title>«Vibe coding en marcha» enseña a crear una aplicación educativa con IA en cinco pasos</title>
+    <link>https://diarioiaeducativa.github.io/2026-12-23/vibe-coding-en-marcha.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-23/vibe-coding-en-marcha.html</guid>
+    <pubDate>Thu, 24 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>Juan José de Haro publica la versión 1.0 de una guía gratuita, para docentes sin conocimientos de programación, que va del chat de una IA a programas de IA que trabajan solos.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-12-23-vibe-coding-en-marcha.svg" medium="image" type="image/svg+xml"><media:description>Una escalera de cinco peldaños que sube de izquierda a derecha, con las etiquetas «Chat», «Web», «Ordenador», «Terminal» y «Agentes»; el último peldaño, el más alto, va en azul.</media:description></media:content>
+  </item>
+  <item>
+    <title>LlibretApp, una libreta de aula, anota con un toque y propone comentarios para el boletín</title>
+    <link>https://diarioiaeducativa.github.io/2026-12-23/llibretapp-aula.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-23/llibretapp-aula.html</guid>
+    <pubDate>Thu, 24 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>Felip Sarroca ha creado con IA una libreta de aula en catalán para el móvil o la tableta; cada docente la monta con su propia hoja de cálculo.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-12-23-llibretapp-aula.svg" medium="image" type="image/svg+xml"><media:description>Esquema de tres pasos: un móvil con la etiqueta «Un toque», una hoja de cálculo con la etiqueta «Hoja propia» y un documento con la etiqueta «Borrador».</media:description></media:content>
+  </item>
+  <item>
     <title>Un simulador de ecosistemas ofrece cuatro actividades para Biología y Geología de la ESO</title>
     <link>https://diarioiaeducativa.github.io/2026-12-22/simulador-ecosistema-biologia.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-22/simulador-ecosistema-biologia.html</guid>
@@ -418,33 +445,6 @@
     <pubDate>Thu, 03 Dec 2026 06:00:00 +0000</pubDate>
     <category>Breves</category>
     <description>El Generador de Mitjos Grups ya tiene versión multilingüe en la misma dirección. Su autor, David Cordones, pide que le avisen de errores.</description>
-  </item>
-  <item>
-    <title>Un prompt pide una web 3D que explica cómo un motor convierte combustible en movimiento</title>
-    <link>https://diarioiaeducativa.github.io/2026-12-01/prompt-motor-3d.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-01/prompt-motor-3d.html</guid>
-    <pubDate>Wed, 02 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>Un miembro del grupo compartió el texto completo del encargo que dio a una IA para generar la página, que usa three.js y funciona sin instalar nada.</description>
-    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-12-01-prompt-motor-3d.svg" medium="image" type="image/svg+xml"><media:description>Cuatro cilindros de un motor con su pistón a distinta altura, rotulados «Admisión», «Compresión», «Explosión» (en azul, el tercero) y «Escape», unidos por bielas a un cigüeñal con el rótulo «Cigüeñal».</media:description></media:content>
-  </item>
-  <item>
-    <title>Una aplicación resuelve sistemas de ecuaciones de 2x2 y 3x3 y genera ejercicios al azar</title>
-    <link>https://diarioiaeducativa.github.io/2026-12-01/resolucion-de-sistemas-de-ecuaciones.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-01/resolucion-de-sistemas-de-ecuaciones.html</guid>
-    <pubDate>Wed, 02 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>«Resolución de Sistemas de Ecuaciones» permite escribir los coeficientes a mano o pedir un sistema aleatorio determinado, indeterminado o incompatible. Se abre en el navegador, sin cuenta, en castellano, catalán e inglés.</description>
-    <media:content url="https://diarioiaeducativa.github.io/capturas/2026-12-01-resolucion-de-sistemas-de-ecuaciones.jpg" medium="image" type="image/png"><media:description>Pantalla con el título «Resolución de Sistemas de Ecuaciones», desplegables de tamaño y tipo, botones de generar aleatorio y restaurar, dos filas de casillas vacías para x e y y el botón Resolver.</media:description></media:content>
-  </item>
-  <item>
-    <title>Codex arreglaba la wifi desde la consola; un año después, ChatGPT maneja el escritorio</title>
-    <link>https://diarioiaeducativa.github.io/2026-12-01/codex-consola-wifi-uso-del-ordenador.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-01/codex-consola-wifi-uso-del-ordenador.html</guid>
-    <pubDate>Wed, 02 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Hace un año</category>
-    <description>En diciembre de 2025 se celebraba que un agente de IA resolviera una avería desde la consola. Un año después, esa herramienta está en la aplicación de escritorio de ChatGPT, que hace clic y escribe en otros programas.</description>
-    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-12-01-codex-consola-wifi-uso-del-ordenador.svg" medium="image" type="image/svg+xml"><media:description>Díptico en dos mitades. A la izquierda, «Dic. 2025»: un monitor con el icono de una ventana de órdenes de texto, rotulado «Consola». A la derecha, «Hoy»: un monitor con dos ventanas de aplicación y un puntero que hace clic en ellas, rotulado «Escritorio».</media:description></media:content>
   </item>
 </channel>
 </rss>
