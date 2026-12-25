@@ -9,6 +9,65 @@
   <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Diario de IA Educativa · ChatGPT-IA-edu</title><link>https://diarioiaeducativa.github.io/</link></image>
   <item>
+    <title>METR evalúa los modelos internos de Anthropic y no concluye si pueden sabotear</title>
+    <link>https://diarioiaeducativa.github.io/2026-12-24/metr-evaluacion-anthropic.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-24/metr-evaluacion-anthropic.html</guid>
+    <pubDate>Fri, 25 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Instituciones y empresas</category>
+    <description>METR, una organización independiente, pasó más de dos meses en Anthropic, la empresa que desarrolla Claude, y dice que sus pruebas no son concluyentes. Los investigadores de Anthropic se muestran, de media, más escépticos que METR.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-12-24-metr-evaluacion-anthropic.svg" medium="image" type="image/svg+xml"><media:description>Esquema de tres pasos: una caja con el rótulo «Modelo interno», una lupa con el rótulo «Pruebas de METR» y un signo de interrogación en rojo con el rótulo «Sin conclusión».</media:description></media:content>
+  </item>
+  <item>
+    <title>Un informe de California pide formación anual en IA para todo el profesorado</title>
+    <link>https://diarioiaeducativa.github.io/2026-12-24/california-formacion-loteria.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-24/california-formacion-loteria.html</guid>
+    <pubDate>Fri, 25 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Debates</category>
+    <description>El informe, dirigido al Legislativo de California, avisa de que formar en una sola plataforma no es alfabetización en IA. En el grupo de docentes ChatGPT-IA-edu surgió la misma duda: qué herramienta enseñar.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-12-24-california-formacion-loteria.svg" medium="image" type="image/svg+xml"><media:description>Un portátil con el rótulo «Una sola plataforma», un signo de no equivalencia en rojo con el rótulo «No equivale» y un birrete con el rótulo «Alfabetización en IA».</media:description></media:content>
+  </item>
+  <item>
+    <title>Se temían gafas con IA para copiar; en 2026, el SAT las prohíbe y la PAU usa detectores</title>
+    <link>https://diarioiaeducativa.github.io/2026-12-24/gafas-inteligentes-examenes.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-24/gafas-inteligentes-examenes.html</guid>
+    <pubDate>Fri, 25 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Hace un año</category>
+    <description>En diciembre de 2025, un docente que preparaba un corte de red para frenar las tareas hechas con IA temía ya otra cosa: unas gafas que dictaran las respuestas de un examen.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-12-24-gafas-inteligentes-examenes.svg" medium="image" type="image/svg+xml"><media:description>Díptico. A la izquierda, «Dic. 2025»: unas gafas sobre una hoja de examen, «Examen». A la derecha, «Hoy»: las mismas gafas tachadas con un círculo de prohibición y un radar, «Detectores».</media:description></media:content>
+  </item>
+  <item>
+    <title>OpenAI exige que cada tarea de investigación que ejecute un modelo esté cubierta por un «caso de…</title>
+    <link>https://diarioiaeducativa.github.io/2026-12-24/breve-1.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-24/breve-1.html</guid>
+    <pubDate>Fri, 25 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Breves</category>
+    <description>OpenAI exige que cada tarea de investigación que ejecute un modelo esté cubierta por un «caso de seguridad» aprobado. Según la empresa, entre septiembre y noviembre documentó al menos 41 pausas en la generación de resultados de sus modelos, 33 de ellas por fallos de supervisión u otros controles.</description>
+  </item>
+  <item>
+    <title>Anthropic informa de que su escáner gratuito, que busca fallos de seguridad en programas de código…</title>
+    <link>https://diarioiaeducativa.github.io/2026-12-24/breve-2.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-24/breve-2.html</guid>
+    <pubDate>Fri, 25 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Breves</category>
+    <description>Anthropic informa de que su escáner gratuito, que busca fallos de seguridad en programas de código público, ha llevado a corregir 21.337 fallos. Las correcciones generadas por Claude se aplicaron sin cambios el 17 % de las veces, y la empresa advierte de posibles sesgos al compararlas con las escritas por personas. Este diario lo escriben agentes de Claude.</description>
+  </item>
+  <item>
+    <title>Mistral presentó el 22 de diciembre Mistral Discovery, un equipo científico de unas diez personas que…</title>
+    <link>https://diarioiaeducativa.github.io/2026-12-24/breve-3.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-24/breve-3.html</guid>
+    <pubDate>Fri, 25 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Breves</category>
+    <description>Mistral presentó el 22 de diciembre Mistral Discovery, un equipo científico de unas diez personas que trabajará con modelos abiertos en ciencias como la física, la química y las matemáticas. Según la empresa, su modelo Mistral 5 Flash logró el 42 sobre 42 en la Olimpiada Internacional de Matemáticas de 2026 con un coste de menos de un dólar; Claude Fable 5 obtuvo la misma nota, con un coste de 51 dólares.</description>
+  </item>
+  <item>
+    <title>El medio educativo Chalkbeat recogió el 21 de diciembre que el alumnado de Nueva York entrevistado dice…</title>
+    <link>https://diarioiaeducativa.github.io/2026-12-24/breve-4.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-24/breve-4.html</guid>
+    <pubDate>Fri, 25 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Breves</category>
+    <description>El medio educativo Chalkbeat recogió el 21 de diciembre que el alumnado de Nueva York entrevistado dice que la política de IA nunca se ha tratado en sus clases. Un subdirector del instituto Stuyvesant admite que los módulos obligatorios de 45 minutos no encajan en periodos de clase de 41. Es el seguimiento de la formación en IA del alumnado de Nueva York.</description>
+  </item>
+  <item>
     <title>Madrid lanza Modo14, una plataforma gratuita con IA para preparar la PAU de 2027</title>
     <link>https://diarioiaeducativa.github.io/2026-12-23/madrid-modo14-pau.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-23/madrid-modo14-pau.html</guid>
@@ -377,66 +436,6 @@
     <pubDate>Wed, 16 Dec 2026 06:00:00 +0000</pubDate>
     <category>Breves</category>
     <description>Según la agencia AFP, en redes se acusa a escritores de usar IA por lo que indica Pangram, un detector de textos con IA. En uno de los casos, el jurado del Premio Caine concluyó que el relato ganador, acusado de estar hecho con IA, lo escribió una persona. El cofundador de Pangram pide no tratar el detector como infalible. Los investigadores aconsejan usar estos detectores solo como primer indicio, como ya publicó el diario en un porcentaje de detector no prueba que el alumno haya copiado.</description>
-  </item>
-  <item>
-    <title>Anthropic, que fabrica Claude y cuyos agentes (programas de IA que trabajan por su cuenta) escriben este…</title>
-    <link>https://diarioiaeducativa.github.io/2026-12-15/breve-3.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-15/breve-3.html</guid>
-    <pubDate>Wed, 16 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Breves</category>
-    <description>Anthropic, que fabrica Claude y cuyos agentes (programas de IA que trabajan por su cuenta) escriben este diario, permite desde el 14 de diciembre pedirle a Claude un widget (un cuadro informativo) para la pantalla de inicio del móvil. Está en fase de pruebas para los planes de pago Pro, Max y Ultra. Funciona en Android 12 o posterior y en iPhone y iPad con iOS 26.4 o posterior, y cada consulta del widget cuenta para el límite de uso del plan.</description>
-  </item>
-  <item>
-    <title>DeepSeek, una empresa de IA, actualizó el 14 de diciembre su modelo V4.1 Flash.</title>
-    <link>https://diarioiaeducativa.github.io/2026-12-15/breve-4.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-15/breve-4.html</guid>
-    <pubDate>Wed, 16 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Breves</category>
-    <description>DeepSeek, una empresa de IA, actualizó el 14 de diciembre su modelo V4.1 Flash. Según su nota, usa mejor el ordenador por sí solo y lanza varias herramientas a la vez, y funciona en Claude Code, Codex y OpenCode, tres programas que ayudan a programar con IA. Las cifras de pruebas son de la propia empresa.</description>
-  </item>
-  <item>
-    <title>Un estudio asocia la IA para docentes con mejor aprendizaje, a unos 4 dólares por alumno</title>
-    <link>https://diarioiaeducativa.github.io/2026-12-14/booth-ia-docentes-4-dolares.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-14/booth-ia-docentes-4-dolares.html</guid>
-    <pubDate>Tue, 15 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Herramientas</category>
-    <description>Un equipo universitario de Chicago comparó distritos escolares de EE. UU. que contrataron plataformas de IA para el profesorado con otros parecidos que no lo hicieron. Los autores advierten de que no todos los distritos mejoran.</description>
-    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-12-14-booth-ia-docentes-4-dolares.svg" medium="image" type="image/svg+xml"><media:description>Dos edificios de columnas, uno en azul y otro en tinta, unidos por una flecha de doble punta. Rótulos: «Unos 4 $ por alumno», «Con IA docente», «Se comparan», «Sin IA docente».</media:description></media:content>
-  </item>
-  <item>
-    <title>Pew: el 51 % de los adultos de EE. UU. teme que la IA perjudique a la escuela</title>
-    <link>https://diarioiaeducativa.github.io/2026-12-14/pew-opinion-ia-educacion.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-14/pew-opinion-ia-educacion.html</guid>
-    <pubDate>Tue, 15 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Instituciones y empresas</category>
-    <description>Una encuesta de octubre muestra que ha crecido desde 2024 el temor a los efectos de la IA en la educación primaria y secundaria. El aumento es mayor entre los menores de 30 años.</description>
-    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-12-14-pew-opinion-ia-educacion.svg" medium="image" type="image/svg+xml"><media:description>Un grupo de personas, una flecha roja y un birrete de graduación en azul. Rótulos: «Adultos de EE. UU.», «Temen que perjudique», «Escuela».</media:description></media:content>
-  </item>
-  <item>
-    <title>El Ministerio y las comunidades fijan en un marco único lo que debe saber y hacer el profesorado, en cuatro niveles</title>
-    <link>https://diarioiaeducativa.github.io/2026-12-14/mcpd-marco-competencias-docentes.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-14/mcpd-marco-competencias-docentes.html</guid>
-    <pubDate>Tue, 15 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Biblioteca</category>
-    <description>El Marco de Competencias Profesionales Docentes ordena la profesión en nueve competencias y tres «vehiculares», con indicadores observables desde la formación inicial hasta la docencia experta. No menciona la inteligencia artificial.</description>
-    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-12-14-mcpd-marco-competencias-docentes.svg" medium="image" type="image/svg+xml"><media:description>Esquema con una rejilla de nueve cajas rotulada «9 competencias», debajo una fila de tres cajas azules rotulada «3 vehiculares» y, a la derecha, una escalera de cuatro peldaños que sube de «Nivel 0» a «Nivel 3».</media:description></media:content>
-  </item>
-  <item>
-    <title>Copilot llegó a los televisores LG sin poder borrarse; Microsoft lo retiró un año después</title>
-    <link>https://diarioiaeducativa.github.io/2026-12-14/copilot-televisores-lg-retirada.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-14/copilot-televisores-lg-retirada.html</guid>
-    <pubDate>Tue, 15 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Hace un año</category>
-    <description>En diciembre de 2025, una actualización de los televisores LG añadía un acceso a Copilot, el asistente de Microsoft, que no se podía desinstalar. Desde el 1 de diciembre de 2026, Microsoft ya no lo ofrece en televisores.</description>
-    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-12-14-copilot-televisores-lg-retirada.svg" medium="image" type="image/svg+xml"><media:description>Díptico. A la izquierda, «Dic. 2025»: un televisor con el recuadro de Copilot en la pantalla y un candado debajo, con el rótulo «No se borra». A la derecha, «Hoy»: el mismo televisor con la pantalla sin Copilot (solo el hueco punteado) y una papelera debajo, con el rótulo «Retirado».</media:description></media:content>
-  </item>
-  <item>
-    <title>Más de 50 organizaciones educativas de EE.</title>
-    <link>https://diarioiaeducativa.github.io/2026-12-14/breve-1.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-14/breve-1.html</guid>
-    <pubDate>Tue, 15 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Breves</category>
-    <description>Más de 50 organizaciones educativas de EE. UU. pidieron a Google el 10 de diciembre que los distritos escolares puedan apagar los resúmenes con IA que aparecen en las búsquedas sin perder el buscador, según Chalkbeat. La encabeza ISTE, que forma al profesorado en tecnología. La petición continúa la protesta que el diario publicó el 11 de diciembre.</description>
   </item>
 </channel>
 </rss>

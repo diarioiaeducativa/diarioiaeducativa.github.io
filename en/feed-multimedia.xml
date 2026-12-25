@@ -9,6 +9,24 @@
   <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Educational AI Daily · Multimedia</title><link>https://diarioiaeducativa.github.io/en/</link></image>
   <item>
+    <title>Raül Torres releases Ninth Wave, an AI-made video game that is free in the browser</title>
+    <link>https://diarioiaeducativa.github.io/en/2026-12-24/ninth-wave-videojuego.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-24/ninth-wave-videojuego.html</guid>
+    <pubDate>Fri, 25 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Multimedia</category>
+    <description>The game tells the story of a surfer in a city where the sun never rises. Its author says AI produced the programming, the 3D models and the music, and that he supplied the idea and the decisions.</description>
+    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-12-24-ninth-wave-videojuego.svg" medium="image" type="image/svg+xml"><media:description>Diagram in three steps: a speech bubble labelled “The person’s idea”, a terminal labelled “AI programs it” and a game controller labelled “Browser game”.</media:description></media:content>
+  </item>
+  <item>
+    <title>Suno Studio 2.1 lets users compose music over video and tune vocals on two paid plans</title>
+    <link>https://diarioiaeducativa.github.io/en/2026-12-24/suno-studio-2-1.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-24/suno-studio-2-1.html</guid>
+    <pubDate>Fri, 25 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Multimedia</category>
+    <description>Suno, a service that creates songs with AI, added video tracks and a vocal tuner to its Studio editor on 21 December. It also introduced actions that run with one click.</description>
+    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-12-24-suno-studio-2-1.svg" medium="image" type="image/svg+xml"><media:description>Diagram in three steps: a video camera labelled “Video tracks”, a microphone labelled “Vocal tuner” and a red padlock labelled “Paid plans only”.</media:description></media:content>
+  </item>
+  <item>
     <title>Google Flow gives over-18s 50 free credits a day to create AI video</title>
     <link>https://diarioiaeducativa.github.io/en/2026-12-23/flow-creditos-diarios.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-23/flow-creditos-diarios.html</guid>
@@ -439,24 +457,6 @@
     <category>Multimedia</category>
     <description>The new version of Google’s video model extends clip length and allows clips to be refined over several turns. The announcement was shared in EduMedia-IAG.</description>
     <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-11-05-gemini-omni-1-2-flash.svg" medium="image" type="image/svg+xml"><media:description>Two bars compare duration: “Omni 1.1: 10 s” and, longer, “Omni 1.2: 15 s”. Below, three video cameras joined by arrows labelled “Turn by turn” show the clip being refined step by step, and a tag labelled “SynthID” marks the output.</media:description></media:content>
-  </item>
-  <item>
-    <title>A tool turns a mobile phone and VR headset into a virtual camera for Blender</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-11-04/camara-virtual-blender.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-11-04/camara-virtual-blender.html</guid>
-    <pubDate>Thu, 05 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Multimedia</category>
-    <description>Raül Torres describes how, with help from Claude, he built a system that records real camera movements in Blender to then guide an AI video generator.</description>
-    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-11-04-camara-virtual-blender.svg" medium="image" type="image/svg+xml"><media:description>Three-step diagram from left to right: a phone with a red dot and the label REC, under the caption “Phone or headset”; an arrow to a 3D cube with a camera at the end of a dotted path, under the caption “Blender scene”; and another arrow to a video frame with a landscape, under the caption “AI video”.</media:description></media:content>
-  </item>
-  <item>
-    <title>A teacher recommends building infographics in HTML and SVG rather than as generated images</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-11-02/infografias-svg-html.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-11-02/infografias-svg-html.html</guid>
-    <pubDate>Tue, 03 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Multimedia</category>
-    <description>A member of Vibe Coding Educativo argues that, to illustrate concepts, AI should generate SVG shapes and icons in an HTML page, with generated images kept for when they are pedagogically necessary.</description>
-    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-11-02-infografias-svg-html.svg" medium="image" type="image/svg+xml"><media:description>Diagram in which an “Idea” splits into two paths: one ends in a crossed-out opaque block, the “Generated image”, and the other in an infographic of shapes and icons, “HTML and SVG”, from which two advantages branch off: “Screen reader” and “Light and dark”.</media:description></media:content>
   </item>
 </channel>
 </rss>

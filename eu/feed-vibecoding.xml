@@ -9,6 +9,24 @@
   <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Hezkuntzako AA Egunkaria · Vibe coding</title><link>https://diarioiaeducativa.github.io/eu/</link></image>
   <item>
+    <title>Katalanezko aplikazio batek simetria lantzea ahalbidetzen du, lamina baten erdia margotuz</title>
+    <link>https://diarioiaeducativa.github.io/eu/2026-12-24/simetries-generador.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/eu/2026-12-24/simetries-generador.html</guid>
+    <pubDate>Fri, 25 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>Josep Painousek Vibe Coding Educativo taldean ikasleentzako simetria-laminak sortzen dituen aplikazio bat partekatu du. Dio DeepSeek-en laguntzarekin egin duela, txinatar AA laguntzaile batekin.</description>
+    <media:content url="https://diarioiaeducativa.github.io/eu/ilustraciones/2026-12-24-simetries-generador.svg" medium="image" type="image/svg+xml"><media:description>Ardatz bertikal urdin batek ebakitako koadrikula bat: ezkerrean, hiruki margotuak «Eredua» etiketarekin; eskuinean, ia hutsik eta hiruki islatu bakar batekin, «Margotu islada» etiketarekin.</media:description></media:content>
+  </item>
+  <item>
+    <title>Replitek Claude Code eta Codex-en proiektuak eta txatak inportatzen ditu; txatak Replitera igotzen dira</title>
+    <link>https://diarioiaeducativa.github.io/eu/2026-12-24/replit-importar-claude-code.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/eu/2026-12-24/replit-importar-claude-code.html</guid>
+    <pubDate>Fri, 25 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>Replit-en mahaigaineko aplikazioak erreminta bakoitzaren azken 50 txatak ekartzen ditu. Enpresak ohartarazten du datu sentikorrak izan ditzaketela.</description>
+    <media:content url="https://diarioiaeducativa.github.io/eu/ilustraciones/2026-12-24-replit-importar-claude-code.svg" medium="image" type="image/svg+xml"><media:description>Hiru urratseko eskema: elkarrizketa-globo bat «Claude Code-ko txatak» etiketarekin, gezi bat gorantz duen hodei bat «Replitera igotzen dira» etiketarekin eta ohar-triangelu gorri bat «Datu sentikorrak» etiketarekin.</media:description></media:content>
+  </item>
+  <item>
     <title>Programazio-laguntzaileentzako 10 000 skill faltsu inguruk datuak lapurtzen dituzte Windows-en</title>
     <link>https://diarioiaeducativa.github.io/eu/2026-12-23/skills-falsas-jfrog.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/eu/2026-12-23/skills-falsas-jfrog.html</guid>
@@ -438,24 +456,6 @@
     <category>Vibe coding</category>
     <description>Juan José de Haroren gidaren 4.0 bertsioak azaltzen du egile-eskubideen salbuespen hezitzaileak ez duela babesten web ireki batean argitaratzen dena.</description>
     <media:content url="https://diarioiaeducativa.github.io/eu/ilustraciones/2026-11-25-vibe-responsable-4.svg" medium="image" type="image/svg+xml"><media:description>Irudiz betetako bi apal. Ezkerrean, apal itxi bat kandado batekin eta «Ikasgela itxia» etiketarekin. Eskuinean, apal ireki bat egiaztapen-intsignia batekin eta «Lizentzia ezaguna» etiketarekin. Biren artean, gezi bat «Irekia» etiketarekin.</media:description></media:content>
-  </item>
-  <item>
-    <title>Audioa eta bideoa transkribatu, azpitituluak sortu, fitxategia ordenagailutik atera gabe</title>
-    <link>https://diarioiaeducativa.github.io/eu/2026-11-25/transcribe-herramienta-local-de-transcri.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/eu/2026-11-25/transcribe-herramienta-local-de-transcri.html</guid>
-    <pubDate>Thu, 26 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>Transcribe-k grabazioak testu eta azpititulu bihurtzen ditu Whisper ereduarekin, nabigatzailearen barruan eta hirugarrenei ezer bidali gabe. Juan José de Harok sortu du.</description>
-    <media:content url="https://diarioiaeducativa.github.io/capturas/2026-11-25-transcribe-herramienta-local-de-transcri.jpg" medium="image" type="image/png"><media:description>Transcribe orria: audioa edo bideoa hautatzeko eta SRT edo VTT inportatzeko botoiak, Whisper ereduaren hautatzailea, transkripzioaren egoera eta ateratako testuaren koadroa.</media:description></media:content>
-  </item>
-  <item>
-    <title>«Mis Gastos»-ek gastuak kategoriaka jasotzen ditu eta grafikoetan erakusten ditu; Historian erabiltzen da</title>
-    <link>https://diarioiaeducativa.github.io/eu/2026-11-24/gestor-personal-de-gastos-mensuales.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/eu/2026-11-24/gestor-personal-de-gastos-mensuales.html</guid>
-    <pubDate>Wed, 25 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>Luis Villanueva Aizcorbek «Mis Gastos» sortu du, gastuak kategoriaka jasotzeko eta eguneko, hilabeteko eta urteko guztizkoak ikusteko gaztelaniazko web-aplikazioa. Egilearen arabera, Historia-klaseetan erabiltzen du.</description>
-    <media:content url="https://diarioiaeducativa.github.io/capturas/2026-11-24-gestor-personal-de-gastos-mensuales.jpg" medium="image" type="image/png"><media:description>«Mis Gastos» aplikazioa: goiburu urdin eta berdea, «Controla tu dinero y vivirás mejor» leloarekin, zero euroko lau guztizko eta formularioa data, kategoria, zenbateko eta deskribapen eremuekin.</media:description></media:content>
   </item>
 </channel>
 </rss>

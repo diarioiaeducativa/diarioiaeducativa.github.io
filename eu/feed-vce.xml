@@ -9,6 +9,24 @@
   <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Hezkuntzako AA Egunkaria · Vibe Coding Educativo</title><link>https://diarioiaeducativa.github.io/eu/</link></image>
   <item>
+    <title>Katalanezko aplikazio batek simetria lantzea ahalbidetzen du, lamina baten erdia margotuz</title>
+    <link>https://diarioiaeducativa.github.io/eu/2026-12-24/simetries-generador.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/eu/2026-12-24/simetries-generador.html</guid>
+    <pubDate>Fri, 25 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>Josep Painousek Vibe Coding Educativo taldean ikasleentzako simetria-laminak sortzen dituen aplikazio bat partekatu du. Dio DeepSeek-en laguntzarekin egin duela, txinatar AA laguntzaile batekin.</description>
+    <media:content url="https://diarioiaeducativa.github.io/eu/ilustraciones/2026-12-24-simetries-generador.svg" medium="image" type="image/svg+xml"><media:description>Ardatz bertikal urdin batek ebakitako koadrikula bat: ezkerrean, hiruki margotuak «Eredua» etiketarekin; eskuinean, ia hutsik eta hiruki islatu bakar batekin, «Margotu islada» etiketarekin.</media:description></media:content>
+  </item>
+  <item>
+    <title>Replitek Claude Code eta Codex-en proiektuak eta txatak inportatzen ditu; txatak Replitera igotzen dira</title>
+    <link>https://diarioiaeducativa.github.io/eu/2026-12-24/replit-importar-claude-code.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/eu/2026-12-24/replit-importar-claude-code.html</guid>
+    <pubDate>Fri, 25 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>Replit-en mahaigaineko aplikazioak erreminta bakoitzaren azken 50 txatak ekartzen ditu. Enpresak ohartarazten du datu sentikorrak izan ditzaketela.</description>
+    <media:content url="https://diarioiaeducativa.github.io/eu/ilustraciones/2026-12-24-replit-importar-claude-code.svg" medium="image" type="image/svg+xml"><media:description>Hiru urratseko eskema: elkarrizketa-globo bat «Claude Code-ko txatak» etiketarekin, gezi bat gorantz duen hodei bat «Replitera igotzen dira» etiketarekin eta ohar-triangelu gorri bat «Datu sentikorrak» etiketarekin.</media:description></media:content>
+  </item>
+  <item>
     <title>Programazio-laguntzaileentzako 10 000 skill faltsu inguruk datuak lapurtzen dituzte Windows-en</title>
     <link>https://diarioiaeducativa.github.io/eu/2026-12-23/skills-falsas-jfrog.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/eu/2026-12-23/skills-falsas-jfrog.html</guid>
@@ -429,22 +447,6 @@
     <category>Vibe coding</category>
     <description>Requestyk, AA ereduetarako sarbidea saltzen duen enpresak, benetako erabilera neurtu zuen 30 egunez: Claudek irakurritakoa 5 minutuz bakarrik gordetzen du eta, etenaldia luzeagoa bada, berriz ordaindu behar da.</description>
     <media:content url="https://diarioiaeducativa.github.io/eu/ilustraciones/2026-12-02-cache-claude-coste-agentes.svg" medium="image" type="image/svg+xml"><media:description>Marrazkia: «Gordetako testuingurua» etiketa duen dokumentu bat, «5 minutuko etenaldia» etiketa duen kronometro baterako gezi bat eta «Cachea iraungita» etiketa duen gorriz marratutako dokumentu baterako beste bat; azpian, gorriz, «Berriz ordaintzen da».</media:description></media:content>
-  </item>
-  <item>
-    <title>Taldeko kide batek 3D motorraren prompt-ari eszenen narrazioa eta auditoria-botoi bat gehitu zizkion, eta,…</title>
-    <link>https://diarioiaeducativa.github.io/eu/2026-12-02/breve-3.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/eu/2026-12-02/breve-3.html</guid>
-    <pubDate>Thu, 03 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Laburrak</category>
-    <description>Taldeko kide batek 3D motorraren prompt-ari eszenen narrazioa eta auditoria-botoi bat gehitu zizkion, eta, bideoarekin, bikote digital bat lortu zuen: benetako ekipo baten simulazio bat. Botoiak urratsez urrats egiaztatzen du simulazioak ekipo horren moduan jokatzen duela.</description>
-  </item>
-  <item>
-    <title>Mitjos Grups sortzailea jada hizkuntza anitzeko bertsioa du helbide berean.</title>
-    <link>https://diarioiaeducativa.github.io/eu/2026-12-02/breve-4.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/eu/2026-12-02/breve-4.html</guid>
-    <pubDate>Thu, 03 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Laburrak</category>
-    <description>Mitjos Grups sortzailea jada hizkuntza anitzeko bertsioa du helbide berean. Bere egileak, David Cordonesek, akatsen berri emateko eskatzen du.</description>
   </item>
 </channel>
 </rss>

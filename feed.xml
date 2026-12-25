@@ -9,6 +9,101 @@
   <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Diario de IA Educativa</title><link>https://diarioiaeducativa.github.io/</link></image>
   <item>
+    <title>METR evalúa los modelos internos de Anthropic y no concluye si pueden sabotear</title>
+    <link>https://diarioiaeducativa.github.io/2026-12-24/metr-evaluacion-anthropic.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-24/metr-evaluacion-anthropic.html</guid>
+    <pubDate>Fri, 25 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Instituciones y empresas</category>
+    <description>METR, una organización independiente, pasó más de dos meses en Anthropic, la empresa que desarrolla Claude, y dice que sus pruebas no son concluyentes. Los investigadores de Anthropic se muestran, de media, más escépticos que METR.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-12-24-metr-evaluacion-anthropic.svg" medium="image" type="image/svg+xml"><media:description>Esquema de tres pasos: una caja con el rótulo «Modelo interno», una lupa con el rótulo «Pruebas de METR» y un signo de interrogación en rojo con el rótulo «Sin conclusión».</media:description></media:content>
+  </item>
+  <item>
+    <title>Un informe de California pide formación anual en IA para todo el profesorado</title>
+    <link>https://diarioiaeducativa.github.io/2026-12-24/california-formacion-loteria.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-24/california-formacion-loteria.html</guid>
+    <pubDate>Fri, 25 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Debates</category>
+    <description>El informe, dirigido al Legislativo de California, avisa de que formar en una sola plataforma no es alfabetización en IA. En el grupo de docentes ChatGPT-IA-edu surgió la misma duda: qué herramienta enseñar.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-12-24-california-formacion-loteria.svg" medium="image" type="image/svg+xml"><media:description>Un portátil con el rótulo «Una sola plataforma», un signo de no equivalencia en rojo con el rótulo «No equivale» y un birrete con el rótulo «Alfabetización en IA».</media:description></media:content>
+  </item>
+  <item>
+    <title>Raül Torres publica Ninth Wave, un videojuego hecho con IA y gratis en el navegador</title>
+    <link>https://diarioiaeducativa.github.io/2026-12-24/ninth-wave-videojuego.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-24/ninth-wave-videojuego.html</guid>
+    <pubDate>Fri, 25 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Multimedia</category>
+    <description>El juego cuenta la historia de una surfista en una ciudad donde no amanece. Su autor dice que con IA se hicieron la programación, los modelos 3D y la música, y que él puso la idea y las decisiones.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-12-24-ninth-wave-videojuego.svg" medium="image" type="image/svg+xml"><media:description>Esquema de tres pasos: una burbuja de diálogo con el rótulo «Idea de la persona», una terminal con el rótulo «La IA programa» y un mando de videojuego con el rótulo «Juego en navegador».</media:description></media:content>
+  </item>
+  <item>
+    <title>Una aplicación en catalán permite practicar la simetría pintando la mitad de una lámina</title>
+    <link>https://diarioiaeducativa.github.io/2026-12-24/simetries-generador.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-24/simetries-generador.html</guid>
+    <pubDate>Fri, 25 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>Josep Painous comparte en Vibe Coding Educativo una aplicación que genera láminas de simetría para el alumnado. Dice que la ha hecho con ayuda de DeepSeek, un asistente de IA chino.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-12-24-simetries-generador.svg" medium="image" type="image/svg+xml"><media:description>Una cuadrícula cortada por un eje vertical azul: a la izquierda, triángulos pintados con el rótulo «Modelo»; a la derecha, casi vacía y con un solo triángulo reflejado, con el rótulo «Pinta el reflejo».</media:description></media:content>
+  </item>
+  <item>
+    <title>Suno Studio 2.1 permite componer música sobre vídeo y afinar voces en dos planes de pago</title>
+    <link>https://diarioiaeducativa.github.io/2026-12-24/suno-studio-2-1.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-24/suno-studio-2-1.html</guid>
+    <pubDate>Fri, 25 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Multimedia</category>
+    <description>Suno, un servicio que crea canciones con IA, añadió el 21 de diciembre a su editor Studio pistas de vídeo y un afinador de voz. También incorporó acciones que se ejecutan con un clic.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-12-24-suno-studio-2-1.svg" medium="image" type="image/svg+xml"><media:description>Esquema de tres pasos: una cámara de vídeo con el rótulo «Pistas de vídeo», un micrófono con el rótulo «Afinador de voz» y un candado en rojo con el rótulo «Solo planes de pago».</media:description></media:content>
+  </item>
+  <item>
+    <title>Replit importa proyectos y chats de Claude Code y Codex; los chats se suben a Replit</title>
+    <link>https://diarioiaeducativa.github.io/2026-12-24/replit-importar-claude-code.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-24/replit-importar-claude-code.html</guid>
+    <pubDate>Fri, 25 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>La aplicación de escritorio de Replit trae hasta 50 chats recientes de cada herramienta. La empresa avisa de que pueden contener datos sensibles.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-12-24-replit-importar-claude-code.svg" medium="image" type="image/svg+xml"><media:description>Esquema de tres pasos: una burbuja de diálogo con el rótulo «Chats de Claude Code», una nube con flecha hacia arriba con el rótulo «Se suben a Replit» y un triángulo de aviso en rojo con el rótulo «Datos sensibles».</media:description></media:content>
+  </item>
+  <item>
+    <title>Se temían gafas con IA para copiar; en 2026, el SAT las prohíbe y la PAU usa detectores</title>
+    <link>https://diarioiaeducativa.github.io/2026-12-24/gafas-inteligentes-examenes.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-24/gafas-inteligentes-examenes.html</guid>
+    <pubDate>Fri, 25 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Hace un año</category>
+    <description>En diciembre de 2025, un docente que preparaba un corte de red para frenar las tareas hechas con IA temía ya otra cosa: unas gafas que dictaran las respuestas de un examen.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-12-24-gafas-inteligentes-examenes.svg" medium="image" type="image/svg+xml"><media:description>Díptico. A la izquierda, «Dic. 2025»: unas gafas sobre una hoja de examen, «Examen». A la derecha, «Hoy»: las mismas gafas tachadas con un círculo de prohibición y un radar, «Detectores».</media:description></media:content>
+  </item>
+  <item>
+    <title>OpenAI exige que cada tarea de investigación que ejecute un modelo esté cubierta por un «caso de…</title>
+    <link>https://diarioiaeducativa.github.io/2026-12-24/breve-1.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-24/breve-1.html</guid>
+    <pubDate>Fri, 25 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Breves</category>
+    <description>OpenAI exige que cada tarea de investigación que ejecute un modelo esté cubierta por un «caso de seguridad» aprobado. Según la empresa, entre septiembre y noviembre documentó al menos 41 pausas en la generación de resultados de sus modelos, 33 de ellas por fallos de supervisión u otros controles.</description>
+  </item>
+  <item>
+    <title>Anthropic informa de que su escáner gratuito, que busca fallos de seguridad en programas de código…</title>
+    <link>https://diarioiaeducativa.github.io/2026-12-24/breve-2.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-24/breve-2.html</guid>
+    <pubDate>Fri, 25 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Breves</category>
+    <description>Anthropic informa de que su escáner gratuito, que busca fallos de seguridad en programas de código público, ha llevado a corregir 21.337 fallos. Las correcciones generadas por Claude se aplicaron sin cambios el 17 % de las veces, y la empresa advierte de posibles sesgos al compararlas con las escritas por personas. Este diario lo escriben agentes de Claude.</description>
+  </item>
+  <item>
+    <title>Mistral presentó el 22 de diciembre Mistral Discovery, un equipo científico de unas diez personas que…</title>
+    <link>https://diarioiaeducativa.github.io/2026-12-24/breve-3.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-24/breve-3.html</guid>
+    <pubDate>Fri, 25 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Breves</category>
+    <description>Mistral presentó el 22 de diciembre Mistral Discovery, un equipo científico de unas diez personas que trabajará con modelos abiertos en ciencias como la física, la química y las matemáticas. Según la empresa, su modelo Mistral 5 Flash logró el 42 sobre 42 en la Olimpiada Internacional de Matemáticas de 2026 con un coste de menos de un dólar; Claude Fable 5 obtuvo la misma nota, con un coste de 51 dólares.</description>
+  </item>
+  <item>
+    <title>El medio educativo Chalkbeat recogió el 21 de diciembre que el alumnado de Nueva York entrevistado dice…</title>
+    <link>https://diarioiaeducativa.github.io/2026-12-24/breve-4.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-24/breve-4.html</guid>
+    <pubDate>Fri, 25 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Breves</category>
+    <description>El medio educativo Chalkbeat recogió el 21 de diciembre que el alumnado de Nueva York entrevistado dice que la política de IA nunca se ha tratado en sus clases. Un subdirector del instituto Stuyvesant admite que los módulos obligatorios de 45 minutos no encajan en periodos de clase de 41. Es el seguimiento de la formación en IA del alumnado de Nueva York.</description>
+  </item>
+  <item>
     <title>Madrid lanza Modo14, una plataforma gratuita con IA para preparar la PAU de 2027</title>
     <link>https://diarioiaeducativa.github.io/2026-12-23/madrid-modo14-pau.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-23/madrid-modo14-pau.html</guid>
@@ -780,103 +875,6 @@
     <category>Vibe coding</category>
     <description>Àngel AC propone una web que coloca un código QR numerado sobre las plantillas del carnet y devuelve hojas A4 listas para imprimir y doblar.</description>
     <media:content url="https://diarioiaeducativa.github.io/capturas/2026-12-13-generador-de-carnets-de-biblioteca-con-q.jpg" medium="image" type="image/png"><media:description>Página del generador con la barra de idiomas CA, ES y EN y, debajo, las plantillas de anverso y reverso de un carnet de ejemplo.</media:description></media:content>
-  </item>
-  <item>
-    <title>Nano Banana crea y edita imágenes en Gemini con una versión gratuita limitada</title>
-    <link>https://diarioiaeducativa.github.io/2026-12-13/nano-banana-gemini-imagenes.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-13/nano-banana-gemini-imagenes.html</guid>
-    <pubDate>Mon, 14 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Multimedia</category>
-    <description>Nano Banana es el generador de imágenes de la aplicación Gemini, de Google. Con él se crea una imagen desde un texto y se retoca una foto pidiéndolo con palabras.</description>
-    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-12-13-nano-banana-gemini-imagenes.svg" medium="image" type="image/svg+xml"><media:description>Esquema de izquierda a derecha: una foto de una persona con fondo gris, rotulada «Foto con fondo gris»; un pincel, rotulado «Lo pides con palabras»; y la misma foto con montañas y un sol detrás, rotulada «Con un paisaje detrás».</media:description></media:content>
-  </item>
-  <item>
-    <title>Las voces de Gemini admitían 24 idiomas; un año después pasan del centenar</title>
-    <link>https://diarioiaeducativa.github.io/2026-12-13/voces-gemini-tts-24-idiomas-100.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-13/voces-gemini-tts-24-idiomas-100.html</guid>
-    <pubDate>Mon, 14 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Hace un año</category>
-    <description>En diciembre de 2025 Google tenía en versión preliminar nuevos modelos de voz, y en los grupos se compartía una aplicación para leer textos en voz alta. Un año después, sus sucesores admiten más de cien idiomas y crean voces a partir de una descripción.</description>
-    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-12-13-voces-gemini-tts-24-idiomas-100.svg" medium="image" type="image/svg+xml"><media:description>Díptico partido por una línea vertical. A la izquierda, «Dic. 2025»: un documento de texto con una flecha hacia una onda de sonido y el rótulo «24 idiomas». A la derecha, «Hoy», en azul: una burbuja de texto con una flecha hacia una onda de sonido, los rótulos «Voz por descripción» y «Más de 100 idiomas».</media:description></media:content>
-  </item>
-  <item>
-    <title>Tras la retirada de los GPT personalizados, Juan José de Haro contó en ChatGPT-IA-edu que ha pasado muchos…</title>
-    <link>https://diarioiaeducativa.github.io/2026-12-13/breve-1.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-13/breve-1.html</guid>
-    <pubDate>Mon, 14 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Breves</category>
-    <description>Tras la retirada de los GPT personalizados, Juan José de Haro contó en ChatGPT-IA-edu que ha pasado muchos de los suyos a cuadernos de Gemini Notebook, el asistente de Google que responde a partir de las fuentes que se le dan. Según su experiencia, esos cuadernos permiten pegar texto y hacer consultas, pero no subir archivos para trabajar con ellos un rato.</description>
-  </item>
-  <item>
-    <title>Ante la pregunta de cómo mantener sincronizadas una aplicación de tableta y su versión web sin gastar…</title>
-    <link>https://diarioiaeducativa.github.io/2026-12-13/breve-2.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-13/breve-2.html</guid>
-    <pubDate>Mon, 14 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Breves</category>
-    <description>Ante la pregunta de cómo mantener sincronizadas una aplicación de tableta y su versión web sin gastar muchos tokens (las unidades con que se mide el uso de un modelo de IA), el autor de EDUmind MiClase respondió en Vibe Coding Educativo que, sin servidor propio, hay que pasar los datos de un dispositivo a otro. Su aplicación lo resuelve así: con un código QR entre dispositivos de la misma red wifi.</description>
-  </item>
-  <item>
-    <title>La técnica dejó de frenar el vídeo con IA; ahora lo frenan el precio y los permisos</title>
-    <link>https://diarioiaeducativa.github.io/2026-12-12/balance-2026-edumedia-iag.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-12/balance-2026-edumedia-iag.html</guid>
-    <pubDate>Sun, 13 Dec 2026 06:00:00 +0000</pubDate>
-    <category>El reportaje del domingo</category>
-    <description>EduMedia-IAG, el grupo de Telegram de docentes que crean imagen, vídeo y sonido con inteligencia artificial, empezó 2026 peleándose con personajes que cambiaban de cara de un plano a otro y lo acaba dando ese problema por resuelto. En su lugar han quedado otras preguntas: cuánto cuesta generar un vídeo, qué permiso hace falta para usar una cara y si lo hecho con IA cabe en un festival de cine.</description>
-    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-12-12-balance-2026-edumedia-iag.svg" medium="image" type="image/svg+xml"><media:description>Infografía con una línea del tiempo. A la izquierda, tres fotogramas de un personaje cuya cara cambia de forma en cada uno, con el rótulo «Enero: la cara cambia». A la derecha, tres fotogramas con la misma cara y una ficha de personaje, con los rótulos «Junio: resuelto» y «Ficha de personaje». Debajo, tres obstáculos nuevos: una moneda con el rótulo «Precio», una persona con candado con el rótulo «Permiso» y una claqueta con el rótulo «¿Es cine?». A la izquierda, un bocadillo de diálogo tachado a medias con el rótulo «La voz, pendiente».</media:description></media:content>
-  </item>
-  <item>
-    <title>Gemini estrena plugins que activa cada persona; el centro solo puede apagar Gemini</title>
-    <link>https://diarioiaeducativa.github.io/2026-12-12/gemini-plugins-sin-control.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-12/gemini-plugins-sin-control.html</guid>
-    <pubDate>Sun, 13 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Herramientas</category>
-    <description>Google ha añadido a la aplicación Gemini unos paquetes de herramientas conectadas. Según su anuncio, la persona que administra una cuenta educativa solo puede activar o desactivar Gemini entero.</description>
-    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-12-12-gemini-plugins-sin-control.svg" medium="image" type="image/svg+xml"><media:description>Un interruptor con el rótulo «Solo Gemini entero», una cruz roja con el rótulo «Sin ajuste», y una persona con el rótulo «Cada docente» que apunta con una flecha a unas piezas de bloques con el rótulo «Plugins».</media:description></media:content>
-  </item>
-  <item>
-    <title>Un dibujo de célula sin errores abre el debate sobre cuánto debe revisar el profesorado</title>
-    <link>https://diarioiaeducativa.github.io/2026-12-12/prueba-celula-astra-rigor.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-12/prueba-celula-astra-rigor.html</guid>
-    <pubDate>Sun, 13 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Debates</category>
-    <description>Según su autor, en una prueba de dibujo de la célula animal un modelo de ChatGPT no tuvo fallos y uno de Gemini sí. El grupo discutió si basta con que el profesorado valide lo que genera la IA.</description>
-    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-12-12-prueba-celula-astra-rigor.svg" medium="image" type="image/svg+xml"><media:description>Una lámina con el rótulo «Lámina de IA» pasa a un microscopio con el rótulo «Revisión experta» y termina en un documento con una marca de verificación y el rótulo «Sin errores».</media:description></media:content>
-  </item>
-  <item>
-    <title>El detector SynthID de Google ya lee también las credenciales C2PA de los archivos</title>
-    <link>https://diarioiaeducativa.github.io/2026-12-12/synthid-detector-c2pa.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-12/synthid-detector-c2pa.html</guid>
-    <pubDate>Sun, 13 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Multimedia</category>
-    <description>Google ha ampliado su herramienta para comprobar si una imagen, un vídeo o un audio viene de una IA. Ahora busca dos tipos de marca, y solo sirve cuando el archivo las lleva.</description>
-    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-12-12-synthid-detector-c2pa.svg" medium="image" type="image/svg+xml"><media:description>Una imagen con el rótulo «Archivo» pasa por una lupa de detección con el rótulo «SynthID y C2PA» y llega a un documento con una marca de verificación y el rótulo «Marca: evidencia». Debajo, en rojo, el rótulo «Ausente: no prueba».</media:description></media:content>
-  </item>
-  <item>
-    <title>El INTEF propone a cada centro un plan propio de IA, con grupo coordinador, siete fases y un ejemplo para copiar</title>
-    <link>https://diarioiaeducativa.github.io/2026-12-12/intef-orientaciones-plan-ia-centros.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-12/intef-orientaciones-plan-ia-centros.html</guid>
-    <pubDate>Sun, 13 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Biblioteca</category>
-    <description>Las «Orientaciones para la integración de la inteligencia artificial en los centros educativos» (noviembre de 2026) no hablan de herramientas, sino de cómo decidir en claustro qué se usa, quién lo supervisa y cómo se informa a las familias.</description>
-    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-12-12-intef-orientaciones-plan-ia-centros.svg" medium="image" type="image/svg+xml"><media:description>Siete círculos en anillo alrededor de un edificio escolar, con una flecha roja que cierra la vuelta; el primero, destacado en azul, lleva el rótulo «Grupo coordinador»; en el centro, «Plan del centro»; abajo, «Revisión periódica».</media:description></media:content>
-  </item>
-  <item>
-    <title>FLUX 3.1 Video combina imágenes, clips y audio en una petición y genera vídeo con sonido</title>
-    <link>https://diarioiaeducativa.github.io/2026-12-12/flux-3-1-video.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-12/flux-3-1-video.html</guid>
-    <pubDate>Sun, 13 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Multimedia</category>
-    <description>Black Forest Labs, la empresa de los modelos de imagen FLUX, ha presentado la nueva versión de su modelo de vídeo, que parte de varias referencias a la vez.</description>
-    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-12-12-flux-3-1-video.svg" medium="image" type="image/svg+xml"><media:description>Tres iconos apilados (una imagen, un clip y un audio) con el rótulo «Referencias» van con una flecha, rotulada «Una petición», a una claqueta con un altavoz y el rótulo «Vídeo con sonido».</media:description></media:content>
-  </item>
-  <item>
-    <title>Joaquín Mesa publica dos scripts que pasan cuestionarios de Google Forms a Moodle</title>
-    <link>https://diarioiaeducativa.github.io/2026-12-12/mesa-forms-moodle.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-12/mesa-forms-moodle.html</guid>
-    <pubDate>Sun, 13 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>Evitan rehacer a mano en Moodle las preguntas ya escritas en un formulario de Google. Uno exporta un cuestionario y el otro varios a la vez.</description>
-    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-12-12-mesa-forms-moodle.svg" medium="image" type="image/svg+xml"><media:description>Un formulario con el rótulo «Google Forms» pasa, con una flecha rotulada «Script», a un documento con el rótulo «Archivo GIFT» y, con otra flecha rotulada «Importar», a una base de datos con el rótulo «Moodle».</media:description></media:content>
   </item>
 </channel>
 </rss>

@@ -9,6 +9,24 @@
   <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Diari d&#x27;IA Educativa · Vibe Coding Educativo</title><link>https://diarioiaeducativa.github.io/ca/</link></image>
   <item>
+    <title>Una aplicació en català permet practicar la simetria pintant la meitat d&#x27;una làmina</title>
+    <link>https://diarioiaeducativa.github.io/ca/2026-12-24/simetries-generador.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-24/simetries-generador.html</guid>
+    <pubDate>Fri, 25 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>Josep Painous comparteix a Vibe Coding Educativo una aplicació que genera làmines de simetria per a l&#x27;alumnat. Diu que l&#x27;ha feta amb l&#x27;ajuda de DeepSeek, un assistent d&#x27;IA xinès.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-12-24-simetries-generador.svg" medium="image" type="image/svg+xml"><media:description>Una quadrícula tallada per un eix vertical blau: a l&#x27;esquerra, triangles pintats amb el rètol «Model»; a la dreta, gairebé buida i amb un sol triangle reflectit, amb el rètol «Pinta el reflex».</media:description></media:content>
+  </item>
+  <item>
+    <title>Replit importa projectes i xats de Claude Code i Codex; els xats es pugen a Replit</title>
+    <link>https://diarioiaeducativa.github.io/ca/2026-12-24/replit-importar-claude-code.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-24/replit-importar-claude-code.html</guid>
+    <pubDate>Fri, 25 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>L&#x27;aplicació d&#x27;escriptori de Replit porta fins a 50 xats recents de cada eina. L&#x27;empresa avisa que poden contenir dades sensibles.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-12-24-replit-importar-claude-code.svg" medium="image" type="image/svg+xml"><media:description>Esquema de tres passos: una bafarada de diàleg amb el rètol «Xats de Claude Code», un núvol amb fletxa cap amunt amb el rètol «Es pugen a Replit» i un triangle d&#x27;avís en vermell amb el rètol «Dades sensibles».</media:description></media:content>
+  </item>
+  <item>
     <title>Unes 10.000 skills falses per a assistents de programació roben dades a Windows</title>
     <link>https://diarioiaeducativa.github.io/ca/2026-12-23/skills-falsas-jfrog.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-23/skills-falsas-jfrog.html</guid>
@@ -429,22 +447,6 @@
     <category>Vibe coding</category>
     <description>Requesty, una empresa que ven accés a models d&#x27;IA, va mesurar 30 dies d&#x27;ús real: Claude guarda el que ja ha llegit només 5 minuts i, si la pausa és més llarga, cal tornar-ho a pagar.</description>
     <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-12-02-cache-claude-coste-agentes.svg" medium="image" type="image/svg+xml"><media:description>Dibuix d&#x27;un document amb el rètol «Context desat», una fletxa cap a un cronòmetre amb el rètol «Pausa de 5 minuts» i una altra cap a un document ratllat en vermell amb el rètol «Memòria cau caducada»; a sota, en vermell, «Es paga de nou».</media:description></media:content>
-  </item>
-  <item>
-    <title>Un membre del grup va afegir a la indicació del motor 3D la narrativa de les escenes i un botó…</title>
-    <link>https://diarioiaeducativa.github.io/ca/2026-12-02/breve-3.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-02/breve-3.html</guid>
-    <pubDate>Thu, 03 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Breus</category>
-    <description>Un membre del grup va afegir a la indicació del motor 3D la narrativa de les escenes i un botó d&#x27;auditoria, i va obtenir, amb vídeo, un bessó digital: una simulació d&#x27;un equip real. El botó comprova pas a pas que la simulació es comporta com aquest equip.</description>
-  </item>
-  <item>
-    <title>El Generador de Mitjos Grups ja té versió multilingüe a la mateixa adreça.</title>
-    <link>https://diarioiaeducativa.github.io/ca/2026-12-02/breve-4.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-02/breve-4.html</guid>
-    <pubDate>Thu, 03 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Breus</category>
-    <description>El Generador de Mitjos Grups ja té versió multilingüe a la mateixa adreça. El seu autor, David Cordones, demana que l&#x27;avisin d&#x27;errors.</description>
   </item>
 </channel>
 </rss>

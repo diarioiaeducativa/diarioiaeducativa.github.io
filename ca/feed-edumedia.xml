@@ -9,6 +9,24 @@
   <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Diari d&#x27;IA Educativa · EduMedia-IAG</title><link>https://diarioiaeducativa.github.io/ca/</link></image>
   <item>
+    <title>Raül Torres publica Ninth Wave, un videojoc fet amb IA i gratuït al navegador</title>
+    <link>https://diarioiaeducativa.github.io/ca/2026-12-24/ninth-wave-videojuego.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-24/ninth-wave-videojuego.html</guid>
+    <pubDate>Fri, 25 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Multimèdia</category>
+    <description>El joc explica la història d&#x27;una surfista en una ciutat on no es fa de dia. El seu autor diu que amb IA es van fer la programació, els models 3D i la música, i que ell hi va posar la idea i les decisions.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-12-24-ninth-wave-videojuego.svg" medium="image" type="image/svg+xml"><media:description>Esquema de tres passos: una bafarada de diàleg amb el rètol «Idea de la persona», una terminal amb el rètol «La IA programa» i un comandament de videojoc amb el rètol «Joc al navegador».</media:description></media:content>
+  </item>
+  <item>
+    <title>Suno Studio 2.1 permet compondre música sobre vídeo i afinar veus en dos plans de pagament</title>
+    <link>https://diarioiaeducativa.github.io/ca/2026-12-24/suno-studio-2-1.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-24/suno-studio-2-1.html</guid>
+    <pubDate>Fri, 25 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Multimèdia</category>
+    <description>Suno, un servei que crea cançons amb IA, va afegir el 21 de desembre al seu editor Studio pistes de vídeo i un afinador de veu. També va incorporar accions que s&#x27;executen amb un clic.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-12-24-suno-studio-2-1.svg" medium="image" type="image/svg+xml"><media:description>Esquema de tres passos: una càmera de vídeo amb el rètol «Pistes de vídeo», un micròfon amb el rètol «Afinador de veu» i un cadenat en vermell amb el rètol «Només plans de pagament».</media:description></media:content>
+  </item>
+  <item>
     <title>Google Flow dona 50 crèdits al dia sense pagar per crear vídeo amb IA a majors de 18 anys</title>
     <link>https://diarioiaeducativa.github.io/ca/2026-12-23/flow-creditos-diarios.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-23/flow-creditos-diarios.html</guid>
@@ -432,24 +450,6 @@
     <category>Multimèdia</category>
     <description>El festival britànic ho va anunciar el 13 de novembre juntament amb els premis d&#x27;enguany. El seu director ho presenta com una manera de donar suport als artistes de l&#x27;animació.</description>
     <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-11-20-manchester-festival-sin-ia.svg" medium="image" type="image/svg+xml"><media:description>Una claqueta de cinema, «Pel·lícula amb IA», amb una fletxa rotulada «A partir del 2027» tallada per una barra vermella que no arriba a l&#x27;edifici amb columnes, «Festival».</media:description></media:content>
-  </item>
-  <item>
-    <title>Genie 4 arriba a Project Genie: móns interactius que es modifiquen mentre s&#x27;exploren</title>
-    <link>https://diarioiaeducativa.github.io/ca/2026-11-19/genie-4-project-genie.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-11-19/genie-4-project-genie.html</guid>
-    <pubDate>Fri, 20 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Multimèdia</category>
-    <description>L&#x27;accés comença per Google AI Ultra, i els subscriptors d&#x27;AI Pro es poden apuntar a una llista d&#x27;espera.</description>
-    <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-11-19-genie-4-project-genie.svg" medium="image" type="image/svg+xml"><media:description>Dos paisatges emmarcats, rotulats «Món» i «Modificat»: el primer, amb muntanyes i un sol; el segon, les mateixes muntanyes amb un núvol i pluja. Entre tots dos, una fletxa rotulada «Nova ordre» amb un globus de diàleg a sota.</media:description></media:content>
-  </item>
-  <item>
-    <title>Suno llança Visuals per crear vídeos amb lletra i portades a partir de les seves cançons</title>
-    <link>https://diarioiaeducativa.github.io/ca/2026-11-18/suno-visuals.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-11-18/suno-visuals.html</guid>
-    <pubDate>Thu, 19 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Multimèdia</category>
-    <description>La funció genera clips de fins a 15 segons i es paga amb crèdits a part dels de les cançons.</description>
-    <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-11-18-suno-visuals.svg" medium="image" type="image/svg+xml"><media:description>Esquema: una nota musical amb tres fletxes cap a tres targetes: una claqueta de vídeo, una imatge i una càmera. Rètols: Cançó, Vídeo amb lletra, Portada, Clip de 15 s, Crèdits a part.</media:description></media:content>
   </item>
 </channel>
 </rss>

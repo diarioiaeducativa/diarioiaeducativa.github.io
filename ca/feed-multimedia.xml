@@ -9,6 +9,24 @@
   <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Diari d&#x27;IA Educativa · Multimèdia</title><link>https://diarioiaeducativa.github.io/ca/</link></image>
   <item>
+    <title>Raül Torres publica Ninth Wave, un videojoc fet amb IA i gratuït al navegador</title>
+    <link>https://diarioiaeducativa.github.io/ca/2026-12-24/ninth-wave-videojuego.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-24/ninth-wave-videojuego.html</guid>
+    <pubDate>Fri, 25 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Multimèdia</category>
+    <description>El joc explica la història d&#x27;una surfista en una ciutat on no es fa de dia. El seu autor diu que amb IA es van fer la programació, els models 3D i la música, i que ell hi va posar la idea i les decisions.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-12-24-ninth-wave-videojuego.svg" medium="image" type="image/svg+xml"><media:description>Esquema de tres passos: una bafarada de diàleg amb el rètol «Idea de la persona», una terminal amb el rètol «La IA programa» i un comandament de videojoc amb el rètol «Joc al navegador».</media:description></media:content>
+  </item>
+  <item>
+    <title>Suno Studio 2.1 permet compondre música sobre vídeo i afinar veus en dos plans de pagament</title>
+    <link>https://diarioiaeducativa.github.io/ca/2026-12-24/suno-studio-2-1.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-24/suno-studio-2-1.html</guid>
+    <pubDate>Fri, 25 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Multimèdia</category>
+    <description>Suno, un servei que crea cançons amb IA, va afegir el 21 de desembre al seu editor Studio pistes de vídeo i un afinador de veu. També va incorporar accions que s&#x27;executen amb un clic.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-12-24-suno-studio-2-1.svg" medium="image" type="image/svg+xml"><media:description>Esquema de tres passos: una càmera de vídeo amb el rètol «Pistes de vídeo», un micròfon amb el rètol «Afinador de veu» i un cadenat en vermell amb el rètol «Només plans de pagament».</media:description></media:content>
+  </item>
+  <item>
     <title>Google Flow dona 50 crèdits al dia sense pagar per crear vídeo amb IA a majors de 18 anys</title>
     <link>https://diarioiaeducativa.github.io/ca/2026-12-23/flow-creditos-diarios.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-23/flow-creditos-diarios.html</guid>
@@ -439,24 +457,6 @@
     <category>Multimèdia</category>
     <description>La nova versió del model de vídeo de Google amplia la durada dels clips i permet refinar-los en diversos torns. A EduMedia-IAG es va compartir l&#x27;anunci.</description>
     <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-11-05-gemini-omni-1-2-flash.svg" medium="image" type="image/svg+xml"><media:description>Dues barres comparen la durada: «Omni 1.1: 10 s» i, més llarga, «Omni 1.2: 15 s». A sota, tres càmeres de vídeo unides per fletxes amb el rètol «Torn a torn» mostren el clip refinat pas a pas, i una etiqueta amb el rètol «SynthID» marca la sortida.</media:description></media:content>
-  </item>
-  <item>
-    <title>Una eina converteix el mòbil i les ulleres de realitat virtual en una càmera virtual per a Blender</title>
-    <link>https://diarioiaeducativa.github.io/ca/2026-11-04/camara-virtual-blender.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-11-04/camara-virtual-blender.html</guid>
-    <pubDate>Thu, 05 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Multimèdia</category>
-    <description>Raül Torres descriu com ha fet, amb l&#x27;ajuda de Claude, un sistema que grava moviments de càmera reals a Blender per guiar després un generador de vídeo amb IA.</description>
-    <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-11-04-camara-virtual-blender.svg" medium="image" type="image/svg+xml"><media:description>Esquema en tres passos d&#x27;esquerra a dreta: un mòbil amb un punt vermell i el rètol REC, sota el rètol «Mòbil o ulleres»; una fletxa cap a un cub 3D amb una càmera al final d&#x27;una trajectòria de punts, sota el rètol «Escena a Blender»; i una altra fletxa cap a un fotograma de vídeo amb un paisatge, sota el rètol «Vídeo amb IA».</media:description></media:content>
-  </item>
-  <item>
-    <title>Un docent recomana crear infografies en HTML i SVG abans que com a imatges generades</title>
-    <link>https://diarioiaeducativa.github.io/ca/2026-11-02/infografias-svg-html.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-11-02/infografias-svg-html.html</guid>
-    <pubDate>Tue, 03 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Multimèdia</category>
-    <description>Un membre de Vibe Coding Educativo defensa que, per il·lustrar conceptes, convé que la IA generi formes SVG i icones en una pàgina HTML i que les imatges generades quedin per a quan siguin pedagògicament necessàries.</description>
-    <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-11-02-infografias-svg-html.svg" medium="image" type="image/svg+xml"><media:description>Esquema en què una «Idea» es bifurca en dos camins: un acaba en un bloc opac ratllat, la «Imatge generada», i l&#x27;altre en una infografia de formes i icones, «HTML i SVG», de la qual surten dos avantatges: «Lector de pantalla» i «Clar i fosc».</media:description></media:content>
   </item>
 </channel>
 </rss>

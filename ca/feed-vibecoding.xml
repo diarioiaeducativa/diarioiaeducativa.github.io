@@ -9,6 +9,24 @@
   <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Diari d&#x27;IA Educativa · Vibe coding</title><link>https://diarioiaeducativa.github.io/ca/</link></image>
   <item>
+    <title>Una aplicació en català permet practicar la simetria pintant la meitat d&#x27;una làmina</title>
+    <link>https://diarioiaeducativa.github.io/ca/2026-12-24/simetries-generador.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-24/simetries-generador.html</guid>
+    <pubDate>Fri, 25 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>Josep Painous comparteix a Vibe Coding Educativo una aplicació que genera làmines de simetria per a l&#x27;alumnat. Diu que l&#x27;ha feta amb l&#x27;ajuda de DeepSeek, un assistent d&#x27;IA xinès.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-12-24-simetries-generador.svg" medium="image" type="image/svg+xml"><media:description>Una quadrícula tallada per un eix vertical blau: a l&#x27;esquerra, triangles pintats amb el rètol «Model»; a la dreta, gairebé buida i amb un sol triangle reflectit, amb el rètol «Pinta el reflex».</media:description></media:content>
+  </item>
+  <item>
+    <title>Replit importa projectes i xats de Claude Code i Codex; els xats es pugen a Replit</title>
+    <link>https://diarioiaeducativa.github.io/ca/2026-12-24/replit-importar-claude-code.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-24/replit-importar-claude-code.html</guid>
+    <pubDate>Fri, 25 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>L&#x27;aplicació d&#x27;escriptori de Replit porta fins a 50 xats recents de cada eina. L&#x27;empresa avisa que poden contenir dades sensibles.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-12-24-replit-importar-claude-code.svg" medium="image" type="image/svg+xml"><media:description>Esquema de tres passos: una bafarada de diàleg amb el rètol «Xats de Claude Code», un núvol amb fletxa cap amunt amb el rètol «Es pugen a Replit» i un triangle d&#x27;avís en vermell amb el rètol «Dades sensibles».</media:description></media:content>
+  </item>
+  <item>
     <title>Unes 10.000 skills falses per a assistents de programació roben dades a Windows</title>
     <link>https://diarioiaeducativa.github.io/ca/2026-12-23/skills-falsas-jfrog.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-23/skills-falsas-jfrog.html</guid>
@@ -438,24 +456,6 @@
     <category>Vibe coding</category>
     <description>La versió 4.0 de la guia de Juan José de Haro explica que l&#x27;excepció educativa dels drets d&#x27;autor no empara el que es publica en una web oberta.</description>
     <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-11-25-vibe-responsable-4.svg" medium="image" type="image/svg+xml"><media:description>Dues prestatgeries amb imatges. A l&#x27;esquerra, una prestatgeria tancada amb un cadenat i el rètol «Aula tancada». A la dreta, una prestatgeria oberta amb una insígnia de verificació i el rètol «Llicència coneguda». Entre totes dues, una fletxa amb el rètol «Oberta».</media:description></media:content>
-  </item>
-  <item>
-    <title>Transcriure àudio i vídeo i crear subtítols sense que l&#x27;arxiu surti de l&#x27;ordinador</title>
-    <link>https://diarioiaeducativa.github.io/ca/2026-11-25/transcribe-herramienta-local-de-transcri.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-11-25/transcribe-herramienta-local-de-transcri.html</guid>
-    <pubDate>Thu, 26 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>Transcribe converteix gravacions en text i en subtítols amb el model Whisper, dins del navegador i sense enviar res a tercers. L&#x27;ha creat Juan José de Haro.</description>
-    <media:content url="https://diarioiaeducativa.github.io/capturas/2026-11-25-transcribe-herramienta-local-de-transcri.jpg" medium="image" type="image/png"><media:description>Pàgina de Transcribe amb els botons per seleccionar àudio o vídeo i importar SRT o VTT, el selector de model Whisper, l&#x27;estat de la transcripció i el quadre del text extret.</media:description></media:content>
-  </item>
-  <item>
-    <title>Mis Gastos anota despeses per categories i les mostra en gràfiques; s&#x27;usa a història</title>
-    <link>https://diarioiaeducativa.github.io/ca/2026-11-24/gestor-personal-de-gastos-mensuales.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-11-24/gestor-personal-de-gastos-mensuales.html</guid>
-    <pubDate>Wed, 25 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>Luis Villanueva Aizcorbe va crear «Mis Gastos», una aplicació web en castellà per anotar despeses per categories i veure&#x27;n els totals diaris, mensuals i anuals. Segons el seu autor, la fa servir a les classes d&#x27;història.</description>
-    <media:content url="https://diarioiaeducativa.github.io/capturas/2026-11-24-gestor-personal-de-gastos-mensuales.jpg" medium="image" type="image/png"><media:description>Aplicació «Mis Gastos»: capçalera blava i verda amb el lema «Controla tu dinero y vivirás mejor», quatre totals a zero euros i el formulari amb data, categoria, quantitat i descripció.</media:description></media:content>
   </item>
 </channel>
 </rss>
