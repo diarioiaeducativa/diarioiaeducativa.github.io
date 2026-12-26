@@ -9,6 +9,23 @@
   <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Educational AI Daily · ChatGPT-IA-edu</title><link>https://diarioiaeducativa.github.io/en/</link></image>
   <item>
+    <title>An LSE review gathers the evidence on how AI affects children&#x27;s rights and points to where protection falls short</title>
+    <link>https://diarioiaeducativa.github.io/en/2026-12-25/lse-ia-derechos-infancia.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-25/lse-ia-derechos-infancia.html</guid>
+    <pubDate>Sat, 26 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Library</category>
+    <description>The 2026 report from the Digital Futures for Children centre organises international research around eleven themes and concludes that governance arrives too late and that children barely take part.</description>
+    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-12-25-lse-ia-derechos-infancia.svg" medium="image" type="image/svg+xml"><media:description>Three boxes along the top, labelled “Harms” (a red cross), “Good practice” (a blue tick) and “Gaps” (an open circle with breaks in it). Below, a hospital and a court with an arrow towards the figure of a child, and another arrow labelled “Before deploying” leading to a checklist labelled “Impact assessment”.</media:description></media:content>
+  </item>
+  <item>
+    <title>The podcast IA y Educación has published its December discussion (episode 191).</title>
+    <link>https://diarioiaeducativa.github.io/en/2026-12-25/breve-2.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-25/breve-2.html</guid>
+    <pubDate>Sat, 26 Dec 2026 06:00:00 +0000</pubDate>
+    <category>In brief</category>
+    <description>The podcast IA y Educación has published its December discussion (episode 191). In it, Raül Torres explains how this paper is made and discusses with two other guests vibe coding (programming with the help of AI), teacher training and whether it is necessary to learn to programme.</description>
+  </item>
+  <item>
     <title>METR assesses Anthropic’s internal models and cannot conclude whether they could sabotage</title>
     <link>https://diarioiaeducativa.github.io/en/2026-12-24/metr-evaluacion-anthropic.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-24/metr-evaluacion-anthropic.html</guid>
@@ -420,22 +437,6 @@
     <category>A year ago</category>
     <description>In December 2025, ChatGPT’s new image generator was faster, but was seen as lagging behind Google on slides and charts. Since April 2026, OpenAI has announced improvements in diagrams, infographics and text.</description>
     <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-12-15-gpt-image-1-5-images-2-6-infografias.svg" medium="image" type="image/svg+xml"><media:description>Diptych. On the left, labelled “Dec. 2025”, an infographic with two boxes joined by an arrow and a block of text whose lines come out crooked, with the label “Crooked text”. On the right, labelled “Today”, the same infographic with straight, clean lines, in blue, with the label “Sharp text”.</media:description></media:content>
-  </item>
-  <item>
-    <title>A full document from the Chicago Booth study on AI for teachers, which the paper has already reported,…</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-12-15/breve-1.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-15/breve-1.html</guid>
-    <pubDate>Wed, 16 Dec 2026 06:00:00 +0000</pubDate>
-    <category>In brief</category>
-    <description>A full document from the Chicago Booth study on AI for teachers, which the paper has already reported, gives new figures. The study covers more than 350 districts in 36 states, and two years on, test scores rise by an average of about 0.07 standard deviations (a measure of how far a score is from the average), with a bigger effect in middle school than in primary. According to KQED, the districts that bought the tool were wealthier and offered more training, and the effect of the tool cannot be separated from that of these differences.</description>
-  </item>
-  <item>
-    <title>According to the AFP news agency, writers are being accused online of using AI because of what Pangram, an…</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-12-15/breve-2.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-15/breve-2.html</guid>
-    <pubDate>Wed, 16 Dec 2026 06:00:00 +0000</pubDate>
-    <category>In brief</category>
-    <description>According to the AFP news agency, writers are being accused online of using AI because of what Pangram, an AI text detector, indicates. In one of the cases, the jury of the Caine Prize concluded that the winning story, accused of being made with AI, was written by a person. Pangram’s co-founder asks that the detector not be treated as infallible. Researchers advise using these detectors only as a first sign, as the paper has already reported in a detector percentage is not proof that the student has copied.</description>
   </item>
 </channel>
 </rss>

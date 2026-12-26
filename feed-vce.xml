@@ -9,6 +9,41 @@
   <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Diario de IA Educativa · Vibe Coding Educativo</title><link>https://diarioiaeducativa.github.io/</link></image>
   <item>
+    <title>Juan José de Haro abrió en su web un salón de actos con vídeos de biología hechos con IA</title>
+    <link>https://diarioiaeducativa.github.io/2026-12-25/salon-actos-biologia.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-25/salon-actos-biologia.html</guid>
+    <pubDate>Sat, 26 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Multimedia</category>
+    <description>La web Escuela Bilateria ofrece diez vídeos de biología para ver sin salir de ella. Su autor explicó en el grupo de Vibe Coding Educativo cómo los produce con varios programas de IA que se revisan entre sí.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-12-25-salon-actos-biologia.svg" medium="image" type="image/svg+xml"><media:description>Esquema de tres pasos unidos por flechas: un documento con el rótulo «Guion», una onda de sonido con «Voz» y una pizarra con «Dibujo». Una flecha azul vuelve del último paso al primero con el rótulo «Otros modelos revisan».</media:description></media:content>
+  </item>
+  <item>
+    <title>Un taller en línea guía al alumnado de Bachillerato en el análisis de la oración compuesta</title>
+    <link>https://diarioiaeducativa.github.io/2026-12-25/taller-oracion-compuesta.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-25/taller-oracion-compuesta.html</guid>
+    <pubDate>Sat, 26 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>Joaquín Mesa ha creado, con ayuda de IA, una aplicación que funciona en el navegador y acompaña el análisis sintáctico paso a paso. Trae 83 oraciones ya analizadas.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-12-25-taller-oracion-compuesta.svg" medium="image" type="image/svg+xml"><media:description>Una oración dibujada como una fila de palabras. Un corchete negro agrupa la primera parte con el rótulo «Principal», otro azul agrupa el final con «Subordinada», y una flecha roja señala la palabra que las une, con el rótulo «Nexo».</media:description></media:content>
+  </item>
+  <item>
+    <title>Una aplicación para practicar la conversión de unidades arrastrando factores de conversión</title>
+    <link>https://diarioiaeducativa.github.io/2026-12-25/factores-de-conversion.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-25/factores-de-conversion.html</guid>
+    <pubDate>Sat, 26 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>«Factores de Conversión», de Montserrat Cubias, propone al alumnado de Secundaria montar la conversión con factores y escribir el resultado. Está en catalán y en castellano.</description>
+    <media:content url="https://diarioiaeducativa.github.io/capturas/2026-12-25-factores-de-conversion.jpg" medium="image" type="image/png"><media:description>Aplicación con el título «Factores de Conversión», selectores CAT y ESP, cuatro niveles, contadores a cero, instrucciones y el ejercicio «Convierte 180 min → ? h» con una zona para arrastrar los factores.</media:description></media:content>
+  </item>
+  <item>
+    <title>En Vibe Coding Educativo se preguntó cómo pasar a otro ordenador los chats que la aplicación de ChatGPT…</title>
+    <link>https://diarioiaeducativa.github.io/2026-12-25/breve-1.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-25/breve-1.html</guid>
+    <pubDate>Sat, 26 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Breves</category>
+    <description>En Vibe Coding Educativo se preguntó cómo pasar a otro ordenador los chats que la aplicación de ChatGPT guarda en el equipo. Se propuso una herramienta gratuita de la comunidad, no oficial y sin probar, o pedir a una IA que prepare una carpeta con ellos; sobre un asunto parecido, Replit importa chats de Claude Code y Codex.</description>
+  </item>
+  <item>
     <title>Una aplicación en catalán permite practicar la simetría pintando la mitad de una lámina</title>
     <link>https://diarioiaeducativa.github.io/2026-12-24/simetries-generador.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-24/simetries-generador.html</guid>
@@ -411,42 +446,6 @@
     <category>Debates</category>
     <description>Un vídeo sobre una máquina china que corrige deberes escritos a mano abre la discusión. Una de las posturas sostiene que la IA puede corregir respuestas cerradas, pero que, si pone la nota a respuestas abiertas, hacen falta autorización y revisión.</description>
     <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-12-04-ia-corregir-examenes.svg" medium="image" type="image/svg+xml"><media:description>Esquema en dos filas. Arriba, una hoja de test con la etiqueta «Respuesta cerrada» lleva con una flecha a una insignia de verificación con la etiqueta «Automática». Abajo, una hoja escrita con la etiqueta «Respuesta abierta» pasa por una lupa con la etiqueta «Alto riesgo» y llega a una persona con la etiqueta «Revisión humana».</media:description></media:content>
-  </item>
-  <item>
-    <title>CodiAula genera actividades de robótica y programación con su rúbrica y adaptaciones</title>
-    <link>https://diarioiaeducativa.github.io/2026-12-04/codiaula-robotica.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-04/codiaula-robotica.html</guid>
-    <pubDate>Sat, 05 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>La web, en catalán, está pensada para Primaria y las prepara a partir de unos pocos datos que elige cada docente.</description>
-    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-12-04-codiaula-robotica.svg" medium="image" type="image/svg+xml"><media:description>Una persona con la etiqueta «Docente elige» envía sus datos a unas chispas con la etiqueta «CodiAula», de las que salen tres resultados: un documento con la etiqueta «Actividad», una hoja de evaluación con la etiqueta «Rúbrica» y un grupo de personas con la etiqueta «Adaptación DUA».</media:description></media:content>
-  </item>
-  <item>
-    <title>Firebase chocaba con las cuentas educativas; Firebase Studio cierra en marzo de 2027</title>
-    <link>https://diarioiaeducativa.github.io/2026-12-04/firebase-studio-cuentas-educativas.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-04/firebase-studio-cuentas-educativas.html</guid>
-    <pubDate>Sat, 05 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Hace un año</category>
-    <description>En diciembre de 2025, usar Firebase con una cuenta educativa chocaba con los permisos de Google Cloud. Un año después, Firebase Studio, el entorno de Google para crear aplicaciones con IA, no admite proyectos nuevos y cerrará en marzo de 2027.</description>
-    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-12-04-firebase-studio-cuentas-educativas.svg" medium="image" type="image/svg+xml"><media:description>Díptico partido por una línea vertical. Izquierda, «Dic. 2025»: una ventana de aplicación con una flecha hacia un candado y el rótulo «Sin acceso». Derecha, «Hoy»: la misma ventana con una flecha hacia un calendario tachado y el rótulo «Cierra en 2027».</media:description></media:content>
-  </item>
-  <item>
-    <title>Un gestor de proyectos y tareas guarda los datos en archivos del propio dispositivo</title>
-    <link>https://diarioiaeducativa.github.io/2026-12-03/gestor-de-proyectos.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-03/gestor-de-proyectos.html</guid>
-    <pubDate>Fri, 04 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>«Gestor de Proyectos», creado por Pablo G. Guízar con ayuda de Gemini, reúne proyectos, tareas y notas en una web que se abre en el navegador y está disponible en cinco lenguas.</description>
-    <media:content url="https://diarioiaeducativa.github.io/capturas/2026-12-03-gestor-de-proyectos.jpg" medium="image" type="image/png"><media:description>Pantalla de inicio del gestor: campo para añadir un proyecto, buscador con filtros y panel de próximas tareas a siete días.</media:description></media:content>
-  </item>
-  <item>
-    <title>Un análisis atribuye a las pausas el 23 % del gasto en Claude al programar con agentes</title>
-    <link>https://diarioiaeducativa.github.io/2026-12-02/cache-claude-coste-agentes.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-02/cache-claude-coste-agentes.html</guid>
-    <pubDate>Thu, 03 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>Requesty, una empresa que vende acceso a modelos de IA, midió 30 días de uso real: Claude guarda lo ya leído solo 5 minutos y, si la pausa es más larga, hay que volver a pagarlo.</description>
-    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-12-02-cache-claude-coste-agentes.svg" medium="image" type="image/svg+xml"><media:description>Dibujo de un documento rotulado «Contexto guardado», una flecha hacia un cronómetro rotulado «Pausa de 5 minutos» y otra hacia un documento tachado en rojo rotulado «Caché caducada»; debajo, en rojo, «Se paga de nuevo».</media:description></media:content>
   </item>
 </channel>
 </rss>

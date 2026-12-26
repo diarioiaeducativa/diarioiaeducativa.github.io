@@ -9,6 +9,24 @@
   <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Diario de IA Educativa · EduMedia-IAG</title><link>https://diarioiaeducativa.github.io/gl/</link></image>
   <item>
+    <title>Mistral lanza Voxtral 3.1, modelos para transcribir audio e crear voces, en proba pública</title>
+    <link>https://diarioiaeducativa.github.io/gl/2026-12-25/voxtral-3-1.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/gl/2026-12-25/voxtral-3-1.html</guid>
+    <pubDate>Sat, 26 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Multimedia</category>
+    <description>A empresa francesa ofrece catro modelos de audio con prezos publicados. A transcrición recoñece 54 idiomas e a voz sintética, 39.</description>
+    <media:content url="https://diarioiaeducativa.github.io/gl/ilustraciones/2026-12-25-voxtral-3-1.svg" medium="image" type="image/svg+xml"><media:description>Un micrófono co rótulo «Voz» e un documento con «Texto», unidos por unha frecha dobre; o texto leva outra frecha cara a un altofalante con «Voz sintética». Arriba, en vermello, «Proba pública».</media:description></media:content>
+  </item>
+  <item>
+    <title>Design Arena era unha web gratuíta para probar; hoxe vende os seus votos a un laboratorio de IA</title>
+    <link>https://diarioiaeducativa.github.io/gl/2026-12-25/design-arena-comparar-modelos-votos.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/gl/2026-12-25/design-arena-comparar-modelos-votos.html</guid>
+    <pubDate>Sat, 26 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Hai un ano</category>
+    <description>En decembro de 2025 compartíase unha web gratuíta que enfrontaba dous modelos de IA para votar cal deseñaba mellor. Un ano despois, segundo a súa empresa, úsana 5,3 millóns de persoas, xa traballa para un laboratorio de IA e compara tamén diapositivas, follas de cálculo e voces.</description>
+    <media:content url="https://diarioiaeducativa.github.io/gl/ilustraciones/2026-12-25-design-arena-comparar-modelos-votos.svg" medium="image" type="image/svg+xml"><media:description>Díptico. Á esquerda, «Dec. 2025»: dous modelos enfrontados, unha urna para votar e o rótulo «Gratis». Á dereita, «Hoxe»: o mesmo duelo e a mesma urna, cunha presentación, «Diapositivas», e un micrófono, «Voz», en azul.</media:description></media:content>
+  </item>
+  <item>
     <title>Raül Torres publica Ninth Wave, un videoxogo feito con IA e gratuíto no navegador</title>
     <link>https://diarioiaeducativa.github.io/gl/2026-12-24/ninth-wave-videojuego.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/gl/2026-12-24/ninth-wave-videojuego.html</guid>
@@ -432,24 +450,6 @@
     <category>Multimedia</category>
     <description>O festival británico anunciouno o 13 de novembro xunto cos seus premios deste ano. O seu director preséntao como unha forma de apoiar os artistas da animación.</description>
     <media:content url="https://diarioiaeducativa.github.io/gl/ilustraciones/2026-11-20-manchester-festival-sin-ia.svg" medium="image" type="image/svg+xml"><media:description>Unha claqueta de cine, «Película con IA», cunha frecha rotulada «Desde 2027» cortada por unha barra vermella que non chega ao edificio con columnas, «Festival».</media:description></media:content>
-  </item>
-  <item>
-    <title>Genie 4 chega a Project Genie: mundos interactivos que se modifican mentres se exploran</title>
-    <link>https://diarioiaeducativa.github.io/gl/2026-11-19/genie-4-project-genie.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/gl/2026-11-19/genie-4-project-genie.html</guid>
-    <pubDate>Fri, 20 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Multimedia</category>
-    <description>O acceso comeza por Google AI Ultra, e as persoas subscritas a AI Pro poden apuntarse a unha lista de espera.</description>
-    <media:content url="https://diarioiaeducativa.github.io/gl/ilustraciones/2026-11-19-genie-4-project-genie.svg" medium="image" type="image/svg+xml"><media:description>Dúas paisaxes enmarcadas, rotuladas «Mundo» e «Modificado»: a primeira, con montañas e un sol; a segunda, as mesmas montañas cunha nube e chuvia. Entre ambas, unha frecha rotulada «Nova orde» cun globo de diálogo debaixo.</media:description></media:content>
-  </item>
-  <item>
-    <title>Suno lanza Visuals para crear vídeos con letra e portadas a partir das súas cancións</title>
-    <link>https://diarioiaeducativa.github.io/gl/2026-11-18/suno-visuals.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/gl/2026-11-18/suno-visuals.html</guid>
-    <pubDate>Thu, 19 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Multimedia</category>
-    <description>A función xera clips de ata 15 segundos e págase con créditos á parte dos das cancións.</description>
-    <media:content url="https://diarioiaeducativa.github.io/gl/ilustraciones/2026-11-18-suno-visuals.svg" medium="image" type="image/svg+xml"><media:description>Esquema: unha nota musical con tres frechas cara a tres tarxetas: unha claqueta de vídeo, unha imaxe e unha cámara. Rótulos: Canción, Vídeo con letra, Portada, Clip de 15 s, Créditos á parte.</media:description></media:content>
   </item>
 </channel>
 </rss>

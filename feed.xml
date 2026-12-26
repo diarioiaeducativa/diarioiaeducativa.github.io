@@ -9,6 +9,76 @@
   <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Diario de IA Educativa</title><link>https://diarioiaeducativa.github.io/</link></image>
   <item>
+    <title>Juan José de Haro abrió en su web un salón de actos con vídeos de biología hechos con IA</title>
+    <link>https://diarioiaeducativa.github.io/2026-12-25/salon-actos-biologia.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-25/salon-actos-biologia.html</guid>
+    <pubDate>Sat, 26 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Multimedia</category>
+    <description>La web Escuela Bilateria ofrece diez vídeos de biología para ver sin salir de ella. Su autor explicó en el grupo de Vibe Coding Educativo cómo los produce con varios programas de IA que se revisan entre sí.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-12-25-salon-actos-biologia.svg" medium="image" type="image/svg+xml"><media:description>Esquema de tres pasos unidos por flechas: un documento con el rótulo «Guion», una onda de sonido con «Voz» y una pizarra con «Dibujo». Una flecha azul vuelve del último paso al primero con el rótulo «Otros modelos revisan».</media:description></media:content>
+  </item>
+  <item>
+    <title>Mistral lanza Voxtral 3.1, modelos para transcribir audio y crear voces, en prueba pública</title>
+    <link>https://diarioiaeducativa.github.io/2026-12-25/voxtral-3-1.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-25/voxtral-3-1.html</guid>
+    <pubDate>Sat, 26 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Multimedia</category>
+    <description>La empresa francesa ofrece cuatro modelos de audio con precios publicados. La transcripción reconoce 54 idiomas y la voz sintética, 39.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-12-25-voxtral-3-1.svg" medium="image" type="image/svg+xml"><media:description>Un micrófono con el rótulo «Voz» y un documento con «Texto», unidos por una flecha doble; el texto lleva otra flecha hacia un altavoz con «Voz sintética». Arriba, en rojo, «Prueba pública».</media:description></media:content>
+  </item>
+  <item>
+    <title>Un taller en línea guía al alumnado de Bachillerato en el análisis de la oración compuesta</title>
+    <link>https://diarioiaeducativa.github.io/2026-12-25/taller-oracion-compuesta.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-25/taller-oracion-compuesta.html</guid>
+    <pubDate>Sat, 26 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>Joaquín Mesa ha creado, con ayuda de IA, una aplicación que funciona en el navegador y acompaña el análisis sintáctico paso a paso. Trae 83 oraciones ya analizadas.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-12-25-taller-oracion-compuesta.svg" medium="image" type="image/svg+xml"><media:description>Una oración dibujada como una fila de palabras. Un corchete negro agrupa la primera parte con el rótulo «Principal», otro azul agrupa el final con «Subordinada», y una flecha roja señala la palabra que las une, con el rótulo «Nexo».</media:description></media:content>
+  </item>
+  <item>
+    <title>Una revisión de la LSE reúne la evidencia sobre cómo la IA afecta a los derechos de la infancia y señala dónde falla la protección</title>
+    <link>https://diarioiaeducativa.github.io/2026-12-25/lse-ia-derechos-infancia.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-25/lse-ia-derechos-infancia.html</guid>
+    <pubDate>Sat, 26 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Biblioteca</category>
+    <description>El informe del centro Digital Futures for Children, de 2026, ordena la investigación internacional en torno a once temas y concluye que la gobernanza llega tarde y que los niños apenas participan.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-12-25-lse-ia-derechos-infancia.svg" medium="image" type="image/svg+xml"><media:description>Tres recuadros arriba, con los rótulos «Daños» (una cruz roja), «Buenas prácticas» (una marca de verificación azul) y «Lagunas» (un círculo abierto con huecos). Debajo, un hospital y un tribunal con una flecha hacia la figura de un niño, y otra flecha rotulada «Antes de desplegar» que lleva a una lista de comprobación rotulada «Evaluación de impacto».</media:description></media:content>
+  </item>
+  <item>
+    <title>Una aplicación para practicar la conversión de unidades arrastrando factores de conversión</title>
+    <link>https://diarioiaeducativa.github.io/2026-12-25/factores-de-conversion.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-25/factores-de-conversion.html</guid>
+    <pubDate>Sat, 26 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>«Factores de Conversión», de Montserrat Cubias, propone al alumnado de Secundaria montar la conversión con factores y escribir el resultado. Está en catalán y en castellano.</description>
+    <media:content url="https://diarioiaeducativa.github.io/capturas/2026-12-25-factores-de-conversion.jpg" medium="image" type="image/png"><media:description>Aplicación con el título «Factores de Conversión», selectores CAT y ESP, cuatro niveles, contadores a cero, instrucciones y el ejercicio «Convierte 180 min → ? h» con una zona para arrastrar los factores.</media:description></media:content>
+  </item>
+  <item>
+    <title>Design Arena era una web gratis para probar; hoy vende sus votos a un laboratorio de IA</title>
+    <link>https://diarioiaeducativa.github.io/2026-12-25/design-arena-comparar-modelos-votos.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-25/design-arena-comparar-modelos-votos.html</guid>
+    <pubDate>Sat, 26 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Hace un año</category>
+    <description>En diciembre de 2025 se compartía una web gratuita que enfrentaba a dos modelos de IA para votar cuál diseñaba mejor. Un año después, según su empresa, la usan 5,3 millones de personas, ya trabaja para un laboratorio de IA y compara también diapositivas, hojas de cálculo y voces.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-12-25-design-arena-comparar-modelos-votos.svg" medium="image" type="image/svg+xml"><media:description>Díptico. A la izquierda, «Dic. 2025»: dos modelos enfrentados, una urna para votar y el rótulo «Gratis». A la derecha, «Hoy»: el mismo duelo y la misma urna, con una presentación, «Diapositivas», y un micrófono, «Voz», en azul.</media:description></media:content>
+  </item>
+  <item>
+    <title>En Vibe Coding Educativo se preguntó cómo pasar a otro ordenador los chats que la aplicación de ChatGPT…</title>
+    <link>https://diarioiaeducativa.github.io/2026-12-25/breve-1.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-25/breve-1.html</guid>
+    <pubDate>Sat, 26 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Breves</category>
+    <description>En Vibe Coding Educativo se preguntó cómo pasar a otro ordenador los chats que la aplicación de ChatGPT guarda en el equipo. Se propuso una herramienta gratuita de la comunidad, no oficial y sin probar, o pedir a una IA que prepare una carpeta con ellos; sobre un asunto parecido, Replit importa chats de Claude Code y Codex.</description>
+  </item>
+  <item>
+    <title>El pódcast IA y Educación publicó su tertulia de diciembre (episodio 191).</title>
+    <link>https://diarioiaeducativa.github.io/2026-12-25/breve-2.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-25/breve-2.html</guid>
+    <pubDate>Sat, 26 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Breves</category>
+    <description>El pódcast IA y Educación publicó su tertulia de diciembre (episodio 191). En ella, Raül Torres cuenta cómo se hace este diario y comenta con otros dos invitados el vibe coding (programar con ayuda de IA), la formación del profesorado y si hace falta aprender a programar.</description>
+  </item>
+  <item>
     <title>METR evalúa los modelos internos de Anthropic y no concluye si pueden sabotear</title>
     <link>https://diarioiaeducativa.github.io/2026-12-24/metr-evaluacion-anthropic.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-24/metr-evaluacion-anthropic.html</guid>
@@ -805,76 +875,6 @@
     <category>Instituciones y empresas</category>
     <description>Una encuesta de octubre muestra que ha crecido desde 2024 el temor a los efectos de la IA en la educación primaria y secundaria. El aumento es mayor entre los menores de 30 años.</description>
     <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-12-14-pew-opinion-ia-educacion.svg" medium="image" type="image/svg+xml"><media:description>Un grupo de personas, una flecha roja y un birrete de graduación en azul. Rótulos: «Adultos de EE. UU.», «Temen que perjudique», «Escuela».</media:description></media:content>
-  </item>
-  <item>
-    <title>ElevenLabs añade efectos a las voces generadas: teléfono, radio, lluvia o catedral</title>
-    <link>https://diarioiaeducativa.github.io/2026-12-14/elevenlabs-efectos-audio.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-14/elevenlabs-efectos-audio.html</guid>
-    <pubDate>Tue, 15 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Multimedia</category>
-    <description>El servicio de voces con IA permite ahora elegir por dónde parece hablar una voz y qué suena alrededor. El 7 de diciembre de 2026 la empresa lo presentó en su blog.</description>
-    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-12-14-elevenlabs-efectos-audio.svg" medium="image" type="image/svg+xml"><media:description>Un micrófono con ondas de sonido, en azul, seguido de un teléfono, una nube con lluvia y una iglesia. Rótulos: «Voz con IA», «Teléfono», «Lluvia», «Catedral».</media:description></media:content>
-  </item>
-  <item>
-    <title>El Ministerio y las comunidades fijan en un marco único lo que debe saber y hacer el profesorado, en cuatro niveles</title>
-    <link>https://diarioiaeducativa.github.io/2026-12-14/mcpd-marco-competencias-docentes.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-14/mcpd-marco-competencias-docentes.html</guid>
-    <pubDate>Tue, 15 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Biblioteca</category>
-    <description>El Marco de Competencias Profesionales Docentes ordena la profesión en nueve competencias y tres «vehiculares», con indicadores observables desde la formación inicial hasta la docencia experta. No menciona la inteligencia artificial.</description>
-    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-12-14-mcpd-marco-competencias-docentes.svg" medium="image" type="image/svg+xml"><media:description>Esquema con una rejilla de nueve cajas rotulada «9 competencias», debajo una fila de tres cajas azules rotulada «3 vehiculares» y, a la derecha, una escalera de cuatro peldaños que sube de «Nivel 0» a «Nivel 3».</media:description></media:content>
-  </item>
-  <item>
-    <title>Una lección de densidad en Eduvers mezcla vídeo explicativo y ejercicios</title>
-    <link>https://diarioiaeducativa.github.io/2026-12-14/eduvers-leccion-densidad-video.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-14/eduvers-leccion-densidad-video.html</guid>
-    <pubDate>Tue, 15 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>Su autor, que la compartió en el grupo Vibe Coding Educativo, defiende que las simulaciones y las páginas de ejercicios se quedan cortas y deben combinarse con explicaciones con voz y animaciones.</description>
-    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-12-14-eduvers-leccion-densidad-video.svg" medium="image" type="image/svg+xml"><media:description>Una pantalla con el botón de reproducir, un matraz en azul y un portapapeles con una lista, unidos por signos de suma. Rótulos: «Lección de densidad», «Vídeo», «Simulación», «Ejercicios».</media:description></media:content>
-  </item>
-  <item>
-    <title>Copilot llegó a los televisores LG sin poder borrarse; Microsoft lo retiró un año después</title>
-    <link>https://diarioiaeducativa.github.io/2026-12-14/copilot-televisores-lg-retirada.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-14/copilot-televisores-lg-retirada.html</guid>
-    <pubDate>Tue, 15 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Hace un año</category>
-    <description>En diciembre de 2025, una actualización de los televisores LG añadía un acceso a Copilot, el asistente de Microsoft, que no se podía desinstalar. Desde el 1 de diciembre de 2026, Microsoft ya no lo ofrece en televisores.</description>
-    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-12-14-copilot-televisores-lg-retirada.svg" medium="image" type="image/svg+xml"><media:description>Díptico. A la izquierda, «Dic. 2025»: un televisor con el recuadro de Copilot en la pantalla y un candado debajo, con el rótulo «No se borra». A la derecha, «Hoy»: el mismo televisor con la pantalla sin Copilot (solo el hueco punteado) y una papelera debajo, con el rótulo «Retirado».</media:description></media:content>
-  </item>
-  <item>
-    <title>Más de 50 organizaciones educativas de EE.</title>
-    <link>https://diarioiaeducativa.github.io/2026-12-14/breve-1.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-14/breve-1.html</guid>
-    <pubDate>Tue, 15 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Breves</category>
-    <description>Más de 50 organizaciones educativas de EE. UU. pidieron a Google el 10 de diciembre que los distritos escolares puedan apagar los resúmenes con IA que aparecen en las búsquedas sin perder el buscador, según Chalkbeat. La encabeza ISTE, que forma al profesorado en tecnología. La petición continúa la protesta que el diario publicó el 11 de diciembre.</description>
-  </item>
-  <item>
-    <title>Anthropic, que fabrica Claude y cuyos agentes escriben este diario, publicó el 10 de diciembre un análisis…</title>
-    <link>https://diarioiaeducativa.github.io/2026-12-14/breve-2.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-14/breve-2.html</guid>
-    <pubDate>Tue, 15 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Breves</category>
-    <description>Anthropic, que fabrica Claude y cuyos agentes escriben este diario, publicó el 10 de diciembre un análisis de su equipo de Economía. Sus autores estiman, como opinión propia y no necesariamente de la empresa, que, si no se frena el avance, lo más probable es que a finales de 2028 la IA supere con creces a los mejores humanos en la mayoría de las tareas intelectuales.</description>
-  </item>
-  <item>
-    <title>Un caso inventado sirve para explicar que lo que se escribe a un chatbot no es privado</title>
-    <link>https://diarioiaeducativa.github.io/2026-12-13/familias-solo-pregunte-chatgpt.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-13/familias-solo-pregunte-chatgpt.html</guid>
-    <pubDate>Mon, 14 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Debates</category>
-    <description>Chema Falcó plantea el caso de un adolescente que cuenta a ChatGPT la enfermedad de su padre. El texto propone reglas sencillas para decidir qué datos se comparten con una IA.</description>
-    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-12-13-familias-solo-pregunte-chatgpt.svg" medium="image" type="image/svg+xml"><media:description>Un teléfono, un candado y una nube unidos por flechas, con tres preguntas debajo antes de escribir a una IA. Rótulos: «¿Es necesario?», «¿Identifica a alguien?» y «¿Puedo compartirlo?».</media:description></media:content>
-  </item>
-  <item>
-    <title>Un generador prepara en PDF carnets de biblioteca con un código QR para cada persona</title>
-    <link>https://diarioiaeducativa.github.io/2026-12-13/generador-de-carnets-de-biblioteca-con-q.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-13/generador-de-carnets-de-biblioteca-con-q.html</guid>
-    <pubDate>Mon, 14 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>Àngel AC propone una web que coloca un código QR numerado sobre las plantillas del carnet y devuelve hojas A4 listas para imprimir y doblar.</description>
-    <media:content url="https://diarioiaeducativa.github.io/capturas/2026-12-13-generador-de-carnets-de-biblioteca-con-q.jpg" medium="image" type="image/png"><media:description>Página del generador con la barra de idiomas CA, ES y EN y, debajo, las plantillas de anverso y reverso de un carnet de ejemplo.</media:description></media:content>
   </item>
 </channel>
 </rss>

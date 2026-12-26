@@ -9,6 +9,24 @@
   <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Educational AI Daily · Multimedia</title><link>https://diarioiaeducativa.github.io/en/</link></image>
   <item>
+    <title>Juan José de Haro opens a “lecture hall” on his website with biology videos made with AI</title>
+    <link>https://diarioiaeducativa.github.io/en/2026-12-25/salon-actos-biologia.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-25/salon-actos-biologia.html</guid>
+    <pubDate>Sat, 26 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Multimedia</category>
+    <description>The Escuela Bilateria website offers ten biology videos that can be watched without leaving it. Its author explained in the Vibe Coding Educativo group how he produces them with several AI programs that check one another’s work.</description>
+    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-12-25-salon-actos-biologia.svg" medium="image" type="image/svg+xml"><media:description>Diagram of three steps joined by arrows: a document labelled “Script”, a sound wave labelled “Voice” and a blackboard labelled “Drawing”. A blue arrow returns from the last step to the first, labelled “Other models check”.</media:description></media:content>
+  </item>
+  <item>
+    <title>Mistral launches Voxtral 3.1, models for transcribing audio and creating voices, in public preview</title>
+    <link>https://diarioiaeducativa.github.io/en/2026-12-25/voxtral-3-1.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-25/voxtral-3-1.html</guid>
+    <pubDate>Sat, 26 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Multimedia</category>
+    <description>The French company offers four audio models with published prices. Transcription recognises 54 languages and synthetic speech, 39.</description>
+    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-12-25-voxtral-3-1.svg" medium="image" type="image/svg+xml"><media:description>A microphone labelled “Voice” and a document labelled “Text”, joined by a double arrow; the text has another arrow towards a loudspeaker labelled “Synthetic voice”. At the top, in red, “Public preview”.</media:description></media:content>
+  </item>
+  <item>
     <title>Raül Torres releases Ninth Wave, an AI-made video game that is free in the browser</title>
     <link>https://diarioiaeducativa.github.io/en/2026-12-24/ninth-wave-videojuego.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-24/ninth-wave-videojuego.html</guid>
@@ -439,24 +457,6 @@
     <category>Multimedia</category>
     <description>Raül Torres shares a preview of “Buzz”, a short film whose shots he directs with a virtual reality headset on sets created in Blender.</description>
     <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-11-08-buzz-cortometraje-vr.svg" medium="image" type="image/svg+xml"><media:description>A diagram in three steps joined by arrows: a 3D set labelled “Set in Blender”, a virtual reality headset labelled “Camera in VR” and a clapperboard labelled “Final with AI”. Below, in a dashed box, what is still to come: “Colour, sound, editing”.</media:description></media:content>
-  </item>
-  <item>
-    <title>Google Flow charges credits per second for Gemini Omni 1.2 Flash videos</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-11-06/omni-1-2-flash-creditos-flow.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-11-06/omni-1-2-flash-creditos-flow.html</guid>
-    <pubDate>Sat, 07 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Multimedia</category>
-    <description>Flow’s official help page sets out the cost of generating and editing clips with the model, which can already be chosen in the app, according to comments in the group.</description>
-    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-11-06-omni-1-2-flash-creditos-flow.svg" medium="image" type="image/svg+xml"><media:description>Chart with two bars: the short one, labelled “360p”, has “1 credit/s” above it and the tall one, labelled “720p”, has “3 credits/s”. On the right, a film clapperboard and, beneath some coins, the label “50 a day”.</media:description></media:content>
-  </item>
-  <item>
-    <title>Google unveils Gemini Omni 1.2 Flash, which generates and edits videos of up to 15 seconds</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-11-05/gemini-omni-1-2-flash.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-11-05/gemini-omni-1-2-flash.html</guid>
-    <pubDate>Fri, 06 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Multimedia</category>
-    <description>The new version of Google’s video model extends clip length and allows clips to be refined over several turns. The announcement was shared in EduMedia-IAG.</description>
-    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-11-05-gemini-omni-1-2-flash.svg" medium="image" type="image/svg+xml"><media:description>Two bars compare duration: “Omni 1.1: 10 s” and, longer, “Omni 1.2: 15 s”. Below, three video cameras joined by arrows labelled “Turn by turn” show the clip being refined step by step, and a tag labelled “SynthID” marks the output.</media:description></media:content>
   </item>
 </channel>
 </rss>

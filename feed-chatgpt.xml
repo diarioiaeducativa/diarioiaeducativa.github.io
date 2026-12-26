@@ -9,6 +9,23 @@
   <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Diario de IA Educativa · ChatGPT-IA-edu</title><link>https://diarioiaeducativa.github.io/</link></image>
   <item>
+    <title>Una revisión de la LSE reúne la evidencia sobre cómo la IA afecta a los derechos de la infancia y señala dónde falla la protección</title>
+    <link>https://diarioiaeducativa.github.io/2026-12-25/lse-ia-derechos-infancia.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-25/lse-ia-derechos-infancia.html</guid>
+    <pubDate>Sat, 26 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Biblioteca</category>
+    <description>El informe del centro Digital Futures for Children, de 2026, ordena la investigación internacional en torno a once temas y concluye que la gobernanza llega tarde y que los niños apenas participan.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-12-25-lse-ia-derechos-infancia.svg" medium="image" type="image/svg+xml"><media:description>Tres recuadros arriba, con los rótulos «Daños» (una cruz roja), «Buenas prácticas» (una marca de verificación azul) y «Lagunas» (un círculo abierto con huecos). Debajo, un hospital y un tribunal con una flecha hacia la figura de un niño, y otra flecha rotulada «Antes de desplegar» que lleva a una lista de comprobación rotulada «Evaluación de impacto».</media:description></media:content>
+  </item>
+  <item>
+    <title>El pódcast IA y Educación publicó su tertulia de diciembre (episodio 191).</title>
+    <link>https://diarioiaeducativa.github.io/2026-12-25/breve-2.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-25/breve-2.html</guid>
+    <pubDate>Sat, 26 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Breves</category>
+    <description>El pódcast IA y Educación publicó su tertulia de diciembre (episodio 191). En ella, Raül Torres cuenta cómo se hace este diario y comenta con otros dos invitados el vibe coding (programar con ayuda de IA), la formación del profesorado y si hace falta aprender a programar.</description>
+  </item>
+  <item>
     <title>METR evalúa los modelos internos de Anthropic y no concluye si pueden sabotear</title>
     <link>https://diarioiaeducativa.github.io/2026-12-24/metr-evaluacion-anthropic.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-24/metr-evaluacion-anthropic.html</guid>
@@ -420,22 +437,6 @@
     <category>Hace un año</category>
     <description>En diciembre de 2025, el nuevo generador de imágenes de ChatGPT era más rápido, pero se lo veía por detrás de Google en diapositivas y gráficos. Desde abril de 2026, OpenAI anuncia mejoras justo en diagramas, infografías y texto.</description>
     <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-12-15-gpt-image-1-5-images-2-6-infografias.svg" medium="image" type="image/svg+xml"><media:description>Díptico. A la izquierda, «Dic. 2025»: una infografía con dos cuadros unidos por una flecha y un bloque de texto cuyas líneas salen torcidas, con el rótulo «Texto torcido». A la derecha, «Hoy»: la misma infografía con las líneas rectas y limpias, en azul, con el rótulo «Texto nítido».</media:description></media:content>
-  </item>
-  <item>
-    <title>Un documento completo del estudio sobre IA para docentes de Chicago Booth, del que ya informó el diario,…</title>
-    <link>https://diarioiaeducativa.github.io/2026-12-15/breve-1.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-15/breve-1.html</guid>
-    <pubDate>Wed, 16 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Breves</category>
-    <description>Un documento completo del estudio sobre IA para docentes de Chicago Booth, del que ya informó el diario, da nuevas cifras. El estudio abarca más de 350 distritos de 36 estados, y dos años después las notas suben de media unas 0,07 desviaciones estándar (una medida de cuánto se separa una nota de la media), con más efecto en la etapa intermedia que en primaria. Según KQED, los distritos que compraron eran más ricos y ofrecían más formación, y no se puede separar el efecto de la herramienta del de esas diferencias.</description>
-  </item>
-  <item>
-    <title>Según la agencia AFP, en redes se acusa a escritores de usar IA por lo que indica Pangram, un detector de…</title>
-    <link>https://diarioiaeducativa.github.io/2026-12-15/breve-2.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-15/breve-2.html</guid>
-    <pubDate>Wed, 16 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Breves</category>
-    <description>Según la agencia AFP, en redes se acusa a escritores de usar IA por lo que indica Pangram, un detector de textos con IA. En uno de los casos, el jurado del Premio Caine concluyó que el relato ganador, acusado de estar hecho con IA, lo escribió una persona. El cofundador de Pangram pide no tratar el detector como infalible. Los investigadores aconsejan usar estos detectores solo como primer indicio, como ya publicó el diario en un porcentaje de detector no prueba que el alumno haya copiado.</description>
   </item>
 </channel>
 </rss>

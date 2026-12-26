@@ -9,6 +9,24 @@
   <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Diario de IA Educativa · Vibe coding</title><link>https://diarioiaeducativa.github.io/gl/</link></image>
   <item>
+    <title>Un taller en liña guía o alumnado de bacharelato na análise da oración composta</title>
+    <link>https://diarioiaeducativa.github.io/gl/2026-12-25/taller-oracion-compuesta.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/gl/2026-12-25/taller-oracion-compuesta.html</guid>
+    <pubDate>Sat, 26 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>Joaquín Mesa creou, con axuda de IA, unha aplicación que funciona no navegador e acompaña a análise sintáctica paso a paso. Trae 83 oracións xa analizadas.</description>
+    <media:content url="https://diarioiaeducativa.github.io/gl/ilustraciones/2026-12-25-taller-oracion-compuesta.svg" medium="image" type="image/svg+xml"><media:description>Unha oración debuxada como unha fila de palabras. Un corchete negro agrupa a primeira parte co rótulo «Principal», outro azul agrupa o final con «Subordinada», e unha frecha vermella sinala a palabra que as une, co rótulo «Nexo».</media:description></media:content>
+  </item>
+  <item>
+    <title>Unha aplicación para practicar a conversión de unidades arrastrando factores de conversión</title>
+    <link>https://diarioiaeducativa.github.io/gl/2026-12-25/factores-de-conversion.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/gl/2026-12-25/factores-de-conversion.html</guid>
+    <pubDate>Sat, 26 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>«Factores de Conversión», de Montserrat Cubias, propón ao alumnado de Secundaria montar a conversión con factores e escribir o resultado. Está en catalán e en castelán.</description>
+    <media:content url="https://diarioiaeducativa.github.io/capturas/2026-12-25-factores-de-conversion.jpg" medium="image" type="image/png"><media:description>Aplicación co título «Factores de Conversión», selectores CAT e ESP, catro niveis, contadores a cero, instrucións e o exercicio «Convierte 180 min → ? h» cunha zona para arrastrar os factores.</media:description></media:content>
+  </item>
+  <item>
     <title>Unha aplicación en catalán permite practicar a simetría pintando a metade dunha lámina</title>
     <link>https://diarioiaeducativa.github.io/gl/2026-12-24/simetries-generador.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/gl/2026-12-24/simetries-generador.html</guid>
@@ -438,24 +456,6 @@
     <category>Vibe coding</category>
     <description>A versión 4.0 da guía de Juan José de Haro explica que a excepción educativa dos dereitos de autoría non ampara o que se publica nunha web aberta.</description>
     <media:content url="https://diarioiaeducativa.github.io/gl/ilustraciones/2026-11-25-vibe-responsable-4.svg" medium="image" type="image/svg+xml"><media:description>Dúas estantarías con imaxes. Á esquerda, unha estantaría pechada cun cadeado e o rótulo «Aula pechada». Á dereita, unha estantaría aberta cunha insignia de verificación e o rótulo «Licenza coñecida». Entre ambas, unha frecha co rótulo «Aberta».</media:description></media:content>
-  </item>
-  <item>
-    <title>Transcribir audio e vídeo e crear subtítulos sen que o ficheiro saia do ordenador</title>
-    <link>https://diarioiaeducativa.github.io/gl/2026-11-25/transcribe-herramienta-local-de-transcri.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/gl/2026-11-25/transcribe-herramienta-local-de-transcri.html</guid>
-    <pubDate>Thu, 26 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>Transcribe converte gravacións en texto e en subtítulos co modelo Whisper, dentro do navegador e sen enviar nada a terceiros. Creouno Juan José de Haro.</description>
-    <media:content url="https://diarioiaeducativa.github.io/capturas/2026-11-25-transcribe-herramienta-local-de-transcri.jpg" medium="image" type="image/png"><media:description>Páxina de Transcribe cos botóns para seleccionar audio ou vídeo e importar SRT ou VTT, o selector de modelo Whisper, o estado da transcrición e o cadro do texto extraído.</media:description></media:content>
-  </item>
-  <item>
-    <title>Mis Gastos anota gastos por categorías e móstraos en gráficas; úsase en Historia</title>
-    <link>https://diarioiaeducativa.github.io/gl/2026-11-24/gestor-personal-de-gastos-mensuales.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/gl/2026-11-24/gestor-personal-de-gastos-mensuales.html</guid>
-    <pubDate>Wed, 25 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>Luis Villanueva Aizcorbe creou «Mis Gastos», unha aplicación web en español para anotar gastos por categorías e ver totais diarios, mensuais e anuais. Segundo o seu autor, úsaa nas súas clases de Historia.</description>
-    <media:content url="https://diarioiaeducativa.github.io/capturas/2026-11-24-gestor-personal-de-gastos-mensuales.jpg" medium="image" type="image/png"><media:description>Aplicación «Mis Gastos»: cabeceira azul e verde co lema «Controla tu dinero y vivirás mejor», catro totais a cero euros e o formulario con data, categoría, cantidade e descrición.</media:description></media:content>
   </item>
 </channel>
 </rss>

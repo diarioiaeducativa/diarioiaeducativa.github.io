@@ -9,6 +9,24 @@
   <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Educational AI Daily · EduMedia-IAG</title><link>https://diarioiaeducativa.github.io/en/</link></image>
   <item>
+    <title>Mistral launches Voxtral 3.1, models for transcribing audio and creating voices, in public preview</title>
+    <link>https://diarioiaeducativa.github.io/en/2026-12-25/voxtral-3-1.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-25/voxtral-3-1.html</guid>
+    <pubDate>Sat, 26 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Multimedia</category>
+    <description>The French company offers four audio models with published prices. Transcription recognises 54 languages and synthetic speech, 39.</description>
+    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-12-25-voxtral-3-1.svg" medium="image" type="image/svg+xml"><media:description>A microphone labelled “Voice” and a document labelled “Text”, joined by a double arrow; the text has another arrow towards a loudspeaker labelled “Synthetic voice”. At the top, in red, “Public preview”.</media:description></media:content>
+  </item>
+  <item>
+    <title>Design Arena was a free website to try out; today it sells its votes to an AI lab</title>
+    <link>https://diarioiaeducativa.github.io/en/2026-12-25/design-arena-comparar-modelos-votos.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-25/design-arena-comparar-modelos-votos.html</guid>
+    <pubDate>Sat, 26 Dec 2026 06:00:00 +0000</pubDate>
+    <category>A year ago</category>
+    <description>In December 2025, a free website that pitted two AI models against each other so people could vote on which designed better was shared in the group. A year later, according to its company, 5.3 million people use it, it already works for an AI lab and it also compares slides, spreadsheets and voices.</description>
+    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-12-25-design-arena-comparar-modelos-votos.svg" medium="image" type="image/svg+xml"><media:description>Diptych. On the left, “Dec. 2025”: two models face off, a ballot box for voting and the label “Free”. On the right, “Today”: the same duel and the same ballot box, with a presentation, “Slides”, and a microphone, “Voice”, in blue.</media:description></media:content>
+  </item>
+  <item>
     <title>Raül Torres releases Ninth Wave, an AI-made video game that is free in the browser</title>
     <link>https://diarioiaeducativa.github.io/en/2026-12-24/ninth-wave-videojuego.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-24/ninth-wave-videojuego.html</guid>
@@ -432,24 +450,6 @@
     <category>Multimedia</category>
     <description>The director explains on a web page and in a video how he shot it by hand in virtual reality and left only the developing of the images to AI.</description>
     <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-11-22-buzz-cortometraje-terminado.svg" medium="image" type="image/svg+xml"><media:description>A chain of four steps with arrows: a cube labelled “3D set”, virtual reality glasses labelled “Shot by hand”, a robot labelled “AI develops” and a clapperboard labelled “Buzz”; beneath the two middle steps, a dashed red bracket.</media:description></media:content>
-  </item>
-  <item>
-    <title>Since October, Gemini has offered visual, interactive tours of topics for studying</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-11-21/gemini-exploraciones-inmersivas.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-11-21/gemini-exploraciones-inmersivas.html</guid>
-    <pubDate>Sun, 22 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Multimedia</category>
-    <description>Immersive explorations are a library of ready-made topics explored layer by layer. According to the group, you cannot create your own topics, and the experience is available in only six languages, not including Spanish.</description>
-    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-11-21-gemini-exploraciones-inmersivas.svg" medium="image" type="image/svg+xml"><media:description>On the left, concentric circles like layers to be explored, labelled “In layers”; on the right, a globe crossed out with a red line, with the labels “6 languages” and “No Spanish”.</media:description></media:content>
-  </item>
-  <item>
-    <title>Manchester Animation Festival will not accept films made with generative AI from 2027</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-11-20/manchester-festival-sin-ia.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-11-20/manchester-festival-sin-ia.html</guid>
-    <pubDate>Sat, 21 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Multimedia</category>
-    <description>The British festival announced it on 13 November together with this year’s awards. Its director presents it as a way of backing animation artists.</description>
-    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-11-20-manchester-festival-sin-ia.svg" medium="image" type="image/svg+xml"><media:description>A film clapperboard, “AI film”, with an arrow labelled “From 2027” cut by a red bar that does not reach the building with columns, “Festival”.</media:description></media:content>
   </item>
 </channel>
 </rss>

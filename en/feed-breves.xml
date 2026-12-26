@@ -9,6 +9,22 @@
   <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Educational AI Daily · In brief</title><link>https://diarioiaeducativa.github.io/en/</link></image>
   <item>
+    <title>In Vibe Coding Educativo someone asked how to move to another computer the chats that the ChatGPT app…</title>
+    <link>https://diarioiaeducativa.github.io/en/2026-12-25/breve-1.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-25/breve-1.html</guid>
+    <pubDate>Sat, 26 Dec 2026 06:00:00 +0000</pubDate>
+    <category>In brief</category>
+    <description>In Vibe Coding Educativo someone asked how to move to another computer the chats that the ChatGPT app stores on the machine. Suggestions were a free community tool, unofficial and untested, or asking an AI to prepare a folder with them; on a similar matter, Replit imports chats from Claude Code and Codex.</description>
+  </item>
+  <item>
+    <title>The podcast IA y Educación has published its December discussion (episode 191).</title>
+    <link>https://diarioiaeducativa.github.io/en/2026-12-25/breve-2.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-25/breve-2.html</guid>
+    <pubDate>Sat, 26 Dec 2026 06:00:00 +0000</pubDate>
+    <category>In brief</category>
+    <description>The podcast IA y Educación has published its December discussion (episode 191). In it, Raül Torres explains how this paper is made and discusses with two other guests vibe coding (programming with the help of AI), teacher training and whether it is necessary to learn to programme.</description>
+  </item>
+  <item>
     <title>OpenAI requires every research task run by a model to be covered by an approved “safety case”.</title>
     <link>https://diarioiaeducativa.github.io/en/2026-12-24/breve-1.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-24/breve-1.html</guid>
@@ -391,22 +407,6 @@
     <pubDate>Sat, 05 Dec 2026 06:00:00 +0000</pubDate>
     <category>In brief</category>
     <description>Families in eight US states have filed a class action against Google for building its AI tools into schools. According to Fortune, Google says it will review the allegations and that its changes give schools “more options”. The matter follows the line of what the paper already published about Chicago.</description>
-  </item>
-  <item>
-    <title>The INTEF massive open online course “Enseñar en la era de la imagen audiovisual: del consumo a la…</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-12-03/breve-1.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-03/breve-1.html</guid>
-    <pubDate>Fri, 04 Dec 2026 06:00:00 +0000</pubDate>
-    <category>In brief</category>
-    <description>The INTEF massive open online course “Enseñar en la era de la imagen audiovisual: del consumo a la creación” (“Teaching in the age of the audiovisual image: from consumption to creation”) ends on 4 December. It has five modules for teachers and others interested in audiovisual literacy, with a digital badge but no certificate of hours.</description>
-  </item>
-  <item>
-    <title>Amazon publishes Ergo, an open-weights model (one that can be run on your own machines and adapted with…</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-12-02/breve-1.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-02/breve-1.html</guid>
-    <pubDate>Thu, 03 Dec 2026 06:00:00 +0000</pubDate>
-    <category>In brief</category>
-    <description>Amazon publishes Ergo, an open-weights model (one that can be run on your own machines and adapted with your own data) for coding with agents. The performance figures it gives come from the company itself.</description>
   </item>
 </channel>
 </rss>

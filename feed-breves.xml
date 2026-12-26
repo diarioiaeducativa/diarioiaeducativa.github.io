@@ -9,6 +9,22 @@
   <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Diario de IA Educativa · Breves</title><link>https://diarioiaeducativa.github.io/</link></image>
   <item>
+    <title>En Vibe Coding Educativo se preguntó cómo pasar a otro ordenador los chats que la aplicación de ChatGPT…</title>
+    <link>https://diarioiaeducativa.github.io/2026-12-25/breve-1.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-25/breve-1.html</guid>
+    <pubDate>Sat, 26 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Breves</category>
+    <description>En Vibe Coding Educativo se preguntó cómo pasar a otro ordenador los chats que la aplicación de ChatGPT guarda en el equipo. Se propuso una herramienta gratuita de la comunidad, no oficial y sin probar, o pedir a una IA que prepare una carpeta con ellos; sobre un asunto parecido, Replit importa chats de Claude Code y Codex.</description>
+  </item>
+  <item>
+    <title>El pódcast IA y Educación publicó su tertulia de diciembre (episodio 191).</title>
+    <link>https://diarioiaeducativa.github.io/2026-12-25/breve-2.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-25/breve-2.html</guid>
+    <pubDate>Sat, 26 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Breves</category>
+    <description>El pódcast IA y Educación publicó su tertulia de diciembre (episodio 191). En ella, Raül Torres cuenta cómo se hace este diario y comenta con otros dos invitados el vibe coding (programar con ayuda de IA), la formación del profesorado y si hace falta aprender a programar.</description>
+  </item>
+  <item>
     <title>OpenAI exige que cada tarea de investigación que ejecute un modelo esté cubierta por un «caso de…</title>
     <link>https://diarioiaeducativa.github.io/2026-12-24/breve-1.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-24/breve-1.html</guid>
@@ -391,22 +407,6 @@
     <pubDate>Sat, 05 Dec 2026 06:00:00 +0000</pubDate>
     <category>Breves</category>
     <description>Familias de ocho estados de EE. UU. han presentado una demanda colectiva contra Google por integrar sus herramientas de IA en las escuelas. Según Fortune, Google dice que revisará las alegaciones y que sus cambios dan «más opciones» a los centros. El asunto sigue la línea de lo que ya publicó el diario sobre Chicago.</description>
-  </item>
-  <item>
-    <title>El curso en línea masivo y abierto del INTEF «Enseñar en la era de la imagen audiovisual: del consumo a la…</title>
-    <link>https://diarioiaeducativa.github.io/2026-12-03/breve-1.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-03/breve-1.html</guid>
-    <pubDate>Fri, 04 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Breves</category>
-    <description>El curso en línea masivo y abierto del INTEF «Enseñar en la era de la imagen audiovisual: del consumo a la creación» termina el 4 de diciembre. Son cinco módulos para profesorado y otras personas interesadas en la alfabetización audiovisual, con insignia digital pero sin certificación de horas.</description>
-  </item>
-  <item>
-    <title>Amazon publica Ergo, un modelo de pesos abiertos (que se puede ejecutar en los propios equipos y adaptar…</title>
-    <link>https://diarioiaeducativa.github.io/2026-12-02/breve-1.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-02/breve-1.html</guid>
-    <pubDate>Thu, 03 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Breves</category>
-    <description>Amazon publica Ergo, un modelo de pesos abiertos (que se puede ejecutar en los propios equipos y adaptar con datos propios) para programar con agentes. Las cifras de rendimiento que da son de la propia empresa.</description>
   </item>
 </channel>
 </rss>

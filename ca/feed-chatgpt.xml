@@ -9,6 +9,23 @@
   <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Diari d&#x27;IA Educativa · ChatGPT-IA-edu</title><link>https://diarioiaeducativa.github.io/ca/</link></image>
   <item>
+    <title>Una revisió de la LSE reuneix l&#x27;evidència sobre com afecta la IA els drets de la infància i assenyala on falla la protecció</title>
+    <link>https://diarioiaeducativa.github.io/ca/2026-12-25/lse-ia-derechos-infancia.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-25/lse-ia-derechos-infancia.html</guid>
+    <pubDate>Sat, 26 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Biblioteca</category>
+    <description>L&#x27;informe del centre Digital Futures for Children, de 2026, ordena la recerca internacional al voltant d&#x27;onze temes i conclou que la governança arriba tard i que els infants gairebé no hi participen.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-12-25-lse-ia-derechos-infancia.svg" medium="image" type="image/svg+xml"><media:description>Tres requadres a dalt, amb els rètols «Danys» (una creu vermella), «Bones pràctiques» (una marca de verificació blava) i «Llacunes» (un cercle obert amb buits). A sota, un hospital i un tribunal amb una fletxa cap a la figura d&#x27;un infant, i una altra fletxa amb el rètol «Abans de desplegar» que porta a una llista de comprovació amb el rètol «Avaluació d&#x27;impacte».</media:description></media:content>
+  </item>
+  <item>
+    <title>El pòdcast IA y Educación va publicar la seva tertúlia de desembre (episodi 191).</title>
+    <link>https://diarioiaeducativa.github.io/ca/2026-12-25/breve-2.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-25/breve-2.html</guid>
+    <pubDate>Sat, 26 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Breus</category>
+    <description>El pòdcast IA y Educación va publicar la seva tertúlia de desembre (episodi 191). Hi ha Raül Torres, que explica com es fa aquest diari, i comenta amb dos convidats més el vibe coding (programar amb ajuda d&#x27;IA), la formació del professorat i si cal aprendre a programar.</description>
+  </item>
+  <item>
     <title>METR avalua els models interns d&#x27;Anthropic i no conclou si poden sabotejar</title>
     <link>https://diarioiaeducativa.github.io/ca/2026-12-24/metr-evaluacion-anthropic.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-24/metr-evaluacion-anthropic.html</guid>
@@ -420,22 +437,6 @@
     <category>Fa un any</category>
     <description>Al desembre de 2025, el nou generador d&#x27;imatges de ChatGPT era més ràpid, però se&#x27;l veia per darrere de Google en diapositives i gràfics. Des de l&#x27;abril de 2026, OpenAI anuncia millores justament en diagrames, infografies i text.</description>
     <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-12-15-gpt-image-1-5-images-2-6-infografias.svg" medium="image" type="image/svg+xml"><media:description>Díptic. A l&#x27;esquerra, «Des. 2025»: una infografia amb dos quadres units per una fletxa i un bloc de text les línies del qual surten tortes, amb el rètol «Text tort». A la dreta, «Avui»: la mateixa infografia amb les línies rectes i netes, en blau, amb el rètol «Text nítid».</media:description></media:content>
-  </item>
-  <item>
-    <title>Un document complet de l&#x27;estudi sobre IA per a docents de Chicago Booth, del qual ja va informar el diari,…</title>
-    <link>https://diarioiaeducativa.github.io/ca/2026-12-15/breve-1.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-15/breve-1.html</guid>
-    <pubDate>Wed, 16 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Breus</category>
-    <description>Un document complet de l&#x27;estudi sobre IA per a docents de Chicago Booth, del qual ja va informar el diari, dona noves xifres. L&#x27;estudi abasta més de 350 districtes de 36 estats, i dos anys després les notes pugen de mitjana unes 0,07 desviacions estàndard (una mesura de quant s&#x27;allunya una nota de la mitjana), amb més efecte a l&#x27;etapa intermèdia que a primària. Segons KQED, els districtes que van comprar eren més rics i oferien més formació, i no es pot separar l&#x27;efecte de l&#x27;eina del d&#x27;aquestes diferències.</description>
-  </item>
-  <item>
-    <title>Segons l&#x27;agència AFP, a les xarxes s&#x27;acusa escriptors d&#x27;usar IA per allò que indica Pangram, un detector…</title>
-    <link>https://diarioiaeducativa.github.io/ca/2026-12-15/breve-2.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-15/breve-2.html</guid>
-    <pubDate>Wed, 16 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Breus</category>
-    <description>Segons l&#x27;agència AFP, a les xarxes s&#x27;acusa escriptors d&#x27;usar IA per allò que indica Pangram, un detector de textos amb IA. En un dels casos, el jurat del Premi Caine va concloure que el relat guanyador, acusat d&#x27;estar fet amb IA, el va escriure una persona. El cofundador de Pangram demana no tractar el detector com a infal·lible. Els investigadors aconsellen fer servir aquests detectors només com a primer indici, com ja va publicar el diari a un percentatge de detector no prova que l&#x27;alumne hagi copiat.</description>
   </item>
 </channel>
 </rss>

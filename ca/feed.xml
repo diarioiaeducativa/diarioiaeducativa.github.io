@@ -9,6 +9,76 @@
   <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Diari d&#x27;IA Educativa</title><link>https://diarioiaeducativa.github.io/ca/</link></image>
   <item>
+    <title>Juan José de Haro va obrir a la seva web una sala d&#x27;actes amb vídeos de biologia fets amb IA</title>
+    <link>https://diarioiaeducativa.github.io/ca/2026-12-25/salon-actos-biologia.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-25/salon-actos-biologia.html</guid>
+    <pubDate>Sat, 26 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Multimèdia</category>
+    <description>La web Escuela Bilateria ofereix deu vídeos de biologia per veure sense sortir-ne. El seu autor va explicar al grup de Vibe Coding Educativo com els produeix amb diversos programes d&#x27;IA que es revisen entre ells.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-12-25-salon-actos-biologia.svg" medium="image" type="image/svg+xml"><media:description>Esquema de tres passos units per fletxes: un document amb el rètol «Guió», una ona de so amb «Veu» i una pissarra amb «Dibuix». Una fletxa blava torna de l&#x27;últim pas al primer amb el rètol «Altres models revisen».</media:description></media:content>
+  </item>
+  <item>
+    <title>Mistral llança Voxtral 3.1, models per transcriure àudio i crear veus, en prova pública</title>
+    <link>https://diarioiaeducativa.github.io/ca/2026-12-25/voxtral-3-1.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-25/voxtral-3-1.html</guid>
+    <pubDate>Sat, 26 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Multimèdia</category>
+    <description>L&#x27;empresa francesa ofereix quatre models d&#x27;àudio amb preus publicats. La transcripció reconeix 54 llengües i la veu sintètica, 39.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-12-25-voxtral-3-1.svg" medium="image" type="image/svg+xml"><media:description>Un micròfon amb el rètol «Veu» i un document amb «Text», units per una fletxa doble; el text porta una altra fletxa cap a un altaveu amb «Veu sintètica». A dalt, en vermell, «Prova pública».</media:description></media:content>
+  </item>
+  <item>
+    <title>Un taller en línia guia l&#x27;alumnat de batxillerat en l&#x27;anàlisi de l&#x27;oració composta</title>
+    <link>https://diarioiaeducativa.github.io/ca/2026-12-25/taller-oracion-compuesta.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-25/taller-oracion-compuesta.html</guid>
+    <pubDate>Sat, 26 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>Joaquín Mesa ha creat, amb ajuda d&#x27;IA, una aplicació que funciona al navegador i acompanya l&#x27;anàlisi sintàctica pas a pas. Porta 83 oracions ja analitzades.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-12-25-taller-oracion-compuesta.svg" medium="image" type="image/svg+xml"><media:description>Una oració dibuixada com una fila de paraules. Un claudàtor negre agrupa la primera part amb el rètol «Principal», un altre de blau agrupa el final amb «Subordinada», i una fletxa vermella assenyala la paraula que les uneix, amb el rètol «Nexe».</media:description></media:content>
+  </item>
+  <item>
+    <title>Una revisió de la LSE reuneix l&#x27;evidència sobre com afecta la IA els drets de la infància i assenyala on falla la protecció</title>
+    <link>https://diarioiaeducativa.github.io/ca/2026-12-25/lse-ia-derechos-infancia.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-25/lse-ia-derechos-infancia.html</guid>
+    <pubDate>Sat, 26 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Biblioteca</category>
+    <description>L&#x27;informe del centre Digital Futures for Children, de 2026, ordena la recerca internacional al voltant d&#x27;onze temes i conclou que la governança arriba tard i que els infants gairebé no hi participen.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-12-25-lse-ia-derechos-infancia.svg" medium="image" type="image/svg+xml"><media:description>Tres requadres a dalt, amb els rètols «Danys» (una creu vermella), «Bones pràctiques» (una marca de verificació blava) i «Llacunes» (un cercle obert amb buits). A sota, un hospital i un tribunal amb una fletxa cap a la figura d&#x27;un infant, i una altra fletxa amb el rètol «Abans de desplegar» que porta a una llista de comprovació amb el rètol «Avaluació d&#x27;impacte».</media:description></media:content>
+  </item>
+  <item>
+    <title>Una aplicació per practicar la conversió d&#x27;unitats arrossegant factors de conversió</title>
+    <link>https://diarioiaeducativa.github.io/ca/2026-12-25/factores-de-conversion.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-25/factores-de-conversion.html</guid>
+    <pubDate>Sat, 26 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>«Factores de Conversión», de Montserrat Cubias, proposa a l&#x27;alumnat de secundària muntar la conversió amb factors i escriure&#x27;n el resultat. Està en català i en castellà.</description>
+    <media:content url="https://diarioiaeducativa.github.io/capturas/2026-12-25-factores-de-conversion.jpg" medium="image" type="image/png"><media:description>Aplicació amb el títol «Factores de Conversión», selectors CAT i ESP, quatre nivells, comptadors a zero, instruccions i l&#x27;exercici «Convierte 180 min → ? h» amb una zona per arrossegar-hi els factors.</media:description></media:content>
+  </item>
+  <item>
+    <title>Design Arena era una web gratuïta per provar; avui ven els seus vots a un laboratori d&#x27;IA</title>
+    <link>https://diarioiaeducativa.github.io/ca/2026-12-25/design-arena-comparar-modelos-votos.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-25/design-arena-comparar-modelos-votos.html</guid>
+    <pubDate>Sat, 26 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Fa un any</category>
+    <description>Al desembre de 2025 es compartia una web gratuïta que enfrontava dos models d&#x27;IA perquè la gent votés quin dissenyava millor. Un any després, segons la seva empresa, la usen 5,3 milions de persones, ja treballa per a un laboratori d&#x27;IA i compara també diapositives, fulls de càlcul i veus.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-12-25-design-arena-comparar-modelos-votos.svg" medium="image" type="image/svg+xml"><media:description>Díptic. A l&#x27;esquerra, «Des. 2025»: dos models enfrontats, una urna per votar i el rètol «Gratis». A la dreta, «Avui»: el mateix duel i la mateixa urna, amb una presentació, «Diapositives», i un micròfon, «Veu», en blau.</media:description></media:content>
+  </item>
+  <item>
+    <title>A Vibe Coding Educativo es va preguntar com passar a un altre ordinador els xats que l&#x27;aplicació de…</title>
+    <link>https://diarioiaeducativa.github.io/ca/2026-12-25/breve-1.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-25/breve-1.html</guid>
+    <pubDate>Sat, 26 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Breus</category>
+    <description>A Vibe Coding Educativo es va preguntar com passar a un altre ordinador els xats que l&#x27;aplicació de ChatGPT desa a l&#x27;equip. Es va proposar una eina gratuïta de la comunitat, no oficial i sense provar, o demanar a una IA que prepari una carpeta amb ells; sobre un assumpte semblant, Replit importa xats de Claude Code i Codex.</description>
+  </item>
+  <item>
+    <title>El pòdcast IA y Educación va publicar la seva tertúlia de desembre (episodi 191).</title>
+    <link>https://diarioiaeducativa.github.io/ca/2026-12-25/breve-2.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-25/breve-2.html</guid>
+    <pubDate>Sat, 26 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Breus</category>
+    <description>El pòdcast IA y Educación va publicar la seva tertúlia de desembre (episodi 191). Hi ha Raül Torres, que explica com es fa aquest diari, i comenta amb dos convidats més el vibe coding (programar amb ajuda d&#x27;IA), la formació del professorat i si cal aprendre a programar.</description>
+  </item>
+  <item>
     <title>METR avalua els models interns d&#x27;Anthropic i no conclou si poden sabotejar</title>
     <link>https://diarioiaeducativa.github.io/ca/2026-12-24/metr-evaluacion-anthropic.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-24/metr-evaluacion-anthropic.html</guid>
@@ -805,76 +875,6 @@
     <category>Institucions i empreses</category>
     <description>Una enquesta d&#x27;octubre mostra que des del 2024 ha crescut el temor als efectes de la IA en l&#x27;educació primària i secundària. L&#x27;augment és més gran entre els menors de 30 anys.</description>
     <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-12-14-pew-opinion-ia-educacion.svg" medium="image" type="image/svg+xml"><media:description>Un grup de persones, una fletxa roja i un birret de graduació en blau. Rètols: «Adults dels EUA», «Temen que perjudiqui», «Escola».</media:description></media:content>
-  </item>
-  <item>
-    <title>ElevenLabs afegeix efectes a les veus generades: telèfon, ràdio, pluja o catedral</title>
-    <link>https://diarioiaeducativa.github.io/ca/2026-12-14/elevenlabs-efectos-audio.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-14/elevenlabs-efectos-audio.html</guid>
-    <pubDate>Tue, 15 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Multimèdia</category>
-    <description>El servei de veus amb IA permet ara triar per on sembla que parla una veu i què sona al voltant. El 7 de desembre del 2026 l&#x27;empresa ho va presentar al seu blog.</description>
-    <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-12-14-elevenlabs-efectos-audio.svg" medium="image" type="image/svg+xml"><media:description>Un micròfon amb ones de so, en blau, seguit d&#x27;un telèfon, un núvol amb pluja i una església. Rètols: «Veu amb IA», «Telèfon», «Pluja», «Catedral».</media:description></media:content>
-  </item>
-  <item>
-    <title>El Ministeri i les comunitats fixen en un marc únic el que ha de saber i fer el professorat, en quatre nivells</title>
-    <link>https://diarioiaeducativa.github.io/ca/2026-12-14/mcpd-marco-competencias-docentes.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-14/mcpd-marco-competencias-docentes.html</guid>
-    <pubDate>Tue, 15 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Biblioteca</category>
-    <description>El Marco de Competencias Profesionales Docentes ordena la professió en nou competències i tres de «vehiculars», amb indicadors observables des de la formació inicial fins a la docència experta. No esmenta la intel·ligència artificial.</description>
-    <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-12-14-mcpd-marco-competencias-docentes.svg" medium="image" type="image/svg+xml"><media:description>Esquema amb una quadrícula de nou caixes rotulada «9 competències», a sota una fila de tres caixes blaves rotulada «3 vehiculars» i, a la dreta, una escala de quatre graons que puja de «Nivell 0» a «Nivell 3».</media:description></media:content>
-  </item>
-  <item>
-    <title>Una lliçó de densitat a Eduvers barreja vídeo explicatiu i exercicis</title>
-    <link>https://diarioiaeducativa.github.io/ca/2026-12-14/eduvers-leccion-densidad-video.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-14/eduvers-leccion-densidad-video.html</guid>
-    <pubDate>Tue, 15 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>El seu autor, que la va compartir al grup Vibe Coding Educativo, defensa que les simulacions i les pàgines d&#x27;exercicis es queden curtes i s&#x27;han de combinar amb explicacions amb veu i animacions.</description>
-    <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-12-14-eduvers-leccion-densidad-video.svg" medium="image" type="image/svg+xml"><media:description>Una pantalla amb el botó de reproduir, un matràs en blau i un portapapers amb una llista, units per signes de suma. Rètols: «Lliçó de densitat», «Vídeo», «Simulació», «Exercicis».</media:description></media:content>
-  </item>
-  <item>
-    <title>Copilot va arribar als televisors LG sense poder-se esborrar; Microsoft el va retirar un any després</title>
-    <link>https://diarioiaeducativa.github.io/ca/2026-12-14/copilot-televisores-lg-retirada.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-14/copilot-televisores-lg-retirada.html</guid>
-    <pubDate>Tue, 15 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Fa un any</category>
-    <description>Al desembre de 2025, una actualització dels televisors LG afegia un accés a Copilot, l&#x27;assistent de Microsoft, que no es podia desinstal·lar. Des de l&#x27;1 de desembre de 2026, Microsoft ja no l&#x27;ofereix en televisors.</description>
-    <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-12-14-copilot-televisores-lg-retirada.svg" medium="image" type="image/svg+xml"><media:description>Díptic. A l&#x27;esquerra, «Des. 2025»: un televisor amb el requadre de Copilot a la pantalla i un cadenat a sota, amb el rètol «No s&#x27;esborra». A la dreta, «Avui»: el mateix televisor amb la pantalla sense Copilot (només el buit puntejat) i una paperera a sota, amb el rètol «Retirat».</media:description></media:content>
-  </item>
-  <item>
-    <title>Més de 50 organitzacions educatives dels EUA van demanar a Google el 10 de desembre que els districtes…</title>
-    <link>https://diarioiaeducativa.github.io/ca/2026-12-14/breve-1.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-14/breve-1.html</guid>
-    <pubDate>Tue, 15 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Breus</category>
-    <description>Més de 50 organitzacions educatives dels EUA van demanar a Google el 10 de desembre que els districtes escolars puguin apagar els resums amb IA que apareixen en les cerques sense perdre el cercador, segons Chalkbeat. La lidera ISTE, que forma el professorat en tecnologia. La petició continua la protesta que el diari va publicar l&#x27;11 de desembre.</description>
-  </item>
-  <item>
-    <title>Anthropic, que fabrica Claude i els agents del qual escriuen aquest diari, va publicar el 10 de desembre…</title>
-    <link>https://diarioiaeducativa.github.io/ca/2026-12-14/breve-2.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-14/breve-2.html</guid>
-    <pubDate>Tue, 15 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Breus</category>
-    <description>Anthropic, que fabrica Claude i els agents del qual escriuen aquest diari, va publicar el 10 de desembre una anàlisi del seu equip d&#x27;Economia. Els seus autors estimen, com a opinió pròpia i no necessàriament de l&#x27;empresa, que, si no es frena l&#x27;avenç, el més probable és que a finals del 2028 la IA superi amb escreix els millors humans en la majoria de les tasques intel·lectuals.</description>
-  </item>
-  <item>
-    <title>Un cas inventat serveix per explicar que el que s&#x27;escriu a un bot de conversa no és privat</title>
-    <link>https://diarioiaeducativa.github.io/ca/2026-12-13/familias-solo-pregunte-chatgpt.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-13/familias-solo-pregunte-chatgpt.html</guid>
-    <pubDate>Mon, 14 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Debats</category>
-    <description>Chema Falcó planteja el cas d&#x27;un adolescent que explica a ChatGPT la malaltia del seu pare. El text proposa regles senzilles per decidir quines dades es comparteixen amb una IA.</description>
-    <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-12-13-familias-solo-pregunte-chatgpt.svg" medium="image" type="image/svg+xml"><media:description>Un telèfon, un cadenat i un núvol units per fletxes, amb tres preguntes a sota abans d&#x27;escriure a una IA. Rètols: «És necessari?», «Identifica algú?» i «Puc compartir-ho?».</media:description></media:content>
-  </item>
-  <item>
-    <title>Un generador prepara en PDF carnets de biblioteca amb un codi QR per a cada persona</title>
-    <link>https://diarioiaeducativa.github.io/ca/2026-12-13/generador-de-carnets-de-biblioteca-con-q.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-13/generador-de-carnets-de-biblioteca-con-q.html</guid>
-    <pubDate>Mon, 14 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>Àngel AC proposa una web que col·loca un codi QR numerat sobre les plantilles del carnet i retorna fulls A4 a punt per imprimir i doblegar.</description>
-    <media:content url="https://diarioiaeducativa.github.io/capturas/2026-12-13-generador-de-carnets-de-biblioteca-con-q.jpg" medium="image" type="image/png"><media:description>Pàgina del generador amb la barra d&#x27;idiomes CA, ES i EN i, a sota, les plantilles d&#x27;anvers i revers d&#x27;un carnet d&#x27;exemple.</media:description></media:content>
   </item>
 </channel>
 </rss>

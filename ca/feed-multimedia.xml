@@ -9,6 +9,24 @@
   <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Diari d&#x27;IA Educativa · Multimèdia</title><link>https://diarioiaeducativa.github.io/ca/</link></image>
   <item>
+    <title>Juan José de Haro va obrir a la seva web una sala d&#x27;actes amb vídeos de biologia fets amb IA</title>
+    <link>https://diarioiaeducativa.github.io/ca/2026-12-25/salon-actos-biologia.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-25/salon-actos-biologia.html</guid>
+    <pubDate>Sat, 26 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Multimèdia</category>
+    <description>La web Escuela Bilateria ofereix deu vídeos de biologia per veure sense sortir-ne. El seu autor va explicar al grup de Vibe Coding Educativo com els produeix amb diversos programes d&#x27;IA que es revisen entre ells.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-12-25-salon-actos-biologia.svg" medium="image" type="image/svg+xml"><media:description>Esquema de tres passos units per fletxes: un document amb el rètol «Guió», una ona de so amb «Veu» i una pissarra amb «Dibuix». Una fletxa blava torna de l&#x27;últim pas al primer amb el rètol «Altres models revisen».</media:description></media:content>
+  </item>
+  <item>
+    <title>Mistral llança Voxtral 3.1, models per transcriure àudio i crear veus, en prova pública</title>
+    <link>https://diarioiaeducativa.github.io/ca/2026-12-25/voxtral-3-1.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-25/voxtral-3-1.html</guid>
+    <pubDate>Sat, 26 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Multimèdia</category>
+    <description>L&#x27;empresa francesa ofereix quatre models d&#x27;àudio amb preus publicats. La transcripció reconeix 54 llengües i la veu sintètica, 39.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-12-25-voxtral-3-1.svg" medium="image" type="image/svg+xml"><media:description>Un micròfon amb el rètol «Veu» i un document amb «Text», units per una fletxa doble; el text porta una altra fletxa cap a un altaveu amb «Veu sintètica». A dalt, en vermell, «Prova pública».</media:description></media:content>
+  </item>
+  <item>
     <title>Raül Torres publica Ninth Wave, un videojoc fet amb IA i gratuït al navegador</title>
     <link>https://diarioiaeducativa.github.io/ca/2026-12-24/ninth-wave-videojuego.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-24/ninth-wave-videojuego.html</guid>
@@ -439,24 +457,6 @@
     <category>Multimèdia</category>
     <description>Raül Torres comparteix un avanç de «Buzz», un curtmetratge els plans del qual dirigeix amb unes ulleres de realitat virtual sobre decorats creats amb Blender.</description>
     <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-11-08-buzz-cortometraje-vr.svg" medium="image" type="image/svg+xml"><media:description>Esquema en tres passos units per fletxes: un decorat en 3D amb el rètol «Decorat en Blender», unes ulleres de realitat virtual amb el rètol «Càmera en VR» i una claqueta amb el rètol «Final amb IA». A sota, en un requadre de traços, el que falta: «Color, so, muntatge».</media:description></media:content>
-  </item>
-  <item>
-    <title>Google Flow cobra en crèdits per segon els vídeos de Gemini Omni 1.2 Flash</title>
-    <link>https://diarioiaeducativa.github.io/ca/2026-11-06/omni-1-2-flash-creditos-flow.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-11-06/omni-1-2-flash-creditos-flow.html</guid>
-    <pubDate>Sat, 07 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Multimèdia</category>
-    <description>L&#x27;ajuda oficial de Flow detalla el cost de generar i editar clips amb el model, que ja es pot triar a l&#x27;aplicació segons van comentar al grup.</description>
-    <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-11-06-omni-1-2-flash-creditos-flow.svg" medium="image" type="image/svg+xml"><media:description>Gràfic de dues barres: la baixa, amb el rètol «360p», porta a sobre «1 crèdit/s» i l&#x27;alta, amb el rètol «720p», porta «3 crèdits/s». A la dreta, una claqueta de cinema i, sota unes monedes, el rètol «50 al dia».</media:description></media:content>
-  </item>
-  <item>
-    <title>Google presenta Gemini Omni 1.2 Flash, que genera i edita vídeos de fins a 15 segons</title>
-    <link>https://diarioiaeducativa.github.io/ca/2026-11-05/gemini-omni-1-2-flash.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-11-05/gemini-omni-1-2-flash.html</guid>
-    <pubDate>Fri, 06 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Multimèdia</category>
-    <description>La nova versió del model de vídeo de Google amplia la durada dels clips i permet refinar-los en diversos torns. A EduMedia-IAG es va compartir l&#x27;anunci.</description>
-    <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-11-05-gemini-omni-1-2-flash.svg" medium="image" type="image/svg+xml"><media:description>Dues barres comparen la durada: «Omni 1.1: 10 s» i, més llarga, «Omni 1.2: 15 s». A sota, tres càmeres de vídeo unides per fletxes amb el rètol «Torn a torn» mostren el clip refinat pas a pas, i una etiqueta amb el rètol «SynthID» marca la sortida.</media:description></media:content>
   </item>
 </channel>
 </rss>

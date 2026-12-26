@@ -9,6 +9,24 @@
   <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Educational AI Daily · Vibe coding</title><link>https://diarioiaeducativa.github.io/en/</link></image>
   <item>
+    <title>An online workshop guides Bachillerato students through the analysis of the compound sentence</title>
+    <link>https://diarioiaeducativa.github.io/en/2026-12-25/taller-oracion-compuesta.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-25/taller-oracion-compuesta.html</guid>
+    <pubDate>Sat, 26 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>Joaquín Mesa has created, with the help of AI, an app that runs in the browser and accompanies syntactic analysis step by step. It comes with 83 sentences already analysed.</description>
+    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-12-25-taller-oracion-compuesta.svg" medium="image" type="image/svg+xml"><media:description>A sentence drawn as a row of words. A black bracket groups the first part with the label “Main clause”, a blue one groups the end with “Subordinate clause”, and a red arrow points to the word that joins them, labelled “Connector”.</media:description></media:content>
+  </item>
+  <item>
+    <title>An app for practising unit conversion by dragging conversion factors</title>
+    <link>https://diarioiaeducativa.github.io/en/2026-12-25/factores-de-conversion.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-25/factores-de-conversion.html</guid>
+    <pubDate>Sat, 26 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>“Factores de Conversión”, by Montserrat Cubias, asks secondary school students to build the conversion with factors and type in the result. It is in Catalan and Spanish.</description>
+    <media:content url="https://diarioiaeducativa.github.io/capturas/2026-12-25-factores-de-conversion.jpg" medium="image" type="image/png"><media:description>Application titled “Factores de Conversión”, with CAT and ESP selectors, four levels, counters at zero, instructions and the exercise “Convierte 180 min → ? h” with an area for dragging the factors.</media:description></media:content>
+  </item>
+  <item>
     <title>A Catalan-language app lets students practise symmetry by colouring half of a grid</title>
     <link>https://diarioiaeducativa.github.io/en/2026-12-24/simetries-generador.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-24/simetries-generador.html</guid>
@@ -438,24 +456,6 @@
     <category>Vibe coding</category>
     <description>Felip Sarroca has used Claude Code to create a game-style activity for mixed-ability groups in secondary school (ESO) and shares the code and a guide for adapting it.</description>
     <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-11-26-estacion-tren-agencia-viajes.svg" medium="image" type="image/svg+xml"><media:description>A train follows a track; a ticket points to “Timetables and prices”. The track is closed (“Track closed”, marked with a red cross) and a blue detour, “Another route”, leads to the “Destination”. Labels: Timetables and prices, Another route, Track closed, Destination.</media:description></media:content>
-  </item>
-  <item>
-    <title>Elemental Cómics presents the periodic table with a comic for each element, according to its author</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-11-26/comic-elements-v-2-aprendiendo-la-estruc.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-11-26/comic-elements-v-2-aprendiendo-la-estruc.html</guid>
-    <pubDate>Fri, 27 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>An interactive periodic table that, according to its author, opens each element as a comic followed by comprehension activities. It was created by Ernest Boixader and is shared under an open licence.</description>
-    <media:content url="https://diarioiaeducativa.github.io/capturas/2026-11-26-comic-elements-v-2-aprendiendo-la-estruc.jpg" medium="image" type="image/png"><media:description>A colourful periodic table on a dark background, with the title “Elemental Cómics”, filter buttons for the families and the first rows of elements.</media:description></media:content>
-  </item>
-  <item>
-    <title>Vibe Coding Responsable 4.0: anything published openly must be reusable</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-11-25/vibe-responsable-4.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-11-25/vibe-responsable-4.html</guid>
-    <pubDate>Thu, 26 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>Version 4.0 of Juan José de Haro’s guide explains that the educational exception in copyright law does not cover what is published on an open website.</description>
-    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-11-25-vibe-responsable-4.svg" medium="image" type="image/svg+xml"><media:description>Two shelves of images. On the left, a closed shelf with a padlock labelled “Closed classroom”. On the right, an open shelf with a verification badge labelled “Known licence”. Between them, an arrow labelled “Open”.</media:description></media:content>
   </item>
 </channel>
 </rss>
