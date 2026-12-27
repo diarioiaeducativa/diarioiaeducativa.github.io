@@ -9,6 +9,15 @@
   <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Diario de IA Educativa · Multimedia</title><link>https://diarioiaeducativa.github.io/</link></image>
   <item>
+    <title>Dos miembros de EduMedia-IAG crean videojuegos en Unreal Engine con ayuda de IA</title>
+    <link>https://diarioiaeducativa.github.io/2026-12-26/rooftoppers-unreal-videojuegos.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-26/rooftoppers-unreal-videojuegos.html</guid>
+    <pubDate>Sun, 27 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Multimedia</category>
+    <description>Raül Torres presenta el piloto de Rooftoppers, un juego de escalar una torre, y otro miembro prepara uno para Primaria.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-12-26-rooftoppers-unreal-videojuegos.svg" medium="image" type="image/svg+xml"><media:description>A la izquierda, un mando de videojuegos con el rótulo «Unreal Engine»; a la derecha, una torre con antena y una flecha azul hacia arriba, con el rótulo «Torre de 200 m».</media:description></media:content>
+  </item>
+  <item>
     <title>Juan José de Haro abrió en su web un salón de actos con vídeos de biología hechos con IA</title>
     <link>https://diarioiaeducativa.github.io/2026-12-25/salon-actos-biologia.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-25/salon-actos-biologia.html</guid>
@@ -448,15 +457,6 @@
     <category>Multimedia</category>
     <description>Su director detalla el proceso del cortometraje que el diario contó ayer, y avisa de que es caro en créditos.</description>
     <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-11-09-buzz-flujo-claude-blender.svg" medium="image" type="image/svg+xml"><media:description>Cuatro pasos en fila unidos por flechas: un documento de código con el rótulo «App con Claude», un cubo 3D con «Blender y MCP», unas gafas con «Rodaje en VR» y una claqueta con «Seedance»; una flecha roja señala este último con el rótulo «Caro en créditos».</media:description></media:content>
-  </item>
-  <item>
-    <title>Un cortometraje se rueda dentro de la realidad virtual y se termina con IA</title>
-    <link>https://diarioiaeducativa.github.io/2026-11-08/buzz-cortometraje-vr.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-11-08/buzz-cortometraje-vr.html</guid>
-    <pubDate>Mon, 09 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Multimedia</category>
-    <description>Raül Torres comparte un adelanto de «Buzz», un cortometraje cuyos planos dirige con unas gafas de realidad virtual sobre decorados creados en Blender.</description>
-    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-11-08-buzz-cortometraje-vr.svg" medium="image" type="image/svg+xml"><media:description>Esquema en tres pasos unidos por flechas: un decorado en 3D con el rótulo «Decorado en Blender», unas gafas de realidad virtual con el rótulo «Cámara en VR» y una claqueta con el rótulo «Final con IA». Debajo, en un recuadro de trazos, lo que falta: «Color, sonido, montaje».</media:description></media:content>
   </item>
 </channel>
 </rss>

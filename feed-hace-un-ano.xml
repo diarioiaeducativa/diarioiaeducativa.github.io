@@ -9,6 +9,15 @@
   <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Diario de IA Educativa · Hace un año</title><link>https://diarioiaeducativa.github.io/</link></image>
   <item>
+    <title>Se buscaba un chatbot de curso para Moodle; un año después, Moodle sigue sin traerlo</title>
+    <link>https://diarioiaeducativa.github.io/2026-12-26/moodle-chatbot-base-conocimiento.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-26/moodle-chatbot-base-conocimiento.html</guid>
+    <pubDate>Sun, 27 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Hace un año</category>
+    <description>En diciembre de 2025 se buscaba un asistente que resolviera dudas con los materiales del curso. Moodle ha sumado proveedores de IA, pero ese asistente sigue llegando por complementos.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-12-26-moodle-chatbot-base-conocimiento.svg" medium="image" type="image/svg+xml"><media:description>Díptico de la misma página de un curso. A la izquierda, «Dic. 2025»: la página sin chat, con el rótulo «Sin chatbot». A la derecha, «Hoy»: la misma página con un chat flotante en azul en la esquina, con el rótulo «Complemento».</media:description></media:content>
+  </item>
+  <item>
     <title>Design Arena era una web gratis para probar; hoy vende sus votos a un laboratorio de IA</title>
     <link>https://diarioiaeducativa.github.io/2026-12-25/design-arena-comparar-modelos-votos.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-25/design-arena-comparar-modelos-votos.html</guid>
@@ -447,15 +456,6 @@
     <category>Hace un año</category>
     <description>En noviembre de 2025, animar un personaje con Veo 3 obligaba a cortar el clip antes de que dejara de parecerse a sí mismo. Hoy Google promete conservarlo de escena en escena.</description>
     <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-11-07-veo-consistencia-personajes.svg" medium="image" type="image/svg+xml"><media:description>Díptico partido por una línea vertical. A la izquierda, «Nov. 2025»: una barra de «8 s» con un personaje al principio y, tras el corte, otro dibujado deformado y a trazos. A la derecha, «Hoy»: una barra más larga de «15 s» con el mismo personaje repetido tres veces, idéntico, en azul.</media:description></media:content>
-  </item>
-  <item>
-    <title>Las presentaciones de NotebookLM, que no se podían retocar, ahora se revisan diapositiva a diapositiva</title>
-    <link>https://diarioiaeducativa.github.io/2026-11-06/notebooklm-presentaciones-editables.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-11-06/notebooklm-presentaciones-editables.html</guid>
-    <pubDate>Sat, 07 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Hace un año</category>
-    <description>Hace un año, quien quería una presentación editable tenía que salir de NotebookLM. Hoy la herramienta, que ya ni se llama así, hace diapositivas, las corrige por encargo y las exporta a PowerPoint.</description>
-    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-11-06-notebooklm-presentaciones-editables.svg" medium="image" type="image/svg+xml"><media:description>Díptico partido por una línea vertical. A la izquierda, «Nov. 2025»: una diapositiva con un triángulo de reproducción y un candado, rotulada «Vídeo cerrado». A la derecha, «Hoy»: la misma diapositiva, en azul, con líneas de texto y un lápiz, rotulada «Se edita».</media:description></media:content>
   </item>
 </channel>
 </rss>

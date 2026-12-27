@@ -9,6 +9,15 @@
   <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Diari d&#x27;IA Educativa · Fa un any</title><link>https://diarioiaeducativa.github.io/ca/</link></image>
   <item>
+    <title>Es buscava un bot de conversa de curs per a Moodle; un any després, Moodle encara no el porta</title>
+    <link>https://diarioiaeducativa.github.io/ca/2026-12-26/moodle-chatbot-base-conocimiento.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-26/moodle-chatbot-base-conocimiento.html</guid>
+    <pubDate>Sun, 27 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Fa un any</category>
+    <description>Al desembre de 2025 es buscava un assistent que resolgués dubtes amb els materials del curs. Moodle ha sumat proveïdors d&#x27;IA, però aquest assistent continua arribant per complements.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-12-26-moodle-chatbot-base-conocimiento.svg" medium="image" type="image/svg+xml"><media:description>Díptic de la mateixa pàgina d&#x27;un curs. A l&#x27;esquerra, «Des. 2025»: la pàgina sense xat, amb el rètol «Sense bot de conversa». A la dreta, «Avui»: la mateixa pàgina amb un xat flotant en blau a la cantonada, amb el rètol «Complement».</media:description></media:content>
+  </item>
+  <item>
     <title>Design Arena era una web gratuïta per provar; avui ven els seus vots a un laboratori d&#x27;IA</title>
     <link>https://diarioiaeducativa.github.io/ca/2026-12-25/design-arena-comparar-modelos-votos.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-25/design-arena-comparar-modelos-votos.html</guid>
@@ -447,15 +456,6 @@
     <category>Fa un any</category>
     <description>El novembre de 2025, animar un personatge amb Veo 3 obligava a tallar el clip abans que deixés de semblar-se a si mateix. Avui Google promet conservar-lo d&#x27;escena en escena.</description>
     <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-11-07-veo-consistencia-personajes.svg" medium="image" type="image/svg+xml"><media:description>Díptic partit per una línia vertical. A l&#x27;esquerra, «Nov. 2025»: una barra de «8 s» amb un personatge al principi i, després del tall, un altre dibuixat deformat i a traços. A la dreta, «Avui»: una barra més llarga de «15 s» amb el mateix personatge repetit tres vegades, idèntic, en blau.</media:description></media:content>
-  </item>
-  <item>
-    <title>Les presentacions de NotebookLM, que no es podien retocar, ara es revisen diapositiva a diapositiva</title>
-    <link>https://diarioiaeducativa.github.io/ca/2026-11-06/notebooklm-presentaciones-editables.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-11-06/notebooklm-presentaciones-editables.html</guid>
-    <pubDate>Sat, 07 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Fa un any</category>
-    <description>Fa un any, qui volia una presentació editable havia de sortir de NotebookLM. Avui l&#x27;eina, que ja ni es diu així, fa diapositives, les corregeix per encàrrec i les exporta a PowerPoint.</description>
-    <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-11-06-notebooklm-presentaciones-editables.svg" medium="image" type="image/svg+xml"><media:description>Díptic partit per una línia vertical. A l&#x27;esquerra, «Nov. 2025»: una diapositiva amb un triangle de reproducció i un cadenat, retolada «Vídeo tancat». A la dreta, «Avui»: la mateixa diapositiva, en blau, amb línies de text i un llapis, retolada «S&#x27;edita».</media:description></media:content>
   </item>
 </channel>
 </rss>

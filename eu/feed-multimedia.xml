@@ -9,6 +9,15 @@
   <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Hezkuntzako AA Egunkaria · Multimedia</title><link>https://diarioiaeducativa.github.io/eu/</link></image>
   <item>
+    <title>EduMedia-IAG-ko bi kidek Unreal Engine-rekin sortu dituzte bideojokoak, AAren laguntzaz</title>
+    <link>https://diarioiaeducativa.github.io/eu/2026-12-26/rooftoppers-unreal-videojuegos.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/eu/2026-12-26/rooftoppers-unreal-videojuegos.html</guid>
+    <pubDate>Sun, 27 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Multimedia</category>
+    <description>Raül Torresek Rooftoppers-en pilotua aurkezten du, dorre bat igotzeko jokoa, eta beste kide batek Lehen Hezkuntzarako bat prestatzen du.</description>
+    <media:content url="https://diarioiaeducativa.github.io/eu/ilustraciones/2026-12-26-rooftoppers-unreal-videojuegos.svg" medium="image" type="image/svg+xml"><media:description>Ezkerrean, bideojoko-agintea «Unreal Engine» etiketarekin; eskuinean, antena duen dorre bat eta gora doan gezi urdin bat, «200 m-ko dorrea» etiketarekin.</media:description></media:content>
+  </item>
+  <item>
     <title>Juan José de Haro-k bere webgunean AArekin egindako biologia-bideoak dituen areto nagusi bat ireki du</title>
     <link>https://diarioiaeducativa.github.io/eu/2026-12-25/salon-actos-biologia.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/eu/2026-12-25/salon-actos-biologia.html</guid>
@@ -448,15 +457,6 @@
     <category>Multimedia</category>
     <description>Zuzendariak atzo egunkariak kontatutako film laburraren prozesua zehaztu du, eta kreditutan garestia dela ohartarazi du.</description>
     <media:content url="https://diarioiaeducativa.github.io/eu/ilustraciones/2026-11-09-buzz-flujo-claude-blender.svg" medium="image" type="image/svg+xml"><media:description>Lau urrats lerro batean, geziz lotuta: kode-dokumentu bat «Claude bidezko app-a» errotuluarekin, 3D kubo bat «Blender eta MCP» errotuluarekin, betaurreko batzuk «BIn errodatzea» errotuluarekin eta klaketa bat «Seedance» errotuluarekin; gezi gorri batek azken hori seinalatzen du, «Kreditu asko» errotuluarekin.</media:description></media:content>
-  </item>
-  <item>
-    <title>Film labur bat errealitate birtualaren barruan errodatzen da eta AArekin amaitzen da</title>
-    <link>https://diarioiaeducativa.github.io/eu/2026-11-08/buzz-cortometraje-vr.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/eu/2026-11-08/buzz-cortometraje-vr.html</guid>
-    <pubDate>Mon, 09 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Multimedia</category>
-    <description>Raül Torresek «Buzz» film laburraren aurrerapen bat partekatu du; haren planoak errealitate birtualeko betaurrekoekin zuzentzen ditu, Blenderren sortutako dekoratuetan.</description>
-    <media:content url="https://diarioiaeducativa.github.io/eu/ilustraciones/2026-11-08-buzz-cortometraje-vr.svg" medium="image" type="image/svg+xml"><media:description>Hiru urratsetako eskema bat, geziz lotuta: 3D dekorazio bat «Blender dekorazioa» errotuluarekin, errealitate birtualeko betaurreko batzuk «Kamera VR-n» errotuluarekin eta klaketa bat «Amaiera AArekin» errotuluarekin. Azpian, marra etenezko koadro batean, falta dena: «Kolorea, soinua, muntaia».</media:description></media:content>
   </item>
 </channel>
 </rss>

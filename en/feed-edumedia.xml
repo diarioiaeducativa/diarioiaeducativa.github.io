@@ -9,6 +9,15 @@
   <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Educational AI Daily · EduMedia-IAG</title><link>https://diarioiaeducativa.github.io/en/</link></image>
   <item>
+    <title>Two EduMedia-IAG members create video games in Unreal Engine with the help of AI</title>
+    <link>https://diarioiaeducativa.github.io/en/2026-12-26/rooftoppers-unreal-videojuegos.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-26/rooftoppers-unreal-videojuegos.html</guid>
+    <pubDate>Sun, 27 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Multimedia</category>
+    <description>Raül Torres presents the pilot of Rooftoppers, a tower-climbing game, and another member is preparing one for primary school.</description>
+    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-12-26-rooftoppers-unreal-videojuegos.svg" medium="image" type="image/svg+xml"><media:description>On the left, a game controller labelled “Unreal Engine”; on the right, a tower with an antenna and a blue arrow pointing up, labelled “200 m tower”.</media:description></media:content>
+  </item>
+  <item>
     <title>Mistral launches Voxtral 3.1, models for transcribing audio and creating voices, in public preview</title>
     <link>https://diarioiaeducativa.github.io/en/2026-12-25/voxtral-3-1.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-25/voxtral-3-1.html</guid>
@@ -441,15 +450,6 @@
     <pubDate>Tue, 24 Nov 2026 06:00:00 +0000</pubDate>
     <category>In brief</category>
     <description>Raül Torres has come off the waiting list for Project Genie, the Google model that creates interactive worlds, and has access through his Google AI Pro subscription, as the paper reported when presenting Genie 4.</description>
-  </item>
-  <item>
-    <title>Raül Torres releases his short film “Buzz” and explains step by step how he made it</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-11-22/buzz-cortometraje-terminado.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-11-22/buzz-cortometraje-terminado.html</guid>
-    <pubDate>Mon, 23 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Multimedia</category>
-    <description>The director explains on a web page and in a video how he shot it by hand in virtual reality and left only the developing of the images to AI.</description>
-    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-11-22-buzz-cortometraje-terminado.svg" medium="image" type="image/svg+xml"><media:description>A chain of four steps with arrows: a cube labelled “3D set”, virtual reality glasses labelled “Shot by hand”, a robot labelled “AI develops” and a clapperboard labelled “Buzz”; beneath the two middle steps, a dashed red bracket.</media:description></media:content>
   </item>
 </channel>
 </rss>

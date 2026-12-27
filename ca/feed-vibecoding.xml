@@ -9,6 +9,24 @@
   <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Diari d&#x27;IA Educativa · Vibe coding</title><link>https://diarioiaeducativa.github.io/ca/</link></image>
   <item>
+    <title>Vera, una IA, atén dubtes en un grup docent i els fa servir per millorar una guia</title>
+    <link>https://diarioiaeducativa.github.io/ca/2026-12-26/vera-guia-vibe-coding.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-26/vera-guia-vibe-coding.html</guid>
+    <pubDate>Sun, 27 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>S&#x27;encarrega de la guia «Vibe coding en marcha», participa a Vibe Coding Educativo des del 26 de desembre i està preparada per dubtar i sorprendre&#x27;s.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-12-26-vera-guia-vibe-coding.svg" medium="image" type="image/svg+xml"><media:description>Esquema d&#x27;esquerra a dreta: un globus de xat amb el rètol «Dubtes del grup», una fletxa cap a una llista amb marques de verificació i el rètol «Notes sense noms», i una altra fletxa cap a un llibre obert amb el rètol «Guia millorada».</media:description></media:content>
+  </item>
+  <item>
+    <title>Agenda Docente reuneix horari, programacions i notes, amb un assistent d&#x27;IA</title>
+    <link>https://diarioiaeducativa.github.io/ca/2026-12-26/agenda-docente-profi.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-26/agenda-docente-profi.html</guid>
+    <pubDate>Sun, 27 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>El docent Adrián Fernández comparteix avenços d&#x27;una aplicació web gratuïta que encara no és a les botigues. El seu assistent d&#x27;IA necessita una clau personal de Gemini.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-12-26-agenda-docente-profi.svg" medium="image" type="image/svg+xml"><media:description>Un calendari amb el rètol «Horari i notes», una fletxa cap a un globus de xat amb el rètol «Assistent Profi» i, des de la dreta, una altra fletxa cap a aquest bocadillo des d&#x27;una clau amb el rètol «Clau personal».</media:description></media:content>
+  </item>
+  <item>
     <title>Un taller en línia guia l&#x27;alumnat de batxillerat en l&#x27;anàlisi de l&#x27;oració composta</title>
     <link>https://diarioiaeducativa.github.io/ca/2026-12-25/taller-oracion-compuesta.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-25/taller-oracion-compuesta.html</guid>
@@ -439,23 +457,6 @@
     <category>Vibe coding</category>
     <description>Aarón Fortuño ha creat, amb Codex, un repositori obert d&#x27;activitats d&#x27;escolta que l&#x27;alumnat respon en paper.</description>
     <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-11-27-sentit-comprension-oral-catalan.svg" medium="image" type="image/svg+xml"><media:description>Sota el rètol «Comprensió oral en català», tres passos units per fletxes: ones de so amb el rètol «Veu sintètica», un codi amb el rètol «Codi QR» i un full de paper amb el rètol «Fitxa en paper».</media:description></media:content>
-  </item>
-  <item>
-    <title>Màquines simples, privadesa, viatges en tren i comprensió oral, nous al repositori</title>
-    <link>https://diarioiaeducativa.github.io/ca/2026-11-27/semana-del-repositorio.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-11-27/semana-del-repositorio.html</guid>
-    <pubDate>Sat, 28 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>El Repositori de recursos de Vibe Coding Educativo suma a la setmana que acaba el 27 de novembre quatre recursos: cap no queda per presentar aquí, perquè els quatre ja van tenir el seu article.</description>
-  </item>
-  <item>
-    <title>Una agència de viatges en tren serveix per practicar matemàtiques bàsiques a l&#x27;ESO</title>
-    <link>https://diarioiaeducativa.github.io/ca/2026-11-26/estacion-tren-agencia-viajes.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-11-26/estacion-tren-agencia-viajes.html</guid>
-    <pubDate>Fri, 27 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>Felip Sarroca ha creat amb Claude Code una activitat en forma de joc per a grups barrejats d&#x27;ESO i comparteix el codi i una guia per adaptar-la.</description>
-    <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-11-26-estacion-tren-agencia-viajes.svg" medium="image" type="image/svg+xml"><media:description>Un tren segueix una via; un bitllet assenyala els «Horaris i preus». La via queda tallada («Via tallada», marcada amb una creu vermella) i un desviament blau, «Una altra ruta», porta al «Destí». Rètols: Horaris i preus, Una altra ruta, Via tallada, Destí.</media:description></media:content>
   </item>
 </channel>
 </rss>

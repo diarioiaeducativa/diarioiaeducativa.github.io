@@ -9,6 +9,24 @@
   <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Hezkuntzako AA Egunkaria · Vibe coding</title><link>https://diarioiaeducativa.github.io/eu/</link></image>
   <item>
+    <title>Vera AAk irakasle-talde bateko zalantzak erantzuten ditu, eta gida bat hobetzeko baliatu</title>
+    <link>https://diarioiaeducativa.github.io/eu/2026-12-26/vera-guia-vibe-coding.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/eu/2026-12-26/vera-guia-vibe-coding.html</guid>
+    <pubDate>Sun, 27 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>«Vibe coding en marcha» gidaz arduratzen da, abenduaren 26tik Vibe Coding Educativo taldean parte hartzen du, eta zalantza egiteko eta harritzeko prestatuta dago.</description>
+    <media:content url="https://diarioiaeducativa.github.io/eu/ilustraciones/2026-12-26-vera-guia-vibe-coding.svg" medium="image" type="image/svg+xml"><media:description>Ezkerretik eskuinera doan eskema: txat-biltze bat «Taldearen zalantzak» etiketarekin, gezi bat egiaztapen-markak dituen zerrenda batera, «Oharrak izenik gabe» etiketarekin, eta beste gezi bat liburu ireki batera, «Gida hobetua» etiketarekin.</media:description></media:content>
+  </item>
+  <item>
+    <title>Agenda Docente-k ordutegia, programazioak eta notak biltzen ditu, AA laguntzaile batekin</title>
+    <link>https://diarioiaeducativa.github.io/eu/2026-12-26/agenda-docente-profi.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/eu/2026-12-26/agenda-docente-profi.html</guid>
+    <pubDate>Sun, 27 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>Adrián Fernández irakasleak doako web-aplikazio baten aurrerapenak partekatzen ditu, oraindik dendetan ez dagoena. Bere AA laguntzaileak Gemini-ren gako pertsonal bat behar du.</description>
+    <media:content url="https://diarioiaeducativa.github.io/eu/ilustraciones/2026-12-26-agenda-docente-profi.svg" medium="image" type="image/svg+xml"><media:description>Egutegi bat «Ordutegia, notak» etiketarekin, gezi bat txat-biltze batera «Profi laguntzailea» etiketarekin, eta eskuinetik beste gezi bat biltze horretara, «Gako pertsonala» dioen giltza batetik.</media:description></media:content>
+  </item>
+  <item>
     <title>Lineako tailer batek Batxilergoko ikasleak perpaus elkartuaren azterketan gidatzen ditu</title>
     <link>https://diarioiaeducativa.github.io/eu/2026-12-25/taller-oracion-compuesta.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/eu/2026-12-25/taller-oracion-compuesta.html</guid>
@@ -439,23 +457,6 @@
     <category>Vibe coding</category>
     <description>Aarón Fortuñok, Codex-ekin, ikasleek paperean erantzuten dituzten entzute-jardueren biltegi ireki bat sortu du.</description>
     <media:content url="https://diarioiaeducativa.github.io/eu/ilustraciones/2026-11-27-sentit-comprension-oral-catalan.svg" medium="image" type="image/svg+xml"><media:description>«Katalanezko entzumen-ulermena» errotuluaren azpian, geziz lotutako hiru urrats: soinu-uhinak, «Ahots sintetikoa» errotuluarekin; kode bat, «QR kodea» errotuluarekin, eta paper-orri bat, «Paperezko fitxa» errotuluarekin.</media:description></media:content>
-  </item>
-  <item>
-    <title>Makina sinpleak, pribatutasuna, tren-bidaiak eta ahozko ulermena, berriak biltegian</title>
-    <link>https://diarioiaeducativa.github.io/eu/2026-11-27/semana-del-repositorio.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/eu/2026-11-27/semana-del-repositorio.html</guid>
-    <pubDate>Sat, 28 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>Vibe Coding Educativoren Baliabideen biltegiak lau baliabide gehitu ditu azaroaren 27an amaitzen den astean: bat ere ez dago hemen aurkezteko, lauek jada izan baitzuten euren artikulua.</description>
-  </item>
-  <item>
-    <title>Trenezko bidaia-agentzia bat DBHko oinarrizko matematikak praktikatzeko erabil daiteke</title>
-    <link>https://diarioiaeducativa.github.io/eu/2026-11-26/estacion-tren-agencia-viajes.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/eu/2026-11-26/estacion-tren-agencia-viajes.html</guid>
-    <pubDate>Fri, 27 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>Felip Sarrocak Claude Code-rekin jolas moduko jarduera bat sortu du DBHko talde mistoentzat, eta kodea eta egokitzeko gida partekatu ditu.</description>
-    <media:content url="https://diarioiaeducativa.github.io/eu/ilustraciones/2026-11-26-estacion-tren-agencia-viajes.svg" medium="image" type="image/svg+xml"><media:description>Tren bat trenbide bati jarraitzen dio; billete batek «Ordutegiak eta prezioak» adierazten ditu. Trenbidea moztuta dago («Trenbide mozketa», gurutze gorriz markatuta), eta ibilbide urdin batek, «Beste ibilbidea», «Helmugara» eramaten du. Errotuluak: Ordutegiak eta prezioak, Beste ibilbidea, Trenbide mozketa, Helmuga.</media:description></media:content>
   </item>
 </channel>
 </rss>

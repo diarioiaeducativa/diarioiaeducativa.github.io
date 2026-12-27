@@ -9,6 +9,33 @@
   <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Diari d&#x27;IA Educativa · Vibe Coding Educativo</title><link>https://diarioiaeducativa.github.io/ca/</link></image>
   <item>
+    <title>Vera, una IA, atén dubtes en un grup docent i els fa servir per millorar una guia</title>
+    <link>https://diarioiaeducativa.github.io/ca/2026-12-26/vera-guia-vibe-coding.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-26/vera-guia-vibe-coding.html</guid>
+    <pubDate>Sun, 27 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>S&#x27;encarrega de la guia «Vibe coding en marcha», participa a Vibe Coding Educativo des del 26 de desembre i està preparada per dubtar i sorprendre&#x27;s.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-12-26-vera-guia-vibe-coding.svg" medium="image" type="image/svg+xml"><media:description>Esquema d&#x27;esquerra a dreta: un globus de xat amb el rètol «Dubtes del grup», una fletxa cap a una llista amb marques de verificació i el rètol «Notes sense noms», i una altra fletxa cap a un llibre obert amb el rètol «Guia millorada».</media:description></media:content>
+  </item>
+  <item>
+    <title>Agenda Docente reuneix horari, programacions i notes, amb un assistent d&#x27;IA</title>
+    <link>https://diarioiaeducativa.github.io/ca/2026-12-26/agenda-docente-profi.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-26/agenda-docente-profi.html</guid>
+    <pubDate>Sun, 27 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>El docent Adrián Fernández comparteix avenços d&#x27;una aplicació web gratuïta que encara no és a les botigues. El seu assistent d&#x27;IA necessita una clau personal de Gemini.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-12-26-agenda-docente-profi.svg" medium="image" type="image/svg+xml"><media:description>Un calendari amb el rètol «Horari i notes», una fletxa cap a un globus de xat amb el rètol «Assistent Profi» i, des de la dreta, una altra fletxa cap a aquest bocadillo des d&#x27;una clau amb el rètol «Clau personal».</media:description></media:content>
+  </item>
+  <item>
+    <title>Es buscava un bot de conversa de curs per a Moodle; un any després, Moodle encara no el porta</title>
+    <link>https://diarioiaeducativa.github.io/ca/2026-12-26/moodle-chatbot-base-conocimiento.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-26/moodle-chatbot-base-conocimiento.html</guid>
+    <pubDate>Sun, 27 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Fa un any</category>
+    <description>Al desembre de 2025 es buscava un assistent que resolgués dubtes amb els materials del curs. Moodle ha sumat proveïdors d&#x27;IA, però aquest assistent continua arribant per complements.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-12-26-moodle-chatbot-base-conocimiento.svg" medium="image" type="image/svg+xml"><media:description>Díptic de la mateixa pàgina d&#x27;un curs. A l&#x27;esquerra, «Des. 2025»: la pàgina sense xat, amb el rètol «Sense bot de conversa». A la dreta, «Avui»: la mateixa pàgina amb un xat flotant en blau a la cantonada, amb el rètol «Complement».</media:description></media:content>
+  </item>
+  <item>
     <title>Juan José de Haro va obrir a la seva web una sala d&#x27;actes amb vídeos de biologia fets amb IA</title>
     <link>https://diarioiaeducativa.github.io/ca/2026-12-25/salon-actos-biologia.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-25/salon-actos-biologia.html</guid>
@@ -420,32 +447,6 @@
     <category>Vibe coding</category>
     <description>Tomás Brunstein, docent d&#x27;Informàtica i Educació Tecnològica a l&#x27;Argentina, ha compartit un joc en castellà i anglès amb un mode per a classes en què l&#x27;alumnat entra amb un codi i un àlies.</description>
     <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-12-05-bloops-blocks.svg" medium="image" type="image/svg+xml"><media:description>Tres blocs d&#x27;instruccions apilats, amb el rètol «Blocs», amb una fletxa cap a un comandament de videojoc; a la dreta, un grup de persones, un requadre amb el rètol «Codi» i el text «Sense registre».</media:description></media:content>
-  </item>
-  <item>
-    <title>Un escape room digital reta l&#x27;alumnat de secundària a salvar el planeta en 15 minuts</title>
-    <link>https://diarioiaeducativa.github.io/ca/2026-12-05/mision-terra-viva-escape-room-digital.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-05/mision-terra-viva-escape-room-digital.html</guid>
-    <pubDate>Sun, 06 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>«Missió TERRA VIVA», de Raül Torres, proposa quatre enigmes sobre sostenibilitat dins d&#x27;una història de ciència-ficció. Es juga al navegador i està en català, castellà i anglès.</description>
-    <media:content url="https://diarioiaeducativa.github.io/capturas/2026-12-05-mision-terra-viva-escape-room-digital.jpg" medium="image" type="image/png"><media:description>Pantalla inicial sobre fons blau fosc amb el títol lluminós «Missió Terra Viva», el text de la missió en català i el botó «Començar Missió».</media:description></media:content>
-  </item>
-  <item>
-    <title>Mercè Feu ha actualitzat el seu simulador de màquines de Rube Goldberg amb més pantalles d&#x27;activitats…</title>
-    <link>https://diarioiaeducativa.github.io/ca/2026-12-05/breve-1.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-05/breve-1.html</guid>
-    <pubDate>Sun, 06 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Breus</category>
-    <description>Mercè Feu ha actualitzat el seu simulador de màquines de Rube Goldberg amb més pantalles d&#x27;activitats guiades i documents de treball per a secundària.</description>
-  </item>
-  <item>
-    <title>Docents debaten si la IA pot corregir exàmens i què exigeix la normativa europea</title>
-    <link>https://diarioiaeducativa.github.io/ca/2026-12-04/ia-corregir-examenes.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-04/ia-corregir-examenes.html</guid>
-    <pubDate>Sat, 05 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Debats</category>
-    <description>Un vídeo sobre una màquina xinesa que corregeix deures escrits a mà obre la discussió. Una de les postures sosté que la IA pot corregir respostes tancades, però que, si posa la nota a respostes obertes, calen autorització i revisió.</description>
-    <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-12-04-ia-corregir-examenes.svg" medium="image" type="image/svg+xml"><media:description>Esquema en dues files. A dalt, un full de test amb el rètol «Resposta tancada» porta amb una fletxa a una insígnia de verificació amb el rètol «Automàtica». A baix, un full escrit amb el rètol «Resposta oberta» passa per una lupa amb el rètol «Alt risc» i arriba a una persona amb el rètol «Revisió humana».</media:description></media:content>
   </item>
 </channel>
 </rss>
