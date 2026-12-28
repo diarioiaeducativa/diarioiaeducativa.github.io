@@ -234,6 +234,15 @@
     <media:content url="https://diarioiaeducativa.github.io/gl/ilustraciones/2026-12-03-workspace-studio-centros-menores.svg" medium="image" type="image/svg+xml"><media:description>Díptico. Á esquerda, «Dec. 2025»: un correo, un paso de IA e unha folla de cálculo ligados por frechas, cun reloxo de area e o rótulo «En nada». Á dereita, «Hoxe»: o mesmo fluxo, co paso de IA en azul e un cadeado co rótulo «Só maiores de 18».</media:description></media:content>
   </item>
   <item>
+    <title>Kling 2.6 só falaba inglés e chinés; 3.0 engadiu o español e 4.0, máis linguas</title>
+    <link>https://diarioiaeducativa.github.io/gl/2026-12-02/kling-voz-cinco-lenguas.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/gl/2026-12-02/kling-voz-cinco-lenguas.html</guid>
+    <pubDate>Thu, 03 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Hai un ano</category>
+    <description>En decembro de 2025, o primeiro modelo de vídeo de Kling con son propio presentábase como rival de Veo 3, pero as súas voces non saían en castelán. Desde febreiro de 2026, Kling 3.0 xera diálogos tamén en español.</description>
+    <media:content url="https://diarioiaeducativa.github.io/gl/ilustraciones/2026-12-02-kling-voz-cinco-lenguas.svg" medium="image" type="image/svg+xml"><media:description>Díptico en dúas metades. Á esquerda, «Nov. 2025»: unha cámara de vídeo con dous bocadillos de voz e o rótulo «Inglés e chinés». Á dereita, «Hoxe»: a mesma cámara con cinco bocadillos en azul e o rótulo «Cinco linguas».</media:description></media:content>
+  </item>
+  <item>
     <title>Codex arranxaba o wifi desde a consola; un ano despois, ChatGPT manexa o escritorio</title>
     <link>https://diarioiaeducativa.github.io/gl/2026-12-01/codex-consola-wifi-uso-del-ordenador.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/gl/2026-12-01/codex-consola-wifi-uso-del-ordenador.html</guid>
@@ -447,15 +456,6 @@
     <category>Hai un ano</category>
     <description>En novembro de 2025, unha nube de palabras feita con Claude gardaba os votos de todos cun só prompt. Hoxe os artefactos novos gardan datos sen necesidade de publicalos.</description>
     <media:content url="https://diarioiaeducativa.github.io/gl/ilustraciones/2026-11-08-artefactos-claude-almacenamiento.svg" medium="image" type="image/svg+xml"><media:description>Díptico. Á esquerda, «Nov. 2025»: unha aplicación con barras de votos, unha base de datos cun cadeado e o rótulo «Só publicado». Á dereita, «Hoxe»: a mesma aplicación, coa base de datos marcada cun sinal de visto e o rótulo «Sen publicar».</media:description></media:content>
-  </item>
-  <item>
-    <title>Do personaxe que se desfiguraba en oito segundos aos modelos que o conservan de escena en escena</title>
-    <link>https://diarioiaeducativa.github.io/gl/2026-11-07/veo-consistencia-personajes.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/gl/2026-11-07/veo-consistencia-personajes.html</guid>
-    <pubDate>Sun, 08 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Hai un ano</category>
-    <description>En novembro de 2025, animar un personaxe con Veo 3 obrigaba a cortar o clip antes de que deixase de parecerse a si mesmo. Hoxe Google promete conservalo de escena en escena.</description>
-    <media:content url="https://diarioiaeducativa.github.io/gl/ilustraciones/2026-11-07-veo-consistencia-personajes.svg" medium="image" type="image/svg+xml"><media:description>Díptico partido por unha liña vertical. Á esquerda, «Nov. 2025»: unha barra de «8 s» cun personaxe ao principio e, tras o corte, outro debuxado deformado e a trazos. Á dereita, «Hoxe»: unha barra máis longa de «15 s» co mesmo personaxe repetido tres veces, idéntico, en azul.</media:description></media:content>
   </item>
 </channel>
 </rss>
