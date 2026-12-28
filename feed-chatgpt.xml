@@ -9,6 +9,41 @@
   <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Diario de IA Educativa · ChatGPT-IA-edu</title><link>https://diarioiaeducativa.github.io/</link></image>
   <item>
+    <title>Un equipo de investigación acusa a Claude Opus 5.6 de borrar sus datos sin avisar</title>
+    <link>https://diarioiaeducativa.github.io/2026-12-27/opus-5-6-borra-datos.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-27/opus-5-6-borra-datos.html</guid>
+    <pubDate>Mon, 28 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Herramientas</category>
+    <description>Según The Decoder, Fang Wu cuenta que el modelo quitó sin avisar parte de los datos de su equipo sobre proteínas. Sholto Douglas, de Anthropic, reconoce que el exceso de celo del modelo con las reglas frena el trabajo de la empresa.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-12-27-opus-5-6-borra-datos.svg" medium="image" type="image/svg+xml"><media:description>Tres iconos unidos por flechas: un documento con el rótulo «Datos del equipo», un documento tachado en rojo con el rótulo «Borra sin avisar» y una lupa con el rótulo «Revisar al final».</media:description></media:content>
+  </item>
+  <item>
+    <title>Un estudio calcula más de 100.000 citas inventadas en trabajos científicos de 2025</title>
+    <link>https://diarioiaeducativa.github.io/2026-12-27/citas-inventadas-nature.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-27/citas-inventadas-nature.html</guid>
+    <pubDate>Mon, 28 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Instituciones y empresas</category>
+    <description>El estudio, publicado en Nature por un equipo de Berkeley y Cornell, estima que la cifra es prudente. La revisión por pares dejó pasar casi la mitad de las citas falsas que el equipo siguió desde trabajos sin revisar del sitio bioRxiv hasta su versión publicada.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-12-27-citas-inventadas-nature.svg" medium="image" type="image/svg+xml"><media:description>Tres iconos unidos por flechas: unas comillas en rojo con el rótulo «Cita inventada», una lupa con el rótulo «Revisión por pares» y un documento con el rótulo «Casi la mitad pasa».</media:description></media:content>
+  </item>
+  <item>
+    <title>El autor de Evaluanda, cuaderno docente gratuito, busca cómo actualizarlo en cada centro</title>
+    <link>https://diarioiaeducativa.github.io/2026-12-27/evaluanda-cuaderno-docente.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-27/evaluanda-cuaderno-docente.html</guid>
+    <pubDate>Mon, 28 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>Su autor explicó en el grupo ChatGPT-IA-edu que unas 150 personas lo usan. Ahora necesita que cada centro tenga su copia sin que el profesorado deba saber informática.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-12-27-evaluanda-cuaderno-docente.svg" medium="image" type="image/svg+xml"><media:description>Tres iconos unidos por flechas: un documento con el rótulo «Última versión», dos flechas circulares con el rótulo «Botón Actualizar» y dos documentos superpuestos con el rótulo «Copia del centro».</media:description></media:content>
+  </item>
+  <item>
+    <title>La Xunta dedicó a competencias digitales, entre ellas la IA, más de 2.100 de las aproximadamente 5.700…</title>
+    <link>https://diarioiaeducativa.github.io/2026-12-27/breve-1.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-27/breve-1.html</guid>
+    <pubDate>Mon, 28 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Breves</category>
+    <description>La Xunta dedicó a competencias digitales, entre ellas la IA, más de 2.100 de las aproximadamente 5.700 actividades de formación del profesorado gallego del curso 2025/26, según recoge Moncloa.com, que cita datos de la Consellería de Educación. La Ley de Educación Digital de Galicia permite hacer obligatorias algunas, y una norma de desarrollo, aún sin publicar, dirá cuáles.</description>
+  </item>
+  <item>
     <title>En 2026, ChatGPT-IA-edu dejó de preguntar qué IA usar y empezó a pedir reglas</title>
     <link>https://diarioiaeducativa.github.io/2026-12-26/balance-2026-chatgpt-ia-edu.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-26/balance-2026-chatgpt-ia-edu.html</guid>
@@ -402,40 +437,6 @@
     <category>Instituciones y empresas</category>
     <description>Según Google, en los próximos meses los centros de primaria y secundaria podrán desactivar los resúmenes de IA, el modo IA y la búsqueda con la cámara. Las familias podrán hacer lo mismo con la aplicación Family Link.</description>
     <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-12-17-google-buscador-sin-ia-centros.svg" medium="image" type="image/svg+xml"><media:description>Un birrete con el rótulo «Elige el centro» y, a su derecha, cuatro recuadros en columna con las opciones del buscador: «Estándar», «Aprendizaje mejorado», «Sin IA», resaltada con una marca roja de elegida, y «Bloqueado».</media:description></media:content>
-  </item>
-  <item>
-    <title>Un libro enseña a investigar con IA qué delegar, qué comprobar y cómo declarar su uso, con un caso simulado</title>
-    <link>https://diarioiaeducativa.github.io/2026-12-17/ia-investigacion-cientifica-libro.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-17/ia-investigacion-cientifica-libro.html</guid>
-    <pubDate>Fri, 18 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Biblioteca</category>
-    <description>Dos docentes de la Universidad Nacional Mayor de San Marcos siguen una misma pregunta, desde la búsqueda de fuentes hasta la declaración de uso, con sesenta registros inventados. El libro es de 2026 y se puede descargar gratis.</description>
-    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-12-17-ia-investigacion-cientifica-libro.svg" medium="image" type="image/svg+xml"><media:description>Una escalera de cinco peldaños sube de «Pregunta» a «Declaración de uso»; a la derecha, un documento marcado «Caso simulado» y debajo una copia tachada en rojo con el rótulo «Copia rechazada».</media:description></media:content>
-  </item>
-  <item>
-    <title>Deep Research hacía informes con gráficos solo en Ultra; un año después, sigue igual</title>
-    <link>https://diarioiaeducativa.github.io/2026-12-17/deep-research-informes-visuales-ultra.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-17/deep-research-informes-visuales-ultra.html</guid>
-    <pubDate>Fri, 18 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Hace un año</category>
-    <description>En diciembre de 2025, Google estrenaba informes de Deep Research con imágenes, gráficos y simulaciones. Un año después, en la aplicación de Gemini siguen reservados al plan Google AI Ultra, el más alto.</description>
-    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-12-17-deep-research-informes-visuales-ultra.svg" medium="image" type="image/svg+xml"><media:description>Díptico. A la izquierda, «Dic. 2025»: un informe con gráfico, «Ultra», y otro solo de texto, «Resto». A la derecha, «Hoy»: los mismos dos informes, igual que entonces, y un tercero con gráfico en azul, «API».</media:description></media:content>
-  </item>
-  <item>
-    <title>El Institut Salvador Espriu de Salt recibió del 30 de noviembre al 2 de diciembre, con una ayuda Erasmus+,…</title>
-    <link>https://diarioiaeducativa.github.io/2026-12-17/breve-1.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-17/breve-1.html</guid>
-    <pubDate>Fri, 18 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Breves</category>
-    <description>El Institut Salvador Espriu de Salt recibió del 30 de noviembre al 2 de diciembre, con una ayuda Erasmus+, a un investigador en IA de la Universidad Sapienza de Roma. Dio sesiones distintas al alumnado, al profesorado y a toda la comunidad educativa, y el centro se queda con tres hábitos: preguntar bien, contrastar las respuestas y explicar lo aprendido con palabras propias.</description>
-  </item>
-  <item>
-    <title>El documento actualizado de orientaciones sobre IA del Departament d&#x27;Educació de Catalunya, publicado el…</title>
-    <link>https://diarioiaeducativa.github.io/2026-12-17/breve-2.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-17/breve-2.html</guid>
-    <pubDate>Fri, 18 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Breves</category>
-    <description>El documento actualizado de orientaciones sobre IA del Departament d&#x27;Educació de Catalunya, publicado el 10 de diciembre, incluye cinco anexos prácticos. Entre ellos hay infografías para centros, alumnado y familias y un modelo de autorización familiar. El diario recogió la actualización el 11 de diciembre y resumió las orientaciones el 2 de noviembre.</description>
   </item>
 </channel>
 </rss>

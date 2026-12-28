@@ -9,6 +9,23 @@
   <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Educational AI Daily · EduMedia-IAG</title><link>https://diarioiaeducativa.github.io/en/</link></image>
   <item>
+    <title>Alibaba unveils HappyShrimp 2.0, an AI music model that imitates singing voices</title>
+    <link>https://diarioiaeducativa.github.io/en/2026-12-27/happyshrimp-2-alibaba.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-27/happyshrimp-2-alibaba.html</guid>
+    <pubDate>Mon, 28 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Multimedia</category>
+    <description>According to The Decoder, it generates songs of up to ten minutes using recordings as a reference, and Alibaba’s documentation requires permission to use another person’s voice.</description>
+    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-12-27-happyshrimp-2-alibaba.svg" medium="image" type="image/svg+xml"><media:description>Three elements joined by arrows: a microphone labelled “Reference voice”, a blue musical note labelled “New song” and a red tick labelled “With permission”.</media:description></media:content>
+  </item>
+  <item>
+    <title>Raül Torres presented Discoteca VR, a virtual reality game made with Unreal Engine, a program for creating…</title>
+    <link>https://diarioiaeducativa.github.io/en/2026-12-27/breve-4.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-27/breve-4.html</guid>
+    <pubDate>Mon, 28 Dec 2026 06:00:00 +0000</pubDate>
+    <category>In brief</category>
+    <description>Raül Torres presented Discoteca VR, a virtual reality game made with Unreal Engine, a program for creating video games, and with the help of AI, following Rooftoppers. According to him, players have to get out of a closed nightclub without being discovered by a witch who can hear them; it is designed for Quest virtual reality headsets connected to a computer and cannot yet be downloaded.</description>
+  </item>
+  <item>
     <title>Two EduMedia-IAG members create video games in Unreal Engine with the help of AI</title>
     <link>https://diarioiaeducativa.github.io/en/2026-12-26/rooftoppers-unreal-videojuegos.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-26/rooftoppers-unreal-videojuegos.html</guid>
@@ -433,23 +450,6 @@
     <pubDate>Wed, 25 Nov 2026 06:00:00 +0000</pubDate>
     <category>In brief</category>
     <description>A first trial of Project Genie, Google’s tool for creating interactive worlds, has been shared in EduMedia-IAG: the controls took some getting used to. The paper has already published an article on Genie 4 in Project Genie.</description>
-  </item>
-  <item>
-    <title>Affinity brings photo editing, vector drawing and page layout together in one free program</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-11-23/affinity-diseno-gratuito.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-11-23/affinity-diseno-gratuito.html</guid>
-    <pubDate>Tue, 24 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Multimedia</category>
-    <description>It is useful for retouching and composing images generated with AI. Its official website presents it as free for individuals, with the AI features available only on Canva’s paid plans.</description>
-    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-11-23-affinity-diseno-gratuito.svg" medium="image" type="image/svg+xml"><media:description>Loose, tilted images, labelled “Loose”, pass through three tools, a brush (“Photo”), a pen (“Vectors”) and a grid (“Layout”), which converge in a single window where a poster page remains, with a title, two images and a caption, labelled “Poster”.</media:description></media:content>
-  </item>
-  <item>
-    <title>Raül Torres has come off the waiting list for Project Genie, the Google model that creates interactive…</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-11-23/breve-1.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-11-23/breve-1.html</guid>
-    <pubDate>Tue, 24 Nov 2026 06:00:00 +0000</pubDate>
-    <category>In brief</category>
-    <description>Raül Torres has come off the waiting list for Project Genie, the Google model that creates interactive worlds, and has access through his Google AI Pro subscription, as the paper reported when presenting Genie 4.</description>
   </item>
 </channel>
 </rss>

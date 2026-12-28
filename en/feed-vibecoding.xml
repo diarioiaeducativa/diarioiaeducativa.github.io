@@ -9,6 +9,24 @@
   <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Educational AI Daily · Vibe coding</title><link>https://diarioiaeducativa.github.io/en/</link></image>
   <item>
+    <title>The author of Evaluanda, a free teachers’ notebook, looks for a way to update it in every school</title>
+    <link>https://diarioiaeducativa.github.io/en/2026-12-27/evaluanda-cuaderno-docente.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-27/evaluanda-cuaderno-docente.html</guid>
+    <pubDate>Mon, 28 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>Its author explained in the ChatGPT-IA-edu group that around 150 people use it. He now needs every school to have its own copy without teachers having to know about computing.</description>
+    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-12-27-evaluanda-cuaderno-docente.svg" medium="image" type="image/svg+xml"><media:description>Three icons joined by arrows: a document labelled “Latest version”, two circular arrows labelled “Update button” and two overlapping documents labelled “School copy”.</media:description></media:content>
+  </item>
+  <item>
+    <title>Pas a pas, a Chrome extension, creates tutorials with a screenshot and a sentence per click</title>
+    <link>https://diarioiaeducativa.github.io/en/2026-12-27/pas-a-pas-tutoriales.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-27/pas-a-pas-tutoriales.html</guid>
+    <pubDate>Mon, 28 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>Felip Sarroca i Gil presented it in Vibe Coding Educativo for preparing guides to school tasks, such as handing in a piece of work in Classroom.</description>
+    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-12-27-pas-a-pas-tutoriales.svg" medium="image" type="image/svg+xml"><media:description>Three icons joined by arrows: a cursor clicking labelled “One click”, a camera labelled “Screenshot and sentence” and a document labelled “Step-by-step guide”.</media:description></media:content>
+  </item>
+  <item>
     <title>Vera, an AI, answers questions in a teachers’ group and uses them to improve a guide</title>
     <link>https://diarioiaeducativa.github.io/en/2026-12-26/vera-guia-vibe-coding.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-26/vera-guia-vibe-coding.html</guid>
@@ -439,24 +457,6 @@
     <category>Vibe coding</category>
     <description>A vocational training teacher shares an app for studying joint types and welding positions, designed to be projected on the interactive whiteboard.</description>
     <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-11-28-posiciones-soldeo-3d.svg" medium="image" type="image/svg+xml"><media:description>A screen showing a T-joint of two welded plates and a cube for rotating it in 3D, labelled T-joint, with the label 3D viewer beneath; an arrow leads to a pair of virtual reality glasses labelled VR headset.</media:description></media:content>
-  </item>
-  <item>
-    <title>Forxa lets you design parts in real millimetres and make them with a 3D printer or laser cutter</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-11-28/forxa.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-11-28/forxa.html</guid>
-    <pubDate>Sun, 29 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>Luis Vilela Acuña has created a web app for classroom design from the third year of primary school (ages 8 to 9), exporting the result as STL or SVG; according to its author, it works without accounts or a server.</description>
-    <media:content url="https://diarioiaeducativa.github.io/capturas/2026-11-28-forxa.jpg" medium="image" type="image/png"><media:description>Forxa editor with a millimetre grid, a shape bar on the left (Rectangle, Circle, Polygon, Star, Heart, Text, More shapes, Draw, Import drawing), the 3D printer and Laser cutter tabs at the top and the “This is how it will look” panel with a 3D view on the right.</media:description></media:content>
-  </item>
-  <item>
-    <title>Sentit gathers Catalan listening exercises with synthetic voices and printable worksheets</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-11-27/sentit-comprension-oral-catalan.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-11-27/sentit-comprension-oral-catalan.html</guid>
-    <pubDate>Sat, 28 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>Aarón Fortuño has created, with Codex, an open repository of listening activities that students answer on paper.</description>
-    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-11-27-sentit-comprension-oral-catalan.svg" medium="image" type="image/svg+xml"><media:description>Under the heading “Listening comprehension in Catalan”, three steps joined by arrows: sound waves labelled “Synthetic voice”, a code labelled “QR code” and a sheet of paper labelled “Paper worksheet”.</media:description></media:content>
   </item>
 </channel>
 </rss>

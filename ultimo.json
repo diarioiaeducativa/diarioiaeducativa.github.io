@@ -1,31 +1,31 @@
 {
- "numero": 56,
- "sale": "2026-12-27",
+ "numero": 57,
+ "sale": "2026-12-28",
  "idiomas": {
   "es": {
    "url": "https://diarioiaeducativa.github.io/",
    "titulo": "Diario de IA Educativa",
-   "titular": "Falsos avisos de que un grupo «se muda» sirven para robar cuentas de Telegram"
+   "titular": "Un equipo de investigación acusa a Claude Opus 5.6 de borrar sus datos sin avisar"
   },
   "ca": {
    "url": "https://diarioiaeducativa.github.io/ca/",
    "titulo": "Diari d'IA Educativa",
-   "titular": "Falsos avisos que un grup «es muda» serveixen per robar comptes de Telegram"
+   "titular": "Un equip de recerca acusa Claude Opus 5.6 d'esborrar les seves dades sense avisar"
   },
   "gl": {
    "url": "https://diarioiaeducativa.github.io/gl/",
    "titulo": "Diario de IA Educativa",
-   "titular": "Falsos avisos de que un grupo «se muda» serven para roubar contas de Telegram"
+   "titular": "Un equipo de investigación acusa a Claude Opus 5.6 de borrar os seus datos sen avisar"
   },
   "eu": {
    "url": "https://diarioiaeducativa.github.io/eu/",
    "titulo": "Hezkuntzako AA Egunkaria",
-   "titular": "Talde bat «aldatzen ari dela» dioten abisu faltsuek Telegrameko kontuak lapurtzeko balio dute"
+   "titular": "Ikerketa-talde batek Claude Opus 5.6 akusatu du bere datuak abisatu gabe ezabatzea egotzita"
   },
   "en": {
    "url": "https://diarioiaeducativa.github.io/en/",
    "titulo": "Educational AI Daily",
-   "titular": "Fake warnings that a group is “moving” are used to steal Telegram accounts"
+   "titular": "A research team accuses Claude Opus 5.6 of deleting its data without warning"
   }
  }
 }

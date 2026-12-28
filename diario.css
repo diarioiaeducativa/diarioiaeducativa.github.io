@@ -1362,8 +1362,9 @@ html.con-lector body { padding-bottom: 4.5rem; }
 .esp-hoy { margin: 2rem 0 0 !important; text-align: center; font-style: italic; font-weight: 400; color: var(--tinta-2); }
 @media (max-width: 52rem) {
   .esp-meses ol { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .esp-balances ul { grid-template-columns: minmax(0, 1fr); }
 }
+/* Las tarjetas de los balances, una debajo de otra antes que los meses: a 840 px, tres columnas dejaban un hueco */
+@media (max-width: 56rem) { .esp-balances ul { grid-template-columns: minmax(0, 1fr); } }
 @media (max-width: 26rem) { .esp-meses ol { grid-template-columns: minmax(0, 1fr); } }
 
 /* Las fiestas (ADR 0117): la felicitación del 25 de diciembre, el 1 y el 6 de enero, con su dibujo, y el de las uvas

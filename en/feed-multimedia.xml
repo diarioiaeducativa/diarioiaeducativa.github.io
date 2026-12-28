@@ -9,6 +9,15 @@
   <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Educational AI Daily · Multimedia</title><link>https://diarioiaeducativa.github.io/en/</link></image>
   <item>
+    <title>Alibaba unveils HappyShrimp 2.0, an AI music model that imitates singing voices</title>
+    <link>https://diarioiaeducativa.github.io/en/2026-12-27/happyshrimp-2-alibaba.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-27/happyshrimp-2-alibaba.html</guid>
+    <pubDate>Mon, 28 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Multimedia</category>
+    <description>According to The Decoder, it generates songs of up to ten minutes using recordings as a reference, and Alibaba’s documentation requires permission to use another person’s voice.</description>
+    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-12-27-happyshrimp-2-alibaba.svg" medium="image" type="image/svg+xml"><media:description>Three elements joined by arrows: a microphone labelled “Reference voice”, a blue musical note labelled “New song” and a red tick labelled “With permission”.</media:description></media:content>
+  </item>
+  <item>
     <title>Two EduMedia-IAG members create video games in Unreal Engine with the help of AI</title>
     <link>https://diarioiaeducativa.github.io/en/2026-12-26/rooftoppers-unreal-videojuegos.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-26/rooftoppers-unreal-videojuegos.html</guid>
@@ -448,15 +457,6 @@
     <category>Multimedia</category>
     <description>With a single prompt, the model produced a square video with a natural voice aimed at sixth-form students. The author considers it good enough for class and speaks of a new way to create materials.</description>
     <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-11-10-fable-animacion-fotosintesis.svg" medium="image" type="image/svg+xml"><media:description>A diagram from left to right: a message bubble labelled “One prompt” leads to a box with the console symbol labelled “Console”, which leads to a square screen with a leaf labelled “Square video”; above, a red clock labelled “45 min”.</media:description></media:content>
-  </item>
-  <item>
-    <title>How “Buzz” was shot: Claude, Blender via MCP, a virtual reality headset and Seedance</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-11-09/buzz-flujo-claude-blender.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-11-09/buzz-flujo-claude-blender.html</guid>
-    <pubDate>Tue, 10 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Multimedia</category>
-    <description>Its director details the process behind the short film the paper covered yesterday, and warns that it is expensive in credits.</description>
-    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-11-09-buzz-flujo-claude-blender.svg" medium="image" type="image/svg+xml"><media:description>Four steps in a row joined by arrows: a code document labelled “App with Claude”, a 3D cube labelled “Blender and MCP”, a headset labelled “Filming in VR” and a clapperboard labelled “Seedance”; a red arrow points at the last one with the label “Costly in credits”.</media:description></media:content>
   </item>
 </channel>
 </rss>

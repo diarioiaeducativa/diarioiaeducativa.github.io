@@ -9,6 +9,49 @@
   <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Diario de IA Educativa · Vibe Coding Educativo</title><link>https://diarioiaeducativa.github.io/gl/</link></image>
   <item>
+    <title>Debátese se serve pedirlle á IA que «actúe como un experto» ao crear unha aplicación</title>
+    <link>https://diarioiaeducativa.github.io/gl/2026-12-27/actua-como-experto-conversaciones-largas.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/gl/2026-12-27/actua-como-experto-conversaciones-largas.html</guid>
+    <pubDate>Mon, 28 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Debates</category>
+    <description>No grupo Vibe Coding Educativo houbo desacordo sobre se fai falta darlle un papel á IA e sobre se as conversas longas con ela funcionan mellor ou peor.</description>
+    <media:content url="https://diarioiaeducativa.github.io/gl/ilustraciones/2026-12-27-actua-como-experto-conversaciones-largas.svg" medium="image" type="image/svg+xml"><media:description>Dúas metades separadas por unha liña: á esquerda, un bocadillo de chat co rótulo «Petición enteira»; á dereita, tres bocadillos en escaleira co rótulo «Conversa longa». Abaixo, en vermello, o rótulo «Sen acordo».</media:description></media:content>
+  </item>
+  <item>
+    <title>Pas a pas, extensión de Chrome, crea titoriais cunha captura e unha frase por clic</title>
+    <link>https://diarioiaeducativa.github.io/gl/2026-12-27/pas-a-pas-tutoriales.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/gl/2026-12-27/pas-a-pas-tutoriales.html</guid>
+    <pubDate>Mon, 28 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>Felip Sarroca i Gil presentouna en Vibe Coding Educativo para preparar guías de tarefas do centro, como entregar un traballo en Classroom.</description>
+    <media:content url="https://diarioiaeducativa.github.io/gl/ilustraciones/2026-12-27-pas-a-pas-tutoriales.svg" medium="image" type="image/svg+xml"><media:description>Tres iconas unidas por frechas: un cursor facendo clic co rótulo «Un clic», unha cámara co rótulo «Captura e frase» e un documento co rótulo «Guía paso a paso».</media:description></media:content>
+  </item>
+  <item>
+    <title>Claude Code duplicou os seus límites unha semana polo Nadal; en maio, sen data de remate</title>
+    <link>https://diarioiaeducativa.github.io/gl/2026-12-27/claude-code-limites-navidad-mayo.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/gl/2026-12-27/claude-code-limites-navidad-mayo.html</guid>
+    <pubDate>Mon, 28 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Hai un ano</category>
+    <description>En decembro de 2025, Anthropic duplicou durante unha semana os límites de uso de Claude Code nos seus plans individuais de pagamento. En maio de 2026 duplicou o de cada cinco horas, esta vez sen anunciar data de remate.</description>
+    <media:content url="https://diarioiaeducativa.github.io/gl/ilustraciones/2026-12-27-claude-code-limites-navidad-mayo.svg" medium="image" type="image/svg+xml"><media:description>Díptico. Á esquerda, «Dec. 2025»: unha semana de sete días marcada cunha chave e pechada por unha barra, co rótulo «×2 unha semana». Á dereita, «Hoxe»: a mesma semana en azul, cunha frecha que segue máis aló e o rótulo «×2 sen final».</media:description></media:content>
+  </item>
+  <item>
+    <title>Mistral actualizou Vibe, o seu asistente para programar, e, segundo The Decoder, o modelo Mistral 5 Nano…</title>
+    <link>https://diarioiaeducativa.github.io/gl/2026-12-27/breve-2.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/gl/2026-12-27/breve-2.html</guid>
+    <pubDate>Mon, 28 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Breves</category>
+    <description>Mistral actualizou Vibe, o seu asistente para programar, e, segundo The Decoder, o modelo Mistral 5 Nano pasou de 31 a 42 puntos e Mistral 5 Flash de 43 a 47 nun índice de Artificial Analysis. Mistral atribúe a mellora ao programa que dirixe o modelo, non ao modelo.</description>
+  </item>
+  <item>
+    <title>Luis Vilela Acuña compartiu Universo EDUmind en 3D, unha versión de proba sen publicar onde se percorren…</title>
+    <link>https://diarioiaeducativa.github.io/gl/2026-12-27/breve-3.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/gl/2026-12-27/breve-3.html</guid>
+    <pubDate>Mon, 28 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Breves</category>
+    <description>Luis Vilela Acuña compartiu Universo EDUmind en 3D, unha versión de proba sen publicar onde se percorren no navegador as aplicacións e recursos de EDUmind, o seu conxunto de ferramentas, agrupados en cinco mundos. Hai tamén unha versión sen 3D.</description>
+  </item>
+  <item>
     <title>Vera, unha IA, atende dúbidas nun grupo docente e úsaas para mellorar unha guía</title>
     <link>https://diarioiaeducativa.github.io/gl/2026-12-26/vera-guia-vibe-coding.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/gl/2026-12-26/vera-guia-vibe-coding.html</guid>
@@ -404,49 +447,6 @@
     <category>Vibe coding</category>
     <description>«Els viatges de Colom», de Felip Sarroca, permite elixir unha das catro expedicións atlánticas e seguila nun mapa, segundo a súa ficha, con lapelas sobre o seu obxectivo, os seus barcos, os seus problemas e os seus resultados.</description>
     <media:content url="https://diarioiaeducativa.github.io/capturas/2026-12-07-los-viajes-de-colon.jpg" medium="image" type="image/png"><media:description>Pantalla de inicio sobre un fondo de mapa antigo con catro tarxetas, unha por cada viaxe de Colón: descubrimento atlántico, colonización e fortalezas, Suramérica revelada e declive en Centroamérica.</media:description></media:content>
-  </item>
-  <item>
-    <title>Para ter un enderezo do tipo nome-proxecto.github.io, en GitHub (o servizo no que se garda código e se…</title>
-    <link>https://diarioiaeducativa.github.io/gl/2026-12-07/breve-1.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/gl/2026-12-07/breve-1.html</guid>
-    <pubDate>Tue, 08 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Breves</category>
-    <description>Para ter un enderezo do tipo nome-proxecto.github.io, en GitHub (o servizo no que se garda código e se poden publicar webs) crébase unha organización e nela un repositorio con ese nome, segundo se explicou no grupo Vibe Coding Educativo. Así se publicou Cronografía.</description>
-  </item>
-  <item>
-    <title>Captura garda en PDF páxinas web enteiras e, segundo o seu autor, conversas con IA</title>
-    <link>https://diarioiaeducativa.github.io/gl/2026-12-06/captura-pdf-paginas-chrome.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/gl/2026-12-06/captura-pdf-paginas-chrome.html</guid>
-    <pubDate>Mon, 07 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>Felip Sarroca creou unha extensión de Chrome de código aberto que garda páxinas web enteiras en PDF ou imaxe e, segundo o seu autor, tamén as conversas longas con asistentes de IA.</description>
-    <media:content url="https://diarioiaeducativa.github.io/gl/ilustraciones/2026-12-06-captura-pdf-paginas-chrome.svg" medium="image" type="image/svg+xml"><media:description>Unha xanela de navegador cunha conversa longa, coa etiqueta «Páxina enteira», cunha frecha vermella que baixa de arriba abaixo; unha frecha leva a un documento coas etiquetas «PDF» e «Texto e ligazóns».</media:description></media:content>
-  </item>
-  <item>
-    <title>A versión 2.2 de Traces, a extensión de Felip Sarroca que mostra como se escribiu un documento, analiza…</title>
-    <link>https://diarioiaeducativa.github.io/gl/2026-12-06/breve-1.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/gl/2026-12-06/breve-1.html</guid>
-    <pubDate>Mon, 07 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Breves</category>
-    <description>A versión 2.2 de Traces, a extensión de Felip Sarroca que mostra como se escribiu un documento, analiza dunha vez un cartafol de Drive (ata 120 documentos) ou unha tarefa enteira de Classroom e recoñece os traballos en grupo, segundo anunciou o seu autor. Segundo a súa páxina, todo se procesa no navegador. Máis sobre a extensión, no artigo que lle dedicou o diario.</description>
-  </item>
-  <item>
-    <title>A IA xa pode axudar a corrixir, pero a nota ten que poñela o docente</title>
-    <link>https://diarioiaeducativa.github.io/gl/2026-12-05/ia-ayuda-corregir-nota-docente.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/gl/2026-12-05/ia-ayuda-corregir-nota-docente.html</guid>
-    <pubDate>Sun, 06 Dec 2026 06:00:00 +0000</pubDate>
-    <category>A reportaxe do domingo</category>
-    <description>Unha máquina chinesa que corrixe deberes escritos a man reabriu o 4 de decembro, entre docentes, unha dúbida que circula desde hai ano e medio: se se poden poñer notas con intelixencia artificial. Este reportaxe separa tres usos (comparar respostas pechadas cunha plantilla, axudar o docente sen valorar o alumno e propor a nota dunha resposta aberta), explica que esixen a protección de datos e o Regulamento europeo de IA e que din os estudos, e propón cinco usos que aforran tempo sen pagar nada nin saltarse a norma.</description>
-    <media:content url="https://diarioiaeducativa.github.io/gl/ilustraciones/2026-12-05-ia-ayuda-corregir-nota-docente.svg" medium="image" type="image/svg+xml"><media:description>Infografía en tres columnas sobre corrixir con IA. Plantilla, cunha lista de caselas marcadas: «Menos risco». Apoio, cunha rúbrica e un bocadillo de comentario. Resposta aberta, cun documento e un triángulo de alerta vermello: «Alto risco». Debaixo, unha persoa docente e un bolígrafo vermello: «A nota pónea o docente». Ao pé, unha liña do tempo con dúas datas: «RXPD: xa» e «Regulamento de IA: 2-12-2027».</media:description></media:content>
-  </item>
-  <item>
-    <title>Bloops Blocks, un videoxogo de programación por bloques, xógase sen rexistro</title>
-    <link>https://diarioiaeducativa.github.io/gl/2026-12-05/bloops-blocks.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/gl/2026-12-05/bloops-blocks.html</guid>
-    <pubDate>Sun, 06 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>Tomás Brunstein, docente de Informática e Educación Tecnolóxica na Arxentina, compartiu un xogo en español e inglés cun modo para clases no que o alumnado entra cun código e un alcume.</description>
-    <media:content url="https://diarioiaeducativa.github.io/gl/ilustraciones/2026-12-05-bloops-blocks.svg" medium="image" type="image/svg+xml"><media:description>Tres bloques de instrucións apilados, coa etiqueta «Bloques», cunha frecha cara a un mando de videoxogo; á dereita, un grupo de persoas, un cadro coa etiqueta «Código» e o texto «Sen rexistro».</media:description></media:content>
   </item>
 </channel>
 </rss>

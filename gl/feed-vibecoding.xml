@@ -9,6 +9,24 @@
   <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Diario de IA Educativa · Vibe coding</title><link>https://diarioiaeducativa.github.io/gl/</link></image>
   <item>
+    <title>O autor de Evaluanda, caderno docente gratuíto, busca como actualizalo en cada centro</title>
+    <link>https://diarioiaeducativa.github.io/gl/2026-12-27/evaluanda-cuaderno-docente.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/gl/2026-12-27/evaluanda-cuaderno-docente.html</guid>
+    <pubDate>Mon, 28 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>O seu autor explicou no grupo ChatGPT-IA-edu que unhas 150 persoas o usan. Agora necesita que cada centro teña a súa copia sen que o profesorado teña que saber informática.</description>
+    <media:content url="https://diarioiaeducativa.github.io/gl/ilustraciones/2026-12-27-evaluanda-cuaderno-docente.svg" medium="image" type="image/svg+xml"><media:description>Tres iconas unidas por frechas: un documento co rótulo «Última versión», dúas frechas circulares co rótulo «Botón Actualizar» e dous documentos superpostos co rótulo «Copia do centro».</media:description></media:content>
+  </item>
+  <item>
+    <title>Pas a pas, extensión de Chrome, crea titoriais cunha captura e unha frase por clic</title>
+    <link>https://diarioiaeducativa.github.io/gl/2026-12-27/pas-a-pas-tutoriales.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/gl/2026-12-27/pas-a-pas-tutoriales.html</guid>
+    <pubDate>Mon, 28 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>Felip Sarroca i Gil presentouna en Vibe Coding Educativo para preparar guías de tarefas do centro, como entregar un traballo en Classroom.</description>
+    <media:content url="https://diarioiaeducativa.github.io/gl/ilustraciones/2026-12-27-pas-a-pas-tutoriales.svg" medium="image" type="image/svg+xml"><media:description>Tres iconas unidas por frechas: un cursor facendo clic co rótulo «Un clic», unha cámara co rótulo «Captura e frase» e un documento co rótulo «Guía paso a paso».</media:description></media:content>
+  </item>
+  <item>
     <title>Vera, unha IA, atende dúbidas nun grupo docente e úsaas para mellorar unha guía</title>
     <link>https://diarioiaeducativa.github.io/gl/2026-12-26/vera-guia-vibe-coding.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/gl/2026-12-26/vera-guia-vibe-coding.html</guid>
@@ -439,23 +457,6 @@
     <category>Vibe coding</category>
     <description>Aarón Fortuño creou, con Codex, un repositorio aberto de actividades de escoita que o alumnado responde en papel.</description>
     <media:content url="https://diarioiaeducativa.github.io/gl/ilustraciones/2026-11-27-sentit-comprension-oral-catalan.svg" medium="image" type="image/svg+xml"><media:description>Baixo o rótulo «Comprensión oral en catalán», tres pasos unidos por frechas: ondas de son co rótulo «Voz sintética», un código co rótulo «Código QR» e unha folla de papel co rótulo «Ficha en papel».</media:description></media:content>
-  </item>
-  <item>
-    <title>Máquinas simples, privacidade, viaxes en tren e comprensión oral, novos no repositorio</title>
-    <link>https://diarioiaeducativa.github.io/gl/2026-11-27/semana-del-repositorio.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/gl/2026-11-27/semana-del-repositorio.html</guid>
-    <pubDate>Sat, 28 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>O Repositorio de recursos de Vibe Coding Educativo suma na semana que remata o 27 de novembro catro recursos: ningún queda por presentar aquí, porque os catro xa tiveron o seu artigo.</description>
-  </item>
-  <item>
-    <title>Unha axencia de viaxes en tren serve para practicar matemáticas básicas na ESO</title>
-    <link>https://diarioiaeducativa.github.io/gl/2026-11-26/estacion-tren-agencia-viajes.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/gl/2026-11-26/estacion-tren-agencia-viajes.html</guid>
-    <pubDate>Fri, 27 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>Felip Sarroca creou con Claude Code unha actividade en forma de xogo para grupos mixtos de ESO e comparte o código e unha guía para adaptala.</description>
-    <media:content url="https://diarioiaeducativa.github.io/gl/ilustraciones/2026-11-26-estacion-tren-agencia-viajes.svg" medium="image" type="image/svg+xml"><media:description>Un tren segue unha vía; un billete sinala os «Horarios e prezos». A vía queda cortada («Vía cortada», marcada cunha cruz vermella) e un desvío azul, «Outra ruta», leva ao «Destino». Rótulos: Horarios e prezos, Outra ruta, Vía cortada, Destino.</media:description></media:content>
   </item>
 </channel>
 </rss>

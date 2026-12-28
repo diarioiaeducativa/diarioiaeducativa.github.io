@@ -9,6 +9,24 @@
   <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Hezkuntzako AA Egunkaria · Vibe coding</title><link>https://diarioiaeducativa.github.io/eu/</link></image>
   <item>
+    <title>Evaluanda irakasle-koaderno doakoaren egileak ikastetxe bakoitzean eguneratzeko modua bilatzen du</title>
+    <link>https://diarioiaeducativa.github.io/eu/2026-12-27/evaluanda-cuaderno-docente.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/eu/2026-12-27/evaluanda-cuaderno-docente.html</guid>
+    <pubDate>Mon, 28 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>Bere egileak ChatGPT-IA-edu taldean azaldu zuen 150 lagun inguruk erabiltzen dutela. Orain ikastetxe bakoitzak bere kopia izatea behar du, irakasleek informatikaz jakin beharrik gabe.</description>
+    <media:content url="https://diarioiaeducativa.github.io/eu/ilustraciones/2026-12-27-evaluanda-cuaderno-docente.svg" medium="image" type="image/svg+xml"><media:description>Gezien bidez lotutako hiru ikono: «Azken bertsioa» etiketa duen dokumentu bat, «Eguneratu botoia» etiketa duten bi gezi zirkular eta «Ikastetxearen kopia» etiketa duten bi dokumentu gainjarri.</media:description></media:content>
+  </item>
+  <item>
+    <title>Pas a pas Chrome-ren luzapenak tutorialak sortzen ditu klik bakoitzeko pantaila-argazki eta esaldi batekin</title>
+    <link>https://diarioiaeducativa.github.io/eu/2026-12-27/pas-a-pas-tutoriales.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/eu/2026-12-27/pas-a-pas-tutoriales.html</guid>
+    <pubDate>Mon, 28 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>Felip Sarroca i Gilek aurkeztu zuen Vibe Coding Educativo taldean, ikastetxeko zereginetarako gidak prestatzeko, adibidez Classroom-en lan bat entregatzeko.</description>
+    <media:content url="https://diarioiaeducativa.github.io/eu/ilustraciones/2026-12-27-pas-a-pas-tutoriales.svg" medium="image" type="image/svg+xml"><media:description>Gezien bidez lotutako hiru ikono: «Klik bat» etiketa duen kurtsore bat klik egiten, «Argazkia eta esaldia» etiketa duen kamera bat eta «Pausoz pausoko gida» etiketa duen dokumentu bat.</media:description></media:content>
+  </item>
+  <item>
     <title>Vera AAk irakasle-talde bateko zalantzak erantzuten ditu, eta gida bat hobetzeko baliatu</title>
     <link>https://diarioiaeducativa.github.io/eu/2026-12-26/vera-guia-vibe-coding.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/eu/2026-12-26/vera-guia-vibe-coding.html</guid>
@@ -439,24 +457,6 @@
     <category>Vibe coding</category>
     <description>Lanbide Heziketako irakasle batek elkarbanatu du junta motak eta soldadura-posizioak aztertzeko aplikazio bat, arbel digitalean proiektatzeko pentsatua.</description>
     <media:content url="https://diarioiaeducativa.github.io/eu/ilustraciones/2026-11-28-posiciones-soldeo-3d.svg" medium="image" type="image/svg+xml"><media:description>Pantaila batek bi xaflaz osatutako T-junta bat erakusten du, 3Dn biratzeko kubo batekin, T-junta etiketaduna, eta haren azpian 3D ikuskatzailea etiketa; gezi batek errealitate birtualeko betaurreko batzuetara garamatza, VR betaurrekoak etiketadunak.</media:description></media:content>
-  </item>
-  <item>
-    <title>Forxak milimetro errealetan piezak diseinatzeko eta 3D inprimagailuz edo laser-ebakitzailez fabrikatzeko aukera ematen du</title>
-    <link>https://diarioiaeducativa.github.io/eu/2026-11-28/forxa.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/eu/2026-11-28/forxa.html</guid>
-    <pubDate>Sun, 29 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>Luis Vilela Acuñak web-aplikazio bat sortu du gelan Lehen Hezkuntzako 3. mailatik diseinatzeko eta emaitza STL edo SVG formatuan esportatzeko; egilearen arabera, konturik eta zerbitzaririk gabe dabil.</description>
-    <media:content url="https://diarioiaeducativa.github.io/capturas/2026-11-28-forxa.jpg" medium="image" type="image/png"><media:description>Forxaren editorea, milimetrotan zatitutako sareta batekin, ezkerrean irudien barra bat (Rectángulo, Círculo, Polígono, Estrella, Corazón, Texto, Más formas, Dibujar, Traer dibujo), goian Impresora 3D eta Cortadora láser fitxak eta eskuinean «Así quedará» panela, 3D ikuspegi batekin.</media:description></media:content>
-  </item>
-  <item>
-    <title>Sentit-ek katalanezko entzumen-ulermenak biltzen ditu ahots sintetikoekin eta inprimatzeko fitxekin</title>
-    <link>https://diarioiaeducativa.github.io/eu/2026-11-27/sentit-comprension-oral-catalan.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/eu/2026-11-27/sentit-comprension-oral-catalan.html</guid>
-    <pubDate>Sat, 28 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>Aarón Fortuñok, Codex-ekin, ikasleek paperean erantzuten dituzten entzute-jardueren biltegi ireki bat sortu du.</description>
-    <media:content url="https://diarioiaeducativa.github.io/eu/ilustraciones/2026-11-27-sentit-comprension-oral-catalan.svg" medium="image" type="image/svg+xml"><media:description>«Katalanezko entzumen-ulermena» errotuluaren azpian, geziz lotutako hiru urrats: soinu-uhinak, «Ahots sintetikoa» errotuluarekin; kode bat, «QR kodea» errotuluarekin, eta paper-orri bat, «Paperezko fitxa» errotuluarekin.</media:description></media:content>
   </item>
 </channel>
 </rss>

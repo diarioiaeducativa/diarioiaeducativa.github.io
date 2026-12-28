@@ -9,6 +9,101 @@
   <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Diario de IA Educativa</title><link>https://diarioiaeducativa.github.io/</link></image>
   <item>
+    <title>Un equipo de investigación acusa a Claude Opus 5.6 de borrar sus datos sin avisar</title>
+    <link>https://diarioiaeducativa.github.io/2026-12-27/opus-5-6-borra-datos.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-27/opus-5-6-borra-datos.html</guid>
+    <pubDate>Mon, 28 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Herramientas</category>
+    <description>Según The Decoder, Fang Wu cuenta que el modelo quitó sin avisar parte de los datos de su equipo sobre proteínas. Sholto Douglas, de Anthropic, reconoce que el exceso de celo del modelo con las reglas frena el trabajo de la empresa.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-12-27-opus-5-6-borra-datos.svg" medium="image" type="image/svg+xml"><media:description>Tres iconos unidos por flechas: un documento con el rótulo «Datos del equipo», un documento tachado en rojo con el rótulo «Borra sin avisar» y una lupa con el rótulo «Revisar al final».</media:description></media:content>
+  </item>
+  <item>
+    <title>Un estudio calcula más de 100.000 citas inventadas en trabajos científicos de 2025</title>
+    <link>https://diarioiaeducativa.github.io/2026-12-27/citas-inventadas-nature.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-27/citas-inventadas-nature.html</guid>
+    <pubDate>Mon, 28 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Instituciones y empresas</category>
+    <description>El estudio, publicado en Nature por un equipo de Berkeley y Cornell, estima que la cifra es prudente. La revisión por pares dejó pasar casi la mitad de las citas falsas que el equipo siguió desde trabajos sin revisar del sitio bioRxiv hasta su versión publicada.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-12-27-citas-inventadas-nature.svg" medium="image" type="image/svg+xml"><media:description>Tres iconos unidos por flechas: unas comillas en rojo con el rótulo «Cita inventada», una lupa con el rótulo «Revisión por pares» y un documento con el rótulo «Casi la mitad pasa».</media:description></media:content>
+  </item>
+  <item>
+    <title>El autor de Evaluanda, cuaderno docente gratuito, busca cómo actualizarlo en cada centro</title>
+    <link>https://diarioiaeducativa.github.io/2026-12-27/evaluanda-cuaderno-docente.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-27/evaluanda-cuaderno-docente.html</guid>
+    <pubDate>Mon, 28 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>Su autor explicó en el grupo ChatGPT-IA-edu que unas 150 personas lo usan. Ahora necesita que cada centro tenga su copia sin que el profesorado deba saber informática.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-12-27-evaluanda-cuaderno-docente.svg" medium="image" type="image/svg+xml"><media:description>Tres iconos unidos por flechas: un documento con el rótulo «Última versión», dos flechas circulares con el rótulo «Botón Actualizar» y dos documentos superpuestos con el rótulo «Copia del centro».</media:description></media:content>
+  </item>
+  <item>
+    <title>Se debate si sirve pedir a la IA que «actúe como un experto» al crear una aplicación</title>
+    <link>https://diarioiaeducativa.github.io/2026-12-27/actua-como-experto-conversaciones-largas.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-27/actua-como-experto-conversaciones-largas.html</guid>
+    <pubDate>Mon, 28 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Debates</category>
+    <description>En el grupo Vibe Coding Educativo hubo desacuerdo sobre si hace falta dar un papel a la IA y sobre si las conversaciones largas con ella funcionan mejor o peor.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-12-27-actua-como-experto-conversaciones-largas.svg" medium="image" type="image/svg+xml"><media:description>Dos mitades separadas por una línea: a la izquierda, un bocadillo de chat con el rótulo «Petición entera»; a la derecha, tres bocadillos en escalera con el rótulo «Conversación larga». Abajo, en rojo, el rótulo «Sin acuerdo».</media:description></media:content>
+  </item>
+  <item>
+    <title>Pas a pas, extensión de Chrome, crea tutoriales con una captura y una frase por clic</title>
+    <link>https://diarioiaeducativa.github.io/2026-12-27/pas-a-pas-tutoriales.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-27/pas-a-pas-tutoriales.html</guid>
+    <pubDate>Mon, 28 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>Felip Sarroca i Gil la presentó en Vibe Coding Educativo para preparar guías de tareas del centro, como entregar un trabajo en Classroom.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-12-27-pas-a-pas-tutoriales.svg" medium="image" type="image/svg+xml"><media:description>Tres iconos unidos por flechas: un cursor haciendo clic con el rótulo «Un clic», una cámara con el rótulo «Captura y frase» y un documento con el rótulo «Guía paso a paso».</media:description></media:content>
+  </item>
+  <item>
+    <title>Alibaba presenta HappyShrimp 2.0, un modelo de música con IA que imita voces cantadas</title>
+    <link>https://diarioiaeducativa.github.io/2026-12-27/happyshrimp-2-alibaba.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-27/happyshrimp-2-alibaba.html</guid>
+    <pubDate>Mon, 28 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Multimedia</category>
+    <description>Según The Decoder, genera canciones de hasta diez minutos usando grabaciones como referencia, y la documentación de Alibaba exige permiso para usar la voz de otra persona.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-12-27-happyshrimp-2-alibaba.svg" medium="image" type="image/svg+xml"><media:description>Tres elementos unidos por flechas: un micrófono con el rótulo «Voz de referencia», una nota musical azul con el rótulo «Canción nueva» y una marca de verificación roja con el rótulo «Con permiso».</media:description></media:content>
+  </item>
+  <item>
+    <title>Claude Code dobló sus límites una semana por Navidad; en mayo, sin fecha de final</title>
+    <link>https://diarioiaeducativa.github.io/2026-12-27/claude-code-limites-navidad-mayo.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-27/claude-code-limites-navidad-mayo.html</guid>
+    <pubDate>Mon, 28 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Hace un año</category>
+    <description>En diciembre de 2025, Anthropic duplicó durante una semana los límites de uso de Claude Code en sus planes individuales de pago. En mayo de 2026 dobló el de cada cinco horas, esta vez sin anunciar una fecha de final.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-12-27-claude-code-limites-navidad-mayo.svg" medium="image" type="image/svg+xml"><media:description>Díptico. A la izquierda, «Dic. 2025»: una semana de siete días marcada con una llave y cerrada por una barra, con el rótulo «×2 una semana». A la derecha, «Hoy»: la misma semana en azul, con una flecha que sigue más allá y el rótulo «×2 sin final».</media:description></media:content>
+  </item>
+  <item>
+    <title>La Xunta dedicó a competencias digitales, entre ellas la IA, más de 2.100 de las aproximadamente 5.700…</title>
+    <link>https://diarioiaeducativa.github.io/2026-12-27/breve-1.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-27/breve-1.html</guid>
+    <pubDate>Mon, 28 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Breves</category>
+    <description>La Xunta dedicó a competencias digitales, entre ellas la IA, más de 2.100 de las aproximadamente 5.700 actividades de formación del profesorado gallego del curso 2025/26, según recoge Moncloa.com, que cita datos de la Consellería de Educación. La Ley de Educación Digital de Galicia permite hacer obligatorias algunas, y una norma de desarrollo, aún sin publicar, dirá cuáles.</description>
+  </item>
+  <item>
+    <title>Mistral actualizó Vibe, su asistente para programar, y, según The Decoder, el modelo Mistral 5 Nano pasó…</title>
+    <link>https://diarioiaeducativa.github.io/2026-12-27/breve-2.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-27/breve-2.html</guid>
+    <pubDate>Mon, 28 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Breves</category>
+    <description>Mistral actualizó Vibe, su asistente para programar, y, según The Decoder, el modelo Mistral 5 Nano pasó de 31 a 42 puntos y Mistral 5 Flash de 43 a 47 en un índice de Artificial Analysis. Mistral atribuye la mejora al programa que dirige al modelo, no al modelo.</description>
+  </item>
+  <item>
+    <title>Luis Vilela Acuña compartió Universo EDUmind en 3D, una versión de prueba sin publicar donde se recorren…</title>
+    <link>https://diarioiaeducativa.github.io/2026-12-27/breve-3.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-27/breve-3.html</guid>
+    <pubDate>Mon, 28 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Breves</category>
+    <description>Luis Vilela Acuña compartió Universo EDUmind en 3D, una versión de prueba sin publicar donde se recorren en el navegador las aplicaciones y recursos de EDUmind, su conjunto de herramientas, agrupados en cinco mundos. Hay también una versión sin 3D.</description>
+  </item>
+  <item>
+    <title>Raül Torres presentó Discoteca VR, un juego de realidad virtual hecho con Unreal Engine, un programa para…</title>
+    <link>https://diarioiaeducativa.github.io/2026-12-27/breve-4.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-27/breve-4.html</guid>
+    <pubDate>Mon, 28 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Breves</category>
+    <description>Raül Torres presentó Discoteca VR, un juego de realidad virtual hecho con Unreal Engine, un programa para crear videojuegos, y con ayuda de IA, tras Rooftoppers. Según él, la persona que juega tiene que salir de una discoteca cerrada sin que la descubra una bruja que puede oírla; está pensado para gafas de realidad virtual Quest conectadas al ordenador y aún no se puede descargar.</description>
+  </item>
+  <item>
     <title>En 2026, ChatGPT-IA-edu dejó de preguntar qué IA usar y empezó a pedir reglas</title>
     <link>https://diarioiaeducativa.github.io/2026-12-26/balance-2026-chatgpt-ia-edu.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-26/balance-2026-chatgpt-ia-edu.html</guid>
@@ -783,100 +878,6 @@
     <category>Hace un año</category>
     <description>En diciembre de 2025, Google estrenaba informes de Deep Research con imágenes, gráficos y simulaciones. Un año después, en la aplicación de Gemini siguen reservados al plan Google AI Ultra, el más alto.</description>
     <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-12-17-deep-research-informes-visuales-ultra.svg" medium="image" type="image/svg+xml"><media:description>Díptico. A la izquierda, «Dic. 2025»: un informe con gráfico, «Ultra», y otro solo de texto, «Resto». A la derecha, «Hoy»: los mismos dos informes, igual que entonces, y un tercero con gráfico en azul, «API».</media:description></media:content>
-  </item>
-  <item>
-    <title>El Institut Salvador Espriu de Salt recibió del 30 de noviembre al 2 de diciembre, con una ayuda Erasmus+,…</title>
-    <link>https://diarioiaeducativa.github.io/2026-12-17/breve-1.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-17/breve-1.html</guid>
-    <pubDate>Fri, 18 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Breves</category>
-    <description>El Institut Salvador Espriu de Salt recibió del 30 de noviembre al 2 de diciembre, con una ayuda Erasmus+, a un investigador en IA de la Universidad Sapienza de Roma. Dio sesiones distintas al alumnado, al profesorado y a toda la comunidad educativa, y el centro se queda con tres hábitos: preguntar bien, contrastar las respuestas y explicar lo aprendido con palabras propias.</description>
-  </item>
-  <item>
-    <title>El documento actualizado de orientaciones sobre IA del Departament d&#x27;Educació de Catalunya, publicado el…</title>
-    <link>https://diarioiaeducativa.github.io/2026-12-17/breve-2.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-17/breve-2.html</guid>
-    <pubDate>Fri, 18 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Breves</category>
-    <description>El documento actualizado de orientaciones sobre IA del Departament d&#x27;Educació de Catalunya, publicado el 10 de diciembre, incluye cinco anexos prácticos. Entre ellos hay infografías para centros, alumnado y familias y un modelo de autorización familiar. El diario recogió la actualización el 11 de diciembre y resumió las orientaciones el 2 de noviembre.</description>
-  </item>
-  <item>
-    <title>Dreamina, la plataforma de CapCut, presenta Seedance 2.6, el modelo de vídeo con IA de ByteDance, con…</title>
-    <link>https://diarioiaeducativa.github.io/2026-12-17/breve-3.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-17/breve-3.html</guid>
-    <pubDate>Fri, 18 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Breves</category>
-    <description>Dreamina, la plataforma de CapCut, presenta Seedance 2.6, el modelo de vídeo con IA de ByteDance, con clips de 4 a 30 segundos y hasta 50 archivos de referencia. Su página, que lleva «próximamente» en el título, dice que el precio y los créditos están aún pendientes.</description>
-  </item>
-  <item>
-    <title>ChatGPT y Codex pasan a gastar del mismo cupo de uso en los planes de pago</title>
-    <link>https://diarioiaeducativa.github.io/2026-12-16/chatgpt-codex-cupo-compartido.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-16/chatgpt-codex-cupo-compartido.html</guid>
-    <pubDate>Thu, 17 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Herramientas</category>
-    <description>OpenAI ha unido en una sola conversación las pestañas Chat y Work de ChatGPT. El cambio que más notan las personas que programan con Codex es el cupo: ahora se reparte con ChatGPT.</description>
-    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-12-16-chatgpt-codex-cupo-compartido.svg" medium="image" type="image/svg+xml"><media:description>Un depósito rotulado «Un solo cupo», con una flecha roja que indica que el nivel baja, del que salen cuatro tuberías con grifo hacia «Imágenes», «Voz», «Razonamiento avanzado» y «Codex».</media:description></media:content>
-  </item>
-  <item>
-    <title>Claude ya puede trabajar en otro ordenador a distancia desde su aplicación</title>
-    <link>https://diarioiaeducativa.github.io/2026-12-16/claude-desktop-ssh-consola.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-16/claude-desktop-ssh-consola.html</guid>
-    <pubDate>Thu, 17 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>Las sesiones SSH (conexiones seguras a otro ordenador) de Claude Desktop, la aplicación de escritorio de Claude, han dejado de estar en pruebas. En el grupo Vibe Coding Educativo se abrió un debate sobre si la aplicación llega a hacer lo mismo que la consola, la ventana donde se escriben las órdenes.</description>
-    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-12-16-claude-desktop-ssh-consola.svg" medium="image" type="image/svg+xml"><media:description>Una ventana de aplicación rotulada «Claude Desktop» se conecta, a través de un candado rotulado «Conexión SSH», con un servidor rotulado «Otro ordenador».</media:description></media:content>
-  </item>
-  <item>
-    <title>Falç, una aplicación que comprueba vídeos en catalán, gana la segunda Aina Hack</title>
-    <link>https://diarioiaeducativa.github.io/2026-12-16/falc-aina-hack-bulos.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-16/falc-aina-hack-bulos.html</guid>
-    <pubDate>Thu, 17 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Herramientas</category>
-    <description>La aplicación escucha el vídeo que se está viendo en una red social y le superpone un semáforo de fiabilidad. Ganó 4.000 euros en una hackatón de 24 horas.</description>
-    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-12-16-falc-aina-hack-bulos.svg" medium="image" type="image/svg+xml"><media:description>Un móvil rotulado «Vídeo en el móvil» lleva a un semáforo rojo, ámbar y verde rotulado «Semáforo», y este a un documento rotulado «Motivos y fuentes».</media:description></media:content>
-  </item>
-  <item>
-    <title>La OCDE duda de que controlar la IA en cada evaluación universitaria sea eficaz</title>
-    <link>https://diarioiaeducativa.github.io/2026-12-16/ocde-evaluar-con-ia.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-16/ocde-evaluar-con-ia.html</guid>
-    <pubDate>Thu, 17 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Instituciones y empresas</category>
-    <description>Un informe breve de la OCDE propone repensar qué se evalúa y reservar unas pocas pruebas en condiciones controladas. Habla de enseñanza superior, no de secundaria.</description>
-    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-12-16-ocde-evaluar-con-ia.svg" medium="image" type="image/svg+xml"><media:description>Un candado tachado en rojo rotulado «Controlar todo» da paso a una balanza rotulada «Repensar qué evaluar» y esta a una hoja de comprobación rotulada «Algunas controladas».</media:description></media:content>
-  </item>
-  <item>
-    <title>Gemini 3 Flash llegó gratis a todos; Gemini 3.8 Flash, a los suscriptores de pago</title>
-    <link>https://diarioiaeducativa.github.io/2026-12-16/gemini-3-flash-gratis-sucesores-pago.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-16/gemini-3-flash-gratis-sucesores-pago.html</guid>
-    <pubDate>Thu, 17 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Hace un año</category>
-    <description>En diciembre de 2025, el nuevo modelo rápido de Google pasaba a ser el predeterminado de la aplicación de Gemini, sin coste para nadie. Le han seguido las versiones 3.5, 3.6, 3.7 y 3.8 en menos de nueve meses, y la 3.8 se ofrece en la aplicación a los suscriptores de pago.</description>
-    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-12-16-gemini-3-flash-gratis-sucesores-pago.svg" medium="image" type="image/svg+xml"><media:description>Díptico en dos mitades. A la izquierda, «Dic. 2025»: una tarjeta de modelo con un candado abierto y el rótulo «3 Flash». A la derecha, «Hoy»: la misma tarjeta con un candado cerrado en azul, el rótulo «Suscripción» y debajo «3.8 Flash».</media:description></media:content>
-  </item>
-  <item>
-    <title>OpenAI cerró Prism, su editor en línea de documentos científicos en LaTeX (un formato para componer textos…</title>
-    <link>https://diarioiaeducativa.github.io/2026-12-16/breve-1.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-16/breve-1.html</guid>
-    <pubDate>Thu, 17 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Breves</category>
-    <description>OpenAI cerró Prism, su editor en línea de documentos científicos en LaTeX (un formato para componer textos con fórmulas), antes de la fecha prevista, el 1 de enero de 2027. Las personas con proyectos allí pueden pedir una copia por correo a OpenAI hasta el 1 de enero. Los datos se borrarán a más tardar el 1 de febrero de 2027.</description>
-  </item>
-  <item>
-    <title>OpenAI publicó el 14 de diciembre un texto de Kai Chen, su responsable de alineamiento (el trabajo para…</title>
-    <link>https://diarioiaeducativa.github.io/2026-12-16/breve-2.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-16/breve-2.html</guid>
-    <pubDate>Thu, 17 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Breves</category>
-    <description>OpenAI publicó el 14 de diciembre un texto de Kai Chen, su responsable de alineamiento (el trabajo para que la IA actúe como se pretende). Advierte de que delegar siempre en la IA puede desgastar la capacidad de juicio propia. La empresa no aporta datos: expone sus intenciones.</description>
-  </item>
-  <item>
-    <title>Un ensayo sobre el «llmorfismo» abre el debate sobre si la IA comprende lo que hace</title>
-    <link>https://diarioiaeducativa.github.io/2026-12-15/llmorfismo-debate-comprension.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-15/llmorfismo-debate-comprension.html</guid>
-    <pubDate>Wed, 16 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Debates</category>
-    <description>El ensayo advierte de que las personas pueden acabar viéndose como un modelo de lenguaje, el tipo de programa que hay detrás de ChatGPT. En ChatGPT-IA-edu, unos defienden juzgar la IA solo por sus resultados y otros piden distinguir entre el resultado y el proceso que lleva a él.</description>
-    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-12-15-llmorfismo-debate-comprension.svg" medium="image" type="image/svg+xml"><media:description>Una persona a la izquierda y un ordenador a la derecha, con una balanza en el centro que compara dos cosas, con los rótulos «¿Comprende?», «Resultado» y «Proceso».</media:description></media:content>
   </item>
 </channel>
 </rss>

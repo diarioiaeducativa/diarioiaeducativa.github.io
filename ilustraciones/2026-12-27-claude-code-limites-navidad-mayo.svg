@@ -1,0 +1,34 @@
+<svg class="ilu-d" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 340"><style>svg.ilu-d{background:var(--sec-tinte,#f6ede3)}.ilu-d .t{stroke: var(--ilu-tinta,#16181d); fill: none; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round;}.ilu-d .a{stroke: var(--ilu-azul,#7a4f2a); fill: none; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round;}.ilu-d .r{stroke: var(--ilu-rojo,#c8202c); fill: none; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round;}.ilu-d .fa{fill: var(--ilu-relleno,#e8d3bd); stroke: none;}.ilu-d .ft{fill: var(--ilu-tinta,#16181d); stroke: none;}.ilu-d .fz{fill: var(--ilu-azul,#7a4f2a); stroke: none;}.ilu-d .sr{fill: #e0403a; stroke: none;}.ilu-d .sa{fill: #f2a516; stroke: none;}.ilu-d .sv{fill: #2fa84f; stroke: none;}.ilu-d .lbl{fill: var(--ilu-tinta,#16181d); font-family: 'Newsreader', Georgia, serif; font-style: italic; font-size: 18px;}.ilu-d .num{fill: var(--ilu-tinta,#16181d); font-family: 'Newsreader', Georgia, serif; font-size: 34px; font-weight: 600;}.ilu-d .num-tres{font-size: 38px; font-weight: 700;}.ilu-d .nom-chatgpt{fill: var(--c-herramientas,#1c3faa);}.ilu-d .nom-vce{fill: var(--c-comunidad,#1d7547);}.ilu-d .nom-edumedia{fill: var(--c-multimedia,#a8206f);}.ilu-d .total{fill: var(--ilu-tinta,#16181d); font-family: 'Newsreader', Georgia, serif; font-size: 60px; font-weight: 700;}.ilu-d g.li2{stroke-width: 1.25;}.ilu-d g.li3{stroke-width: 0.8333;}.ilu-d g.li4{stroke-width: 0.625;}</style>
+<line class="t" x1="300" y1="20" x2="300" y2="320"/>
+<text class="lbl" x="150" y="50" text-anchor="middle">Dic. 2025</text>
+<text class="a lbl" x="450" y="50" text-anchor="middle">Hoy</text>
+<!-- Entonces: una semana de días, con final -->
+<g class="t">
+<rect class="fa" x="40" y="130" width="30" height="40"/>
+<rect class="fa" x="70" y="130" width="30" height="40"/>
+<rect class="fa" x="100" y="130" width="30" height="40"/>
+<rect class="fa" x="130" y="130" width="30" height="40"/>
+<rect class="fa" x="160" y="130" width="30" height="40"/>
+<rect class="fa" x="190" y="130" width="30" height="40"/>
+<rect class="fa" x="220" y="130" width="30" height="40"/>
+<path d="M40 118v-8h210v8"/>
+<path d="M265 105v80"/>
+<path d="M255 105h10M255 185h10"/>
+</g>
+<circle class="ft" cx="55" cy="215" r="4"/><circle class="ft" cx="85" cy="215" r="4"/><circle class="ft" cx="115" cy="215" r="4"/><circle class="ft" cx="145" cy="215" r="4"/><circle class="ft" cx="175" cy="215" r="4"/><circle class="ft" cx="205" cy="215" r="4"/><circle class="ft" cx="235" cy="215" r="4"/>
+<text class="lbl" x="150" y="275" text-anchor="middle">×2 una semana</text>
+<!-- Ahora: la misma semana, sin final -->
+<g class="a">
+<rect class="fz" x="340" y="130" width="30" height="40"/>
+<rect class="fz" x="370" y="130" width="30" height="40"/>
+<rect class="fz" x="400" y="130" width="30" height="40"/>
+<rect class="fz" x="430" y="130" width="30" height="40"/>
+<rect class="fz" x="460" y="130" width="30" height="40"/>
+<rect class="fz" x="490" y="130" width="30" height="40"/>
+<rect class="fz" x="520" y="130" width="30" height="40"/>
+<path d="M340 118v-8h210v8"/>
+<path d="M556 150h28M574 140l10 10-10 10"/>
+</g>
+<circle class="ft" cx="355" cy="215" r="4"/><circle class="ft" cx="385" cy="215" r="4"/><circle class="ft" cx="415" cy="215" r="4"/><circle class="ft" cx="445" cy="215" r="4"/><circle class="ft" cx="475" cy="215" r="4"/><circle class="ft" cx="505" cy="215" r="4"/><circle class="ft" cx="535" cy="215" r="4"/>
+<text class="a lbl" x="450" y="275" text-anchor="middle">×2 sin final</text>
+</svg>
