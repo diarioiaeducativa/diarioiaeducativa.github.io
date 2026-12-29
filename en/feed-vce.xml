@@ -9,6 +9,24 @@
   <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Educational AI Daily · Vibe Coding Educativo</title><link>https://diarioiaeducativa.github.io/en/</link></image>
   <item>
+    <title>Opening a folder in Antigravity and other AI editors can run malicious code</title>
+    <link>https://diarioiaeducativa.github.io/en/2026-12-28/antigravity-carpeta-codigo-malicioso.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-28/antigravity-carpeta-codigo-malicioso.html</guid>
+    <pubDate>Tue, 29 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>The security firm Pluto Security warns of a flaw in the VS Code editor. Microsoft fixed it in November, but as of 21 December several editors based on it had still not fixed it.</description>
+    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-12-28-antigravity-carpeta-codigo-malicioso.svg" medium="image" type="image/svg+xml"><media:description>Three-step diagram with arrows: an open folder labelled “Open someone’s folder”, a terminal labelled “Runs code” and a warning triangle labelled “Before the warning”.</media:description></media:content>
+  </item>
+  <item>
+    <title>Microsoft explains how it rewrote the Windows 11 Photos app with AI programs</title>
+    <link>https://diarioiaeducativa.github.io/en/2026-12-28/microsoft-fotos-agentes.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-28/microsoft-fotos-agentes.html</guid>
+    <pubDate>Tue, 29 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>In an article of its own, the team describes what went wrong at first and which rules worked. Its conclusion is that the slow part is no longer writing the code but checking it.</description>
+    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-12-28-microsoft-fotos-agentes.svg" medium="image" type="image/svg+xml"><media:description>Three-step diagram with arrows: the code symbol labelled “Agents write”, a checklist labelled “Six reviewers” and a person labelled “A person approves”.</media:description></media:content>
+  </item>
+  <item>
     <title>Debate on whether asking AI to “act as an expert” helps when building an application</title>
     <link>https://diarioiaeducativa.github.io/en/2026-12-27/actua-como-experto-conversaciones-largas.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-27/actua-como-experto-conversaciones-largas.html</guid>
@@ -429,24 +447,6 @@
     <pubDate>Wed, 09 Dec 2026 06:00:00 +0000</pubDate>
     <category>In brief</category>
     <description>Felip Sarroca said in the Vibe Coding Educativo group that the map Els viatges de Colom has been renewed, the only one of their history resources that was still to be improved.</description>
-  </item>
-  <item>
-    <title>Cronografía makes timelines with zoom, by hand or with an AI, and needs no account</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-12-07/cronografia-lineas-tiempo.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-07/cronografia-lineas-tiempo.html</guid>
-    <pubDate>Tue, 08 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>Juan José de Haro has created a free web app for making timelines and sharing them without storing them on any server. It works for history, science or any topic with dates.</description>
-    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-12-07-cronografia-lineas-tiempo.svg" medium="image" type="image/svg+xml"><media:description>A link and a zip package, labelled “Link or zip”, next to a timeline axis that a magnifying glass enlarges; from the magnifying glass come three views of the timeline: “Zoomable axis”, “One event at a time” and “List by eras”.</media:description></media:content>
-  </item>
-  <item>
-    <title>An interactive map in Catalan traces Columbus&#x27;s four voyages with a timeline</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-12-07/los-viajes-de-colon.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-07/los-viajes-de-colon.html</guid>
-    <pubDate>Tue, 08 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>“Els viatges de Colom”, by Felip Sarroca, lets users pick one of the four Atlantic expeditions and follow it on a map, with tabs on its aim, its ships, its problems and its results, according to the repository entry.</description>
-    <media:content url="https://diarioiaeducativa.github.io/capturas/2026-12-07-los-viajes-de-colon.jpg" medium="image" type="image/png"><media:description>Opening screen on an old-map background with four cards, one for each of Columbus&#x27;s voyages: Atlantic discovery, colonisation and fortresses, South America revealed and decline in Central America.</media:description></media:content>
   </item>
 </channel>
 </rss>

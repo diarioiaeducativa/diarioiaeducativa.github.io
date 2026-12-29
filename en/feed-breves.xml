@@ -9,6 +9,22 @@
   <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Educational AI Daily · In brief</title><link>https://diarioiaeducativa.github.io/en/</link></image>
   <item>
+    <title>According to Epoch AI, a centre that measures the progress of AI, downloadable models that fit on a laptop…</title>
+    <link>https://diarioiaeducativa.github.io/en/2026-12-28/breve-1.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-28/breve-1.html</guid>
+    <pubDate>Tue, 29 Dec 2026 06:00:00 +0000</pubDate>
+    <category>In brief</category>
+    <description>According to Epoch AI, a centre that measures the progress of AI, downloadable models that fit on a laptop match the best ones about 11 months later. In programming with agents (AI programs that work with some autonomy), the gap is 5 to 7 months; in recalling facts offline, about 28.</description>
+  </item>
+  <item>
+    <title>In eight manuscripts published on 25 December, OpenAI claims to have proved the Birch and Swinnerton-Dyer…</title>
+    <link>https://diarioiaeducativa.github.io/en/2026-12-28/breve-2.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-28/breve-2.html</guid>
+    <pubDate>Tue, 29 Dec 2026 06:00:00 +0000</pubDate>
+    <category>In brief</category>
+    <description>In eight manuscripts published on 25 December, OpenAI claims to have proved the Birch and Swinnerton-Dyer conjecture, one of the mathematical problems for which the Clay Institute offers a prize, although according to the specialist press it leaves part of the formula open. There is no record of any independent check of those texts, and the Clay Institute still lists the problem as open.</description>
+  </item>
+  <item>
     <title>The Xunta devoted more than 2,100 of the roughly 5,700 teacher-training activities in Galicia in the…</title>
     <link>https://diarioiaeducativa.github.io/en/2026-12-27/breve-1.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-27/breve-1.html</guid>
@@ -391,22 +407,6 @@
     <pubDate>Thu, 10 Dec 2026 06:00:00 +0000</pubDate>
     <category>In brief</category>
     <description>A Bachillerato physics app simulates a wave passing from one string to a denser one, and students measure the period in both and check that the frequency does not change.</description>
-  </item>
-  <item>
-    <title>Suno, a service that creates songs with AI, published its principles on music and human creativity on 7…</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-12-08/breve-1.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-08/breve-1.html</guid>
-    <pubDate>Wed, 09 Dec 2026 06:00:00 +0000</pubDate>
-    <category>In brief</category>
-    <description>Suno, a service that creates songs with AI, published its principles on music and human creativity on 7 December: an optional human-authorship badge and “Liner Notes”, private links showing how much human effort went into a song, due in the coming weeks. It says it agrees with the spirit of YouTube’s decision not to pay for music made entirely with AI, and argues that getting paid should depend on human effort and intention, not just on the tools.</description>
-  </item>
-  <item>
-    <title>A moderator of the LessWrong forum ran 1,226 fragments of human-written texts from before 2020 through…</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-12-08/breve-2.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-08/breve-2.html</guid>
-    <pubDate>Wed, 09 Dec 2026 06:00:00 +0000</pubDate>
-    <category>In brief</category>
-    <description>A moderator of the LessWrong forum ran 1,226 fragments of human-written texts from before 2020 through Pangram, a detector of AI-generated text, and none was flagged as AI. The moderator warns that machine translations are flagged, because many services now use language models; on detectors, the paper previously covered the “witch hunt”.</description>
   </item>
 </channel>
 </rss>

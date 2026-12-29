@@ -9,6 +9,15 @@
   <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Diario de IA Educativa · EduMedia-IAG</title><link>https://diarioiaeducativa.github.io/gl/</link></image>
   <item>
+    <title>OpenShot é un editor de vídeo gratuíto para montar vídeos en Windows, Mac e Linux</title>
+    <link>https://diarioiaeducativa.github.io/gl/2026-12-28/openshot-editor-video-gratuito.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/gl/2026-12-28/openshot-editor-video-gratuito.html</guid>
+    <pubDate>Tue, 29 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Multimedia</category>
+    <description>Segundo a súa web, o programa non ten subscricións, marcas de auga nin límites de proxectos. Serve para unir nun só vídeo os clips, a música e as voces que o alumnado crea con IA.</description>
+    <media:content url="https://diarioiaeducativa.github.io/gl/ilustraciones/2026-12-28-openshot-editor-video-gratuito.svg" medium="image" type="image/svg+xml"><media:description>Esquema en tres pasos: á esquerda, un clip, unha onda de son e un micrófono, co rótulo «Fragmentos»; no centro, pistas con bloques ordenados e o rótulo «Liña de tempo»; á dereita, unha pantalla co botón de reproducir e o rótulo «Vídeo rematado».</media:description></media:content>
+  </item>
+  <item>
     <title>Alibaba presenta HappyShrimp 2.0, un modelo de música con IA que imita voces cantadas</title>
     <link>https://diarioiaeducativa.github.io/gl/2026-12-27/happyshrimp-2-alibaba.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/gl/2026-12-27/happyshrimp-2-alibaba.html</guid>
@@ -442,14 +451,6 @@
     <category>Multimedia</category>
     <description>Segundo se comentou no grupo, conectar asistentes de programación a programas de creación en 3D e vídeo dispara o consumo, aínda que sae máis barato que formarse nesos programas.</description>
     <media:content url="https://diarioiaeducativa.github.io/gl/ilustraciones/2026-11-24-agentes-coste-cuota.svg" medium="image" type="image/svg+xml"><media:description>Un terminal co rótulo «Axente» conéctase cun cubo co rótulo «Programa 3D» e cunha película co rótulo «Vídeo», que levan a unha batería case baleira co rótulo «Cota esgotada»; debaixo, un libro aberto co rótulo «Formarse custa máis».</media:description></media:content>
-  </item>
-  <item>
-    <title>En EduMedia-IAG compartiuse unha primeira proba de Project Genie, a ferramenta de Google que crea mundos…</title>
-    <link>https://diarioiaeducativa.github.io/gl/2026-11-24/breve-1.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/gl/2026-11-24/breve-1.html</guid>
-    <pubDate>Wed, 25 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Breves</category>
-    <description>En EduMedia-IAG compartiuse unha primeira proba de Project Genie, a ferramenta de Google que crea mundos interactivos: custou facerse cos controis. O diario xa publicou un artigo sobre Genie 4 en Project Genie.</description>
   </item>
 </channel>
 </rss>

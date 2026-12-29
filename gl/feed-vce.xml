@@ -9,6 +9,24 @@
   <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Diario de IA Educativa · Vibe Coding Educativo</title><link>https://diarioiaeducativa.github.io/gl/</link></image>
   <item>
+    <title>Abrir un cartafol en Antigravity e outros editores con IA pode executar código malicioso</title>
+    <link>https://diarioiaeducativa.github.io/gl/2026-12-28/antigravity-carpeta-codigo-malicioso.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/gl/2026-12-28/antigravity-carpeta-codigo-malicioso.html</guid>
+    <pubDate>Tue, 29 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>A empresa de seguridade Pluto Security avisa dun fallo do editor VS Code. Microsoft corrixiuno en novembro, pero a 21 de decembro varios editores baseados nel seguían sen corrixilo.</description>
+    <media:content url="https://diarioiaeducativa.github.io/gl/ilustraciones/2026-12-28-antigravity-carpeta-codigo-malicioso.svg" medium="image" type="image/svg+xml"><media:description>Esquema de tres pasos con flechas: un cartafol aberto co rótulo «Abrir cartafol alleo», un terminal co rótulo «Executa código» e un triángulo de aviso co rótulo «Antes do aviso».</media:description></media:content>
+  </item>
+  <item>
+    <title>Microsoft conta como reescribiu a aplicación Fotos de Windows 11 con programas de IA</title>
+    <link>https://diarioiaeducativa.github.io/gl/2026-12-28/microsoft-fotos-agentes.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/gl/2026-12-28/microsoft-fotos-agentes.html</guid>
+    <pubDate>Tue, 29 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>O equipo conta nun artigo propio que fallou ao principio e que regras lle funcionaron. A súa conclusión é que o lento xa non é escribir o código, senón comprobalo.</description>
+    <media:content url="https://diarioiaeducativa.github.io/gl/ilustraciones/2026-12-28-microsoft-fotos-agentes.svg" medium="image" type="image/svg+xml"><media:description>Esquema de tres pasos con flechas: o símbolo de código co rótulo «Axentes escriben», unha lista de comprobacións co rótulo «Seis revisores» e unha persoa co rótulo «Aproba unha persoa».</media:description></media:content>
+  </item>
+  <item>
     <title>Debátese se serve pedirlle á IA que «actúe como un experto» ao crear unha aplicación</title>
     <link>https://diarioiaeducativa.github.io/gl/2026-12-27/actua-como-experto-conversaciones-largas.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/gl/2026-12-27/actua-como-experto-conversaciones-largas.html</guid>
@@ -429,24 +447,6 @@
     <pubDate>Wed, 09 Dec 2026 06:00:00 +0000</pubDate>
     <category>Breves</category>
     <description>Felip Sarroca contou no grupo Vibe Coding Educativo que renovou o seu mapa Els viatges de Colom, o único dos seus recursos de historia que lle faltaba por mellorar.</description>
-  </item>
-  <item>
-    <title>Cronografía crea liñas do tempo con zoom, a man ou cunha IA, e non pide conta</title>
-    <link>https://diarioiaeducativa.github.io/gl/2026-12-07/cronografia-lineas-tiempo.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/gl/2026-12-07/cronografia-lineas-tiempo.html</guid>
-    <pubDate>Tue, 08 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>Juan José de Haro creou unha aplicación web libre para facer liñas do tempo e compartilas sen gardalas en ningún servidor. Serve para historia, ciencias ou calquera tema con datas.</description>
-    <media:content url="https://diarioiaeducativa.github.io/gl/ilustraciones/2026-12-07-cronografia-lineas-tiempo.svg" medium="image" type="image/svg+xml"><media:description>Unha ligazón e un paquete zip, co rótulo «Ligazón ou zip», xunto a un eixe do tempo que unha lupa amplía; da lupa saen tres vistas da liña: «Eixe con zoom», «Feito a feito» e «Lista por eras».</media:description></media:content>
-  </item>
-  <item>
-    <title>Un mapa interactivo en catalán percorre as catro viaxes de Colón cunha liña do tempo</title>
-    <link>https://diarioiaeducativa.github.io/gl/2026-12-07/los-viajes-de-colon.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/gl/2026-12-07/los-viajes-de-colon.html</guid>
-    <pubDate>Tue, 08 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>«Els viatges de Colom», de Felip Sarroca, permite elixir unha das catro expedicións atlánticas e seguila nun mapa, segundo a súa ficha, con lapelas sobre o seu obxectivo, os seus barcos, os seus problemas e os seus resultados.</description>
-    <media:content url="https://diarioiaeducativa.github.io/capturas/2026-12-07-los-viajes-de-colon.jpg" medium="image" type="image/png"><media:description>Pantalla de inicio sobre un fondo de mapa antigo con catro tarxetas, unha por cada viaxe de Colón: descubrimento atlántico, colonización e fortalezas, Suramérica revelada e declive en Centroamérica.</media:description></media:content>
   </item>
 </channel>
 </rss>

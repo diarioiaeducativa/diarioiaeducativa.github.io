@@ -9,6 +9,24 @@
   <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Diario de IA Educativa · Vibe coding</title><link>https://diarioiaeducativa.github.io/</link></image>
   <item>
+    <title>Abrir una carpeta en Antigravity y otros editores con IA puede ejecutar código malicioso</title>
+    <link>https://diarioiaeducativa.github.io/2026-12-28/antigravity-carpeta-codigo-malicioso.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-28/antigravity-carpeta-codigo-malicioso.html</guid>
+    <pubDate>Tue, 29 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>La empresa de seguridad Pluto Security avisa de un fallo del editor VS Code. Microsoft lo corrigió en noviembre, pero a 21 de diciembre varios editores basados en él seguían sin corregirlo.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-12-28-antigravity-carpeta-codigo-malicioso.svg" medium="image" type="image/svg+xml"><media:description>Esquema de tres pasos con flechas: una carpeta abierta con el rótulo «Abrir carpeta ajena», una terminal con el rótulo «Ejecuta código» y un triángulo de aviso con el rótulo «Antes del aviso».</media:description></media:content>
+  </item>
+  <item>
+    <title>Microsoft cuenta cómo reescribió la aplicación Fotos de Windows 11 con programas de IA</title>
+    <link>https://diarioiaeducativa.github.io/2026-12-28/microsoft-fotos-agentes.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-28/microsoft-fotos-agentes.html</guid>
+    <pubDate>Tue, 29 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>El equipo cuenta en un artículo propio qué falló al principio y qué reglas le funcionaron. Su conclusión es que lo lento ya no es escribir el código, sino comprobarlo.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-12-28-microsoft-fotos-agentes.svg" medium="image" type="image/svg+xml"><media:description>Esquema de tres pasos con flechas: el símbolo de código con el rótulo «Agentes escriben», una lista de comprobaciones con el rótulo «Seis revisores» y una persona con el rótulo «Aprueba una persona».</media:description></media:content>
+  </item>
+  <item>
     <title>El autor de Evaluanda, cuaderno docente gratuito, busca cómo actualizarlo en cada centro</title>
     <link>https://diarioiaeducativa.github.io/2026-12-27/evaluanda-cuaderno-docente.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-27/evaluanda-cuaderno-docente.html</guid>
@@ -439,24 +457,6 @@
     <category>Vibe coding</category>
     <description>La extensión de Chrome de Felip Sarroca enseña cuánto tiempo y en qué días se trabajó un documento y qué partes se escribieron o se pegaron. Su página aclara que no es un detector de IA.</description>
     <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-11-29-traces-proceso-escritura.svg" medium="image" type="image/svg+xml"><media:description>Una barra que representa el documento, con trazos de escritura paso a paso y un bloque pegado en medio, bajo una lupa, y debajo dos personas conversando. Rótulos: «Escrito paso a paso», «Pegado», «Conversar sobre el proceso».</media:description></media:content>
-  </item>
-  <item>
-    <title>El Generador de Mitjos Grups reparte una clase en dos grupos equilibrados sin enviar datos</title>
-    <link>https://diarioiaeducativa.github.io/2026-11-29/mitjos-grups-desdoble.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-11-29/mitjos-grups-desdoble.html</guid>
-    <pubDate>Mon, 30 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>David Cordones propone una herramienta en catalán para dividir una clase de Primaria en dos mitades teniendo en cuenta la autonomía de cada estudiante, los grupos de trimestres anteriores y las parejas que conviene separar.</description>
-    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-11-29-mitjos-grups-desdoble.svg" medium="image" type="image/svg+xml"><media:description>Una clase, dibujada como un grupo de personas, se reparte con flechas en dos recuadros de cuatro personas cada uno, con un candado que indica que todo queda en el navegador. Rótulos: «Una clase», «Grupo A», «Grupo B», «En el navegador».</media:description></media:content>
-  </item>
-  <item>
-    <title>Una web con visor 3D, realidad aumentada y virtual enseña las posiciones de soldeo en FP</title>
-    <link>https://diarioiaeducativa.github.io/2026-11-28/posiciones-soldeo-3d.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-11-28/posiciones-soldeo-3d.html</guid>
-    <pubDate>Sun, 29 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>Un docente de Formación Profesional comparte una aplicación para estudiar tipos de junta y posiciones de soldeo, pensada para proyectar en la pizarra digital.</description>
-    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-11-28-posiciones-soldeo-3d.svg" medium="image" type="image/svg+xml"><media:description>Una pantalla con una junta en T de dos chapas soldadas y un cubo para girarla en 3D, rotulada Junta en T, con el rótulo Visor 3D debajo; una flecha lleva a unas gafas de realidad virtual rotuladas Gafas VR.</media:description></media:content>
   </item>
 </channel>
 </rss>

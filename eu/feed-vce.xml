@@ -9,6 +9,24 @@
   <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Hezkuntzako AA Egunkaria · Vibe Coding Educativo</title><link>https://diarioiaeducativa.github.io/eu/</link></image>
   <item>
+    <title>Antigravity eta AA duten beste editore batzuetan karpeta bat irekitzeak kode maltzurra exekuta dezake</title>
+    <link>https://diarioiaeducativa.github.io/eu/2026-12-28/antigravity-carpeta-codigo-malicioso.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/eu/2026-12-28/antigravity-carpeta-codigo-malicioso.html</guid>
+    <pubDate>Tue, 29 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>Pluto Security segurtasun-enpresak VS Code editorearen akats batez ohartarazi du. Microsoftek azaroan zuzendu zuen, baina abenduaren 21ean, haren oinarria duten hainbat editorek zuzendu gabe jarraitzen zuten.</description>
+    <media:content url="https://diarioiaeducativa.github.io/eu/ilustraciones/2026-12-28-antigravity-carpeta-codigo-malicioso.svg" medium="image" type="image/svg+xml"><media:description>Hiru urratsetako eskema geziekin: karpeta ireki bat «Kanpoko karpeta ireki» etiketarekin, terminal bat «Kodea exekutatzen du» etiketarekin eta ohartarazpen-triangelu bat «Abisuaren aurretik» etiketarekin.</media:description></media:content>
+  </item>
+  <item>
+    <title>Microsoftek kontatu du nola berridatzi zuen Windows 11ko Argazkiak aplikazioa AA programekin</title>
+    <link>https://diarioiaeducativa.github.io/eu/2026-12-28/microsoft-fotos-agentes.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/eu/2026-12-28/microsoft-fotos-agentes.html</guid>
+    <pubDate>Tue, 29 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>Taldeak berak argitaratutako artikulu batean kontatzen du zer gaizki atera zen hasieran eta zer arauk funtzionatu zioten. Bere ondorioa da motela ez dela jada kodea idaztea, egiaztatzea baizik.</description>
+    <media:content url="https://diarioiaeducativa.github.io/eu/ilustraciones/2026-12-28-microsoft-fotos-agentes.svg" medium="image" type="image/svg+xml"><media:description>Hiru urratsetako eskema geziekin: kode-ikurra «Agenteek idazten dute» etiketarekin, egiaztapen-zerrenda bat «Sei berrikuspen» etiketarekin eta pertsona bat «Pertsonak onartzen du» etiketarekin.</media:description></media:content>
+  </item>
+  <item>
     <title>Eztabaida dago aplikazio bat sortzean AAri «aditu gisa jardun» eskatzeak balio duen</title>
     <link>https://diarioiaeducativa.github.io/eu/2026-12-27/actua-como-experto-conversaciones-largas.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/eu/2026-12-27/actua-como-experto-conversaciones-largas.html</guid>
@@ -429,24 +447,6 @@
     <pubDate>Wed, 09 Dec 2026 06:00:00 +0000</pubDate>
     <category>Laburrak</category>
     <description>Felip Sarrocak Vibe Coding Educativo taldean kontatu zuen berritu duela bere Els viatges de Colom mapa, hobetzeko falta zitzaion historia-baliabide bakarra.</description>
-  </item>
-  <item>
-    <title>Cronografía-k zoomarekin denbora-lerroak sortzen ditu, eskuz edo AA batekin, eta ez du konturik eskatzen</title>
-    <link>https://diarioiaeducativa.github.io/eu/2026-12-07/cronografia-lineas-tiempo.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/eu/2026-12-07/cronografia-lineas-tiempo.html</guid>
-    <pubDate>Tue, 08 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>Juan José de Harok web-aplikazio libre bat sortu du denbora-lerroak egiteko eta inolako zerbitzaritan gorde gabe partekatzeko. Historiarako, zientziarako edo datak dituen edozein gairako balio du.</description>
-    <media:content url="https://diarioiaeducativa.github.io/eu/ilustraciones/2026-12-07-cronografia-lineas-tiempo.svg" medium="image" type="image/svg+xml"><media:description>Esteka bat eta zip pakete bat, «Esteka edo zip» etiketarekin, denbora-ardatz baten ondoan, lupa batek handitzen duena; lupatik lerroaren hiru ikuspegi ateratzen dira: «Ardatza zoomarekin», «Gertaeraz gertaera» eta «Aroen zerrenda».</media:description></media:content>
-  </item>
-  <item>
-    <title>Katalanezko mapa interaktibo batek Kolonen lau bidaiak aztertzen ditu, denbora-lerro batekin</title>
-    <link>https://diarioiaeducativa.github.io/eu/2026-12-07/los-viajes-de-colon.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/eu/2026-12-07/los-viajes-de-colon.html</guid>
-    <pubDate>Tue, 08 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>Felip Sarrocaren «Els viatges de Colom» lanak Atlantikoko lau espedizioetatik bat hautatzeko eta mapan jarraitzeko aukera ematen du; fitxaren arabera, helburuari, ontziei, arazoei eta emaitzei buruzko atalak ditu.</description>
-    <media:content url="https://diarioiaeducativa.github.io/capturas/2026-12-07-los-viajes-de-colon.jpg" medium="image" type="image/png"><media:description>Hasierako pantaila, mapa zaharraren atzeko planoarekin eta lau txartelekin, Kolonen bidaia bakoitzeko bat: Atlantikoaren aurkikundea, kolonizazioa eta gotorlekuak, agerian geratutako Hegoamerika eta Erdialdeko Amerikako gainbehera.</media:description></media:content>
   </item>
 </channel>
 </rss>

@@ -1,31 +1,31 @@
 {
- "numero": 57,
- "sale": "2026-12-28",
+ "numero": 58,
+ "sale": "2026-12-29",
  "idiomas": {
   "es": {
    "url": "https://diarioiaeducativa.github.io/",
    "titulo": "Diario de IA Educativa",
-   "titular": "Un equipo de investigación acusa a Claude Opus 5.6 de borrar sus datos sin avisar"
+   "titular": "Trece chatbots abandonaron el consejo médico correcto cuando el paciente insistió"
   },
   "ca": {
    "url": "https://diarioiaeducativa.github.io/ca/",
    "titulo": "Diari d'IA Educativa",
-   "titular": "Un equip de recerca acusa Claude Opus 5.6 d'esborrar les seves dades sense avisar"
+   "titular": "Tretze bots de conversa van abandonar el consell mèdic correcte quan el pacient va insistir"
   },
   "gl": {
    "url": "https://diarioiaeducativa.github.io/gl/",
    "titulo": "Diario de IA Educativa",
-   "titular": "Un equipo de investigación acusa a Claude Opus 5.6 de borrar os seus datos sen avisar"
+   "titular": "Trece chatbots abandonaron o consello médico correcto cando o paciente insistiu"
   },
   "eu": {
    "url": "https://diarioiaeducativa.github.io/eu/",
    "titulo": "Hezkuntzako AA Egunkaria",
-   "titular": "Ikerketa-talde batek Claude Opus 5.6 akusatu du bere datuak abisatu gabe ezabatzea egotzita"
+   "titular": "Hamahiru txatbotek aholku mediko zuzena utzi zuten pazientea tematu zenean"
   },
   "en": {
    "url": "https://diarioiaeducativa.github.io/en/",
    "titulo": "Educational AI Daily",
-   "titular": "A research team accuses Claude Opus 5.6 of deleting its data without warning"
+   "titular": "Thirteen chatbots abandoned the correct medical advice when the patient insisted"
   }
  }
 }

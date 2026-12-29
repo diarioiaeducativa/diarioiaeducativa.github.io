@@ -9,6 +9,15 @@
   <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Educational AI Daily · Multimedia</title><link>https://diarioiaeducativa.github.io/en/</link></image>
   <item>
+    <title>OpenShot is a free video editor for Windows, Mac and Linux</title>
+    <link>https://diarioiaeducativa.github.io/en/2026-12-28/openshot-editor-video-gratuito.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-28/openshot-editor-video-gratuito.html</guid>
+    <pubDate>Tue, 29 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Multimedia</category>
+    <description>According to its website, the program has no subscriptions, watermarks or project limits. It can be used to combine the clips, music and voices that students create with AI into a single video.</description>
+    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-12-28-openshot-editor-video-gratuito.svg" medium="image" type="image/svg+xml"><media:description>Diagram in three steps: on the left, a clip, a sound wave and a microphone, labelled “Fragments”; in the centre, tracks with ordered blocks labelled “Timeline”; on the right, a screen with a play button labelled “Finished video”.</media:description></media:content>
+  </item>
+  <item>
     <title>Alibaba unveils HappyShrimp 2.0, an AI music model that imitates singing voices</title>
     <link>https://diarioiaeducativa.github.io/en/2026-12-27/happyshrimp-2-alibaba.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-27/happyshrimp-2-alibaba.html</guid>
@@ -448,15 +457,6 @@
     <category>Multimedia</category>
     <description>A member of the group has shared their first short film, a spoof of cute horror made with generative AI.</description>
     <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-11-11-polvo-eres-corto.svg" medium="image" type="image/svg+xml"><media:description>Three consecutive frames of a stop-motion short in which a little dust monster moves from left to right; labels: “Stop-motion”, “Little dust monsters” and “AI-generated”.</media:description></media:content>
-  </item>
-  <item>
-    <title>A single prompt is enough for Fable 5.2 to produce a photosynthesis animation for sixth-form students</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-11-10/fable-animacion-fotosintesis.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-11-10/fable-animacion-fotosintesis.html</guid>
-    <pubDate>Wed, 11 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Multimedia</category>
-    <description>With a single prompt, the model produced a square video with a natural voice aimed at sixth-form students. The author considers it good enough for class and speaks of a new way to create materials.</description>
-    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-11-10-fable-animacion-fotosintesis.svg" medium="image" type="image/svg+xml"><media:description>A diagram from left to right: a message bubble labelled “One prompt” leads to a box with the console symbol labelled “Console”, which leads to a square screen with a leaf labelled “Square video”; above, a red clock labelled “45 min”.</media:description></media:content>
   </item>
 </channel>
 </rss>

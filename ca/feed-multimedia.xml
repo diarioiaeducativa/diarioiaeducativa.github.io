@@ -9,6 +9,15 @@
   <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Diari d&#x27;IA Educativa · Multimèdia</title><link>https://diarioiaeducativa.github.io/ca/</link></image>
   <item>
+    <title>OpenShot és un editor de vídeo gratuït per muntar vídeos a Windows, Mac i Linux</title>
+    <link>https://diarioiaeducativa.github.io/ca/2026-12-28/openshot-editor-video-gratuito.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-28/openshot-editor-video-gratuito.html</guid>
+    <pubDate>Tue, 29 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Multimèdia</category>
+    <description>Segons la seva web, el programa no té subscripcions, marques d&#x27;aigua ni límits de projectes. Serveix per unir en un sol vídeo els clips, la música i les veus que l&#x27;alumnat crea amb IA.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-12-28-openshot-editor-video-gratuito.svg" medium="image" type="image/svg+xml"><media:description>Esquema en tres passos: a l&#x27;esquerra, un clip, una ona de so i un micròfon, amb el rètol «Fragments»; al centre, pistes amb blocs ordenats i el rètol «Línia de temps»; a la dreta, una pantalla amb el botó de reproduir i el rètol «Vídeo acabat».</media:description></media:content>
+  </item>
+  <item>
     <title>Alibaba presenta HappyShrimp 2.0, un model de música amb IA que imita veus cantades</title>
     <link>https://diarioiaeducativa.github.io/ca/2026-12-27/happyshrimp-2-alibaba.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-27/happyshrimp-2-alibaba.html</guid>
@@ -448,15 +457,6 @@
     <category>Multimèdia</category>
     <description>Un membre del grup ha compartit el seu primer curtmetratge, una paròdia de terror simpàtic feta amb IA generativa.</description>
     <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-11-11-polvo-eres-corto.svg" medium="image" type="image/svg+xml"><media:description>Tres fotogrames seguits d&#x27;un curt stop-motion en què un monstret de pols avança d&#x27;esquerra a dreta; rètols: «Stop-motion», «Monstrets de pols» i «Generat amb IA».</media:description></media:content>
-  </item>
-  <item>
-    <title>N&#x27;hi ha prou amb un sol prompt perquè Fable 5.2 prepari una animació de la fotosíntesi per a batxillerat</title>
-    <link>https://diarioiaeducativa.github.io/ca/2026-11-10/fable-animacion-fotosintesis.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-11-10/fable-animacion-fotosintesis.html</guid>
-    <pubDate>Wed, 11 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Multimèdia</category>
-    <description>Amb un sol prompt, el model va preparar un vídeo quadrat amb veu natural pensat per a batxillerat. L&#x27;autor el considera acceptable per a classe i parla d&#x27;una nova via per crear materials.</description>
-    <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-11-10-fable-animacion-fotosintesis.svg" medium="image" type="image/svg+xml"><media:description>Esquema d&#x27;esquerra a dreta: una bafarada de missatge amb el rètol «Un prompt» porta a un requadre amb el símbol de la consola i el rètol «Consola», que porta a una pantalla quadrada amb una fulla i el rètol «Vídeo quadrat»; a dalt, un rellotge vermell amb el rètol «45 min».</media:description></media:content>
   </item>
 </channel>
 </rss>
