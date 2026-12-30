@@ -9,6 +9,15 @@
   <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Educational AI Daily · Vibe Coding Educativo</title><link>https://diarioiaeducativa.github.io/en/</link></image>
   <item>
+    <title>CamPo, from FiQuiPedia, calculates the field at a point for Physics lessons</title>
+    <link>https://diarioiaeducativa.github.io/en/2026-12-29/campo-simulador-fisica.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-29/campo-simulador-fisica.html</guid>
+    <pubDate>Wed, 30 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>FiQuiPedia, a website with Physics and Chemistry resources, shares CamPo, a simulator that, according to its presentation in the group, works with masses, charges or currents.</description>
+    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-12-29-campo-simulador-fisica.svg" medium="image" type="image/svg+xml"><media:description>Two circles, “Masses”, joined by lines to a point, “Point P”, from which a blue arrow leaves, labelled “Field vector”.</media:description></media:content>
+  </item>
+  <item>
     <title>Opening a folder in Antigravity and other AI editors can run malicious code</title>
     <link>https://diarioiaeducativa.github.io/en/2026-12-28/antigravity-carpeta-codigo-malicioso.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-28/antigravity-carpeta-codigo-malicioso.html</guid>
@@ -439,14 +448,6 @@
     <category>A year ago</category>
     <description>In December 2025, the French company Mistral launched an open model for coding and a tool for using it from the terminal. In May 2026, its assistant, Le Chat, was renamed after that tool: Vibe.</description>
     <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-12-08-mistral-vibe-devstral-terminal-asistente.svg" medium="image" type="image/svg+xml"><media:description>Diptych. On the left, labelled “Dec. 2025”, a terminal window labelled “Vibe CLI”. On the right, labelled “Today”, a blue window with two tabs, one for work and one for code, and the label “Vibe”.</media:description></media:content>
-  </item>
-  <item>
-    <title>Felip Sarroca said in the Vibe Coding Educativo group that the map Els viatges de Colom has been renewed,…</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-12-08/breve-4.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-08/breve-4.html</guid>
-    <pubDate>Wed, 09 Dec 2026 06:00:00 +0000</pubDate>
-    <category>In brief</category>
-    <description>Felip Sarroca said in the Vibe Coding Educativo group that the map Els viatges de Colom has been renewed, the only one of their history resources that was still to be improved.</description>
   </item>
 </channel>
 </rss>

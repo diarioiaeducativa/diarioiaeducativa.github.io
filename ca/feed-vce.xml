@@ -9,6 +9,15 @@
   <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Diari d&#x27;IA Educativa · Vibe Coding Educativo</title><link>https://diarioiaeducativa.github.io/ca/</link></image>
   <item>
+    <title>CamPo, de FiQuiPedia, calcula el camp en un punt per a classes de física</title>
+    <link>https://diarioiaeducativa.github.io/ca/2026-12-29/campo-simulador-fisica.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-29/campo-simulador-fisica.html</guid>
+    <pubDate>Wed, 30 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>FiQuiPedia, una web amb recursos de física i química, comparteix CamPo, un simulador que, segons la presentació al grup, treballa amb masses, càrregues o corrents.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-12-29-campo-simulador-fisica.svg" medium="image" type="image/svg+xml"><media:description>Dos cercles, «Masses», units per línies a un punt, «Punt P», des del qual surt una fletxa blava amb el rètol «Vector del camp».</media:description></media:content>
+  </item>
+  <item>
     <title>Obrir una carpeta a Antigravity i altres editors amb IA pot executar codi maliciós</title>
     <link>https://diarioiaeducativa.github.io/ca/2026-12-28/antigravity-carpeta-codigo-malicioso.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-28/antigravity-carpeta-codigo-malicioso.html</guid>
@@ -439,14 +448,6 @@
     <category>Fa un any</category>
     <description>Al desembre de 2025, l&#x27;empresa francesa Mistral presentava un model obert per programar i una eina per usar-lo des del terminal. Al maig de 2026, el seu assistent, Le Chat, va passar a dir-se com aquesta eina: Vibe.</description>
     <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-12-08-mistral-vibe-devstral-terminal-asistente.svg" medium="image" type="image/svg+xml"><media:description>Díptic. A l&#x27;esquerra, amb el rètol «Des. 2025», una finestra de terminal amb el rètol «Vibe CLI». A la dreta, amb el rètol «Avui», una finestra blava amb dues pestanyes, una de feina i una altra de codi, i el rètol «Vibe».</media:description></media:content>
-  </item>
-  <item>
-    <title>Felip Sarroca va explicar al grup Vibe Coding Educativo que ha renovat el seu mapa Els viatges de Colom,…</title>
-    <link>https://diarioiaeducativa.github.io/ca/2026-12-08/breve-4.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-08/breve-4.html</guid>
-    <pubDate>Wed, 09 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Breus</category>
-    <description>Felip Sarroca va explicar al grup Vibe Coding Educativo que ha renovat el seu mapa Els viatges de Colom, l&#x27;únic dels seus recursos d&#x27;història que li faltava per millorar.</description>
   </item>
 </channel>
 </rss>

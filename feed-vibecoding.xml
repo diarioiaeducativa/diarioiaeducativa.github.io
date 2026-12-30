@@ -9,6 +9,15 @@
   <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Diario de IA Educativa · Vibe coding</title><link>https://diarioiaeducativa.github.io/</link></image>
   <item>
+    <title>CamPo, de FiQuiPedia, calcula el campo en un punto para clases de Física</title>
+    <link>https://diarioiaeducativa.github.io/2026-12-29/campo-simulador-fisica.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-29/campo-simulador-fisica.html</guid>
+    <pubDate>Wed, 30 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>FiQuiPedia, una web con recursos de Física y Química, comparte CamPo, un simulador que, según su presentación en el grupo, trabaja con masas, cargas o corrientes.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-12-29-campo-simulador-fisica.svg" medium="image" type="image/svg+xml"><media:description>Dos círculos, «Masas», unidos por líneas a un punto, «Punto P», desde el que sale una flecha azul con el rótulo «Vector del campo».</media:description></media:content>
+  </item>
+  <item>
     <title>Abrir una carpeta en Antigravity y otros editores con IA puede ejecutar código malicioso</title>
     <link>https://diarioiaeducativa.github.io/2026-12-28/antigravity-carpeta-codigo-malicioso.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-28/antigravity-carpeta-codigo-malicioso.html</guid>
@@ -448,15 +457,6 @@
     <category>Vibe coding</category>
     <description>Según su página, esta aplicación web de Marc Gúdel Téllez asigna a los maestros a los turnos de vigilancia, gestiona los festivos e imprime los horarios, y se ejecuta en el navegador sin enviar datos a ningún servidor.</description>
     <media:content url="https://diarioiaeducativa.github.io/capturas/2026-11-30-gestor-de-patis-herramienta-de-organizac.jpg" medium="image" type="image/png"><media:description>Página principal de Gestor de Patis, con una foto aérea de un patio escolar lleno de alumnado y el texto «Què és el Gestor de Patis?» en catalán.</media:description></media:content>
-  </item>
-  <item>
-    <title>Traces muestra cómo se ha escrito un documento de Google para comentarlo con el alumnado</title>
-    <link>https://diarioiaeducativa.github.io/2026-11-29/traces-proceso-escritura.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-11-29/traces-proceso-escritura.html</guid>
-    <pubDate>Mon, 30 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>La extensión de Chrome de Felip Sarroca enseña cuánto tiempo y en qué días se trabajó un documento y qué partes se escribieron o se pegaron. Su página aclara que no es un detector de IA.</description>
-    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-11-29-traces-proceso-escritura.svg" medium="image" type="image/svg+xml"><media:description>Una barra que representa el documento, con trazos de escritura paso a paso y un bloque pegado en medio, bajo una lupa, y debajo dos personas conversando. Rótulos: «Escrito paso a paso», «Pegado», «Conversar sobre el proceso».</media:description></media:content>
   </item>
 </channel>
 </rss>
