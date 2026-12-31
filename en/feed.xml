@@ -9,6 +9,101 @@
   <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Educational AI Daily</title><link>https://diarioiaeducativa.github.io/en/</link></image>
   <item>
+    <title>In 2026, teachers in three groups saw their AI change with no say in the matter</title>
+    <link>https://diarioiaeducativa.github.io/en/2026-12-30/especial-2026-tres-grupos.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-30/especial-2026-tres-grupos.html</guid>
+    <pubDate>Thu, 31 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Special feature</category>
+    <description>A paid model disappeared overnight, usage limits tightened and assistants built for class stopped working as before. ChatGPT-IA-edu, Vibe Coding Educativo and EduMedia-IAG, three Telegram groups of teachers who use artificial intelligence, went through it at the same time, each in its own way. Their conversations also point to a way of not losing the work already done.</description>
+    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-12-30-especial-2026-tres-grupos.svg" medium="image" type="image/svg+xml"><media:description>At the top, a path with four closed doors: “April: Sora”, “June: Fable 5”, the latter with a red padlock, “November: Gems” and “December: GPT”. The path leads down to a person with an open folder, out of which come three documents, “Instructions”, “Files” and “Examples”, and an arrow leads towards two open doors with the label “Any assistant”.</media:description></media:content>
+  </item>
+  <item>
+    <title>California requires public school staff to be human, not AI</title>
+    <link>https://diarioiaeducativa.github.io/en/2026-12-30/california-leyes-ia-escuela.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-30/california-leyes-ia-escuela.html</guid>
+    <pubDate>Thu, 31 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Institutions &amp; Industry</category>
+    <description>Two other laws protect children: from the 2027-28 school year, schools may not require the youngest pupils to take their devices home, and companion chatbots will have to meet safety controls.</description>
+    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-12-30-california-leyes-ia-escuela.svg" medium="image" type="image/svg+xml"><media:description>Under the label “California laws”, three scenes: a person in front of a board, “Human staff”; a tablet linked to a house by a dashed arrow, “Kindergarten: optional”; and a chat bubble with a shield, “Chatbot safeguards”.</media:description></media:content>
+  </item>
+  <item>
+    <title>Google reports that an attacker copied code from two Gemini 4 models</title>
+    <link>https://diarioiaeducativa.github.io/en/2026-12-30/google-codigo-gemini-copiado.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-30/google-codigo-gemini-copiado.html</guid>
+    <pubDate>Thu, 31 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Institutions &amp; Industry</category>
+    <description>The intrusion, on 24 and 25 December, affected an isolated testing environment. The company sees no evidence that user or customer data was accessed.</description>
+    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-12-30-google-codigo-gemini-copiado.svg" medium="image" type="image/svg+xml"><media:description>A key, “Credential”, leads to a box, “Testing environment”, containing two code files, “Gemini 4 models”; from it an arrow leads to two overlapping sheets, “Copied code”.</media:description></media:content>
+  </item>
+  <item>
+    <title>Reviewing with AI in a new chat exposed a bug the tests had not detected</title>
+    <link>https://diarioiaeducativa.github.io/en/2026-12-30/revisar-cambios-ia-sin-contexto.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-30/revisar-cambios-ia-sin-contexto.html</guid>
+    <pubDate>Thu, 31 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>In the Vibe Coding Educativo group, members explained how they discovered that a change requested from the AI had broken something that already worked.</description>
+    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-12-30-revisar-cambios-ia-sin-contexto.svg" medium="image" type="image/svg+xml"><media:description>A code file, “Change”, is reviewed along two paths: the “Same chat” leads to a ticked list, “Tests passed”; a “New chat” reveals an insect, the symbol of a software bug, “Bug found”.</media:description></media:content>
+  </item>
+  <item>
+    <title>Two Claude models did not generate part of a biology video, its author says</title>
+    <link>https://diarioiaeducativa.github.io/en/2026-12-30/video-pcr-crispr-dos-modelos.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-30/video-pcr-crispr-dos-modelos.html</guid>
+    <pubDate>Thu, 31 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Multimedia</category>
+    <description>In the video, Juan José de Haro explains two techniques for copying and changing DNA. The drawings were shared between Claude and an OpenAI model, and a page details how it was made.</description>
+    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-12-30-video-pcr-crispr-dos-modelos.svg" medium="image" type="image/svg+xml"><media:description>A DNA double helix separates two halves: on the left, the copy symbol, “PCR: Fable”, and “9 scenes” shown as nine boxes; on the right, a pair of scissors, “CRISPR: Astra”, and “7 scenes” with seven boxes.</media:description></media:content>
+  </item>
+  <item>
+    <title>An online workshop guides students in analysing how Spanish words are formed</title>
+    <link>https://diarioiaeducativa.github.io/en/2026-12-30/taller-analisis-morfologico.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-30/taller-analisis-morfologico.html</guid>
+    <pubDate>Thu, 31 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>Joaquín Mesa’s app gives hints in three steps and marks answers against a bank of 75 words already analysed.</description>
+    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-12-30-taller-analisis-morfologico.svg" medium="image" type="image/svg+xml"><media:description>Under the label “One word, in parts”, a schematic word divided into three blocks: the central, highlighted one is “1. Bases”; the ones at the sides, “2. Prefixes” and “2. Suffixes”, and a bracket brings them together in “3. How it was formed”.</media:description></media:content>
+  </item>
+  <item>
+    <title>From “slop” to “agency”: the word of the year moves from AI junk to control</title>
+    <link>https://diarioiaeducativa.github.io/en/2026-12-30/palabra-del-ano-slop-agency.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-30/palabra-del-ano-slop-agency.html</guid>
+    <pubDate>Thu, 31 Dec 2026 06:00:00 +0000</pubDate>
+    <category>A year ago</category>
+    <description>In December 2025, Merriam-Webster’s word of the year named low-quality content made with AI. The 2026 choice, according to the AP news agency, reflects the fear of losing control in the face of AI and the determination to regain it.</description>
+    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-12-30-palabra-del-ano-slop-agency.svg" medium="image" type="image/svg+xml"><media:description>Diptych. On the left, “Dec. 2025”: a card with the word “slop” among piled-up sheets and an icon of several documents. On the right, “Today”: a blue card with the word “agency” and a joystick.</media:description></media:content>
+  </item>
+  <item>
+    <title>In the Netflix version of “The Further Mis-Adventures of Cliff Booth”, the David Fincher film that follows…</title>
+    <link>https://diarioiaeducativa.github.io/en/2026-12-30/breve-1.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-30/breve-1.html</guid>
+    <pubDate>Thu, 31 Dec 2026 06:00:00 +0000</pubDate>
+    <category>In brief</category>
+    <description>In the Netflix version of “The Further Mis-Adventures of Cliff Booth”, the David Fincher film that follows on from “Once Upon a Time in... Hollywood”, the two men who appeared sitting backwards on a cart are no longer there. Some viewers had attributed that shot to AI. According to the website What’s on Netflix, neither Netflix nor Fincher has confirmed how it was made or why it was changed.</description>
+  </item>
+  <item>
+    <title>Luis Vilela Acuña says that in two weeks he has obtained with Claude, an AI, 73 videos showing how to use…</title>
+    <link>https://diarioiaeducativa.github.io/en/2026-12-30/breve-2.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-30/breve-2.html</guid>
+    <pubDate>Thu, 31 Dec 2026 06:00:00 +0000</pubDate>
+    <category>In brief</category>
+    <description>Luis Vilela Acuña says that in two weeks he has obtained with Claude, an AI, 73 videos showing how to use nine of his apps. While recording them, bugs he was unaware of came to light. The paper covered the first 21.</description>
+  </item>
+  <item>
+    <title>Luis Vilela Acuña has published E-ink EDUmind, a set of free design styles so that educational websites…</title>
+    <link>https://diarioiaeducativa.github.io/en/2026-12-30/breve-3.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-30/breve-3.html</guid>
+    <pubDate>Thu, 31 Dec 2026 06:00:00 +0000</pubDate>
+    <category>In brief</category>
+    <description>Luis Vilela Acuña has published E-ink EDUmind, a set of free design styles so that educational websites read well on paper and on e-ink screens, like those used in e-readers. He is also sharing a mega-map of Europe to be printed on 91 sheets.</description>
+  </item>
+  <item>
+    <title>Instructure, the company that makes Canvas, an online course platform, summarises ten studies and analyses…</title>
+    <link>https://diarioiaeducativa.github.io/en/2026-12-30/breve-4.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-30/breve-4.html</guid>
+    <pubDate>Thu, 31 Dec 2026 06:00:00 +0000</pubDate>
+    <category>In brief</category>
+    <description>Instructure, the company that makes Canvas, an online course platform, summarises ten studies and analyses from 2026: in the US, 45% of primary and secondary teachers say they have received no formal training in AI. The company warns that data from different countries are not comparable with each other.</description>
+  </item>
+  <item>
     <title>In PISA 2025, students who use AI least for reading score higher in reading</title>
     <link>https://diarioiaeducativa.github.io/en/2026-12-29/pisa-uso-ia-lectura.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-29/pisa-uso-ia-lectura.html</guid>
@@ -781,102 +876,6 @@
     <category>Tools</category>
     <description>Anthropic, the company behind Claude, announces more voice features and more languages for dictation. Desktop dictation also reaches the free plan; live translation is only for paid plans.</description>
     <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-12-20-claude-voz-dictado-traduccion.svg" medium="image" type="image/svg+xml"><media:description>Three icons in a row: a microphone labelled “Dictate”, the languages symbol labelled “Live translation” and a padlock labelled “Audio not stored”.</media:description></media:content>
-  </item>
-  <item>
-    <title>A digital rights organisation launches an extension that hides AI summaries</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-12-20/eff-just-the-links.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-20/eff-just-the-links.html</guid>
-    <pubDate>Mon, 21 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Tools</category>
-    <description>The extension, an add-on for the browser, is called Just the Links. Schools can install it on their computers so that nobody can switch the summaries back on.</description>
-    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-12-20-eff-just-the-links.svg" medium="image" type="image/svg+xml"><media:description>A browser window with a box at the top crossed out in red, labelled “AI summary”, and below it three lines of links, labelled “Just the links”.</media:description></media:content>
-  </item>
-  <item>
-    <title>A journalist got Nano Banana 3 to leave his selfie almost naked without typing anything</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-12-20/nano-banana-3-selfi-wired.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-20/nano-banana-3-selfi-wired.html</guid>
-    <pubDate>Mon, 21 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Multimedia</category>
-    <description>Google acknowledges that its filters “do not always get it right”. The case is a single test, but it bears on what to do with photos of students.</description>
-    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-12-20-nano-banana-3-selfi-wired.svg" medium="image" type="image/svg+xml"><media:description>A photo labelled “Student photo”, a red prohibition symbol labelled “Do not upload it” and a screen labelled “AI editor”.</media:description></media:content>
-  </item>
-  <item>
-    <title>An interactive guide for students to work out the GCD and LCM by breaking numbers into prime factors</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-12-20/mcd-y-mcm-guia-interactiva-de-aprendizaj.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-20/mcd-y-mcm-guia-interactiva-de-aprendizaj.html</guid>
-    <pubDate>Mon, 21 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>“MCD · mcm” asks students to drag prime factors to reach the greatest common divisor and the least common multiple. It opens in the browser, needs no account, and is in Catalan.</description>
-    <media:content url="https://diarioiaeducativa.github.io/capturas/2026-12-20-mcd-y-mcm-guia-interactiva-de-aprendizaj.jpg" medium="image" type="image/png"><media:description>Opening screen of “MCD · mcm” with three tabs (Mode lliure, Pràctica, Problemes), two boxes for numbers and the buttons “+ Afegeix nombre” and “Comença”.</media:description></media:content>
-  </item>
-  <item>
-    <title>Seven in ten Catalan teachers in a study know little about AI and use it little</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-12-20/perfiles-docentes-catalunya.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-20/perfiles-docentes-catalunya.html</guid>
-    <pubDate>Mon, 21 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Institutions &amp; Industry</category>
-    <description>Research by the Universitat Oberta de Catalunya and La Salle groups 372 secondary teachers into five profiles. The authors present it as an initial description, not a measure of the whole teaching population.</description>
-    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-12-20-perfiles-docentes-catalunya.svg" medium="image" type="image/svg+xml"><media:description>On the left, a group of people labelled “Majority profile”; on the right, separated by a line, four individual people labelled “Other four profiles”.</media:description></media:content>
-  </item>
-  <item>
-    <title>Models trained only on texts from before 1913 still have no public download</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-12-20/modelos-historicos-1913-ranke.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-20/modelos-historicos-1913-ranke.html</guid>
-    <pubDate>Mon, 21 Dec 2026 06:00:00 +0000</pubDate>
-    <category>A year ago</category>
-    <description>In December 2025 someone asked whether anyone had tried language models trained only on old texts. A year on, the project is on its second version, but the team still has no public model on Hugging Face.</description>
-    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-12-20-modelos-historicos-1913-ranke.svg" medium="image" type="image/svg+xml"><media:description>Diptych split by a vertical line. On the left, “Dec. 2025”: a book with a padlock and the label “Ranke v1”. On the right, “Today”: the same book with a padlock, in blue, with the labels “Ranke v2” and “No download”.</media:description></media:content>
-  </item>
-  <item>
-    <title>OpenAI offers Skydive, a feature with which ChatGPT receives, as video, what is on the computer screen and…</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-12-20/breve-1.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-20/breve-1.html</guid>
-    <pubDate>Mon, 21 Dec 2026 06:00:00 +0000</pubDate>
-    <category>In brief</category>
-    <description>OpenAI offers Skydive, a feature with which ChatGPT receives, as video, what is on the computer screen and clicks and types in place of the user. According to the website The Decoder, people on ChatGPT’s Plus or Business Standard plans can try it on Windows and macOS, for a maximum of one hour a week, until 2 January. At launch it does not reach people on the Pro plan in Europe.</description>
-  </item>
-  <item>
-    <title>Google presents Cogentic, a system in which several programs based on Gemini, Google’s AI, search for…</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-12-20/breve-2.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-20/breve-2.html</guid>
-    <pubDate>Mon, 21 Dec 2026 06:00:00 +0000</pubDate>
-    <category>In brief</category>
-    <description>Google presents Cogentic, a system in which several programs based on Gemini, Google’s AI, search for mathematical proofs. According to Google, the results were verified by specialists or by the program Lean 4, which checks proofs. Also according to Google, the factorisation algorithm obtained by the system is much slower than current ones.</description>
-  </item>
-  <item>
-    <title>Josep Painous gathers on a links page seven language resources made with AI (activities and guides), among…</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-12-20/breve-3.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-20/breve-3.html</guid>
-    <pubDate>Mon, 21 Dec 2026 06:00:00 +0000</pubDate>
-    <category>In brief</category>
-    <description>Josep Painous gathers on a links page seven language resources made with AI (activities and guides), among them those from his previous article. The page gives neither the date nor the author.</description>
-  </item>
-  <item>
-    <title>With agents, building apps got easier, but dearer and more of a responsibility</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-12-19/balance-2026-vibe-coding-educativo.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-19/balance-2026-vibe-coding-educativo.html</guid>
-    <pubDate>Sun, 20 Dec 2026 06:00:00 +0000</pubDate>
-    <category>The Sunday feature</category>
-    <description>Vibe Coding Educativo, the Telegram group of teachers who build educational apps with the help of artificial intelligence, began 2026 copying code from the chat and ends the year handing the work to agents that act on their own on the computer. Along the way came the questions faced by anyone who publishes software for a classroom: where the students’ data goes, whether the app is secure, what licence it is shared under and how much all of that costs.</description>
-    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-12-19-balance-2026-vibe-coding-educativo.svg" medium="image" type="image/svg+xml"><media:description>A path from left to right: a chat bubble with code, “January: copying from the chat”; a terminal, “October: the agent works”; and a door, “Publish”. Below the door, three signs: a student silhouette with a padlock, “Where does the data go?”; a shield with a tick, “Is it secure?”; and a pair of scales, “Which licence?”. On the right, a piggy bank with a red arrow pointing down, “Free tools are shrinking”.</media:description></media:content>
-  </item>
-  <item>
-    <title>New York gives students 90 minutes of AI training, and a study doubts it is enough</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-12-19/nueva-york-90-minutos-60-horas.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-19/nueva-york-90-minutos-60-horas.html</guid>
-    <pubDate>Sun, 20 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Debates</category>
-    <description>New York’s public high schools have begun the first of two compulsory AI sessions. A study of teachers who received 60 hours of training notes that, even so, some of their students are not confident they can judge whether a tool is safe.</description>
-    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-12-19-nueva-york-90-minutos-60-horas.svg" medium="image" type="image/svg+xml"><media:description>A small clock labelled “90 min students”, a set of scales labelled “Enough?” and a large clock labelled “60 h teachers”.</media:description></media:content>
-  </item>
-  <item>
-    <title>Google unveils Gemini Helium, a model designed for fast answers</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-12-19/gemini-helium.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-19/gemini-helium.html</guid>
-    <pubDate>Sun, 20 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Tools</category>
-    <description>On 18 December Google unveiled Gemini Helium, a model designed for high-volume tasks and fast answers. On the free plan of the Gemini app, it is used only if the automatic model selector picks it for the query.</description>
-    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-12-19-gemini-helium.svg" medium="image" type="image/svg+xml"><media:description>A lightning bolt labelled “Fast model”, a checklist labelled “Automatic selector” and a phone labelled “Gemini app”, joined by arrows.</media:description></media:content>
   </item>
 </channel>
 </rss>

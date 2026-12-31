@@ -1,31 +1,31 @@
 {
- "numero": 59,
- "sale": "2026-12-30",
+ "numero": 60,
+ "sale": "2026-12-31",
  "idiomas": {
   "es": {
    "url": "https://diarioiaeducativa.github.io/",
    "titulo": "Diario de IA Educativa",
-   "titular": "En PISA 2025, el alumnado que menos usa la IA para leer puntúa más en lectura"
+   "titular": "California exige que el personal de la escuela pública sea humano, no una IA"
   },
   "ca": {
    "url": "https://diarioiaeducativa.github.io/ca/",
    "titulo": "Diari d'IA Educativa",
-   "titular": "A PISA 2025, l'alumnat que menys fa servir la IA per llegir obté millor puntuació en lectura"
+   "titular": "Califòrnia exigeix que el personal de l'escola pública sigui humà, no una IA"
   },
   "gl": {
    "url": "https://diarioiaeducativa.github.io/gl/",
    "titulo": "Diario de IA Educativa",
-   "titular": "En PISA 2025, o alumnado que menos usa a IA para ler puntúa máis en lectura"
+   "titular": "California esixe que o persoal da escola pública sexa humano, non unha IA"
   },
   "eu": {
    "url": "https://diarioiaeducativa.github.io/eu/",
    "titulo": "Hezkuntzako AA Egunkaria",
-   "titular": "PISA 2025ean, irakurtzeko AA gutxien erabiltzen duten ikasleek lortzen dute irakurmen-puntuazio handiena"
+   "titular": "Kaliforniak eskola publikoko langileak pertsonak izatea eskatzen du, ez AA bat"
   },
   "en": {
    "url": "https://diarioiaeducativa.github.io/en/",
    "titulo": "Educational AI Daily",
-   "titular": "In PISA 2025, students who use AI least for reading score higher in reading"
+   "titular": "California requires public school staff to be human, not AI"
   }
  }
 }

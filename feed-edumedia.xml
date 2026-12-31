@@ -9,6 +9,31 @@
   <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Diario de IA Educativa · EduMedia-IAG</title><link>https://diarioiaeducativa.github.io/</link></image>
   <item>
+    <title>Dos modelos de Claude no generaron parte de un vídeo de biología, según su autor</title>
+    <link>https://diarioiaeducativa.github.io/2026-12-30/video-pcr-crispr-dos-modelos.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-30/video-pcr-crispr-dos-modelos.html</guid>
+    <pubDate>Thu, 31 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Multimedia</category>
+    <description>Juan José de Haro explica en el vídeo dos técnicas para copiar y cambiar el ADN. Los dibujos se repartieron entre Claude y un modelo de OpenAI, y una página detalla cómo se hizo.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-12-30-video-pcr-crispr-dos-modelos.svg" medium="image" type="image/svg+xml"><media:description>Una doble hélice de ADN separa dos mitades: a la izquierda, el símbolo de copiar, «PCR: Fable», y «9 escenas» representadas por nueve recuadros; a la derecha, unas tijeras, «CRISPR: Astra», y «7 escenas» con siete recuadros.</media:description></media:content>
+  </item>
+  <item>
+    <title>En la versión de Netflix de «The Further Mis-Adventures of Cliff Booth», la película de David Fincher que…</title>
+    <link>https://diarioiaeducativa.github.io/2026-12-30/breve-1.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-30/breve-1.html</guid>
+    <pubDate>Thu, 31 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Breves</category>
+    <description>En la versión de Netflix de «The Further Mis-Adventures of Cliff Booth», la película de David Fincher que continúa «Érase una vez en... Hollywood», ya no están los dos hombres que aparecían sentados al revés en un carro. Parte del público había atribuido ese plano a la IA. Según la web What&#x27;s on Netflix, ni Netflix ni Fincher han confirmado cómo se hizo ni por qué se cambió.</description>
+  </item>
+  <item>
+    <title>Luis Vilela Acuña cuenta que en dos semanas ha obtenido con Claude, una IA, 73 vídeos que enseñan a usar…</title>
+    <link>https://diarioiaeducativa.github.io/2026-12-30/breve-2.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-30/breve-2.html</guid>
+    <pubDate>Thu, 31 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Breves</category>
+    <description>Luis Vilela Acuña cuenta que en dos semanas ha obtenido con Claude, una IA, 73 vídeos que enseñan a usar nueve de sus aplicaciones. Al grabarlos aparecieron fallos que no conocía. El diario recogió los primeros 21.</description>
+  </item>
+  <item>
     <title>Dos grupos comparan la voz grabada y la creada con IA para una aplicación infantil</title>
     <link>https://diarioiaeducativa.github.io/2026-12-29/voz-instrucciones-app-infantil.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-29/voz-instrucciones-app-infantil.html</guid>
@@ -424,33 +449,6 @@
     <category>Multimedia</category>
     <description>Esta web reúne en un solo sitio generadores de imagen y de vídeo y varias herramientas de retoque. Conviene leer antes sus condiciones de uso.</description>
     <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-11-28-vheer-imagenes-y-video-gratis.svg" medium="image" type="image/svg+xml"><media:description>Una tarjeta con una frase escrita, rotulada «Frase», lleva con una flecha a dos resultados de la misma escena, «Imagen» y «Vídeo»; una mano rotulada «Docente» elige entre ambos y marca con un visto el de la imagen.</media:description></media:content>
-  </item>
-  <item>
-    <title>Polycam convierte objetos y espacios en modelos 3D con la cámara del móvil</title>
-    <link>https://diarioiaeducativa.github.io/2026-11-27/polycam-escaneo-3d.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-11-27/polycam-escaneo-3d.html</guid>
-    <pubDate>Sat, 28 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Multimedia</category>
-    <description>La aplicación escanea lo que hay delante y genera un modelo que se puede girar, medir y compartir. Su plan gratuito tiene límites claros.</description>
-    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-11-27-polycam-escaneo-3d.svg" medium="image" type="image/svg+xml"><media:description>Antes y después: a la izquierda, una escultura sobre una mesa rodeada por una línea de puntos que recorre un móvil, con el rótulo «Escaneo»; a la derecha, la misma figura como malla de puntos y líneas en una pantalla, con una flecha de giro y una línea de medida en rojo, con los rótulos «Modelo 3D» y «Medida».</media:description></media:content>
-  </item>
-  <item>
-    <title>HeyGen clona una voz para vídeos con avatar; el plan gratuito da tres vídeos al mes</title>
-    <link>https://diarioiaeducativa.github.io/2026-11-26/heygen-clonar-voz-avatar.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-11-26/heygen-clonar-voz-avatar.html</guid>
-    <pubDate>Fri, 27 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Multimedia</category>
-    <description>La herramienta convierte un texto en audio o en un vídeo con presentador, usando una voz clonada a partir de una grabación breve. Solo la puede usar una persona adulta, y con el consentimiento de la persona dueña de la voz.</description>
-    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-11-26-heygen-clonar-voz-avatar.svg" medium="image" type="image/svg+xml"><media:description>Un micrófono con una onda de sonido, rotulado «Voz propia», lleva por una flecha a un presentador de dibujo sencillo con ondas de sonido saliendo de la boca, rotulado «Avatar»; a la derecha, un guion en papel, rotulado «Guion», con una flecha hacia el presentador; abajo, en rojo, «Con permiso».</media:description></media:content>
-  </item>
-  <item>
-    <title>Ideogram permite repetir un mismo personaje en varias imágenes para materiales de aula</title>
-    <link>https://diarioiaeducativa.github.io/2026-11-25/ideogram-personajes-coherentes.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-11-25/ideogram-personajes-coherentes.html</guid>
-    <pubDate>Thu, 26 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Multimedia</category>
-    <description>La herramienta, que crea imágenes con inteligencia artificial, incluye un plan gratuito con créditos semanales. Sus imágenes, en ese plan, son públicas, y el alumnado necesita autorización familiar si es menor de edad.</description>
-    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-11-25-ideogram-personajes-coherentes.svg" medium="image" type="image/svg+xml"><media:description>Tres imágenes de referencia de un personaje, con el rótulo «Referencias», y una flecha hacia cuatro viñetas con el mismo personaje en escenas distintas (sol, olas, árbol y nube), con el rótulo «Mismo personaje».</media:description></media:content>
   </item>
 </channel>
 </rss>

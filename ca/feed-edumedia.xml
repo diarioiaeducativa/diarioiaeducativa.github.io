@@ -9,6 +9,31 @@
   <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Diari d&#x27;IA Educativa · EduMedia-IAG</title><link>https://diarioiaeducativa.github.io/ca/</link></image>
   <item>
+    <title>Dos models de Claude no van generar part d&#x27;un vídeo de biologia, segons el seu autor</title>
+    <link>https://diarioiaeducativa.github.io/ca/2026-12-30/video-pcr-crispr-dos-modelos.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-30/video-pcr-crispr-dos-modelos.html</guid>
+    <pubDate>Thu, 31 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Multimèdia</category>
+    <description>Juan José de Haro explica al vídeo dues tècniques per copiar i canviar l&#x27;ADN. Els dibuixos es van repartir entre Claude i un model d&#x27;OpenAI, i una pàgina detalla com es va fer.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-12-30-video-pcr-crispr-dos-modelos.svg" medium="image" type="image/svg+xml"><media:description>Una doble hèlix d&#x27;ADN separa dues meitats: a l&#x27;esquerra, el símbol de copiar, «PCR: Fable», i «9 escenes» representades per nou requadres; a la dreta, unes tisores, «CRISPR: Astra», i «7 escenes» amb set requadres.</media:description></media:content>
+  </item>
+  <item>
+    <title>A la versió de Netflix de «The Further Mis-Adventures of Cliff Booth», la pel·lícula de David Fincher que…</title>
+    <link>https://diarioiaeducativa.github.io/ca/2026-12-30/breve-1.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-30/breve-1.html</guid>
+    <pubDate>Thu, 31 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Breus</category>
+    <description>A la versió de Netflix de «The Further Mis-Adventures of Cliff Booth», la pel·lícula de David Fincher que continua «Érase una vez en... Hollywood», ja no hi són els dos homes que apareixien asseguts d&#x27;esquena en un carro. Part del públic havia atribuït aquest pla a la IA. Segons el web What&#x27;s on Netflix, ni Netflix ni Fincher han confirmat com es va fer ni per què es va canviar.</description>
+  </item>
+  <item>
+    <title>Luis Vilela Acuña explica que en dues setmanes ha obtingut amb Claude, una IA, 73 vídeos que ensenyen a…</title>
+    <link>https://diarioiaeducativa.github.io/ca/2026-12-30/breve-2.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-30/breve-2.html</guid>
+    <pubDate>Thu, 31 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Breus</category>
+    <description>Luis Vilela Acuña explica que en dues setmanes ha obtingut amb Claude, una IA, 73 vídeos que ensenyen a fer servir nou de les seves aplicacions. En gravar-los van aparèixer errors que no coneixia. El diari va recollir els primers 21.</description>
+  </item>
+  <item>
     <title>Dos grups comparen la veu enregistrada i la creada amb IA per a una aplicació infantil</title>
     <link>https://diarioiaeducativa.github.io/ca/2026-12-29/voz-instrucciones-app-infantil.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-29/voz-instrucciones-app-infantil.html</guid>
@@ -424,33 +449,6 @@
     <category>Multimèdia</category>
     <description>Aquesta web reuneix en un sol lloc generadors d&#x27;imatge i de vídeo i diverses eines de retoc. Convé llegir abans les seves condicions d&#x27;ús.</description>
     <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-11-28-vheer-imagenes-y-video-gratis.svg" medium="image" type="image/svg+xml"><media:description>Una targeta amb una frase escrita, rotulada «Frase», porta amb una fletxa a dos resultats de la mateixa escena, «Imatge» i «Vídeo»; una mà rotulada «Docent» tria entre tots dos i marca amb una marca de verificació el de la imatge.</media:description></media:content>
-  </item>
-  <item>
-    <title>Polycam converteix objectes i espais en models 3D amb la càmera del mòbil</title>
-    <link>https://diarioiaeducativa.github.io/ca/2026-11-27/polycam-escaneo-3d.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-11-27/polycam-escaneo-3d.html</guid>
-    <pubDate>Sat, 28 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Multimèdia</category>
-    <description>L&#x27;aplicació escaneja el que hi ha al davant i genera un model que es pot girar, mesurar i compartir. El seu pla gratuït té límits clars.</description>
-    <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-11-27-polycam-escaneo-3d.svg" medium="image" type="image/svg+xml"><media:description>Abans i després: a l&#x27;esquerra, una escultura sobre una taula envoltada per una línia de punts que recorre un mòbil, amb el rètol «Escaneig»; a la dreta, la mateixa figura com a malla de punts i línies en una pantalla, amb una fletxa de gir i una línia de mesura en vermell, amb els rètols «Model 3D» i «Mesura».</media:description></media:content>
-  </item>
-  <item>
-    <title>HeyGen clona una veu per a vídeos amb avatar i el seu pla gratuït en permet tres al mes</title>
-    <link>https://diarioiaeducativa.github.io/ca/2026-11-26/heygen-clonar-voz-avatar.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-11-26/heygen-clonar-voz-avatar.html</guid>
-    <pubDate>Fri, 27 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Multimèdia</category>
-    <description>L&#x27;eina converteix un text en àudio o en un vídeo amb presentador, amb una veu clonada a partir d&#x27;un enregistrament breu. Només la pot fer servir una persona adulta i amb consentiment de qui és la veu.</description>
-    <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-11-26-heygen-clonar-voz-avatar.svg" medium="image" type="image/svg+xml"><media:description>Un micròfon amb una ona de so, retolat «Veu pròpia», porta per una fletxa a un presentador de dibuix senzill amb ones de so que li surten de la boca, retolat «Avatar»; a la dreta, un guió en paper, retolat «Guió», amb una fletxa cap al presentador; a baix, en vermell, «Amb permís».</media:description></media:content>
-  </item>
-  <item>
-    <title>Ideogram permet repetir un mateix personatge en diverses imatges per a materials d&#x27;aula</title>
-    <link>https://diarioiaeducativa.github.io/ca/2026-11-25/ideogram-personajes-coherentes.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-11-25/ideogram-personajes-coherentes.html</guid>
-    <pubDate>Thu, 26 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Multimèdia</category>
-    <description>L&#x27;eina d&#x27;imatge inclou un pla gratuït amb crèdits setmanals. Les imatges, en aquest pla, són públiques, i l&#x27;alumnat necessita autorització familiar si és menor d&#x27;edat.</description>
-    <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-11-25-ideogram-personajes-coherentes.svg" medium="image" type="image/svg+xml"><media:description>Tres imatges de referència d&#x27;un personatge, amb el rètol «Referències», i una fletxa cap a quatre vinyetes amb el mateix personatge en escenes diferents (sol, onades, arbre i núvol), amb el rètol «Mateix personatge».</media:description></media:content>
   </item>
 </channel>
 </rss>

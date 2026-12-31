@@ -9,6 +9,15 @@
   <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Educational AI Daily · Multimedia</title><link>https://diarioiaeducativa.github.io/en/</link></image>
   <item>
+    <title>Two Claude models did not generate part of a biology video, its author says</title>
+    <link>https://diarioiaeducativa.github.io/en/2026-12-30/video-pcr-crispr-dos-modelos.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-30/video-pcr-crispr-dos-modelos.html</guid>
+    <pubDate>Thu, 31 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Multimedia</category>
+    <description>In the video, Juan José de Haro explains two techniques for copying and changing DNA. The drawings were shared between Claude and an OpenAI model, and a page details how it was made.</description>
+    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-12-30-video-pcr-crispr-dos-modelos.svg" medium="image" type="image/svg+xml"><media:description>A DNA double helix separates two halves: on the left, the copy symbol, “PCR: Fable”, and “9 scenes” shown as nine boxes; on the right, a pair of scissors, “CRISPR: Astra”, and “7 scenes” with seven boxes.</media:description></media:content>
+  </item>
+  <item>
     <title>Two groups compare recorded and AI-generated voices for a children’s app</title>
     <link>https://diarioiaeducativa.github.io/en/2026-12-29/voz-instrucciones-app-infantil.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-29/voz-instrucciones-app-infantil.html</guid>
@@ -448,15 +457,6 @@
     <category>Multimedia</category>
     <description>A teacher asked three advanced models for a diagram of an animal cell. None made content errors, and they put the reliability down to the vector format.</description>
     <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-11-11-svg-celula-tres-modelos.svg" medium="image" type="image/svg+xml"><media:description>A diagram of two paths starting from “Model”: one goes through “SVG code” and reaches an animal cell with a tick; the other goes through “Generator” and reaches another cell without one.</media:description></media:content>
-  </item>
-  <item>
-    <title>A second video with Fable 5.2 adds an agent that checks the scientific content before generating it</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-11-11/respiracion-celular-revisor.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-11-11/respiracion-celular-revisor.html</guid>
-    <pubDate>Thu, 12 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Multimedia</category>
-    <description>After the photosynthesis animation, the same teacher has made one on cellular respiration with a reviewing agent, and has translated the first into Catalan.</description>
-    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-11-11-respiracion-celular-revisor.svg" medium="image" type="image/svg+xml"><media:description>A chain of five steps with arrows, labelled “Script”, “Reviewer”, “Images”, “Reviewer” and “Video”, with a magnifying glass at each review step.</media:description></media:content>
   </item>
 </channel>
 </rss>

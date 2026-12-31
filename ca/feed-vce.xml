@@ -9,6 +9,32 @@
   <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Diari d&#x27;IA Educativa · Vibe Coding Educativo</title><link>https://diarioiaeducativa.github.io/ca/</link></image>
   <item>
+    <title>Revisar amb la IA en un xat nou va destapar un error que les proves no detectaven</title>
+    <link>https://diarioiaeducativa.github.io/ca/2026-12-30/revisar-cambios-ia-sin-contexto.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-30/revisar-cambios-ia-sin-contexto.html</guid>
+    <pubDate>Thu, 31 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>Al grup Vibe Coding Educativo es va explicar com es va descobrir que un canvi demanat a la IA havia espatllat una cosa que ja funcionava.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-12-30-revisar-cambios-ia-sin-contexto.svg" medium="image" type="image/svg+xml"><media:description>Un fitxer de codi, «Canvi», es revisa per dos camins: al «Mateix xat» s&#x27;arriba a una llista marcada, «Proves superades»; en un «Xat nou» apareix un insecte, el símbol d&#x27;error informàtic, «Error trobat».</media:description></media:content>
+  </item>
+  <item>
+    <title>Un taller en línia guia l&#x27;anàlisi de la formació de paraules a batxillerat</title>
+    <link>https://diarioiaeducativa.github.io/ca/2026-12-30/taller-analisis-morfologico.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-30/taller-analisis-morfologico.html</guid>
+    <pubDate>Thu, 31 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>L&#x27;aplicació de Joaquín Mesa dona pistes en tres passos i corregeix les respostes amb un banc de 75 paraules ja analitzades.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-12-30-taller-analisis-morfologico.svg" medium="image" type="image/svg+xml"><media:description>Sota el rètol «Una paraula, per parts», una paraula esquemàtica dividida en tres blocs: el central, destacat, és «1. Bases»; els dels costats, «2. Prefixos» i «2. Sufixos», i una clau els reuneix a «3. Com s&#x27;ha format».</media:description></media:content>
+  </item>
+  <item>
+    <title>Luis Vilela Acuña ha publicat E-ink EDUmind, uns estils de disseny lliures perquè els webs educatius es…</title>
+    <link>https://diarioiaeducativa.github.io/ca/2026-12-30/breve-3.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-30/breve-3.html</guid>
+    <pubDate>Thu, 31 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Breus</category>
+    <description>Luis Vilela Acuña ha publicat E-ink EDUmind, uns estils de disseny lliures perquè els webs educatius es llegeixin bé en paper i en pantalles de tinta electrònica, com les que fan servir els llibres electrònics. També comparteix un megamapa d&#x27;Europa per imprimir en 91 fulls.</description>
+  </item>
+  <item>
     <title>CamPo, de FiQuiPedia, calcula el camp en un punt per a classes de física</title>
     <link>https://diarioiaeducativa.github.io/ca/2026-12-29/campo-simulador-fisica.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-29/campo-simulador-fisica.html</guid>
@@ -422,32 +448,6 @@
     <pubDate>Thu, 10 Dec 2026 06:00:00 +0000</pubDate>
     <category>Breus</category>
     <description>TrazO, creada per FiQuiPedia, és un simulador d&#x27;òptica que traça els raigs en lents i miralls, i permet exportar el diagrama en SVG, un format de dibuix.</description>
-  </item>
-  <item>
-    <title>Una aplicació de física de batxillerat simula una ona que passa d&#x27;una corda a una altra més densa, i…</title>
-    <link>https://diarioiaeducativa.github.io/ca/2026-12-09/breve-3.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-09/breve-3.html</guid>
-    <pubDate>Thu, 10 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Breus</category>
-    <description>Una aplicació de física de batxillerat simula una ona que passa d&#x27;una corda a una altra més densa, i l&#x27;alumnat mesura en totes dues el període i comprova que la freqüència no canvia.</description>
-  </item>
-  <item>
-    <title>Un web reuneix per temes més de 200 aplicacions gratuïtes de Juan José de Haro</title>
-    <link>https://diarioiaeducativa.github.io/ca/2026-12-08/indice-aplicaciones-bilateria.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-08/indice-aplicaciones-bilateria.html</guid>
-    <pubDate>Wed, 09 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>La pàgina «IES Bilateria» ordena les seves aplicacions per temes. Diu que no recull dades de les persones que la visiten.</description>
-    <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-12-08-indice-aplicaciones-bilateria.svg" medium="image" type="image/svg+xml"><media:description>Un institut dibuixat en secció, amb sis aules, sota el rètol «Un tema per aula»; al seu costat, un ull ratllat amb el text «Diu no recollir» i «dades».</media:description></media:content>
-  </item>
-  <item>
-    <title>L&#x27;ajudant de programació de Mistral per al terminal va donar nom a tot el seu assistent</title>
-    <link>https://diarioiaeducativa.github.io/ca/2026-12-08/mistral-vibe-devstral-terminal-asistente.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-08/mistral-vibe-devstral-terminal-asistente.html</guid>
-    <pubDate>Wed, 09 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Fa un any</category>
-    <description>Al desembre de 2025, l&#x27;empresa francesa Mistral presentava un model obert per programar i una eina per usar-lo des del terminal. Al maig de 2026, el seu assistent, Le Chat, va passar a dir-se com aquesta eina: Vibe.</description>
-    <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-12-08-mistral-vibe-devstral-terminal-asistente.svg" medium="image" type="image/svg+xml"><media:description>Díptic. A l&#x27;esquerra, amb el rètol «Des. 2025», una finestra de terminal amb el rètol «Vibe CLI». A la dreta, amb el rètol «Avui», una finestra blava amb dues pestanyes, una de feina i una altra de codi, i el rètol «Vibe».</media:description></media:content>
   </item>
 </channel>
 </rss>

@@ -1,0 +1,16 @@
+<svg class="ilu-d" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 340"><style>svg.ilu-d{background:var(--sec-tinte,#e2f1e8)}.ilu-d .t{stroke: var(--ilu-tinta,#16181d); fill: none; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round;}.ilu-d .a{stroke: var(--ilu-azul,#1d7547); fill: none; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round;}.ilu-d .r{stroke: var(--ilu-rojo,#c8202c); fill: none; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round;}.ilu-d .fa{fill: var(--ilu-relleno,#bfe0cc); stroke: none;}.ilu-d .ft{fill: var(--ilu-tinta,#16181d); stroke: none;}.ilu-d .fz{fill: var(--ilu-azul,#1d7547); stroke: none;}.ilu-d .sr{fill: #e0403a; stroke: none;}.ilu-d .sa{fill: #f2a516; stroke: none;}.ilu-d .sv{fill: #2fa84f; stroke: none;}.ilu-d .lbl{fill: var(--ilu-tinta,#16181d); font-family: 'Newsreader', Georgia, serif; font-style: italic; font-size: 18px;}.ilu-d .num{fill: var(--ilu-tinta,#16181d); font-family: 'Newsreader', Georgia, serif; font-size: 34px; font-weight: 600;}.ilu-d .num-tres{font-size: 38px; font-weight: 700;}.ilu-d .nom-chatgpt{fill: var(--c-herramientas,#1c3faa);}.ilu-d .nom-vce{fill: var(--c-comunidad,#1d7547);}.ilu-d .nom-edumedia{fill: var(--c-multimedia,#a8206f);}.ilu-d .total{fill: var(--ilu-tinta,#16181d); font-family: 'Newsreader', Georgia, serif; font-size: 60px; font-weight: 700;}.ilu-d g.li2{stroke-width: 1.25;}.ilu-d g.li3{stroke-width: 0.8333;}.ilu-d g.li4{stroke-width: 0.625;}</style>
+<text class="lbl" x="300" y="44" text-anchor="middle">Una paraula, per parts</text>
+<rect class="t" x="90" y="70" width="120" height="66" rx="8"/>
+<rect class="fa" x="222" y="70" width="156" height="66" rx="8"/>
+<rect class="a" x="222" y="70" width="156" height="66" rx="8"/>
+<rect class="t" x="390" y="70" width="120" height="66" rx="8"/>
+<path class="t" d="M114 103H186M414 103H486"/>
+<path class="a" d="M248 103H352"/>
+<text class="a lbl" x="300" y="170" text-anchor="middle">1. Bases</text>
+<path class="t" d="M150 146V186M450 146V186"/>
+<text class="lbl" x="150" y="214" text-anchor="middle">2. Prefixos</text>
+<text class="lbl" x="450" y="214" text-anchor="middle">2. Sufixos</text>
+<path class="t" d="M90 230V246H510V230M300 246V268"/>
+<path class="t" d="M292 260L300 268L308 260"/>
+<text class="r lbl" x="300" y="304" text-anchor="middle">3. Com s'ha format</text>
+</svg>

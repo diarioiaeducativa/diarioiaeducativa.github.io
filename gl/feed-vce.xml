@@ -9,6 +9,32 @@
   <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Diario de IA Educativa · Vibe Coding Educativo</title><link>https://diarioiaeducativa.github.io/gl/</link></image>
   <item>
+    <title>Revisar coa IA nun chat novo destapou un fallo que as probas non detectaban</title>
+    <link>https://diarioiaeducativa.github.io/gl/2026-12-30/revisar-cambios-ia-sin-contexto.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/gl/2026-12-30/revisar-cambios-ia-sin-contexto.html</guid>
+    <pubDate>Thu, 31 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>No grupo Vibe Coding Educativo explicouse como se descubriu que un cambio pedido á IA estragara algo que xa funcionaba.</description>
+    <media:content url="https://diarioiaeducativa.github.io/gl/ilustraciones/2026-12-30-revisar-cambios-ia-sin-contexto.svg" medium="image" type="image/svg+xml"><media:description>Un arquivo de código, «Cambio», revísase por dous camiños: no «Mesmo chat» chégase a unha lista marcada, «Probas superadas»; nun «Chat novo» aparece un insecto, o símbolo de erro informático, «Fallo atopado».</media:description></media:content>
+  </item>
+  <item>
+    <title>Un obradoiro en liña guía a análise da formación de palabras en Bacharelato</title>
+    <link>https://diarioiaeducativa.github.io/gl/2026-12-30/taller-analisis-morfologico.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/gl/2026-12-30/taller-analisis-morfologico.html</guid>
+    <pubDate>Thu, 31 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>A aplicación de Joaquín Mesa dá pistas en tres pasos e corrixe as respostas cun banco de 75 palabras xa analizadas.</description>
+    <media:content url="https://diarioiaeducativa.github.io/gl/ilustraciones/2026-12-30-taller-analisis-morfologico.svg" medium="image" type="image/svg+xml"><media:description>Baixo o rótulo «Unha palabra, por partes», unha palabra esquemática dividida en tres bloques: o central, destacado, é «1. Bases»; os dos lados, «2. Prefixos» e «2. Sufixos», e unha chave reúneos en «3. Como se formou».</media:description></media:content>
+  </item>
+  <item>
+    <title>Luis Vilela Acuña publicou E-ink EDUmind, uns estilos de deseño libres para que as webs educativas se lean…</title>
+    <link>https://diarioiaeducativa.github.io/gl/2026-12-30/breve-3.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/gl/2026-12-30/breve-3.html</guid>
+    <pubDate>Thu, 31 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Breves</category>
+    <description>Luis Vilela Acuña publicou E-ink EDUmind, uns estilos de deseño libres para que as webs educativas se lean ben en papel e en pantallas de tinta electrónica, como as que usan os libros electrónicos. Tamén comparte un megamapa de Europa para imprimir en 91 follas.</description>
+  </item>
+  <item>
     <title>CamPo, de FiQuiPedia, calcula o campo nun punto para clases de Física</title>
     <link>https://diarioiaeducativa.github.io/gl/2026-12-29/campo-simulador-fisica.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/gl/2026-12-29/campo-simulador-fisica.html</guid>
@@ -422,32 +448,6 @@
     <pubDate>Thu, 10 Dec 2026 06:00:00 +0000</pubDate>
     <category>Breves</category>
     <description>TrazO, creada por FiQuiPedia, é un simulador de óptica que traza os raios en lentes e espellos, e permite exportar o diagrama en SVG, un formato de debuxo.</description>
-  </item>
-  <item>
-    <title>Unha aplicación de física de bacharelato simula unha onda que pasa dunha corda a outra máis densa, e o…</title>
-    <link>https://diarioiaeducativa.github.io/gl/2026-12-09/breve-3.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/gl/2026-12-09/breve-3.html</guid>
-    <pubDate>Thu, 10 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Breves</category>
-    <description>Unha aplicación de física de bacharelato simula unha onda que pasa dunha corda a outra máis densa, e o alumnado mide en ambas o período e comproba que a frecuencia non cambia.</description>
-  </item>
-  <item>
-    <title>Unha web reúne por temas máis de 200 aplicacións gratuítas de Juan José de Haro</title>
-    <link>https://diarioiaeducativa.github.io/gl/2026-12-08/indice-aplicaciones-bilateria.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/gl/2026-12-08/indice-aplicaciones-bilateria.html</guid>
-    <pubDate>Wed, 09 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>A páxina «IES Bilateria» ordena as súas aplicacións por temas. Di que non recolle datos das persoas que a visitan.</description>
-    <media:content url="https://diarioiaeducativa.github.io/gl/ilustraciones/2026-12-08-indice-aplicaciones-bilateria.svg" medium="image" type="image/svg+xml"><media:description>Un instituto debuxado en corte, con seis aulas, baixo o rótulo «Un tema por aula»; ao seu carón, un ollo riscado co texto «Di non recoller» e «datos».</media:description></media:content>
-  </item>
-  <item>
-    <title>O axudante de programación de Mistral para o terminal deu nome a todo o seu asistente</title>
-    <link>https://diarioiaeducativa.github.io/gl/2026-12-08/mistral-vibe-devstral-terminal-asistente.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/gl/2026-12-08/mistral-vibe-devstral-terminal-asistente.html</guid>
-    <pubDate>Wed, 09 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Hai un ano</category>
-    <description>En decembro de 2025, a empresa francesa Mistral presentaba un modelo aberto para programar e unha ferramenta para usalo desde o terminal. En maio de 2026, o seu asistente, Le Chat, pasou a chamarse como esa ferramenta: Vibe.</description>
-    <media:content url="https://diarioiaeducativa.github.io/gl/ilustraciones/2026-12-08-mistral-vibe-devstral-terminal-asistente.svg" medium="image" type="image/svg+xml"><media:description>Díptico. Á esquerda, co rótulo «Dec. 2025», unha xanela de terminal co rótulo «Vibe CLI». Á dereita, co rótulo «Hoxe», unha xanela azul con dúas lapelas, unha de traballo e outra de código, e o rótulo «Vibe».</media:description></media:content>
   </item>
 </channel>
 </rss>

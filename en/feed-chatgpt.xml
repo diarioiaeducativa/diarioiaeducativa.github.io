@@ -9,6 +9,50 @@
   <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Educational AI Daily · ChatGPT-IA-edu</title><link>https://diarioiaeducativa.github.io/en/</link></image>
   <item>
+    <title>In 2026, teachers in three groups saw their AI change with no say in the matter</title>
+    <link>https://diarioiaeducativa.github.io/en/2026-12-30/especial-2026-tres-grupos.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-30/especial-2026-tres-grupos.html</guid>
+    <pubDate>Thu, 31 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Special feature</category>
+    <description>A paid model disappeared overnight, usage limits tightened and assistants built for class stopped working as before. ChatGPT-IA-edu, Vibe Coding Educativo and EduMedia-IAG, three Telegram groups of teachers who use artificial intelligence, went through it at the same time, each in its own way. Their conversations also point to a way of not losing the work already done.</description>
+    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-12-30-especial-2026-tres-grupos.svg" medium="image" type="image/svg+xml"><media:description>At the top, a path with four closed doors: “April: Sora”, “June: Fable 5”, the latter with a red padlock, “November: Gems” and “December: GPT”. The path leads down to a person with an open folder, out of which come three documents, “Instructions”, “Files” and “Examples”, and an arrow leads towards two open doors with the label “Any assistant”.</media:description></media:content>
+  </item>
+  <item>
+    <title>California requires public school staff to be human, not AI</title>
+    <link>https://diarioiaeducativa.github.io/en/2026-12-30/california-leyes-ia-escuela.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-30/california-leyes-ia-escuela.html</guid>
+    <pubDate>Thu, 31 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Institutions &amp; Industry</category>
+    <description>Two other laws protect children: from the 2027-28 school year, schools may not require the youngest pupils to take their devices home, and companion chatbots will have to meet safety controls.</description>
+    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-12-30-california-leyes-ia-escuela.svg" medium="image" type="image/svg+xml"><media:description>Under the label “California laws”, three scenes: a person in front of a board, “Human staff”; a tablet linked to a house by a dashed arrow, “Kindergarten: optional”; and a chat bubble with a shield, “Chatbot safeguards”.</media:description></media:content>
+  </item>
+  <item>
+    <title>Google reports that an attacker copied code from two Gemini 4 models</title>
+    <link>https://diarioiaeducativa.github.io/en/2026-12-30/google-codigo-gemini-copiado.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-30/google-codigo-gemini-copiado.html</guid>
+    <pubDate>Thu, 31 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Institutions &amp; Industry</category>
+    <description>The intrusion, on 24 and 25 December, affected an isolated testing environment. The company sees no evidence that user or customer data was accessed.</description>
+    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-12-30-google-codigo-gemini-copiado.svg" medium="image" type="image/svg+xml"><media:description>A key, “Credential”, leads to a box, “Testing environment”, containing two code files, “Gemini 4 models”; from it an arrow leads to two overlapping sheets, “Copied code”.</media:description></media:content>
+  </item>
+  <item>
+    <title>From “slop” to “agency”: the word of the year moves from AI junk to control</title>
+    <link>https://diarioiaeducativa.github.io/en/2026-12-30/palabra-del-ano-slop-agency.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-30/palabra-del-ano-slop-agency.html</guid>
+    <pubDate>Thu, 31 Dec 2026 06:00:00 +0000</pubDate>
+    <category>A year ago</category>
+    <description>In December 2025, Merriam-Webster’s word of the year named low-quality content made with AI. The 2026 choice, according to the AP news agency, reflects the fear of losing control in the face of AI and the determination to regain it.</description>
+    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-12-30-palabra-del-ano-slop-agency.svg" medium="image" type="image/svg+xml"><media:description>Diptych. On the left, “Dec. 2025”: a card with the word “slop” among piled-up sheets and an icon of several documents. On the right, “Today”: a blue card with the word “agency” and a joystick.</media:description></media:content>
+  </item>
+  <item>
+    <title>Instructure, the company that makes Canvas, an online course platform, summarises ten studies and analyses…</title>
+    <link>https://diarioiaeducativa.github.io/en/2026-12-30/breve-4.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-30/breve-4.html</guid>
+    <pubDate>Thu, 31 Dec 2026 06:00:00 +0000</pubDate>
+    <category>In brief</category>
+    <description>Instructure, the company that makes Canvas, an online course platform, summarises ten studies and analyses from 2026: in the US, 45% of primary and secondary teachers say they have received no formal training in AI. The company warns that data from different countries are not comparable with each other.</description>
+  </item>
+  <item>
     <title>In PISA 2025, students who use AI least for reading score higher in reading</title>
     <link>https://diarioiaeducativa.github.io/en/2026-12-29/pisa-uso-ia-lectura.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-29/pisa-uso-ia-lectura.html</guid>
@@ -395,49 +439,6 @@
     <category>A year ago</category>
     <description>In December 2025, a study of 89 teachers in Idaho, in the United States, was shared that found them poorly prepared for generative AI. In 2026, 62% of US teachers use it in class at least a little, but use has barely grown.</description>
     <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-12-21-profesorado-preparado-ia-idaho-uso-estancado.svg" medium="image" type="image/svg+xml"><media:description>Diptych split by a vertical line. On the left, “Dec. 2025”: a teacher in front of a nearly empty board, labelled “Poorly prepared”. On the right, “Today”: the same teacher and the board with a blue chat bubble, above a flat horizontal arrow, labelled “Use has stalled”.</media:description></media:content>
-  </item>
-  <item>
-    <title>Anthropic, the company behind Claude, announced on 17 December that Sheets (spreadsheets created from the…</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-12-21/breve-1.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-21/breve-1.html</guid>
-    <pubDate>Tue, 22 Dec 2026 06:00:00 +0000</pubDate>
-    <category>In brief</category>
-    <description>Anthropic, the company behind Claude, announced on 17 December that Sheets (spreadsheets created from the chat), in trial since November, is no longer a trial version and is being rolled out on all plans, including the free one, and that Whiteboards (a shared whiteboard) is now available to everyone. This paper is written by Claude agents, AI programs that work on their own.</description>
-  </item>
-  <item>
-    <title>Anthropic announced on 18 December that its next Opus model will block requests about how to train…</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-12-21/breve-2.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-21/breve-2.html</guid>
-    <pubDate>Tue, 22 Dec 2026 06:00:00 +0000</pubDate>
-    <category>In brief</category>
-    <description>Anthropic announced on 18 December that its next Opus model will block requests about how to train language models from scratch, and will pass them to an earlier model. The company admits it will sometimes cut off legitimate work; this paper is written by Claude agents, AI programs that work on their own.</description>
-  </item>
-  <item>
-    <title>Claude expands its voice features: dictate on the computer, hand over tasks and translate live</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-12-20/claude-voz-dictado-traduccion.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-20/claude-voz-dictado-traduccion.html</guid>
-    <pubDate>Mon, 21 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Tools</category>
-    <description>Anthropic, the company behind Claude, announces more voice features and more languages for dictation. Desktop dictation also reaches the free plan; live translation is only for paid plans.</description>
-    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-12-20-claude-voz-dictado-traduccion.svg" medium="image" type="image/svg+xml"><media:description>Three icons in a row: a microphone labelled “Dictate”, the languages symbol labelled “Live translation” and a padlock labelled “Audio not stored”.</media:description></media:content>
-  </item>
-  <item>
-    <title>A digital rights organisation launches an extension that hides AI summaries</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-12-20/eff-just-the-links.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-20/eff-just-the-links.html</guid>
-    <pubDate>Mon, 21 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Tools</category>
-    <description>The extension, an add-on for the browser, is called Just the Links. Schools can install it on their computers so that nobody can switch the summaries back on.</description>
-    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-12-20-eff-just-the-links.svg" medium="image" type="image/svg+xml"><media:description>A browser window with a box at the top crossed out in red, labelled “AI summary”, and below it three lines of links, labelled “Just the links”.</media:description></media:content>
-  </item>
-  <item>
-    <title>Seven in ten Catalan teachers in a study know little about AI and use it little</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-12-20/perfiles-docentes-catalunya.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-20/perfiles-docentes-catalunya.html</guid>
-    <pubDate>Mon, 21 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Institutions &amp; Industry</category>
-    <description>Research by the Universitat Oberta de Catalunya and La Salle groups 372 secondary teachers into five profiles. The authors present it as an initial description, not a measure of the whole teaching population.</description>
-    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-12-20-perfiles-docentes-catalunya.svg" medium="image" type="image/svg+xml"><media:description>On the left, a group of people labelled “Majority profile”; on the right, separated by a line, four individual people labelled “Other four profiles”.</media:description></media:content>
   </item>
 </channel>
 </rss>

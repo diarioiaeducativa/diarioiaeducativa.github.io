@@ -9,6 +9,32 @@
   <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Educational AI Daily · Vibe Coding Educativo</title><link>https://diarioiaeducativa.github.io/en/</link></image>
   <item>
+    <title>Reviewing with AI in a new chat exposed a bug the tests had not detected</title>
+    <link>https://diarioiaeducativa.github.io/en/2026-12-30/revisar-cambios-ia-sin-contexto.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-30/revisar-cambios-ia-sin-contexto.html</guid>
+    <pubDate>Thu, 31 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>In the Vibe Coding Educativo group, members explained how they discovered that a change requested from the AI had broken something that already worked.</description>
+    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-12-30-revisar-cambios-ia-sin-contexto.svg" medium="image" type="image/svg+xml"><media:description>A code file, “Change”, is reviewed along two paths: the “Same chat” leads to a ticked list, “Tests passed”; a “New chat” reveals an insect, the symbol of a software bug, “Bug found”.</media:description></media:content>
+  </item>
+  <item>
+    <title>An online workshop guides students in analysing how Spanish words are formed</title>
+    <link>https://diarioiaeducativa.github.io/en/2026-12-30/taller-analisis-morfologico.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-30/taller-analisis-morfologico.html</guid>
+    <pubDate>Thu, 31 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>Joaquín Mesa’s app gives hints in three steps and marks answers against a bank of 75 words already analysed.</description>
+    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-12-30-taller-analisis-morfologico.svg" medium="image" type="image/svg+xml"><media:description>Under the label “One word, in parts”, a schematic word divided into three blocks: the central, highlighted one is “1. Bases”; the ones at the sides, “2. Prefixes” and “2. Suffixes”, and a bracket brings them together in “3. How it was formed”.</media:description></media:content>
+  </item>
+  <item>
+    <title>Luis Vilela Acuña has published E-ink EDUmind, a set of free design styles so that educational websites…</title>
+    <link>https://diarioiaeducativa.github.io/en/2026-12-30/breve-3.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-30/breve-3.html</guid>
+    <pubDate>Thu, 31 Dec 2026 06:00:00 +0000</pubDate>
+    <category>In brief</category>
+    <description>Luis Vilela Acuña has published E-ink EDUmind, a set of free design styles so that educational websites read well on paper and on e-ink screens, like those used in e-readers. He is also sharing a mega-map of Europe to be printed on 91 sheets.</description>
+  </item>
+  <item>
     <title>CamPo, from FiQuiPedia, calculates the field at a point for Physics lessons</title>
     <link>https://diarioiaeducativa.github.io/en/2026-12-29/campo-simulador-fisica.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-29/campo-simulador-fisica.html</guid>
@@ -422,32 +448,6 @@
     <pubDate>Thu, 10 Dec 2026 06:00:00 +0000</pubDate>
     <category>In brief</category>
     <description>TrazO, created by FiQuiPedia, is an optics simulator that traces rays through lenses and mirrors, and lets you export the diagram as SVG, a drawing format.</description>
-  </item>
-  <item>
-    <title>A Bachillerato physics app simulates a wave passing from one string to a denser one, and students measure…</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-12-09/breve-3.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-09/breve-3.html</guid>
-    <pubDate>Thu, 10 Dec 2026 06:00:00 +0000</pubDate>
-    <category>In brief</category>
-    <description>A Bachillerato physics app simulates a wave passing from one string to a denser one, and students measure the period in both and check that the frequency does not change.</description>
-  </item>
-  <item>
-    <title>A website gathers, by topic, more than 200 free apps by Juan José de Haro</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-12-08/indice-aplicaciones-bilateria.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-08/indice-aplicaciones-bilateria.html</guid>
-    <pubDate>Wed, 09 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>The “IES Bilateria” page organises its apps by topic. It says it does not collect data from the people who visit it.</description>
-    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-12-08-indice-aplicaciones-bilateria.svg" medium="image" type="image/svg+xml"><media:description>A secondary school drawn in cross-section, with six classrooms, under the label “One topic per classroom”; beside it, a crossed-out eye with the text “Says it collects” and “no data”.</media:description></media:content>
-  </item>
-  <item>
-    <title>Mistral’s terminal coding assistant gave its name to the whole assistant</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-12-08/mistral-vibe-devstral-terminal-asistente.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-08/mistral-vibe-devstral-terminal-asistente.html</guid>
-    <pubDate>Wed, 09 Dec 2026 06:00:00 +0000</pubDate>
-    <category>A year ago</category>
-    <description>In December 2025, the French company Mistral launched an open model for coding and a tool for using it from the terminal. In May 2026, its assistant, Le Chat, was renamed after that tool: Vibe.</description>
-    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-12-08-mistral-vibe-devstral-terminal-asistente.svg" medium="image" type="image/svg+xml"><media:description>Diptych. On the left, labelled “Dec. 2025”, a terminal window labelled “Vibe CLI”. On the right, labelled “Today”, a blue window with two tabs, one for work and one for code, and the label “Vibe”.</media:description></media:content>
   </item>
 </channel>
 </rss>

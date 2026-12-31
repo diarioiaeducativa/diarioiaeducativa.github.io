@@ -9,6 +9,24 @@
   <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Diario de IA Educativa · Vibe coding</title><link>https://diarioiaeducativa.github.io/gl/</link></image>
   <item>
+    <title>Revisar coa IA nun chat novo destapou un fallo que as probas non detectaban</title>
+    <link>https://diarioiaeducativa.github.io/gl/2026-12-30/revisar-cambios-ia-sin-contexto.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/gl/2026-12-30/revisar-cambios-ia-sin-contexto.html</guid>
+    <pubDate>Thu, 31 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>No grupo Vibe Coding Educativo explicouse como se descubriu que un cambio pedido á IA estragara algo que xa funcionaba.</description>
+    <media:content url="https://diarioiaeducativa.github.io/gl/ilustraciones/2026-12-30-revisar-cambios-ia-sin-contexto.svg" medium="image" type="image/svg+xml"><media:description>Un arquivo de código, «Cambio», revísase por dous camiños: no «Mesmo chat» chégase a unha lista marcada, «Probas superadas»; nun «Chat novo» aparece un insecto, o símbolo de erro informático, «Fallo atopado».</media:description></media:content>
+  </item>
+  <item>
+    <title>Un obradoiro en liña guía a análise da formación de palabras en Bacharelato</title>
+    <link>https://diarioiaeducativa.github.io/gl/2026-12-30/taller-analisis-morfologico.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/gl/2026-12-30/taller-analisis-morfologico.html</guid>
+    <pubDate>Thu, 31 Dec 2026 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>A aplicación de Joaquín Mesa dá pistas en tres pasos e corrixe as respostas cun banco de 75 palabras xa analizadas.</description>
+    <media:content url="https://diarioiaeducativa.github.io/gl/ilustraciones/2026-12-30-taller-analisis-morfologico.svg" medium="image" type="image/svg+xml"><media:description>Baixo o rótulo «Unha palabra, por partes», unha palabra esquemática dividida en tres bloques: o central, destacado, é «1. Bases»; os dos lados, «2. Prefixos» e «2. Sufixos», e unha chave reúneos en «3. Como se formou».</media:description></media:content>
+  </item>
+  <item>
     <title>CamPo, de FiQuiPedia, calcula o campo nun punto para clases de Física</title>
     <link>https://diarioiaeducativa.github.io/gl/2026-12-29/campo-simulador-fisica.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/gl/2026-12-29/campo-simulador-fisica.html</guid>
@@ -439,24 +457,6 @@
     <category>Vibe coding</category>
     <description>«Resolución de Sistemas de Ecuaciones» permite escribir os coeficientes a man ou pedir un sistema aleatorio determinado, indeterminado ou incompatible. Ábrese no navegador, sen conta, en castelán, catalán e inglés.</description>
     <media:content url="https://diarioiaeducativa.github.io/capturas/2026-12-01-resolucion-de-sistemas-de-ecuaciones.jpg" medium="image" type="image/png"><media:description>Pantalla co título «Resolución de Sistemas de Ecuaciones», despregables de tamaño e tipo, botóns de xerar aleatorio e restaurar, dúas filas de caselas baleiras para x e y e o botón Resolver.</media:description></media:content>
-  </item>
-  <item>
-    <title>Un desenvolvedor monta na casa unha fábrica de software con axentes en máquinas virtuais</title>
-    <link>https://diarioiaeducativa.github.io/gl/2026-11-30/fabrica-software-agentes.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/gl/2026-11-30/fabrica-software-agentes.html</guid>
-    <pubDate>Tue, 01 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>Dmitry Kudryavtsev describe no seu blog como pon a traballar axentes de Claude Code, a ferramenta de programación de Anthropic, nun miniordenador, cunha máquina virtual por proxecto e as chaves fóra do seu alcance.</description>
-    <media:content url="https://diarioiaeducativa.github.io/gl/ilustraciones/2026-11-30-fabrica-software-agentes.svg" medium="image" type="image/svg+xml"><media:description>Tres ordenadores, un por proxecto, rotulados «Unha máquina por proxecto», que non levan chaves («Sen chaves»), comunícanse cunha caixa forte rotulada «Chaves e código» só a través dun oco nun muro, a «Ventaniña».</media:description></media:content>
-  </item>
-  <item>
-    <title>Gestor de Patis asigna os quendas de recreo segundo as restricións de cada docente</title>
-    <link>https://diarioiaeducativa.github.io/gl/2026-11-30/gestor-de-patis-herramienta-de-organizac.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/gl/2026-11-30/gestor-de-patis-herramienta-de-organizac.html</guid>
-    <pubDate>Tue, 01 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>Segundo a súa páxina, esta aplicación web de Marc Gúdel Téllez asigna o profesorado aos quendas de vixilancia, xestiona os festivos e imprime os horarios, e execútase no navegador sen enviar datos a ningún servidor.</description>
-    <media:content url="https://diarioiaeducativa.github.io/capturas/2026-11-30-gestor-de-patis-herramienta-de-organizac.jpg" medium="image" type="image/png"><media:description>Páxina principal de Gestor de Patis, cunha foto aérea dun patio escolar cheo de alumnado e o texto «Què és el Gestor de Patis?» en catalán.</media:description></media:content>
   </item>
 </channel>
 </rss>
