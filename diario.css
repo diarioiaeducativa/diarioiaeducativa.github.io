@@ -1334,7 +1334,6 @@ html.con-lector body { padding-bottom: 4.5rem; }
 .esp-rotulo { margin: 0; font-style: italic; color: var(--rojo); letter-spacing: 0.02em; }
 .esp-titulo { margin: 0.1rem 0 0; font-size: calc(clamp(2.2rem, 6vw, 3.6rem) * var(--letra-t)); line-height: 1.05; }
 .especial-ano > .reportaje-franja { margin-bottom: 1.4rem; }
-.especial-ano > .vineta { margin-bottom: 1.6rem; }
 .esp-cifras { margin: 0 0 1.8rem; padding: 1.2rem 0 0.9rem; border-top: 3px solid var(--tinta); border-bottom: 1px solid var(--filete); }
 .esp-cifras ul { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 9.5rem), 1fr)); gap: 1rem 1.6rem; margin: 0; padding: 0; list-style: none; }
 .esp-cifras li { display: flex; flex-direction: column; }
