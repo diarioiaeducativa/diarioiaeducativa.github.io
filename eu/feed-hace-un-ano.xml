@@ -6,8 +6,17 @@
   <atom:link href="https://diarioiaeducativa.github.io/eu/feed-hace-un-ano.xml" rel="self" type="application/rss+xml"/>
   <description>Adimen artifiziala, hiru irakasle-komunitatetatik azaldua</description>
   <language>eu</language>
-  <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
+  <copyright>© 2027 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Hezkuntzako AA Egunkaria · Duela urtebete</title><link>https://diarioiaeducativa.github.io/eu/</link></image>
+  <item>
+    <title>AAdun azpitituluak hodeian egiten ziren; Transcribe-k nabigatzailearen barruan sortzen ditu</title>
+    <link>https://diarioiaeducativa.github.io/eu/2026-12-31/gemini-scribe-subtitulos-transcribe-local.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/eu/2026-12-31/gemini-scribe-subtitulos-transcribe-local.html</guid>
+    <pubDate>Fri, 01 Jan 2027 06:00:00 +0000</pubDate>
+    <category>Duela urtebete</category>
+    <description>2026ko urtarrilaren 1ean, bideoak Google-ren AAz azpititulu bihurtzen zituen aplikazio bat aurkeztu zen. Hiru hilabete geroago, bere egileak beste bat argitaratu zuen, fitxategia ordenagailutik atera gabe egiten duena.</description>
+    <media:content url="https://diarioiaeducativa.github.io/eu/ilustraciones/2026-12-31-gemini-scribe-subtitulos-transcribe-local.svg" medium="image" type="image/svg+xml"><media:description>Diptikoa, marra bertikal batez erdibitua. Ezkerrean, «2026 urt.»: bideo bat hodei batetik igarotzen da, «Hodeian» errotuluarekin, eta azpititulu gisa irteten da. Eskuinean, «Gaur»: bideoa giltzarrapo bat duen ordenagailu eramangarri batera iristen da, «Nabigatzailean» errotuluarekin, eta azpititulu gisa irteten da, ordenagailutik atera gabe.</media:description></media:content>
+  </item>
   <item>
     <title>«Slop»etik «agency»ra: urteko hitza AAren zabortegitik kontrolera pasatu da</title>
     <link>https://diarioiaeducativa.github.io/eu/2026-12-30/palabra-del-ano-slop-agency.html</link>
@@ -448,15 +457,6 @@
     <category>Duela urtebete</category>
     <description>2025eko azaroan, adimen artifizialarekin pentsamendu kritikoa lantzeko modua bilatzen zuenari oraindik zirriborro-egoeran zegoen marko bat gomendatzen zitzaion, behin betiko bertsioa abendurako iragarrita zegoela. Sei hilabete geroago iritsi zen.</description>
     <media:content url="https://diarioiaeducativa.github.io/eu/ilustraciones/2026-11-12-marco-alfabetizacion-ia-ocde-comision.svg" medium="image" type="image/svg+xml"><media:description>Diptikoa, lerro bertikal batez erdibitua. Ezkerrean, «2025 aza.»: testu-dokumentu bat, «Zirriborroa», eta azpian marratxoz egindako laukizuzen huts bat. Eskuinean, «Gaur»: dokumentu bera, baina egiaztapen-marka batekin, «1.0 bertsioa», eta azpian «PISA 2029» dioen laukizuzen bete bat.</media:description></media:content>
-  </item>
-  <item>
-    <title>GPT-5.1 ChatGPT-era bere azkarrak harriturik iritsi zen, eta ez zuen lau hilabete bete bertan</title>
-    <link>https://diarioiaeducativa.github.io/eu/2026-11-11/gpt-5-1-llegada-retirada.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/eu/2026-11-11/gpt-5-1-llegada-retirada.html</guid>
-    <pubDate>Thu, 12 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Duela urtebete</category>
-    <description>2025eko azaroan, GPT-5.1 zeinen azkar iritsi zen harritzen zuen, OpenAIren eredu «elkarrizketazaleena». 2026ko martxoaren 11n, ChatGPT-tik desagertuta zegoen jada.</description>
-    <media:content url="https://diarioiaeducativa.github.io/eu/ilustraciones/2026-11-11-gpt-5-1-llegada-retirada.svg" medium="image" type="image/svg+xml"><media:description>Diptikoa, lerro bertikal batez erdibitua. Ezkerrean, «2025 aza.» errotulatuta, testu-lerroak dituen txat-bunbuila bat eta «GPT-5.1» errotulua. Eskuinean, «Gaur» errotulatuta, bunbuila bera baina etena eta urdina, «GPT-5.1» errotulua marratuta eta azpian «Erretiratua».</media:description></media:content>
   </item>
 </channel>
 </rss>

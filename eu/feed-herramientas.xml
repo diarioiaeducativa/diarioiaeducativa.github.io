@@ -6,8 +6,17 @@
   <atom:link href="https://diarioiaeducativa.github.io/eu/feed-herramientas.xml" rel="self" type="application/rss+xml"/>
   <description>Adimen artifiziala, hiru irakasle-komunitatetatik azaldua</description>
   <language>eu</language>
-  <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
+  <copyright>© 2027 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Hezkuntzako AA Egunkaria · Tresnak</title><link>https://diarioiaeducativa.github.io/eu/</link></image>
+  <item>
+    <title>Anthropicek Claude aplikaziotik kendu du ordenagailuko datuak biltzen zituen proba</title>
+    <link>https://diarioiaeducativa.github.io/eu/2026-12-31/claude-desktop-prueba-datos-equipo.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/eu/2026-12-31/claude-desktop-prueba-datos-equipo.html</guid>
+    <pubDate>Fri, 01 Jan 2027 06:00:00 +0000</pubDate>
+    <category>Tresnak</category>
+    <description>Kontu faltsuen aurkako probak mahaigaineko aplikazioko kontu pertsonalen % 10 baino gutxiagori eragin zien. Enpresak dio ez duela elkarrizketarik ez dokumenturik irakurri, eta bildutakoa ezabatzen ari dela.</description>
+    <media:content url="https://diarioiaeducativa.github.io/eu/ilustraciones/2026-12-31-claude-desktop-prueba-datos-equipo.svg" medium="image" type="image/svg+xml"><media:description>«Claude Desktop» errotulua duen eramangarri batetik gezi ezabatu bat, «Proba kenduta», hatz-marka digital baterantz doa, «Gailuaren datuak»; handik gezi eten bat paperontzi batera doa, «Ezabaketa abian».</media:description></media:content>
+  </item>
   <item>
     <title>Doako hiru osagarrik lehentasunak, zalantzak eta ikasgaiak gordetzen dituzte AA agenteentzat</title>
     <link>https://diarioiaeducativa.github.io/eu/2026-12-28/agentes-expandidos-memoria.html</link>

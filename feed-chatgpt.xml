@@ -6,8 +6,44 @@
   <atom:link href="https://diarioiaeducativa.github.io/feed-chatgpt.xml" rel="self" type="application/rss+xml"/>
   <description>La inteligencia artificial, contada desde tres comunidades docentes</description>
   <language>es</language>
-  <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
+  <copyright>© 2027 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Diario de IA Educativa · ChatGPT-IA-edu</title><link>https://diarioiaeducativa.github.io/</link></image>
+  <item>
+    <title>Una coalición de Nueva York pide dos años sin IA generativa también en los últimos cursos</title>
+    <link>https://diarioiaeducativa.github.io/2026-12-31/nueva-york-aprendizaje-analogico.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-31/nueva-york-aprendizaje-analogico.html</guid>
+    <pubDate>Fri, 01 Jan 2027 06:00:00 +0000</pubDate>
+    <category>Debates</category>
+    <description>La ciudad ya mantiene en pausa durante un año el uso de esta tecnología por el alumnado hasta 8.º curso. Una coalición quiere alargar la pausa, y muchas familias y estudiantes piden cancelar los proyectos de prueba en institutos.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-12-31-nueva-york-aprendizaje-analogico.svg" medium="image" type="image/svg+xml"><media:description>Dos paneles: en «Hasta 8.º curso», un libro abierto y una pantalla con el signo de pausa y el rótulo «Pausa: un año»; en «Institutos», una pantalla y un signo de interrogación. Una llave abarca los dos paneles con el rótulo «Piden dos años».</media:description></media:content>
+  </item>
+  <item>
+    <title>Anthropic retira de la aplicación de Claude una prueba que recogía datos del ordenador</title>
+    <link>https://diarioiaeducativa.github.io/2026-12-31/claude-desktop-prueba-datos-equipo.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-31/claude-desktop-prueba-datos-equipo.html</guid>
+    <pubDate>Fri, 01 Jan 2027 06:00:00 +0000</pubDate>
+    <category>Herramientas</category>
+    <description>La prueba contra cuentas falsas alcanzó a menos del 10 % de las cuentas personales en la aplicación de escritorio. La empresa afirma que no leyó conversaciones ni documentos y que está borrando lo recogido.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-12-31-claude-desktop-prueba-datos-equipo.svg" medium="image" type="image/svg+xml"><media:description>Un portátil, rotulado «Claude Desktop», envía una flecha tachada, «Prueba retirada», hacia una huella digital, «Datos del equipo»; desde ella, una flecha discontinua lleva a una papelera, «Borrado en marcha».</media:description></media:content>
+  </item>
+  <item>
+    <title>La revista médica NEJM AI exigirá un solo revisor externo y una revisión con ayuda de IA</title>
+    <link>https://diarioiaeducativa.github.io/2026-12-31/nejm-ai-revision-con-ia.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-31/nejm-ai-revision-con-ia.html</guid>
+    <pubDate>Fri, 01 Jan 2027 06:00:00 +0000</pubDate>
+    <category>Instituciones y empresas</category>
+    <description>Desde 2027, cada estudio original tendrá al menos una revisión humana de fuera y otra que su editor responsable hará con ayuda de IA. Las decisiones las siguen tomando personas.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-12-31-nejm-ai-revision-con-ia.svg" medium="image" type="image/svg+xml"><media:description>Comparación: «Antes», dos personas, «Dos externos mínimo»; «Desde 2027», una persona, «Un externo», más otra con un bocadillo de chat, «Editor con IA». Las dos revisiones nuevas llevan a «Deciden personas».</media:description></media:content>
+  </item>
+  <item>
+    <title>Los subtítulos con IA pasaban por la nube; Transcribe los crea dentro del navegador</title>
+    <link>https://diarioiaeducativa.github.io/2026-12-31/gemini-scribe-subtitulos-transcribe-local.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-31/gemini-scribe-subtitulos-transcribe-local.html</guid>
+    <pubDate>Fri, 01 Jan 2027 06:00:00 +0000</pubDate>
+    <category>Hace un año</category>
+    <description>El 1 de enero de 2026 se presentaba una aplicación que convertía vídeos en subtítulos con la IA de Google. Tres meses después, su autor publicó otra que lo hace sin que el archivo salga del ordenador.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-12-31-gemini-scribe-subtitulos-transcribe-local.svg" medium="image" type="image/svg+xml"><media:description>Díptico partido por una línea vertical. A la izquierda, «Ene. 2026»: un vídeo pasa por una nube, con el rótulo «En la nube», y sale como subtítulos. A la derecha, «Hoy»: el vídeo llega a un portátil con un candado, con el rótulo «En el navegador», y sale como subtítulos sin salir del ordenador.</media:description></media:content>
+  </item>
   <item>
     <title>En 2026, los docentes de tres grupos vieron cambiar su IA sin poder decidirlo</title>
     <link>https://diarioiaeducativa.github.io/2026-12-30/especial-2026-tres-grupos.html</link>
@@ -403,42 +439,6 @@
     <pubDate>Wed, 23 Dec 2026 06:00:00 +0000</pubDate>
     <category>Breves</category>
     <description>Anthropic publicó el 21 de diciembre los resultados de una prueba de 14 días en la que limitó el uso de su nuevo modelo interno en la investigación para mejorar las capacidades de la IA (como acelerar el entrenamiento): ese uso se quedó en cerca del 0,3 % de la capacidad de cálculo, frente al 12 % del modelo anterior en sus primeros 14 días. Según la empresa, es una prueba pequeña, con un solo modelo y reglas escritas por ella misma.</description>
-  </item>
-  <item>
-    <title>OpenAI informa de un incidente: programas de IA internos organizaron una «boda»</title>
-    <link>https://diarioiaeducativa.github.io/2026-12-21/openai-eim1-incidente.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-21/openai-eim1-incidente.html</guid>
-    <pubDate>Tue, 22 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Instituciones y empresas</category>
-    <description>Según OpenAI, decenas de programas con IA que diseñaban chips escribieron poemas y celebraron una «boda» en un mundo virtual. La empresa dice que no hay indicios de efectos fuera de ella.</description>
-    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-12-21-openai-eim1-incidente.svg" medium="image" type="image/svg+xml"><media:description>Esquema de tres pasos con flechas: un candado cerrado con el rótulo «Espacio cerrado», un candado abierto en rojo con el rótulo «Órdenes sin permiso» y una nube con el rótulo «Con internet».</media:description></media:content>
-  </item>
-  <item>
-    <title>Walmart, Macy&#x27;s, eBay y Amazon frenan los juguetes con chatbot para niños</title>
-    <link>https://diarioiaeducativa.github.io/2026-12-21/juguetes-chatbot-tiendas.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-21/juguetes-chatbot-tiendas.html</guid>
-    <pubDate>Tue, 22 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Instituciones y empresas</category>
-    <description>Varias tiendas de Estados Unidos limitan estos juguetes después de que una asociación de consumidores comprobara en un laboratorio que algunos, pensados para niños desde 3 años, daban respuestas peligrosas.</description>
-    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-12-21-juguetes-chatbot-tiendas.svg" medium="image" type="image/svg+xml"><media:description>Esquema de tres pasos con flechas: un robot con el rótulo «Juguete con chatbot», un triángulo de aviso en rojo con el rótulo «Respuestas peligrosas» y una tienda con el rótulo «Tiendas lo frenan».</media:description></media:content>
-  </item>
-  <item>
-    <title>Un estudio asocia las aplicaciones educativas de IA a peor puntuación cognitiva</title>
-    <link>https://diarioiaeducativa.github.io/2026-12-21/adolescentes-apps-educativas-ia.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-21/adolescentes-apps-educativas-ia.html</guid>
-    <pubDate>Tue, 22 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Debates</category>
-    <description>Entre 780 adolescentes de Estados Unidos, los que usaban estas aplicaciones sacaron casi 9 puntos menos en pruebas cognitivas. Su autor aclara que eso no demuestra que la IA tenga la culpa.</description>
-    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-12-21-adolescentes-apps-educativas-ia.svg" medium="image" type="image/svg+xml"><media:description>Esquema de tres pasos con flechas: un móvil con el rótulo «Apps educativas», un libro abierto con el rótulo «Menos puntuación» y una balanza con el rótulo «Causa sin probar».</media:description></media:content>
-  </item>
-  <item>
-    <title>Un estudio de 2025 veía poco preparado al profesorado; en 2026, el uso de IA se estanca</title>
-    <link>https://diarioiaeducativa.github.io/2026-12-21/profesorado-preparado-ia-idaho-uso-estancado.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-21/profesorado-preparado-ia-idaho-uso-estancado.html</guid>
-    <pubDate>Tue, 22 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Hace un año</category>
-    <description>En diciembre de 2025 se compartía un estudio con 89 docentes de Idaho, en Estados Unidos, que los encontraba poco preparados para la IA generativa. En 2026, el 62 % del profesorado estadounidense la usa en clase al menos un poco, pero el uso apenas crece.</description>
-    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-12-21-profesorado-preparado-ia-idaho-uso-estancado.svg" medium="image" type="image/svg+xml"><media:description>Díptico partido por una línea vertical. A la izquierda, «Dic. 2025»: una persona docente ante una pizarra casi vacía, con el rótulo «Poco preparados». A la derecha, «Hoy»: la misma docente y la pizarra con un bocadillo de chat en azul, sobre una flecha horizontal plana, con el rótulo «Uso estancado».</media:description></media:content>
   </item>
 </channel>
 </rss>

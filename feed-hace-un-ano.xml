@@ -6,8 +6,17 @@
   <atom:link href="https://diarioiaeducativa.github.io/feed-hace-un-ano.xml" rel="self" type="application/rss+xml"/>
   <description>La inteligencia artificial, contada desde tres comunidades docentes</description>
   <language>es</language>
-  <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
+  <copyright>© 2027 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Diario de IA Educativa · Hace un año</title><link>https://diarioiaeducativa.github.io/</link></image>
+  <item>
+    <title>Los subtítulos con IA pasaban por la nube; Transcribe los crea dentro del navegador</title>
+    <link>https://diarioiaeducativa.github.io/2026-12-31/gemini-scribe-subtitulos-transcribe-local.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-31/gemini-scribe-subtitulos-transcribe-local.html</guid>
+    <pubDate>Fri, 01 Jan 2027 06:00:00 +0000</pubDate>
+    <category>Hace un año</category>
+    <description>El 1 de enero de 2026 se presentaba una aplicación que convertía vídeos en subtítulos con la IA de Google. Tres meses después, su autor publicó otra que lo hace sin que el archivo salga del ordenador.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-12-31-gemini-scribe-subtitulos-transcribe-local.svg" medium="image" type="image/svg+xml"><media:description>Díptico partido por una línea vertical. A la izquierda, «Ene. 2026»: un vídeo pasa por una nube, con el rótulo «En la nube», y sale como subtítulos. A la derecha, «Hoy»: el vídeo llega a un portátil con un candado, con el rótulo «En el navegador», y sale como subtítulos sin salir del ordenador.</media:description></media:content>
+  </item>
   <item>
     <title>De «slop» a «agency»: la palabra del año pasa de la basura de la IA al control</title>
     <link>https://diarioiaeducativa.github.io/2026-12-30/palabra-del-ano-slop-agency.html</link>
@@ -448,15 +457,6 @@
     <category>Hace un año</category>
     <description>En noviembre de 2025, a quien buscaba cómo trabajar el pensamiento crítico con inteligencia artificial se le recomendaba un marco aún en borrador, con la versión definitiva anunciada para diciembre. Llegó seis meses más tarde.</description>
     <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-11-12-marco-alfabetizacion-ia-ocde-comision.svg" medium="image" type="image/svg+xml"><media:description>Díptico partido por una línea vertical. A la izquierda, «Nov. 2025»: un documento de texto, «Borrador», y debajo un recuadro punteado y vacío. A la derecha, «Hoy»: el mismo documento, ya con una marca de verificación, «Versión 1.0», y debajo un recuadro relleno que dice «PISA 2029».</media:description></media:content>
-  </item>
-  <item>
-    <title>GPT-5.1 llegó a ChatGPT entre asombro por su rapidez y no cumplió cuatro meses en él</title>
-    <link>https://diarioiaeducativa.github.io/2026-11-11/gpt-5-1-llegada-retirada.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-11-11/gpt-5-1-llegada-retirada.html</guid>
-    <pubDate>Thu, 12 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Hace un año</category>
-    <description>En noviembre de 2025 sorprendía lo deprisa que llegaba GPT-5.1, el modelo «más conversacional» de OpenAI. El 11 de marzo de 2026 ya había desaparecido de ChatGPT.</description>
-    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-11-11-gpt-5-1-llegada-retirada.svg" medium="image" type="image/svg+xml"><media:description>Díptico dividido por una línea vertical. A la izquierda, rotulado «Nov. 2025», una burbuja de chat con líneas de texto y el rótulo «GPT-5.1». A la derecha, rotulado «Hoy», la misma burbuja pero discontinua y en azul, con el rótulo «GPT-5.1» tachado y debajo «Retirado».</media:description></media:content>
   </item>
 </channel>
 </rss>

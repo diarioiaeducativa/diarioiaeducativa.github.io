@@ -6,8 +6,17 @@
   <atom:link href="https://diarioiaeducativa.github.io/en/feed-multimedia.xml" rel="self" type="application/rss+xml"/>
   <description>Artificial intelligence, as told by three teaching communities</description>
   <language>en</language>
-  <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
+  <copyright>© 2027 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Educational AI Daily · Multimedia</title><link>https://diarioiaeducativa.github.io/en/</link></image>
+  <item>
+    <title>Raül Torres launches One Take, single-shot AI shorts, and shows how they are made</title>
+    <link>https://diarioiaeducativa.github.io/en/2026-12-31/one-take-cortos-un-plano.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-31/one-take-cortos-un-plano.html</guid>
+    <pubDate>Fri, 01 Jan 2027 06:00:00 +0000</pubDate>
+    <category>Multimedia</category>
+    <description>Each episode lasts 45 seconds without a cut and has a separate video about the process. Before the image is generated, the scene is built in 3D.</description>
+    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-12-31-one-take-cortos-un-plano.svg" medium="image" type="image/svg+xml"><media:description>Three steps joined by arrows: a document, “Story”; a cube, “3D mock-up”, and a clapperboard, “AI image”. Below, a continuous uncut strip with the label “One shot: 45 s”.</media:description></media:content>
+  </item>
   <item>
     <title>Two Claude models did not generate part of a biology video, its author says</title>
     <link>https://diarioiaeducativa.github.io/en/2026-12-30/video-pcr-crispr-dos-modelos.html</link>
@@ -448,15 +457,6 @@
     <category>Multimedia</category>
     <description>Epic Games has released a preview version of the engine with AI features, all of them experimental.</description>
     <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-11-12-unreal-engine-5-9-ia.svg" medium="image" type="image/svg+xml"><media:description>A terminal labelled “Agent” and a cube labelled “3D editor” joined by a double-headed arrow labelled “MCP”; beneath the cube, a red zigzag line and the label “Experimental”.</media:description></media:content>
-  </item>
-  <item>
-    <title>Three models draw an animal cell diagram in SVG with no content errors</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-11-11/svg-celula-tres-modelos.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-11-11/svg-celula-tres-modelos.html</guid>
-    <pubDate>Thu, 12 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Multimedia</category>
-    <description>A teacher asked three advanced models for a diagram of an animal cell. None made content errors, and they put the reliability down to the vector format.</description>
-    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-11-11-svg-celula-tres-modelos.svg" medium="image" type="image/svg+xml"><media:description>A diagram of two paths starting from “Model”: one goes through “SVG code” and reaches an animal cell with a tick; the other goes through “Generator” and reaches another cell without one.</media:description></media:content>
   </item>
 </channel>
 </rss>

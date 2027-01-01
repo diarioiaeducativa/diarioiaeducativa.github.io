@@ -6,8 +6,17 @@
   <atom:link href="https://diarioiaeducativa.github.io/en/feed-novedades.xml" rel="self" type="application/rss+xml"/>
   <description>Artificial intelligence, as told by three teaching communities</description>
   <language>en</language>
-  <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
+  <copyright>© 2027 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Educational AI Daily · Institutions &amp; Industry</title><link>https://diarioiaeducativa.github.io/en/</link></image>
+  <item>
+    <title>Medical journal NEJM AI to require one outside reviewer and an AI-assisted review</title>
+    <link>https://diarioiaeducativa.github.io/en/2026-12-31/nejm-ai-revision-con-ia.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-31/nejm-ai-revision-con-ia.html</guid>
+    <pubDate>Fri, 01 Jan 2027 06:00:00 +0000</pubDate>
+    <category>Institutions &amp; Industry</category>
+    <description>From 2027, each original study will have at least one review by an outside human and another that its responsible editor will carry out with the help of AI. People will still make the decisions.</description>
+    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-12-31-nejm-ai-revision-con-ia.svg" medium="image" type="image/svg+xml"><media:description>Comparison: “Before”, two people, “Minimum two external”; “From 2027”, one person, “One external”, plus another with a chat bubble, “Editor with AI”. The two new reviews lead to “People decide”.</media:description></media:content>
+  </item>
   <item>
     <title>California requires public school staff to be human, not AI</title>
     <link>https://diarioiaeducativa.github.io/en/2026-12-30/california-leyes-ia-escuela.html</link>

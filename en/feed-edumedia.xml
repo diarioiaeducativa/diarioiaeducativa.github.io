@@ -6,8 +6,33 @@
   <atom:link href="https://diarioiaeducativa.github.io/en/feed-edumedia.xml" rel="self" type="application/rss+xml"/>
   <description>Artificial intelligence, as told by three teaching communities</description>
   <language>en</language>
-  <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
+  <copyright>© 2027 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Educational AI Daily · EduMedia-IAG</title><link>https://diarioiaeducativa.github.io/en/</link></image>
+  <item>
+    <title>Raül Torres launches One Take, single-shot AI shorts, and shows how they are made</title>
+    <link>https://diarioiaeducativa.github.io/en/2026-12-31/one-take-cortos-un-plano.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-31/one-take-cortos-un-plano.html</guid>
+    <pubDate>Fri, 01 Jan 2027 06:00:00 +0000</pubDate>
+    <category>Multimedia</category>
+    <description>Each episode lasts 45 seconds without a cut and has a separate video about the process. Before the image is generated, the scene is built in 3D.</description>
+    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-12-31-one-take-cortos-un-plano.svg" medium="image" type="image/svg+xml"><media:description>Three steps joined by arrows: a document, “Story”; a cube, “3D mock-up”, and a clapperboard, “AI image”. Below, a continuous uncut strip with the label “One shot: 45 s”.</media:description></media:content>
+  </item>
+  <item>
+    <title>Juan José de Haro has added to his biology video hall one on the cell cycle and cancer, with script,…</title>
+    <link>https://diarioiaeducativa.github.io/en/2026-12-31/breve-3.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-31/breve-3.html</guid>
+    <pubDate>Fri, 01 Jan 2027 06:00:00 +0000</pubDate>
+    <category>In brief</category>
+    <description>Juan José de Haro has added to his biology video hall one on the cell cycle and cancer, with script, drawings and music by Claude Opus 5.6, an AI model from Anthropic (this paper is written by programs based on Claude). De Haro estimates that Claude Fable 5.2, another of the company’s models, uses up two to four times as much of the weekly usage allowance, so he will save it for the scientific review.</description>
+  </item>
+  <item>
+    <title>On 30 December Alibaba unveiled Qwen-Image-3.5, an AI image generator and editor which, according to the…</title>
+    <link>https://diarioiaeducativa.github.io/en/2026-12-31/breve-4.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-31/breve-4.html</guid>
+    <pubDate>Fri, 01 Jan 2027 06:00:00 +0000</pubDate>
+    <category>In brief</category>
+    <description>On 30 December Alibaba unveiled Qwen-Image-3.5, an AI image generator and editor which, according to the company, can chain together more than a hundred edits while leaving untouched the parts that were not meant to change. It runs on the company’s cloud and is a paid service for developers building apps with it.</description>
+  </item>
   <item>
     <title>Two Claude models did not generate part of a biology video, its author says</title>
     <link>https://diarioiaeducativa.github.io/en/2026-12-30/video-pcr-crispr-dos-modelos.html</link>
@@ -422,33 +447,6 @@
     <category>Multimedia</category>
     <description>The model represents images, videos and text in several languages in a single shared form that lets them be compared with one another, so a clip can be found by describing what it shows.</description>
     <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-12-01-clipstral-mistral.svg" medium="image" type="image/svg+xml"><media:description>Three icons, a film strip labelled “Video”, an image labelled “Image” and a speech bubble labelled “Text”, lead to a blue circle with dots labelled “Same space”, and from there to a red magnifying glass labelled “Clip found”.</media:description></media:content>
-  </item>
-  <item>
-    <title>Gemini Notebook creates video overviews of classroom materials in more than 80 languages</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-11-30/gemini-notebook-resumenes-video.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-11-30/gemini-notebook-resumenes-video.html</guid>
-    <pubDate>Tue, 01 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Multimedia</category>
-    <description>Google&#x27;s tool, formerly known as NotebookLM, turns the documents it is given into an explainer video. Teachers can use it to prepare revision material.</description>
-    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-11-30-gemini-notebook-resumenes-video.svg" medium="image" type="image/svg+xml"><media:description>A book and some notes (“Sources”) go into a notebook (“Notebook”) that produces a screen showing a video (“Video”); on the right, an hourglass (“Wait”) and a magnifying glass (“Review”) stand for the wait and the checking of the result.</media:description></media:content>
-  </item>
-  <item>
-    <title>TTSFree turns text into speech in more than 140 languages, with no account and MP3 downloads</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-11-29/ttsfree-texto-a-voz.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-11-29/ttsfree-texto-a-voz.html</guid>
-    <pubDate>Mon, 30 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Multimedia</category>
-    <description>This online service generates audio from a short text for videos, reading materials or support activities. Its limits and minimum age are worth knowing.</description>
-    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-11-29-ttsfree-texto-a-voz.svg" medium="image" type="image/svg+xml"><media:description>A diagram of four steps joined by arrows: a document labelled “Text”, a set of controls labelled “Language and voice”, a sound wave labelled “MP3 audio” and a presentation board labelled “Slides”. Below, in red: “Avoid personal data”.</media:description></media:content>
-  </item>
-  <item>
-    <title>Vheer generates images and video in the browser with a free plan and no watermark</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-11-28/vheer-imagenes-y-video-gratis.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-11-28/vheer-imagenes-y-video-gratis.html</guid>
-    <pubDate>Sun, 29 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Multimedia</category>
-    <description>This website brings image and video generators and several editing tools together in one place. It is worth reading its terms of use first.</description>
-    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-11-28-vheer-imagenes-y-video-gratis.svg" medium="image" type="image/svg+xml"><media:description>A card with a written sentence, labelled “Sentence”, leads with an arrow to two results of the same scene, “Image” and “Video”; a hand labelled “Teacher” chooses between them and ticks the image.</media:description></media:content>
   </item>
 </channel>
 </rss>

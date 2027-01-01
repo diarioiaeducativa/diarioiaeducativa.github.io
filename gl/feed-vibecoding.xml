@@ -6,8 +6,26 @@
   <atom:link href="https://diarioiaeducativa.github.io/gl/feed-vibecoding.xml" rel="self" type="application/rss+xml"/>
   <description>A intelixencia artificial, contada desde tres comunidades docentes</description>
   <language>gl</language>
-  <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
+  <copyright>© 2027 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Diario de IA Educativa · Vibe coding</title><link>https://diarioiaeducativa.github.io/gl/</link></image>
+  <item>
+    <title>A portada do repositorio de Vibe Coding Educativo é agora un campus por temas</title>
+    <link>https://diarioiaeducativa.github.io/gl/2026-12-31/campus-repositorio-por-defecto.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/gl/2026-12-31/campus-repositorio-por-defecto.html</guid>
+    <pubDate>Fri, 01 Jan 2027 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>A colección de aplicacións, xogos e materiais do grupo ábrese agora co debuxo dun campus que ten todos os edificios á vista, un por tema. A lista de sempre e a versión en 3D seguen dispoñibles.</description>
+    <media:content url="https://diarioiaeducativa.github.io/gl/ilustraciones/2026-12-31-campus-repositorio-por-defecto.svg" medium="image" type="image/svg+xml"><media:description>Baixo o rótulo «Campus por temas», tres edificios, «Matemáticas», «Ciencias» e «Lingua e idiomas», con dúas figuras entre eles e unha delas sinalada con «Recursos por autor».</media:description></media:content>
+  </item>
+  <item>
+    <title>Sociograma debuxa as relacións dunha clase a partir das respostas do alumnado</title>
+    <link>https://diarioiaeducativa.github.io/gl/2026-12-31/sociograma-relaciones-clase.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/gl/2026-12-31/sociograma-relaciones-clase.html</guid>
+    <pubDate>Fri, 01 Jan 2027 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>A aplicación gratuíta de Felip Sarroca propón tamén equipos de traballo e onde sentar cada estudante. Non pide crear unha conta e garda nomes e respostas no navegador do docente.</description>
+    <media:content url="https://diarioiaeducativa.github.io/gl/ilustraciones/2026-12-31-sociograma-relaciones-clase.svg" medium="image" type="image/svg+xml"><media:description>Unha rede de círculos unidos por frechas: a maioría apuntan a un central, «Máis eleccións», e queda outro á parte, «Sen eleccións». Unha frecha leva a dous grupos de tres puntos, «Equipos propostos».</media:description></media:content>
+  </item>
   <item>
     <title>Revisar coa IA nun chat novo destapou un fallo que as probas non detectaban</title>
     <link>https://diarioiaeducativa.github.io/gl/2026-12-30/revisar-cambios-ia-sin-contexto.html</link>
@@ -439,24 +457,6 @@
     <category>Vibe coding</category>
     <description>Juan José de Haro, que asina este diario, publicou unha web que representa os seus axentes como habitantes dun pobo, coas súas casas, unha crónica do que fan e xuntanzas semanais.</description>
     <media:content url="https://diarioiaeducativa.github.io/gl/ilustraciones/2026-12-02-vilamussol-pueblo-agentes.svg" medium="image" type="image/svg+xml"><media:description>Debuxo dun pobo con catro casas nunha rúa e, no centro, un grupo de persoas; arriba, «Veciños: axentes de IA», debaixo do grupo «Xuntanza do luns» e, xunto a un ollo vermello, «En directo».</media:description></media:content>
-  </item>
-  <item>
-    <title>Un prompt pide unha web 3D que explica como un motor converte combustible en movemento</title>
-    <link>https://diarioiaeducativa.github.io/gl/2026-12-01/prompt-motor-3d.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/gl/2026-12-01/prompt-motor-3d.html</guid>
-    <pubDate>Wed, 02 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>Un membro do grupo compartiu o texto completo do encargo que deu a unha IA para xerar a páxina, que usa three.js e funciona sen instalar nada.</description>
-    <media:content url="https://diarioiaeducativa.github.io/gl/ilustraciones/2026-12-01-prompt-motor-3d.svg" medium="image" type="image/svg+xml"><media:description>Catro cilindros dun motor co seu pistón a distinta altura, rotulados «Admisión», «Compresión», «Explosión» (en azul, o terceiro) e «Escape», unidos por bielas a un cigoñal co rótulo «Cigoñal».</media:description></media:content>
-  </item>
-  <item>
-    <title>Unha aplicación resolve sistemas de ecuacións de 2x2 e 3x3 e xera exercicios ao chou</title>
-    <link>https://diarioiaeducativa.github.io/gl/2026-12-01/resolucion-de-sistemas-de-ecuaciones.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/gl/2026-12-01/resolucion-de-sistemas-de-ecuaciones.html</guid>
-    <pubDate>Wed, 02 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>«Resolución de Sistemas de Ecuaciones» permite escribir os coeficientes a man ou pedir un sistema aleatorio determinado, indeterminado ou incompatible. Ábrese no navegador, sen conta, en castelán, catalán e inglés.</description>
-    <media:content url="https://diarioiaeducativa.github.io/capturas/2026-12-01-resolucion-de-sistemas-de-ecuaciones.jpg" medium="image" type="image/png"><media:description>Pantalla co título «Resolución de Sistemas de Ecuaciones», despregables de tamaño e tipo, botóns de xerar aleatorio e restaurar, dúas filas de caselas baleiras para x e y e o botón Resolver.</media:description></media:content>
   </item>
 </channel>
 </rss>

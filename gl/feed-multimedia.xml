@@ -6,8 +6,17 @@
   <atom:link href="https://diarioiaeducativa.github.io/gl/feed-multimedia.xml" rel="self" type="application/rss+xml"/>
   <description>A intelixencia artificial, contada desde tres comunidades docentes</description>
   <language>gl</language>
-  <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
+  <copyright>© 2027 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Diario de IA Educativa · Multimedia</title><link>https://diarioiaeducativa.github.io/gl/</link></image>
+  <item>
+    <title>Raül Torres estrea One Take, curtas con IA dun só plano, e explica como se fan</title>
+    <link>https://diarioiaeducativa.github.io/gl/2026-12-31/one-take-cortos-un-plano.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/gl/2026-12-31/one-take-cortos-un-plano.html</guid>
+    <pubDate>Fri, 01 Jan 2027 06:00:00 +0000</pubDate>
+    <category>Multimedia</category>
+    <description>Cada episodio dura 45 segundos sen cortes e ten un vídeo á parte sobre o proceso. Antes de xerar a imaxe, a escena constrúese en 3D.</description>
+    <media:content url="https://diarioiaeducativa.github.io/gl/ilustraciones/2026-12-31-one-take-cortos-un-plano.svg" medium="image" type="image/svg+xml"><media:description>Tres pasos unidos por frechas: un documento, «Historia»; un cubo, «Maqueta en 3D», e unha claqueta, «Imaxe con IA». Debaixo, unha tira continua sen cortes co rótulo «Un plano: 45 s».</media:description></media:content>
+  </item>
   <item>
     <title>Dous modelos de Claude non xeraron parte dun vídeo de bioloxía, segundo o seu autor</title>
     <link>https://diarioiaeducativa.github.io/gl/2026-12-30/video-pcr-crispr-dos-modelos.html</link>
@@ -448,15 +457,6 @@
     <category>Multimedia</category>
     <description>Epic Games publicou unha versión preliminar do motor con funcións de IA, todas experimentais.</description>
     <media:content url="https://diarioiaeducativa.github.io/gl/ilustraciones/2026-11-12-unreal-engine-5-9-ia.svg" medium="image" type="image/svg+xml"><media:description>Unha consola rotulada «Axente» e un cubo rotulado «Editor 3D» unidos por unha frecha de dobre punta co rótulo «MCP»; baixo o cubo, unha liña quebrada vermella e o rótulo «Experimental».</media:description></media:content>
-  </item>
-  <item>
-    <title>Tres modelos debuxan en SVG unha lámina da célula animal sen erros de contido</title>
-    <link>https://diarioiaeducativa.github.io/gl/2026-11-11/svg-celula-tres-modelos.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/gl/2026-11-11/svg-celula-tres-modelos.html</guid>
-    <pubDate>Thu, 12 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Multimedia</category>
-    <description>Un docente pediu a tres modelos avanzados unha lámina da célula animal. Ningún cometeu erros de contido, e atribúe a fiabilidade ao formato vectorial.</description>
-    <media:content url="https://diarioiaeducativa.github.io/gl/ilustraciones/2026-11-11-svg-celula-tres-modelos.svg" medium="image" type="image/svg+xml"><media:description>Esquema de dous camiños que parten de «Modelo»: un pasa por «Código SVG» e chega a unha célula animal cunha marca de verificación; o outro pasa polo «Xerador» e chega a outra célula sen marca.</media:description></media:content>
   </item>
 </channel>
 </rss>

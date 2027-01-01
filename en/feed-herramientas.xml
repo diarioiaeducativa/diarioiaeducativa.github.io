@@ -6,8 +6,17 @@
   <atom:link href="https://diarioiaeducativa.github.io/en/feed-herramientas.xml" rel="self" type="application/rss+xml"/>
   <description>Artificial intelligence, as told by three teaching communities</description>
   <language>en</language>
-  <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
+  <copyright>© 2027 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Educational AI Daily · Tools</title><link>https://diarioiaeducativa.github.io/en/</link></image>
+  <item>
+    <title>Anthropic pulls a test from the Claude app that collected data from users’ computers</title>
+    <link>https://diarioiaeducativa.github.io/en/2026-12-31/claude-desktop-prueba-datos-equipo.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-31/claude-desktop-prueba-datos-equipo.html</guid>
+    <pubDate>Fri, 01 Jan 2027 06:00:00 +0000</pubDate>
+    <category>Tools</category>
+    <description>The test against fake accounts reached less than 10% of personal accounts in the desktop app. The company says it did not read conversations or documents and that it is deleting what was collected.</description>
+    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-12-31-claude-desktop-prueba-datos-equipo.svg" medium="image" type="image/svg+xml"><media:description>A laptop labelled “Claude Desktop” sends a crossed-out arrow, “Test removed”, towards a fingerprint, “Computer data”; from there a dashed arrow leads to a waste bin, “Being deleted”.</media:description></media:content>
+  </item>
   <item>
     <title>Three free add-ons store preferences, doubts and lessons for AI agents</title>
     <link>https://diarioiaeducativa.github.io/en/2026-12-28/agentes-expandidos-memoria.html</link>

@@ -6,8 +6,17 @@
   <atom:link href="https://diarioiaeducativa.github.io/en/feed-debates.xml" rel="self" type="application/rss+xml"/>
   <description>Artificial intelligence, as told by three teaching communities</description>
   <language>en</language>
-  <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
+  <copyright>© 2027 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Educational AI Daily · Debates</title><link>https://diarioiaeducativa.github.io/en/</link></image>
+  <item>
+    <title>New York coalition wants two years without generative AI, in upper grades too</title>
+    <link>https://diarioiaeducativa.github.io/en/2026-12-31/nueva-york-aprendizaje-analogico.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-31/nueva-york-aprendizaje-analogico.html</guid>
+    <pubDate>Fri, 01 Jan 2027 06:00:00 +0000</pubDate>
+    <category>Debates</category>
+    <description>The city has already paused pupils’ use of the technology for a year up to eighth grade. A coalition wants a longer pause, and many families and students are calling for pilot projects in high schools to be cancelled.</description>
+    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-12-31-nueva-york-aprendizaje-analogico.svg" medium="image" type="image/svg+xml"><media:description>Two panels: under “Up to eighth grade”, an open book and a screen with the pause symbol and the label “Paused: one year”; under “High schools”, a screen and a question mark. A bracket spans both panels with the label “They want two years”.</media:description></media:content>
+  </item>
   <item>
     <title>In PISA 2025, students who use AI least for reading score higher in reading</title>
     <link>https://diarioiaeducativa.github.io/en/2026-12-29/pisa-uso-ia-lectura.html</link>

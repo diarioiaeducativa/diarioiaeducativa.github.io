@@ -6,8 +6,17 @@
   <atom:link href="https://diarioiaeducativa.github.io/feed-herramientas.xml" rel="self" type="application/rss+xml"/>
   <description>La inteligencia artificial, contada desde tres comunidades docentes</description>
   <language>es</language>
-  <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
+  <copyright>© 2027 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Diario de IA Educativa · Herramientas</title><link>https://diarioiaeducativa.github.io/</link></image>
+  <item>
+    <title>Anthropic retira de la aplicación de Claude una prueba que recogía datos del ordenador</title>
+    <link>https://diarioiaeducativa.github.io/2026-12-31/claude-desktop-prueba-datos-equipo.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-31/claude-desktop-prueba-datos-equipo.html</guid>
+    <pubDate>Fri, 01 Jan 2027 06:00:00 +0000</pubDate>
+    <category>Herramientas</category>
+    <description>La prueba contra cuentas falsas alcanzó a menos del 10 % de las cuentas personales en la aplicación de escritorio. La empresa afirma que no leyó conversaciones ni documentos y que está borrando lo recogido.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-12-31-claude-desktop-prueba-datos-equipo.svg" medium="image" type="image/svg+xml"><media:description>Un portátil, rotulado «Claude Desktop», envía una flecha tachada, «Prueba retirada», hacia una huella digital, «Datos del equipo»; desde ella, una flecha discontinua lleva a una papelera, «Borrado en marcha».</media:description></media:content>
+  </item>
   <item>
     <title>Tres complementos gratuitos guardan preferencias, dudas y lecciones para agentes de IA</title>
     <link>https://diarioiaeducativa.github.io/2026-12-28/agentes-expandidos-memoria.html</link>

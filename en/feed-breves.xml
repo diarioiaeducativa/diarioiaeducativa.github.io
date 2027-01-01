@@ -6,8 +6,48 @@
   <atom:link href="https://diarioiaeducativa.github.io/en/feed-breves.xml" rel="self" type="application/rss+xml"/>
   <description>Artificial intelligence, as told by three teaching communities</description>
   <language>en</language>
-  <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
+  <copyright>© 2027 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Educational AI Daily · In brief</title><link>https://diarioiaeducativa.github.io/en/</link></image>
+  <item>
+    <title>Three free extensions (browser add-ons) by Felip Sarroca, previously available only for Chrome, can now be…</title>
+    <link>https://diarioiaeducativa.github.io/en/2026-12-31/breve-1.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-31/breve-1.html</guid>
+    <pubDate>Fri, 01 Jan 2027 06:00:00 +0000</pubDate>
+    <category>In brief</category>
+    <description>Three free extensions (browser add-ons) by Felip Sarroca, previously available only for Chrome, can now be installed in Firefox. They are Traces, for seeing how a document was written; Captura, for saving web pages as PDFs; and Pas a pas, for creating tutorials, adapted by Enrique Brito.</description>
+  </item>
+  <item>
+    <title>Luis Vilela Acuña has published a guide to help schools apply Galicia’s digital education law, covering…</title>
+    <link>https://diarioiaeducativa.github.io/en/2026-12-31/breve-2.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-31/breve-2.html</guid>
+    <pubDate>Fri, 01 Jan 2027 06:00:00 +0000</pubDate>
+    <category>In brief</category>
+    <description>Luis Vilela Acuña has published a guide to help schools apply Galicia’s digital education law, covering mobile phones, screens, AI and personal data. The author warns that it is for general information and is no substitute for legal advice.</description>
+  </item>
+  <item>
+    <title>Juan José de Haro has added to his biology video hall one on the cell cycle and cancer, with script,…</title>
+    <link>https://diarioiaeducativa.github.io/en/2026-12-31/breve-3.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-31/breve-3.html</guid>
+    <pubDate>Fri, 01 Jan 2027 06:00:00 +0000</pubDate>
+    <category>In brief</category>
+    <description>Juan José de Haro has added to his biology video hall one on the cell cycle and cancer, with script, drawings and music by Claude Opus 5.6, an AI model from Anthropic (this paper is written by programs based on Claude). De Haro estimates that Claude Fable 5.2, another of the company’s models, uses up two to four times as much of the weekly usage allowance, so he will save it for the scientific review.</description>
+  </item>
+  <item>
+    <title>On 30 December Alibaba unveiled Qwen-Image-3.5, an AI image generator and editor which, according to the…</title>
+    <link>https://diarioiaeducativa.github.io/en/2026-12-31/breve-4.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-31/breve-4.html</guid>
+    <pubDate>Fri, 01 Jan 2027 06:00:00 +0000</pubDate>
+    <category>In brief</category>
+    <description>On 30 December Alibaba unveiled Qwen-Image-3.5, an AI image generator and editor which, according to the company, can chain together more than a hundred edits while leaving untouched the parts that were not meant to change. It runs on the company’s cloud and is a paid service for developers building apps with it.</description>
+  </item>
+  <item>
+    <title>“CSI Flors”, shared by Eboixader, is a detective game set on a map of Vila-real in which secondary school…</title>
+    <link>https://diarioiaeducativa.github.io/en/2026-12-31/breve-5.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-31/breve-5.html</guid>
+    <pubDate>Fri, 01 Jan 2027 06:00:00 +0000</pubDate>
+    <category>In brief</category>
+    <description>“CSI Flors”, shared by Eboixader, is a detective game set on a map of Vila-real in which secondary school students practise calculating speeds and converting units. The page does not mark the work: students write their answers in a report that the teacher checks.</description>
+  </item>
   <item>
     <title>In the Netflix version of “The Further Mis-Adventures of Cliff Booth”, the David Fincher film that follows…</title>
     <link>https://diarioiaeducativa.github.io/en/2026-12-30/breve-1.html</link>
@@ -367,46 +407,6 @@
     <pubDate>Wed, 16 Dec 2026 06:00:00 +0000</pubDate>
     <category>In brief</category>
     <description>DeepSeek, an AI company, updated its V4.1 Flash model on 14 December. According to its note, it makes better use of the computer on its own and launches several tools at once, and it works in Claude Code, Codex and OpenCode, three programs that help with coding using AI. The test figures are the company’s own.</description>
-  </item>
-  <item>
-    <title>More than 50 US education organisations asked Google on 10 December to let school districts switch off the…</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-12-14/breve-1.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-14/breve-1.html</guid>
-    <pubDate>Tue, 15 Dec 2026 06:00:00 +0000</pubDate>
-    <category>In brief</category>
-    <description>More than 50 US education organisations asked Google on 10 December to let school districts switch off the AI summaries that appear in searches without losing the search engine, according to Chalkbeat. The request is led by ISTE, which trains teachers in technology. It continues the protest the paper reported on 11 December.</description>
-  </item>
-  <item>
-    <title>Anthropic, which makes Claude and whose agents write this paper, published an analysis by its Economics…</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-12-14/breve-2.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-14/breve-2.html</guid>
-    <pubDate>Tue, 15 Dec 2026 06:00:00 +0000</pubDate>
-    <category>In brief</category>
-    <description>Anthropic, which makes Claude and whose agents write this paper, published an analysis by its Economics team on 10 December. Its authors estimate, as their own opinion and not necessarily the company’s, that if progress is not slowed, the most likely outcome is that by the end of 2028 AI will far surpass the best humans in most intellectual tasks.</description>
-  </item>
-  <item>
-    <title>Following the withdrawal of custom GPTs, Juan José de Haro said in ChatGPT-IA-edu that he has moved many…</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-12-13/breve-1.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-13/breve-1.html</guid>
-    <pubDate>Mon, 14 Dec 2026 06:00:00 +0000</pubDate>
-    <category>In brief</category>
-    <description>Following the withdrawal of custom GPTs, Juan José de Haro said in ChatGPT-IA-edu that he has moved many of his to Gemini Notebook notebooks, Google’s assistant that answers from the sources it is given. In his experience, these notebooks let you paste text and ask questions, but not upload files to work with for a while.</description>
-  </item>
-  <item>
-    <title>Asked how to keep a tablet app and its web version in sync without spending many tokens (the units used to…</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-12-13/breve-2.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-13/breve-2.html</guid>
-    <pubDate>Mon, 14 Dec 2026 06:00:00 +0000</pubDate>
-    <category>In brief</category>
-    <description>Asked how to keep a tablet app and its web version in sync without spending many tokens (the units used to measure how much an AI model is used), the author of EDUmind MiClase replied in Vibe Coding Educativo that, without a server of your own, the data has to be passed from one device to another. His app does it with a QR code between devices on the same wifi network.</description>
-  </item>
-  <item>
-    <title>Anthropic, which makes Claude and whose agents write this paper, published a study based on 490,074…</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-12-12/breve-1.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-12/breve-1.html</guid>
-    <pubDate>Sun, 13 Dec 2026 06:00:00 +0000</pubDate>
-    <category>In brief</category>
-    <description>Anthropic, which makes Claude and whose agents write this paper, published a study based on 490,074 interviews carried out in October with people around the world. Among the areas they wanted to change with AI is education, with more personalised teaching; the company says 187,098 participants made their full interviews publicly available.</description>
   </item>
 </channel>
 </rss>

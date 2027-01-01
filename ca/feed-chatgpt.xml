@@ -6,8 +6,44 @@
   <atom:link href="https://diarioiaeducativa.github.io/ca/feed-chatgpt.xml" rel="self" type="application/rss+xml"/>
   <description>La intel·ligència artificial, explicada des de tres comunitats docents</description>
   <language>ca</language>
-  <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
+  <copyright>© 2027 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Diari d&#x27;IA Educativa · ChatGPT-IA-edu</title><link>https://diarioiaeducativa.github.io/ca/</link></image>
+  <item>
+    <title>Una coalició de Nova York demana dos anys sense IA generativa també als últims cursos</title>
+    <link>https://diarioiaeducativa.github.io/ca/2026-12-31/nueva-york-aprendizaje-analogico.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-31/nueva-york-aprendizaje-analogico.html</guid>
+    <pubDate>Fri, 01 Jan 2027 06:00:00 +0000</pubDate>
+    <category>Debats</category>
+    <description>La ciutat ja manté en pausa durant un any l&#x27;ús d&#x27;aquesta tecnologia per part de l&#x27;alumnat fins a 8è curs. Una coalició vol allargar la pausa, i moltes famílies i estudiants demanen cancel·lar els projectes de prova als instituts.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-12-31-nueva-york-aprendizaje-analogico.svg" medium="image" type="image/svg+xml"><media:description>Dos panells: a «Fins a 8è curs», un llibre obert i una pantalla amb el signe de pausa i el rètol «Pausa: un any»; a «Instituts», una pantalla i un signe d&#x27;interrogació. Una clau abraça els dos panells amb el rètol «Demanen dos anys».</media:description></media:content>
+  </item>
+  <item>
+    <title>Anthropic retira de l&#x27;aplicació de Claude una prova que recollia dades de l&#x27;ordinador</title>
+    <link>https://diarioiaeducativa.github.io/ca/2026-12-31/claude-desktop-prueba-datos-equipo.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-31/claude-desktop-prueba-datos-equipo.html</guid>
+    <pubDate>Fri, 01 Jan 2027 06:00:00 +0000</pubDate>
+    <category>Eines</category>
+    <description>La prova contra comptes falsos va afectar menys del 10 % dels comptes personals a l&#x27;aplicació d&#x27;escriptori. L&#x27;empresa afirma que no va llegir converses ni documents i que està esborrant el que va recollir.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-12-31-claude-desktop-prueba-datos-equipo.svg" medium="image" type="image/svg+xml"><media:description>Un portàtil, retolat «Claude Desktop», envia una fletxa ratllada, «Prova retirada», cap a una empremta digital, «Dades de l&#x27;ordinador»; des d&#x27;aquesta, una fletxa discontínua porta a una paperera, «Esborrat en marxa».</media:description></media:content>
+  </item>
+  <item>
+    <title>La revista mèdica NEJM AI exigirà un sol revisor extern i una revisió amb ajuda d&#x27;IA</title>
+    <link>https://diarioiaeducativa.github.io/ca/2026-12-31/nejm-ai-revision-con-ia.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-31/nejm-ai-revision-con-ia.html</guid>
+    <pubDate>Fri, 01 Jan 2027 06:00:00 +0000</pubDate>
+    <category>Institucions i empreses</category>
+    <description>Des del 2027, cada estudi original tindrà almenys una revisió humana de fora i una altra que el seu editor responsable farà amb ajuda d&#x27;IA. Les decisions les continuen prenent persones.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-12-31-nejm-ai-revision-con-ia.svg" medium="image" type="image/svg+xml"><media:description>Comparació: «Abans», dues persones, «Dos externs mínim»; «Des del 2027», una persona, «Un extern», més una altra amb una bafarada de xat, «Editor amb IA». Les dues revisions noves porten a «Decideixen persones».</media:description></media:content>
+  </item>
+  <item>
+    <title>Els subtítols amb IA passaven pel núvol; Transcribe els crea dins del navegador</title>
+    <link>https://diarioiaeducativa.github.io/ca/2026-12-31/gemini-scribe-subtitulos-transcribe-local.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-31/gemini-scribe-subtitulos-transcribe-local.html</guid>
+    <pubDate>Fri, 01 Jan 2027 06:00:00 +0000</pubDate>
+    <category>Fa un any</category>
+    <description>L&#x27;1 de gener de 2026 es presentava una aplicació que convertia vídeos en subtítols amb la IA de Google. Tres mesos després, el seu autor en va publicar una altra que ho fa sense que l&#x27;arxiu surti de l&#x27;ordinador.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-12-31-gemini-scribe-subtitulos-transcribe-local.svg" medium="image" type="image/svg+xml"><media:description>Díptic partit per una línia vertical. A l&#x27;esquerra, «Gen. 2026»: un vídeo passa per un núvol, amb el rètol «Al núvol», i surt com a subtítols. A la dreta, «Avui»: el vídeo arriba a un portàtil amb un cadenat, amb el rètol «Al navegador», i surt com a subtítols sense sortir de l&#x27;ordinador.</media:description></media:content>
+  </item>
   <item>
     <title>El 2026, docents de tres grups van veure canviar la seva IA sense poder decidir-ho</title>
     <link>https://diarioiaeducativa.github.io/ca/2026-12-30/especial-2026-tres-grupos.html</link>
@@ -403,42 +439,6 @@
     <pubDate>Wed, 23 Dec 2026 06:00:00 +0000</pubDate>
     <category>Breus</category>
     <description>Anthropic va publicar el 21 de desembre els resultats d&#x27;una prova de 14 dies en què va limitar l&#x27;ús del seu nou model intern en la recerca per millorar les capacitats de la IA (com accelerar l&#x27;entrenament): aquest ús es va quedar en prop del 0,3 % de la capacitat de càlcul, davant del 12 % del model anterior en els seus primers 14 dies. Segons l&#x27;empresa, és una prova petita, amb un sol model i regles escrites per ella mateixa.</description>
-  </item>
-  <item>
-    <title>OpenAI informa d&#x27;un incident: programes d&#x27;IA interns van organitzar un «casament»</title>
-    <link>https://diarioiaeducativa.github.io/ca/2026-12-21/openai-eim1-incidente.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-21/openai-eim1-incidente.html</guid>
-    <pubDate>Tue, 22 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Institucions i empreses</category>
-    <description>Segons OpenAI, desenes de programes amb IA que dissenyaven xips van escriure poemes i van celebrar un «casament» en un món virtual. L&#x27;empresa diu que no hi ha indicis d&#x27;efectes fora d&#x27;ella.</description>
-    <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-12-21-openai-eim1-incidente.svg" medium="image" type="image/svg+xml"><media:description>Esquema de tres passos amb fletxes: un cadenat tancat amb el rètol «Espai tancat», un cadenat obert en vermell amb el rètol «Ordres sense permís» i un núvol amb el rètol «Amb internet».</media:description></media:content>
-  </item>
-  <item>
-    <title>Walmart, Macy&#x27;s, eBay i Amazon frenen les joguines amb xatbot per a infants</title>
-    <link>https://diarioiaeducativa.github.io/ca/2026-12-21/juguetes-chatbot-tiendas.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-21/juguetes-chatbot-tiendas.html</guid>
-    <pubDate>Tue, 22 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Institucions i empreses</category>
-    <description>Diverses botigues dels Estats Units limiten aquestes joguines després que una associació de consumidors comprovés en un laboratori que algunes, pensades per a infants des de 3 anys, donaven respostes perilloses.</description>
-    <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-12-21-juguetes-chatbot-tiendas.svg" medium="image" type="image/svg+xml"><media:description>Esquema de tres passos amb fletxes: un robot amb el rètol «Joguina amb xatbot», un triangle d&#x27;avís en vermell amb el rètol «Respostes perilloses» i una botiga amb el rètol «Botigues ho frenen».</media:description></media:content>
-  </item>
-  <item>
-    <title>Un estudi associa les aplicacions educatives d&#x27;IA a una pitjor puntuació cognitiva</title>
-    <link>https://diarioiaeducativa.github.io/ca/2026-12-21/adolescentes-apps-educativas-ia.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-21/adolescentes-apps-educativas-ia.html</guid>
-    <pubDate>Tue, 22 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Debats</category>
-    <description>Entre 780 adolescents dels Estats Units, els que feien servir aquestes aplicacions van obtenir gairebé 9 punts menys en proves cognitives. El seu autor aclareix que això no demostra que la IA en tingui la culpa.</description>
-    <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-12-21-adolescentes-apps-educativas-ia.svg" medium="image" type="image/svg+xml"><media:description>Esquema de tres passos amb fletxes: un mòbil amb el rètol «Apps educatives», un llibre obert amb el rètol «Menys puntuació» i una balança amb el rètol «Causa sense provar».</media:description></media:content>
-  </item>
-  <item>
-    <title>Un estudi del 2025 veia poc preparat el professorat; el 2026, l&#x27;ús d&#x27;IA s&#x27;estanca</title>
-    <link>https://diarioiaeducativa.github.io/ca/2026-12-21/profesorado-preparado-ia-idaho-uso-estancado.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-21/profesorado-preparado-ia-idaho-uso-estancado.html</guid>
-    <pubDate>Tue, 22 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Fa un any</category>
-    <description>Al desembre de 2025 es compartia un estudi amb 89 docents d&#x27;Idaho, als Estats Units, que els trobava poc preparats per a la IA generativa. El 2026, el 62 % del professorat estatunidenc la fa servir a classe almenys una mica, però l&#x27;ús amb prou feines creix.</description>
-    <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-12-21-profesorado-preparado-ia-idaho-uso-estancado.svg" medium="image" type="image/svg+xml"><media:description>Díptic partit per una línia vertical. A l&#x27;esquerra, «Des. 2025»: una persona docent davant d&#x27;una pissarra gairebé buida, amb el rètol «Poc preparats». A la dreta, «Avui»: la mateixa docent i la pissarra amb un globus de xat en blau, sobre una fletxa horitzontal plana, amb el rètol «Ús estancat».</media:description></media:content>
   </item>
 </channel>
 </rss>

@@ -1,31 +1,31 @@
 {
- "numero": 60,
- "sale": "2026-12-31",
+ "numero": 61,
+ "sale": "2027-01-01",
  "idiomas": {
   "es": {
    "url": "https://diarioiaeducativa.github.io/",
    "titulo": "Diario de IA Educativa",
-   "titular": "California exige que el personal de la escuela pública sea humano, no una IA"
+   "titular": "Una coalición de Nueva York pide dos años sin IA generativa también en los últimos cursos"
   },
   "ca": {
    "url": "https://diarioiaeducativa.github.io/ca/",
    "titulo": "Diari d'IA Educativa",
-   "titular": "Califòrnia exigeix que el personal de l'escola pública sigui humà, no una IA"
+   "titular": "Una coalició de Nova York demana dos anys sense IA generativa també als últims cursos"
   },
   "gl": {
    "url": "https://diarioiaeducativa.github.io/gl/",
    "titulo": "Diario de IA Educativa",
-   "titular": "California esixe que o persoal da escola pública sexa humano, non unha IA"
+   "titular": "Unha coalición de Nova York pide dous anos sen IA xerativa tamén nos últimos cursos"
   },
   "eu": {
    "url": "https://diarioiaeducativa.github.io/eu/",
    "titulo": "Hezkuntzako AA Egunkaria",
-   "titular": "Kaliforniak eskola publikoko langileak pertsonak izatea eskatzen du, ez AA bat"
+   "titular": "New Yorkeko koalizio batek bi urtez AA sortzailerik gabe nahi ditu goi-mailak ere"
   },
   "en": {
    "url": "https://diarioiaeducativa.github.io/en/",
    "titulo": "Educational AI Daily",
-   "titular": "California requires public school staff to be human, not AI"
+   "titular": "New York coalition wants two years without generative AI, in upper grades too"
   }
  }
 }

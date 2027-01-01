@@ -6,8 +6,50 @@
   <atom:link href="https://diarioiaeducativa.github.io/eu/feed-vce.xml" rel="self" type="application/rss+xml"/>
   <description>Adimen artifiziala, hiru irakasle-komunitatetatik azaldua</description>
   <language>eu</language>
-  <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
+  <copyright>© 2027 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Hezkuntzako AA Egunkaria · Vibe Coding Educativo</title><link>https://diarioiaeducativa.github.io/eu/</link></image>
+  <item>
+    <title>Vibe Coding Educativoren biltegiaren atari nagusia gaikako campusa da orain</title>
+    <link>https://diarioiaeducativa.github.io/eu/2026-12-31/campus-repositorio-por-defecto.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/eu/2026-12-31/campus-repositorio-por-defecto.html</guid>
+    <pubDate>Fri, 01 Jan 2027 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>Taldearen aplikazio, joko eta materialen bilduma campus baten marrazkiarekin irekitzen da orain, eraikin guztiak bistan dituela, gai bakoitzeko bat. Betiko zerrenda eta 3D bertsioa erabilgarri daude oraindik.</description>
+    <media:content url="https://diarioiaeducativa.github.io/eu/ilustraciones/2026-12-31-campus-repositorio-por-defecto.svg" medium="image" type="image/svg+xml"><media:description>«Gaikako campusa» errotuluaren azpian, hiru eraikin, «Matematika», «Zientziak» eta «Hizkuntzak», haien artean bi irudi dituztela; horietako bat «Baliabideak egileka» testuarekin seinalatuta dago.</media:description></media:content>
+  </item>
+  <item>
+    <title>Sociograma aplikazioak ikasgelako harremanak marrazten ditu ikasleen erantzunekin</title>
+    <link>https://diarioiaeducativa.github.io/eu/2026-12-31/sociograma-relaciones-clase.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/eu/2026-12-31/sociograma-relaciones-clase.html</guid>
+    <pubDate>Fri, 01 Jan 2027 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>Felip Sarrocaren doako aplikazioak lan-taldeak eta ikasle bakoitza non eseri ere proposatzen ditu. Ez du konturik sortzeko eskatzen, eta izenak eta erantzunak irakaslearen nabigatzailean gordetzen ditu.</description>
+    <media:content url="https://diarioiaeducativa.github.io/eu/ilustraciones/2026-12-31-sociograma-relaciones-clase.svg" medium="image" type="image/svg+xml"><media:description>Geziz lotutako zirkuluen sare bat: gehienek erdiko bat seinalatzen dute, «Aukeraketa gehien», eta beste bat aparte geratzen da, «Aukeraketarik ez». Gezi bat hiru puntuko bi taldetara doa, «Talde-proposamenak».</media:description></media:content>
+  </item>
+  <item>
+    <title>Felip Sarrocaren doako hiru luzapen (nabigatzailearen osagarri), Chromerako bakarrik zeudenak, Firefoxen…</title>
+    <link>https://diarioiaeducativa.github.io/eu/2026-12-31/breve-1.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/eu/2026-12-31/breve-1.html</guid>
+    <pubDate>Fri, 01 Jan 2027 06:00:00 +0000</pubDate>
+    <category>Laburrak</category>
+    <description>Felip Sarrocaren doako hiru luzapen (nabigatzailearen osagarri), Chromerako bakarrik zeudenak, Firefoxen ere instala daitezke jada. Hauek dira: Traces, dokumentu bat nola idatzi den ikusteko; Captura, webguneak PDF gisa gordetzeko, eta Pas a pas, tutorialak sortzeko, Enrique Britok egokitua.</description>
+  </item>
+  <item>
+    <title>Luis Vilela Acuñak gida bat argitaratu du ikastetxeetan Galiziako hezkuntza digitalaren legea aplikatzeko,…</title>
+    <link>https://diarioiaeducativa.github.io/eu/2026-12-31/breve-2.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/eu/2026-12-31/breve-2.html</guid>
+    <pubDate>Fri, 01 Jan 2027 06:00:00 +0000</pubDate>
+    <category>Laburrak</category>
+    <description>Luis Vilela Acuñak gida bat argitaratu du ikastetxeetan Galiziako hezkuntza digitalaren legea aplikatzeko, mugikorrei, pantailei, AAri eta datu pertsonalei buruzkoa. Egileak ohartarazten du dibulgaziozkoa dela eta ez duela aholkularitza juridikoa ordezkatzen.</description>
+  </item>
+  <item>
+    <title>Eboixaderrek partekatutako «CSI Flors» Vila-realeko mapa baten gaineko detektibe-joko bat da, Bigarren…</title>
+    <link>https://diarioiaeducativa.github.io/eu/2026-12-31/breve-5.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/eu/2026-12-31/breve-5.html</guid>
+    <pubDate>Fri, 01 Jan 2027 06:00:00 +0000</pubDate>
+    <category>Laburrak</category>
+    <description>Eboixaderrek partekatutako «CSI Flors» Vila-realeko mapa baten gaineko detektibe-joko bat da, Bigarren Hezkuntzan abiadurak kalkulatzea eta unitate-aldaketak lantzeko. Orriak ez du zuzentzen: ikasleek erantzunak txosten batean idazten dituzte, eta irakasleak berrikusten du.</description>
+  </item>
   <item>
     <title>AArekin txat berri batean berrikustean, probek antzematen ez zuten akats bat azaleratu zen</title>
     <link>https://diarioiaeducativa.github.io/eu/2026-12-30/revisar-cambios-ia-sin-contexto.html</link>
@@ -404,50 +446,6 @@
     <category>Vibe coding</category>
     <description>AArekin egindako web-orriak Drive-n gordetzen dituzten irakasleek klik batekin ikus ditzakete funtzionatzen. Googlek abenduaren 8an hasi da zabaltzen eta kontu guztietara iristeko 15 egun arte behar ditu.</description>
     <media:content url="https://diarioiaeducativa.github.io/eu/ilustraciones/2026-12-11-drive-previsualiza-html.svg" medium="image" type="image/svg+xml"><media:description>Kodea duen dokumentu bat, «HTML fitxategia» etiketarekin, gezi urdin bat «Klik bat» etiketarekin eta nabigatzaile-leiho bat «Orria funtzionatzen» etiketarekin.</media:description></media:content>
-  </item>
-  <item>
-    <title>Robloxek Estatu Batuetan eskaintzen hasi da Build, testu batetik jokoak sortzen dituena</title>
-    <link>https://diarioiaeducativa.github.io/eu/2026-12-10/roblox-build-ia-juegos.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/eu/2026-12-10/roblox-build-ia-juegos.html</guid>
-    <pubDate>Fri, 11 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>Roblox plataformaren tresnak joko errazak sortzen ditu mugikorretik, programatzen jakin gabe. Vibe Coding Educativo taldean lehen hezkuntzako ikasleengana iristen dela adierazi zen.</description>
-    <media:content url="https://diarioiaeducativa.github.io/eu/ilustraciones/2026-12-10-roblox-build-ia-juegos.svg" medium="image" type="image/svg+xml"><media:description>Testu-globo bat, AA txinpartak eta joko-mando bat, geziz lotuak. Etiketak: «Ideia azaltzen duzu», «Buildek sortzen du» eta «Partekatzeko jokoa».</media:description></media:content>
-  </item>
-  <item>
-    <title>Vibe Coding Educativoren aplikazio-biltegiak 3D campus bat estreinatu du</title>
-    <link>https://diarioiaeducativa.github.io/eu/2026-12-09/campus-vce-3d.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/eu/2026-12-09/campus-vce-3d.html</guid>
-    <pubDate>Thu, 10 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>Campuseko eraikin bakoitza gai bat da eta gela bakoitza atal bat, irakasleen aplikazioak koadro gisa zintzilik daudela. Biltegiaren bertsio klasikoak erabilgarri jarraitzen du.</description>
-    <media:content url="https://diarioiaeducativa.github.io/eu/ilustraciones/2026-12-09-campus-vce-3d.svg" medium="image" type="image/svg+xml"><media:description>Hiru urratsetako eskema: eraikin bat «Eraikina: gaia» etiketarekin, bi koadro dituen gela bat «Gela: atala» etiketarekin, eta zintzilik dagoen koadro bat «Koadroa: aplikazioa» etiketarekin. Azpian, aurpegirik gabeko hiru irudi kale batean, «Izenik gabeko bisitariak» etiketarekin.</media:description></media:content>
-  </item>
-  <item>
-    <title>Aplikazio batek testu argumentatiboa sei urratsetan gidatzen du, eta ez du ikasleen ordez idazten</title>
-    <link>https://diarioiaeducativa.github.io/eu/2026-12-09/taller-texto-argumentativo.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/eu/2026-12-09/taller-texto-argumentativo.html</guid>
-    <pubDate>Thu, 10 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>Taller del texto argumentativo-k Batxilergoko ikasleak galderatik 200 eta 250 hitz arteko testu batera eramaten ditu. Bere AA tutoreak galderak egiten ditu, baina ez du idazten.</description>
-    <media:content url="https://diarioiaeducativa.github.io/eu/ilustraciones/2026-12-09-taller-texto-argumentativo.svg" medium="image" type="image/svg+xml"><media:description>Sei mailako eskailera bat, «200-250 hitz» etiketa duen testu-dokumentu batera igotzen dena. Gainean, galdera-ikurra duen elkarrizketa-globo bat, «Tutoreak galdetzen du» etiketarekin; eskaileraren azpian, «Sei urrats». Eskuinean, gorriz ezeztatutako arkatz bat, «Ez du idazten» etiketarekin.</media:description></media:content>
-  </item>
-  <item>
-    <title>Aula TIC-ek irakurtzen ikasteko joko bat eskaintzen du bost hizkuntzatan, eta AA erabiltzeko gida bat</title>
-    <link>https://diarioiaeducativa.github.io/eu/2026-12-09/leo-paso-a-paso-aula-tic.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/eu/2026-12-09/leo-paso-a-paso-aula-tic.html</guid>
-    <pubDate>Thu, 10 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>Leo paso a paso bokaletatik esaldietara doa, hiru letra-motatan. Webgune bereko beste orri batek AArentzako jarraibideak (prompts) proposatzen ditu, ikasleek AA ikasteko erabil dezaten eta ez kopiatzeko.</description>
-    <media:content url="https://diarioiaeducativa.github.io/eu/ilustraciones/2026-12-09-leo-paso-a-paso-aula-tic.svg" medium="image" type="image/svg+xml"><media:description>Ezkerrean, lau txartel, bakoitza aurrekoa baino luzeagoa, bokal batetik testu-lerro batzuetara, gezi batekin eta «Bokaletatik esaldietara» etiketarekin; azpian, hizkuntzen ikonoa, «Bost hizkuntzatan» etiketarekin. Eskuinean, arkatz bat «Lehenik, AArik gabe» etiketarekin, gezi bat eta elkarrizketa-globo bat «Gero, AArekin» etiketarekin.</media:description></media:content>
-  </item>
-  <item>
-    <title>FiQuiPediak sortutako TrazO optika-simulagailu bat da, lenteetan eta ispiluetan izpiak trazatzen dituena,…</title>
-    <link>https://diarioiaeducativa.github.io/eu/2026-12-09/breve-2.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/eu/2026-12-09/breve-2.html</guid>
-    <pubDate>Thu, 10 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Laburrak</category>
-    <description>FiQuiPediak sortutako TrazO optika-simulagailu bat da, lenteetan eta ispiluetan izpiak trazatzen dituena, eta diagrama SVG formatuan, marrazkietarako formatu batean, esportatzeko aukera ematen du.</description>
   </item>
 </channel>
 </rss>

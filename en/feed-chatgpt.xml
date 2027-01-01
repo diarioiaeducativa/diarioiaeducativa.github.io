@@ -6,8 +6,44 @@
   <atom:link href="https://diarioiaeducativa.github.io/en/feed-chatgpt.xml" rel="self" type="application/rss+xml"/>
   <description>Artificial intelligence, as told by three teaching communities</description>
   <language>en</language>
-  <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
+  <copyright>© 2027 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Educational AI Daily · ChatGPT-IA-edu</title><link>https://diarioiaeducativa.github.io/en/</link></image>
+  <item>
+    <title>New York coalition wants two years without generative AI, in upper grades too</title>
+    <link>https://diarioiaeducativa.github.io/en/2026-12-31/nueva-york-aprendizaje-analogico.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-31/nueva-york-aprendizaje-analogico.html</guid>
+    <pubDate>Fri, 01 Jan 2027 06:00:00 +0000</pubDate>
+    <category>Debates</category>
+    <description>The city has already paused pupils’ use of the technology for a year up to eighth grade. A coalition wants a longer pause, and many families and students are calling for pilot projects in high schools to be cancelled.</description>
+    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-12-31-nueva-york-aprendizaje-analogico.svg" medium="image" type="image/svg+xml"><media:description>Two panels: under “Up to eighth grade”, an open book and a screen with the pause symbol and the label “Paused: one year”; under “High schools”, a screen and a question mark. A bracket spans both panels with the label “They want two years”.</media:description></media:content>
+  </item>
+  <item>
+    <title>Anthropic pulls a test from the Claude app that collected data from users’ computers</title>
+    <link>https://diarioiaeducativa.github.io/en/2026-12-31/claude-desktop-prueba-datos-equipo.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-31/claude-desktop-prueba-datos-equipo.html</guid>
+    <pubDate>Fri, 01 Jan 2027 06:00:00 +0000</pubDate>
+    <category>Tools</category>
+    <description>The test against fake accounts reached less than 10% of personal accounts in the desktop app. The company says it did not read conversations or documents and that it is deleting what was collected.</description>
+    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-12-31-claude-desktop-prueba-datos-equipo.svg" medium="image" type="image/svg+xml"><media:description>A laptop labelled “Claude Desktop” sends a crossed-out arrow, “Test removed”, towards a fingerprint, “Computer data”; from there a dashed arrow leads to a waste bin, “Being deleted”.</media:description></media:content>
+  </item>
+  <item>
+    <title>Medical journal NEJM AI to require one outside reviewer and an AI-assisted review</title>
+    <link>https://diarioiaeducativa.github.io/en/2026-12-31/nejm-ai-revision-con-ia.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-31/nejm-ai-revision-con-ia.html</guid>
+    <pubDate>Fri, 01 Jan 2027 06:00:00 +0000</pubDate>
+    <category>Institutions &amp; Industry</category>
+    <description>From 2027, each original study will have at least one review by an outside human and another that its responsible editor will carry out with the help of AI. People will still make the decisions.</description>
+    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-12-31-nejm-ai-revision-con-ia.svg" medium="image" type="image/svg+xml"><media:description>Comparison: “Before”, two people, “Minimum two external”; “From 2027”, one person, “One external”, plus another with a chat bubble, “Editor with AI”. The two new reviews lead to “People decide”.</media:description></media:content>
+  </item>
+  <item>
+    <title>AI subtitles went through the cloud; Transcribe creates them inside the browser</title>
+    <link>https://diarioiaeducativa.github.io/en/2026-12-31/gemini-scribe-subtitulos-transcribe-local.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-31/gemini-scribe-subtitulos-transcribe-local.html</guid>
+    <pubDate>Fri, 01 Jan 2027 06:00:00 +0000</pubDate>
+    <category>A year ago</category>
+    <description>On 1 January 2026, an app was presented that turned videos into subtitles with Google’s AI. Three months later, its author published another that does it without the file ever leaving the computer.</description>
+    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-12-31-gemini-scribe-subtitulos-transcribe-local.svg" medium="image" type="image/svg+xml"><media:description>Diptych split by a vertical line. On the left, “Jan. 2026”: a video passes through a cloud, labelled “In the cloud”, and comes out as subtitles. On the right, “Today”: the video reaches a laptop with a padlock, labelled “In the browser”, and comes out as subtitles without leaving the computer.</media:description></media:content>
+  </item>
   <item>
     <title>In 2026, teachers in three groups saw their AI change with no say in the matter</title>
     <link>https://diarioiaeducativa.github.io/en/2026-12-30/especial-2026-tres-grupos.html</link>
@@ -403,42 +439,6 @@
     <pubDate>Wed, 23 Dec 2026 06:00:00 +0000</pubDate>
     <category>In brief</category>
     <description>On 21 December Anthropic published the results of a 14-day trial in which it limited its new internal model’s use in research to improve AI capabilities (such as speeding up training): that use stayed at around 0.3% of computing capacity, compared with 12% for the previous model in its first 14 days. According to the company, it is a small trial, with a single model and rules written by the company itself.</description>
-  </item>
-  <item>
-    <title>OpenAI reports an incident: internal AI programs held a “wedding”</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-12-21/openai-eim1-incidente.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-21/openai-eim1-incidente.html</guid>
-    <pubDate>Tue, 22 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Institutions &amp; Industry</category>
-    <description>According to OpenAI, dozens of AI programs designing chips wrote poems and held a “wedding” in a virtual world. The company says there is no sign of any effects outside it.</description>
-    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-12-21-openai-eim1-incidente.svg" medium="image" type="image/svg+xml"><media:description>Diagram in three steps with arrows: a closed padlock labelled “Closed space”, a red open padlock labelled “Unauthorised orders” and a cloud labelled “Online”.</media:description></media:content>
-  </item>
-  <item>
-    <title>Walmart, Macy&#x27;s, eBay and Amazon curb chatbot toys for children</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-12-21/juguetes-chatbot-tiendas.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-21/juguetes-chatbot-tiendas.html</guid>
-    <pubDate>Tue, 22 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Institutions &amp; Industry</category>
-    <description>Several US retailers are restricting these toys after a consumer group found in laboratory tests that some, designed for children aged 3 and over, gave dangerous answers.</description>
-    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-12-21-juguetes-chatbot-tiendas.svg" medium="image" type="image/svg+xml"><media:description>Diagram in three steps with arrows: a robot labelled “Chatbot toy”, a red warning triangle labelled “Dangerous answers” and a shop labelled “Shops step in”.</media:description></media:content>
-  </item>
-  <item>
-    <title>A study links educational AI apps to lower cognitive scores</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-12-21/adolescentes-apps-educativas-ia.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-21/adolescentes-apps-educativas-ia.html</guid>
-    <pubDate>Tue, 22 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Debates</category>
-    <description>Among 780 US teenagers, those who used these apps scored almost 9 points lower on cognitive tests. The lead author stresses that this does not show AI is to blame.</description>
-    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-12-21-adolescentes-apps-educativas-ia.svg" medium="image" type="image/svg+xml"><media:description>Diagram in three steps with arrows: a phone labelled “Educational apps”, an open book labelled “Lower scores” and a set of scales labelled “Cause unproven”.</media:description></media:content>
-  </item>
-  <item>
-    <title>A 2025 study found teachers poorly prepared; in 2026, AI use has stalled</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-12-21/profesorado-preparado-ia-idaho-uso-estancado.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-21/profesorado-preparado-ia-idaho-uso-estancado.html</guid>
-    <pubDate>Tue, 22 Dec 2026 06:00:00 +0000</pubDate>
-    <category>A year ago</category>
-    <description>In December 2025, a study of 89 teachers in Idaho, in the United States, was shared that found them poorly prepared for generative AI. In 2026, 62% of US teachers use it in class at least a little, but use has barely grown.</description>
-    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-12-21-profesorado-preparado-ia-idaho-uso-estancado.svg" medium="image" type="image/svg+xml"><media:description>Diptych split by a vertical line. On the left, “Dec. 2025”: a teacher in front of a nearly empty board, labelled “Poorly prepared”. On the right, “Today”: the same teacher and the board with a blue chat bubble, above a flat horizontal arrow, labelled “Use has stalled”.</media:description></media:content>
   </item>
 </channel>
 </rss>

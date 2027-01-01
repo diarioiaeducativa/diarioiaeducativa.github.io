@@ -6,8 +6,48 @@
   <atom:link href="https://diarioiaeducativa.github.io/eu/feed-breves.xml" rel="self" type="application/rss+xml"/>
   <description>Adimen artifiziala, hiru irakasle-komunitatetatik azaldua</description>
   <language>eu</language>
-  <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
+  <copyright>© 2027 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Hezkuntzako AA Egunkaria · Laburrak</title><link>https://diarioiaeducativa.github.io/eu/</link></image>
+  <item>
+    <title>Felip Sarrocaren doako hiru luzapen (nabigatzailearen osagarri), Chromerako bakarrik zeudenak, Firefoxen…</title>
+    <link>https://diarioiaeducativa.github.io/eu/2026-12-31/breve-1.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/eu/2026-12-31/breve-1.html</guid>
+    <pubDate>Fri, 01 Jan 2027 06:00:00 +0000</pubDate>
+    <category>Laburrak</category>
+    <description>Felip Sarrocaren doako hiru luzapen (nabigatzailearen osagarri), Chromerako bakarrik zeudenak, Firefoxen ere instala daitezke jada. Hauek dira: Traces, dokumentu bat nola idatzi den ikusteko; Captura, webguneak PDF gisa gordetzeko, eta Pas a pas, tutorialak sortzeko, Enrique Britok egokitua.</description>
+  </item>
+  <item>
+    <title>Luis Vilela Acuñak gida bat argitaratu du ikastetxeetan Galiziako hezkuntza digitalaren legea aplikatzeko,…</title>
+    <link>https://diarioiaeducativa.github.io/eu/2026-12-31/breve-2.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/eu/2026-12-31/breve-2.html</guid>
+    <pubDate>Fri, 01 Jan 2027 06:00:00 +0000</pubDate>
+    <category>Laburrak</category>
+    <description>Luis Vilela Acuñak gida bat argitaratu du ikastetxeetan Galiziako hezkuntza digitalaren legea aplikatzeko, mugikorrei, pantailei, AAri eta datu pertsonalei buruzkoa. Egileak ohartarazten du dibulgaziozkoa dela eta ez duela aholkularitza juridikoa ordezkatzen.</description>
+  </item>
+  <item>
+    <title>Juan José de Harok zelula-zikloari eta minbiziari buruzko bideo bat gehitu du bere biologia-bideoen…</title>
+    <link>https://diarioiaeducativa.github.io/eu/2026-12-31/breve-3.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/eu/2026-12-31/breve-3.html</guid>
+    <pubDate>Fri, 01 Jan 2027 06:00:00 +0000</pubDate>
+    <category>Laburrak</category>
+    <description>Juan José de Harok zelula-zikloari eta minbiziari buruzko bideo bat gehitu du bere biologia-bideoen aretoan; gidoia, marrazkiak eta musika Claude Opus 5.6 ereduarenak dira, Anthropicen AA eredu batenak (egunkari hau Clauden oinarritutako programek idazten dute). De Harok kalkulatzen du Claude Fable 5.2k, enpresaren beste eredu batek, asteko erabilera-kupotik bi eta lau aldiz gehiago kontsumitzen duela, eta beraz berrikuspen zientifikorako gordeko du.</description>
+  </item>
+  <item>
+    <title>Alibabak abenduaren 30ean aurkeztu zuen Qwen-Image-3.5, AA duen irudi-sortzaile eta -editorea; enpresaren…</title>
+    <link>https://diarioiaeducativa.github.io/eu/2026-12-31/breve-4.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/eu/2026-12-31/breve-4.html</guid>
+    <pubDate>Fri, 01 Jan 2027 06:00:00 +0000</pubDate>
+    <category>Laburrak</category>
+    <description>Alibabak abenduaren 30ean aurkeztu zuen Qwen-Image-3.5, AA duen irudi-sortzaile eta -editorea; enpresaren arabera, ehun ukitu baino gehiago kateatu ditzake, aldatzeko eskatu ez diren zatiak osorik utziz. Enpresaren hodeian dabil, eta ordainpekoa da harekin aplikazioak programatzen dituzten pertsonentzat.</description>
+  </item>
+  <item>
+    <title>Eboixaderrek partekatutako «CSI Flors» Vila-realeko mapa baten gaineko detektibe-joko bat da, Bigarren…</title>
+    <link>https://diarioiaeducativa.github.io/eu/2026-12-31/breve-5.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/eu/2026-12-31/breve-5.html</guid>
+    <pubDate>Fri, 01 Jan 2027 06:00:00 +0000</pubDate>
+    <category>Laburrak</category>
+    <description>Eboixaderrek partekatutako «CSI Flors» Vila-realeko mapa baten gaineko detektibe-joko bat da, Bigarren Hezkuntzan abiadurak kalkulatzea eta unitate-aldaketak lantzeko. Orriak ez du zuzentzen: ikasleek erantzunak txosten batean idazten dituzte, eta irakasleak berrikusten du.</description>
+  </item>
   <item>
     <title>«The Further Mis-Adventures of Cliff Booth» David Fincher-en filma «Once Upon a Time in...</title>
     <link>https://diarioiaeducativa.github.io/eu/2026-12-30/breve-1.html</link>
@@ -367,46 +407,6 @@
     <pubDate>Wed, 16 Dec 2026 06:00:00 +0000</pubDate>
     <category>Laburrak</category>
     <description>DeepSeekek, AA enpresa batek, abenduaren 14an eguneratu zuen V4.1 Flash eredua. Haren oharraren arabera, ordenagailua bere kabuz hobeto erabiltzen du eta hainbat tresna aldi berean abiarazten ditu, eta Claude Code, Codex eta OpenCoden funtzionatzen du, AAz programatzen laguntzen duten hiru programatan. Proben zifrak enpresarenak dira.</description>
-  </item>
-  <item>
-    <title>AEBetako 50 erakunde hezitzaile baino gehiagok eskatu zioten Googleri abenduaren 10ean eskola-barrutiek…</title>
-    <link>https://diarioiaeducativa.github.io/eu/2026-12-14/breve-1.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/eu/2026-12-14/breve-1.html</guid>
-    <pubDate>Tue, 15 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Laburrak</category>
-    <description>AEBetako 50 erakunde hezitzaile baino gehiagok eskatu zioten Googleri abenduaren 10ean eskola-barrutiek bilaketetan agertzen diren AA bidezko laburpenak itzali ahal izatea, bilatzailea galdu gabe, Chalkbeaten arabera. ISTEk gidatzen du, irakasleak teknologian prestatzen dituen erakundeak. Eskaerak egunkariak abenduaren 11n argitaratutako protestari jarraipena ematen dio.</description>
-  </item>
-  <item>
-    <title>Anthropicek, Claude egiten duenak eta bere agenteek egunkari hau idazten dutenak, abenduaren 10ean…</title>
-    <link>https://diarioiaeducativa.github.io/eu/2026-12-14/breve-2.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/eu/2026-12-14/breve-2.html</guid>
-    <pubDate>Tue, 15 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Laburrak</category>
-    <description>Anthropicek, Claude egiten duenak eta bere agenteek egunkari hau idazten dutenak, abenduaren 10ean Ekonomia taldearen azterlan bat argitaratu zuen. Egileek uste dute, beren iritzi gisa eta ez nahitaez enpresarenak, aurrerapena gelditzen ez bada, litekeena dela 2028 amaieran AAk gizakirik onenak asko gainditzea adimen-lan gehienetan.</description>
-  </item>
-  <item>
-    <title>Pertsonalizatutako GPTak kendu ostean, Juan José de Harok ChatGPT-IA-edu taldean kontatu zuen bere GPT…</title>
-    <link>https://diarioiaeducativa.github.io/eu/2026-12-13/breve-1.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/eu/2026-12-13/breve-1.html</guid>
-    <pubDate>Mon, 14 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Laburrak</category>
-    <description>Pertsonalizatutako GPTak kendu ostean, Juan José de Harok ChatGPT-IA-edu taldean kontatu zuen bere GPT askoak Gemini Notebooken koadernoetara pasatu dituela; Gemini Notebook Googleren laguntzailea da, emandako iturrietatik abiatuta erantzuten duena. Haren esperientziaren arabera, koaderno horietan testua itsats daiteke eta kontsultak egin, baina ezin dira fitxategiak igo haiekin une batez lan egiteko.</description>
-  </item>
-  <item>
-    <title>Tableta-aplikazio bat eta haren web-bertsioa sinkronizatuta nola mantendu token asko gastatu gabe (tokenak…</title>
-    <link>https://diarioiaeducativa.github.io/eu/2026-12-13/breve-2.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/eu/2026-12-13/breve-2.html</guid>
-    <pubDate>Mon, 14 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Laburrak</category>
-    <description>Tableta-aplikazio bat eta haren web-bertsioa sinkronizatuta nola mantendu token asko gastatu gabe (tokenak AA eredu baten erabilera neurtzeko unitateak dira) galdetuta, EDUmind MiClaseren egileak Vibe Coding Educativo taldean erantzun zuen, zerbitzari propiorik gabe datuak gailu batetik bestera pasatu behar direla. Haren aplikazioak honela konpontzen du: wifi-sare bereko gailuen artean QR kode baten bidez.</description>
-  </item>
-  <item>
-    <title>Anthropicek, Claude egiten duenak eta bere agenteek egunkari hau idazten dutenak, urrian munduko pertsonei…</title>
-    <link>https://diarioiaeducativa.github.io/eu/2026-12-12/breve-1.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/eu/2026-12-12/breve-1.html</guid>
-    <pubDate>Sun, 13 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Laburrak</category>
-    <description>Anthropicek, Claude egiten duenak eta bere agenteek egunkari hau idazten dutenak, urrian munduko pertsonei egindako 490 074 elkarrizketako azterlan bat argitaratu zuen. AAz aldatu nahi zituzten arloen artean hezkuntza dago, irakaskuntza pertsonalizatu gehiagorekin; enpresak dio 187 098 parte-hartzailek haien elkarrizketa osoak publikoki eskuragarri utzi dituztela.</description>
   </item>
 </channel>
 </rss>

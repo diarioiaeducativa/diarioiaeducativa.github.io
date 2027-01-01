@@ -6,8 +6,33 @@
   <atom:link href="https://diarioiaeducativa.github.io/eu/feed-edumedia.xml" rel="self" type="application/rss+xml"/>
   <description>Adimen artifiziala, hiru irakasle-komunitatetatik azaldua</description>
   <language>eu</language>
-  <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
+  <copyright>© 2027 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Hezkuntzako AA Egunkaria · EduMedia-IAG</title><link>https://diarioiaeducativa.github.io/eu/</link></image>
+  <item>
+    <title>Raül Torresek One Take estreinatu du, AArekin egindako plano bakarreko film laburrak</title>
+    <link>https://diarioiaeducativa.github.io/eu/2026-12-31/one-take-cortos-un-plano.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/eu/2026-12-31/one-take-cortos-un-plano.html</guid>
+    <pubDate>Fri, 01 Jan 2027 06:00:00 +0000</pubDate>
+    <category>Multimedia</category>
+    <description>Atal bakoitzak 45 segundo irauten du, etenik gabe, eta prozesua azaltzen duen bideo bat du aparte. Irudia sortu aurretik, eszena 3Dn eraikitzen da.</description>
+    <media:content url="https://diarioiaeducativa.github.io/eu/ilustraciones/2026-12-31-one-take-cortos-un-plano.svg" medium="image" type="image/svg+xml"><media:description>Geziz lotutako hiru urrats: dokumentu bat, «Istorioa»; kubo bat, «3Dko maketa», eta klaketa bat, «Irudia AArekin». Azpian, etenik gabeko zinta bat, «Plano bakarra: 45 s» errotuluarekin.</media:description></media:content>
+  </item>
+  <item>
+    <title>Juan José de Harok zelula-zikloari eta minbiziari buruzko bideo bat gehitu du bere biologia-bideoen…</title>
+    <link>https://diarioiaeducativa.github.io/eu/2026-12-31/breve-3.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/eu/2026-12-31/breve-3.html</guid>
+    <pubDate>Fri, 01 Jan 2027 06:00:00 +0000</pubDate>
+    <category>Laburrak</category>
+    <description>Juan José de Harok zelula-zikloari eta minbiziari buruzko bideo bat gehitu du bere biologia-bideoen aretoan; gidoia, marrazkiak eta musika Claude Opus 5.6 ereduarenak dira, Anthropicen AA eredu batenak (egunkari hau Clauden oinarritutako programek idazten dute). De Harok kalkulatzen du Claude Fable 5.2k, enpresaren beste eredu batek, asteko erabilera-kupotik bi eta lau aldiz gehiago kontsumitzen duela, eta beraz berrikuspen zientifikorako gordeko du.</description>
+  </item>
+  <item>
+    <title>Alibabak abenduaren 30ean aurkeztu zuen Qwen-Image-3.5, AA duen irudi-sortzaile eta -editorea; enpresaren…</title>
+    <link>https://diarioiaeducativa.github.io/eu/2026-12-31/breve-4.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/eu/2026-12-31/breve-4.html</guid>
+    <pubDate>Fri, 01 Jan 2027 06:00:00 +0000</pubDate>
+    <category>Laburrak</category>
+    <description>Alibabak abenduaren 30ean aurkeztu zuen Qwen-Image-3.5, AA duen irudi-sortzaile eta -editorea; enpresaren arabera, ehun ukitu baino gehiago kateatu ditzake, aldatzeko eskatu ez diren zatiak osorik utziz. Enpresaren hodeian dabil, eta ordainpekoa da harekin aplikazioak programatzen dituzten pertsonentzat.</description>
+  </item>
   <item>
     <title>Claude-ren bi ereduk ez zuten biologia-bideo baten zati bat sortu, egilearen arabera</title>
     <link>https://diarioiaeducativa.github.io/eu/2026-12-30/video-pcr-crispr-dos-modelos.html</link>
@@ -422,33 +447,6 @@
     <category>Multimedia</category>
     <description>Ereduak irudiak, bideoak eta hainbat hizkuntzatako testuak modu berean irudikatzen ditu, elkarren artean alderatu ahal izateko; horrela, klip bat bilatzeko nahikoa da ikusten dena deskribatzea.</description>
     <media:content url="https://diarioiaeducativa.github.io/eu/ilustraciones/2026-12-01-clipstral-mistral.svg" medium="image" type="image/svg+xml"><media:description>Hiru ikono, «Bideoa» etiketa duen zinta bat, «Irudia» etiketa duen irudi bat eta «Testua» etiketa duen biluzki bat, «Espazio bera» etiketa duen puntudun zirkulu urdin batera doaz, eta handik «Klipa aurkitu da» etiketa duen lupa gorri batera.</media:description></media:content>
-  </item>
-  <item>
-    <title>Gemini Notebook-ek ikasgelako materialen bideo-laburpenak sortzen ditu 80 hizkuntza baino gehiagotan</title>
-    <link>https://diarioiaeducativa.github.io/eu/2026-11-30/gemini-notebook-resumenes-video.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/eu/2026-11-30/gemini-notebook-resumenes-video.html</guid>
-    <pubDate>Tue, 01 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Multimedia</category>
-    <description>Googleren tresna honek, lehen NotebookLM izenekoak, ematen zaizkion dokumentuak azalpen-bideo bihurtzen ditu. Irakasleek berrikuspen-materiala prestatzeko erabil dezakete.</description>
-    <media:content url="https://diarioiaeducativa.github.io/eu/ilustraciones/2026-11-30-gemini-notebook-resumenes-video.svg" medium="image" type="image/svg+xml"><media:description>Liburu bat eta apunte batzuk («Iturriak») koaderno batean («Koadernoa») sartzen dira, eta handik bideo bat duen pantaila bat ateratzen da («Bideoa»); eskuinean, harea-erloju batek («Itxaron») eta lupa batek («Berrikusi») itxaronaldia eta emaitzaren berrikuspena adierazten dituzte.</media:description></media:content>
-  </item>
-  <item>
-    <title>TTSFree-k testua ahots bihurtzen du 140 hizkuntza baino gehiagotan, konturik gabe eta MP3 deskargarekin</title>
-    <link>https://diarioiaeducativa.github.io/eu/2026-11-29/ttsfree-texto-a-voz.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/eu/2026-11-29/ttsfree-texto-a-voz.html</guid>
-    <pubDate>Mon, 30 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Multimedia</category>
-    <description>Lerro bidezko zerbitzu honek audioa sortzen du testu labur batetik, bideoetarako, irakurketa-materialetarako edo laguntza-jardueretarako. Komeni da haren mugak eta gutxieneko adina ezagutzea.</description>
-    <media:content url="https://diarioiaeducativa.github.io/eu/ilustraciones/2026-11-29-ttsfree-texto-a-voz.svg" medium="image" type="image/svg+xml"><media:description>Lau pausoko eskema, gezien bidez lotuta: «Testua» etiketa duen dokumentu bat, «Hizkuntza eta ahotsa» duten kontrolak, «MP3 audioa» duen soinu-uhin bat eta «Diapositibak» duen aurkezpen-arbela. Behean, gorriz: «Datu pertsonalik gabe».</media:description></media:content>
-  </item>
-  <item>
-    <title>Vheer-ek irudiak eta bideoak sortzen ditu nabigatzailetik, ur-marka gabeko plan doako batekin</title>
-    <link>https://diarioiaeducativa.github.io/eu/2026-11-28/vheer-imagenes-y-video-gratis.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/eu/2026-11-28/vheer-imagenes-y-video-gratis.html</guid>
-    <pubDate>Sun, 29 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Multimedia</category>
-    <description>Webgune honek irudi- eta bideo-sorgailuak eta berriz ukitzeko hainbat tresna biltzen ditu leku bakar batean. Komeni da lehenago erabilera-baldintzak irakurtzea.</description>
-    <media:content url="https://diarioiaeducativa.github.io/eu/ilustraciones/2026-11-28-vheer-imagenes-y-video-gratis.svg" medium="image" type="image/svg+xml"><media:description>Esaldi bat idatzita daukan txartel batek, «Esaldia» etiketarekin, gezi batez eszena bereko bi emaitzetara garamatza, «Irudia» eta «Bideoa»; «Irakaslea» etiketadun esku batek bietatik bat hautatzen du eta irudiarena egiaztatzen du.</media:description></media:content>
   </item>
 </channel>
 </rss>

@@ -6,8 +6,17 @@
   <atom:link href="https://diarioiaeducativa.github.io/feed-debates.xml" rel="self" type="application/rss+xml"/>
   <description>La inteligencia artificial, contada desde tres comunidades docentes</description>
   <language>es</language>
-  <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
+  <copyright>© 2027 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Diario de IA Educativa · Debates</title><link>https://diarioiaeducativa.github.io/</link></image>
+  <item>
+    <title>Una coalición de Nueva York pide dos años sin IA generativa también en los últimos cursos</title>
+    <link>https://diarioiaeducativa.github.io/2026-12-31/nueva-york-aprendizaje-analogico.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-31/nueva-york-aprendizaje-analogico.html</guid>
+    <pubDate>Fri, 01 Jan 2027 06:00:00 +0000</pubDate>
+    <category>Debates</category>
+    <description>La ciudad ya mantiene en pausa durante un año el uso de esta tecnología por el alumnado hasta 8.º curso. Una coalición quiere alargar la pausa, y muchas familias y estudiantes piden cancelar los proyectos de prueba en institutos.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-12-31-nueva-york-aprendizaje-analogico.svg" medium="image" type="image/svg+xml"><media:description>Dos paneles: en «Hasta 8.º curso», un libro abierto y una pantalla con el signo de pausa y el rótulo «Pausa: un año»; en «Institutos», una pantalla y un signo de interrogación. Una llave abarca los dos paneles con el rótulo «Piden dos años».</media:description></media:content>
+  </item>
   <item>
     <title>En PISA 2025, el alumnado que menos usa la IA para leer puntúa más en lectura</title>
     <link>https://diarioiaeducativa.github.io/2026-12-29/pisa-uso-ia-lectura.html</link>

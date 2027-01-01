@@ -6,8 +6,17 @@
   <atom:link href="https://diarioiaeducativa.github.io/eu/feed-novedades.xml" rel="self" type="application/rss+xml"/>
   <description>Adimen artifiziala, hiru irakasle-komunitatetatik azaldua</description>
   <language>eu</language>
-  <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
+  <copyright>© 2027 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Hezkuntzako AA Egunkaria · Erakundeak eta enpresak</title><link>https://diarioiaeducativa.github.io/eu/</link></image>
+  <item>
+    <title>NEJM AI aldizkariak kanpoko ebaluatzaile bakarra eta AAren laguntza eskatuko ditu</title>
+    <link>https://diarioiaeducativa.github.io/eu/2026-12-31/nejm-ai-revision-con-ia.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/eu/2026-12-31/nejm-ai-revision-con-ia.html</guid>
+    <pubDate>Fri, 01 Jan 2027 06:00:00 +0000</pubDate>
+    <category>Erakundeak eta enpresak</category>
+    <description>2027tik aurrera, jatorrizko azterlan bakoitzak gutxienez kanpoko pertsona baten berrikuspena izango du, eta editore arduradunak AAren laguntzaz egingo duen beste bat. Erabakiak pertsonek hartzen jarraituko dute.</description>
+    <media:content url="https://diarioiaeducativa.github.io/eu/ilustraciones/2026-12-31-nejm-ai-revision-con-ia.svg" medium="image" type="image/svg+xml"><media:description>Konparazioa: «Lehen», bi pertsona, «Gutxienez bi kanpoko»; «2027tik», pertsona bat, «Kanpoko bat», eta beste bat txat-burbuila batekin, «Editorea AArekin». Bi berrikuspen berriak «Pertsonek erabakitzen» errotulura doaz.</media:description></media:content>
+  </item>
   <item>
     <title>Kaliforniak eskola publikoko langileak pertsonak izatea eskatzen du, ez AA bat</title>
     <link>https://diarioiaeducativa.github.io/eu/2026-12-30/california-leyes-ia-escuela.html</link>

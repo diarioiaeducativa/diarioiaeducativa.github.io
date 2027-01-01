@@ -6,8 +6,50 @@
   <atom:link href="https://diarioiaeducativa.github.io/ca/feed-vce.xml" rel="self" type="application/rss+xml"/>
   <description>La intel·ligència artificial, explicada des de tres comunitats docents</description>
   <language>ca</language>
-  <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
+  <copyright>© 2027 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Diari d&#x27;IA Educativa · Vibe Coding Educativo</title><link>https://diarioiaeducativa.github.io/ca/</link></image>
+  <item>
+    <title>La portada del repositori de Vibe Coding Educativo és ara un campus per temes</title>
+    <link>https://diarioiaeducativa.github.io/ca/2026-12-31/campus-repositorio-por-defecto.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-31/campus-repositorio-por-defecto.html</guid>
+    <pubDate>Fri, 01 Jan 2027 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>La col·lecció d&#x27;aplicacions, jocs i materials del grup s&#x27;obre ara amb el dibuix d&#x27;un campus que té tots els edificis a la vista, un per tema. La llista de sempre i la versió en 3D continuen disponibles.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-12-31-campus-repositorio-por-defecto.svg" medium="image" type="image/svg+xml"><media:description>Sota el rètol «Campus per temes», tres edificis, «Matemàtiques», «Ciències» i «Llengua i idiomes», amb dues figures entre ells i una d&#x27;elles assenyalada amb «Recursos per autor».</media:description></media:content>
+  </item>
+  <item>
+    <title>Sociograma dibuixa les relacions d&#x27;una classe a partir de les respostes de l&#x27;alumnat</title>
+    <link>https://diarioiaeducativa.github.io/ca/2026-12-31/sociograma-relaciones-clase.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-31/sociograma-relaciones-clase.html</guid>
+    <pubDate>Fri, 01 Jan 2027 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>L&#x27;aplicació gratuïta de Felip Sarroca proposa també equips de treball i on asseure cada estudiant. No demana crear un compte i desa noms i respostes al navegador del docent.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-12-31-sociograma-relaciones-clase.svg" medium="image" type="image/svg+xml"><media:description>Una xarxa de cercles units per fletxes: la majoria apunten a un de central, «Més eleccions», i en queda un altre a part, «Sense eleccions». Una fletxa porta a dos grups de tres punts, «Equips proposats».</media:description></media:content>
+  </item>
+  <item>
+    <title>Tres extensions (complements del navegador) gratuïtes de Felip Sarroca, que només hi eren per a Chrome, ja…</title>
+    <link>https://diarioiaeducativa.github.io/ca/2026-12-31/breve-1.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-31/breve-1.html</guid>
+    <pubDate>Fri, 01 Jan 2027 06:00:00 +0000</pubDate>
+    <category>Breus</category>
+    <description>Tres extensions (complements del navegador) gratuïtes de Felip Sarroca, que només hi eren per a Chrome, ja es poden instal·lar a Firefox. Són Traces, per veure com s&#x27;ha escrit un document; Captura, per desar pàgines web en PDF, i Pas a pas, per crear tutorials, adaptada per Enrique Brito.</description>
+  </item>
+  <item>
+    <title>Luis Vilela Acuña ha publicat una guia per aplicar als centres la llei d&#x27;educació digital de Galícia,…</title>
+    <link>https://diarioiaeducativa.github.io/ca/2026-12-31/breve-2.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-31/breve-2.html</guid>
+    <pubDate>Fri, 01 Jan 2027 06:00:00 +0000</pubDate>
+    <category>Breus</category>
+    <description>Luis Vilela Acuña ha publicat una guia per aplicar als centres la llei d&#x27;educació digital de Galícia, sobre mòbils, pantalles, IA i dades personals. El seu autor adverteix que és divulgativa i no substitueix l&#x27;assessorament jurídic.</description>
+  </item>
+  <item>
+    <title>«CSI Flors», compartit per Eboixader, és un joc de detectius sobre un mapa de Vila-real per practicar a…</title>
+    <link>https://diarioiaeducativa.github.io/ca/2026-12-31/breve-5.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-31/breve-5.html</guid>
+    <pubDate>Fri, 01 Jan 2027 06:00:00 +0000</pubDate>
+    <category>Breus</category>
+    <description>«CSI Flors», compartit per Eboixader, és un joc de detectius sobre un mapa de Vila-real per practicar a secundària el càlcul de velocitats i els canvis d&#x27;unitats. La pàgina no corregeix: l&#x27;alumnat anota les respostes en un informe que revisa el docent.</description>
+  </item>
   <item>
     <title>Revisar amb la IA en un xat nou va destapar un error que les proves no detectaven</title>
     <link>https://diarioiaeducativa.github.io/ca/2026-12-30/revisar-cambios-ia-sin-contexto.html</link>
@@ -404,50 +446,6 @@
     <category>Vibe coding</category>
     <description>El professorat que desa a Drive pàgines web fetes amb IA les pot veure funcionant amb un clic. Google ho desplega des del 8 de desembre i triga fins a 15 dies a arribar a tots els comptes.</description>
     <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-12-11-drive-previsualiza-html.svg" medium="image" type="image/svg+xml"><media:description>Un document amb codi i el rètol «Fitxer HTML», una fletxa blava amb el rètol «Un clic» i una finestra de navegador amb el rètol «Pàgina funcionant».</media:description></media:content>
-  </item>
-  <item>
-    <title>Roblox comença a oferir als Estats Units Build, que crea jocs a partir d&#x27;un text</title>
-    <link>https://diarioiaeducativa.github.io/ca/2026-12-10/roblox-build-ia-juegos.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-10/roblox-build-ia-juegos.html</guid>
-    <pubDate>Fri, 11 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>L&#x27;eina de la plataforma Roblox genera jocs senzills des del mòbil sense saber programar. Al grup Vibe Coding Educativo es va assenyalar que arriba a l&#x27;alumnat de primària.</description>
-    <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-12-10-roblox-build-ia-juegos.svg" medium="image" type="image/svg+xml"><media:description>Un globus de text, unes guspires d&#x27;IA i un comandament de joc, units per fletxes. Rètols: «Descrius la idea», «Build el genera» i «Joc per compartir».</media:description></media:content>
-  </item>
-  <item>
-    <title>El repositori d&#x27;aplicacions de Vibe Coding Educativo estrena un campus en 3D</title>
-    <link>https://diarioiaeducativa.github.io/ca/2026-12-09/campus-vce-3d.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-09/campus-vce-3d.html</guid>
-    <pubDate>Thu, 10 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>Cada edifici del campus és un tema i cada aula un apartat, amb les aplicacions de docents penjades com a quadres. La versió clàssica del repositori continua disponible.</description>
-    <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-12-09-campus-vce-3d.svg" medium="image" type="image/svg+xml"><media:description>Esquema en tres passos: un edifici amb el rètol «Edifici: tema», una sala amb dos quadres i el rètol «Aula: apartat», i un quadre penjat amb el rètol «Quadre: aplicació». A sota, tres figures sense cara en un carrer, amb el rètol «Visitants sense nom».</media:description></media:content>
-  </item>
-  <item>
-    <title>Una aplicació guia en sis passos el text argumentatiu i no escriu per l&#x27;alumnat</title>
-    <link>https://diarioiaeducativa.github.io/ca/2026-12-09/taller-texto-argumentativo.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-09/taller-texto-argumentativo.html</guid>
-    <pubDate>Thu, 10 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>El Taller del texto argumentativo porta l&#x27;alumnat de batxillerat des de la pregunta fins a un text de 200 a 250 paraules. El seu tutor d&#x27;IA fa preguntes, però no redacta.</description>
-    <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-12-09-taller-texto-argumentativo.svg" medium="image" type="image/svg+xml"><media:description>Una escala de sis graons que puja fins a un document de text amb el rètol «200 a 250 paraules». Sobre la escala, un globus de conversa amb un interrogant i el rètol «El tutor pregunta»; sota la escala, «Sis passos». A la dreta, un llapis ratllat en vermell amb el rètol «No redacta».</media:description></media:content>
-  </item>
-  <item>
-    <title>Aula TIC ofereix un joc per aprendre a llegir en cinc llengües i una guia d&#x27;ús de la IA</title>
-    <link>https://diarioiaeducativa.github.io/ca/2026-12-09/leo-paso-a-paso-aula-tic.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-09/leo-paso-a-paso-aula-tic.html</guid>
-    <pubDate>Thu, 10 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>Leo paso a paso va de les vocals a les frases en tres tipus de lletra. Una altra pàgina del mateix web proposa indicacions (prompts) perquè l&#x27;alumnat faci servir la IA per aprendre i no per copiar.</description>
-    <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-12-09-leo-paso-a-paso-aula-tic.svg" medium="image" type="image/svg+xml"><media:description>A l&#x27;esquerra, quatre targetes cada cop més llargues, d&#x27;una vocal a diverses línies de text, amb una fletxa i el rètol «De vocals a frases»; a sota, la icona d&#x27;idiomes amb el rètol «En cinc llengües». A la dreta, un llapis amb el rètol «Primer, sense IA», una fletxa i un globus de conversa amb el rètol «Després, amb IA».</media:description></media:content>
-  </item>
-  <item>
-    <title>TrazO, creada per FiQuiPedia, és un simulador d&#x27;òptica que traça els raigs en lents i miralls, i permet…</title>
-    <link>https://diarioiaeducativa.github.io/ca/2026-12-09/breve-2.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-09/breve-2.html</guid>
-    <pubDate>Thu, 10 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Breus</category>
-    <description>TrazO, creada per FiQuiPedia, és un simulador d&#x27;òptica que traça els raigs en lents i miralls, i permet exportar el diagrama en SVG, un format de dibuix.</description>
   </item>
 </channel>
 </rss>

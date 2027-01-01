@@ -6,8 +6,17 @@
   <atom:link href="https://diarioiaeducativa.github.io/gl/feed-debates.xml" rel="self" type="application/rss+xml"/>
   <description>A intelixencia artificial, contada desde tres comunidades docentes</description>
   <language>gl</language>
-  <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
+  <copyright>© 2027 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Diario de IA Educativa · Debates</title><link>https://diarioiaeducativa.github.io/gl/</link></image>
+  <item>
+    <title>Unha coalición de Nova York pide dous anos sen IA xerativa tamén nos últimos cursos</title>
+    <link>https://diarioiaeducativa.github.io/gl/2026-12-31/nueva-york-aprendizaje-analogico.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/gl/2026-12-31/nueva-york-aprendizaje-analogico.html</guid>
+    <pubDate>Fri, 01 Jan 2027 06:00:00 +0000</pubDate>
+    <category>Debates</category>
+    <description>A cidade xa mantén en pausa durante un ano o uso desta tecnoloxía polo alumnado ata 8.º curso. Unha coalición quere alongar a pausa, e moitas familias e estudantes piden cancelar os proxectos de proba en institutos.</description>
+    <media:content url="https://diarioiaeducativa.github.io/gl/ilustraciones/2026-12-31-nueva-york-aprendizaje-analogico.svg" medium="image" type="image/svg+xml"><media:description>Dous paneis: en «Ata 8.º curso», un libro aberto e unha pantalla co signo de pausa e o rótulo «Pausa: un ano»; en «Institutos», unha pantalla e un signo de interrogación. Unha chave abrangue os dous paneis co rótulo «Piden dous anos».</media:description></media:content>
+  </item>
   <item>
     <title>En PISA 2025, o alumnado que menos usa a IA para ler puntúa máis en lectura</title>
     <link>https://diarioiaeducativa.github.io/gl/2026-12-29/pisa-uso-ia-lectura.html</link>

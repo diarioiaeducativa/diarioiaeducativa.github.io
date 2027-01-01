@@ -6,8 +6,26 @@
   <atom:link href="https://diarioiaeducativa.github.io/eu/feed-vibecoding.xml" rel="self" type="application/rss+xml"/>
   <description>Adimen artifiziala, hiru irakasle-komunitatetatik azaldua</description>
   <language>eu</language>
-  <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
+  <copyright>© 2027 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Hezkuntzako AA Egunkaria · Vibe coding</title><link>https://diarioiaeducativa.github.io/eu/</link></image>
+  <item>
+    <title>Vibe Coding Educativoren biltegiaren atari nagusia gaikako campusa da orain</title>
+    <link>https://diarioiaeducativa.github.io/eu/2026-12-31/campus-repositorio-por-defecto.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/eu/2026-12-31/campus-repositorio-por-defecto.html</guid>
+    <pubDate>Fri, 01 Jan 2027 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>Taldearen aplikazio, joko eta materialen bilduma campus baten marrazkiarekin irekitzen da orain, eraikin guztiak bistan dituela, gai bakoitzeko bat. Betiko zerrenda eta 3D bertsioa erabilgarri daude oraindik.</description>
+    <media:content url="https://diarioiaeducativa.github.io/eu/ilustraciones/2026-12-31-campus-repositorio-por-defecto.svg" medium="image" type="image/svg+xml"><media:description>«Gaikako campusa» errotuluaren azpian, hiru eraikin, «Matematika», «Zientziak» eta «Hizkuntzak», haien artean bi irudi dituztela; horietako bat «Baliabideak egileka» testuarekin seinalatuta dago.</media:description></media:content>
+  </item>
+  <item>
+    <title>Sociograma aplikazioak ikasgelako harremanak marrazten ditu ikasleen erantzunekin</title>
+    <link>https://diarioiaeducativa.github.io/eu/2026-12-31/sociograma-relaciones-clase.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/eu/2026-12-31/sociograma-relaciones-clase.html</guid>
+    <pubDate>Fri, 01 Jan 2027 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>Felip Sarrocaren doako aplikazioak lan-taldeak eta ikasle bakoitza non eseri ere proposatzen ditu. Ez du konturik sortzeko eskatzen, eta izenak eta erantzunak irakaslearen nabigatzailean gordetzen ditu.</description>
+    <media:content url="https://diarioiaeducativa.github.io/eu/ilustraciones/2026-12-31-sociograma-relaciones-clase.svg" medium="image" type="image/svg+xml"><media:description>Geziz lotutako zirkuluen sare bat: gehienek erdiko bat seinalatzen dute, «Aukeraketa gehien», eta beste bat aparte geratzen da, «Aukeraketarik ez». Gezi bat hiru puntuko bi taldetara doa, «Talde-proposamenak».</media:description></media:content>
+  </item>
   <item>
     <title>AArekin txat berri batean berrikustean, probek antzematen ez zuten akats bat azaleratu zen</title>
     <link>https://diarioiaeducativa.github.io/eu/2026-12-30/revisar-cambios-ia-sin-contexto.html</link>
@@ -439,24 +457,6 @@
     <category>Vibe coding</category>
     <description>Egunkari honetan sinatzen duen Juan José de Haro-k bere agenteak herri bateko biztanle gisa irudikatzen dituen webgune bat argitaratu du, etxeekin, egiten dutenaren kronika batekin eta asteroko bilerekin.</description>
     <media:content url="https://diarioiaeducativa.github.io/eu/ilustraciones/2026-12-02-vilamussol-pueblo-agentes.svg" medium="image" type="image/svg+xml"><media:description>Marrazkia: lau etxe dituen kale bat eta, erdian, pertsona-talde bat; goian, «Auzokideak: AA agenteak», taldearen azpian «Asteleheneko bilera» eta, begi gorri baten ondoan, «Zuzenean».</media:description></media:content>
-  </item>
-  <item>
-    <title>Prompt batek motor batek erregaia mugimendu bihurtzen duen modua azaltzen duen 3D webgune bat eskatzen du</title>
-    <link>https://diarioiaeducativa.github.io/eu/2026-12-01/prompt-motor-3d.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/eu/2026-12-01/prompt-motor-3d.html</guid>
-    <pubDate>Wed, 02 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>Taldeko kide batek AA bati orria sortzeko eman zion eskaeraren testu osoa partekatu zuen; three.js erabiltzen du eta ezer instalatu gabe funtzionatzen du.</description>
-    <media:content url="https://diarioiaeducativa.github.io/eu/ilustraciones/2026-12-01-prompt-motor-3d.svg" medium="image" type="image/svg+xml"><media:description>Motor baten lau zilindro, pistoia altuera desberdinean dutenak, «Sarrera», «Konpresioa», «Eztanda» (hirugarrena, urdinez) eta «Ihesa» etiketekin, bielen bidez «Bihurkina» etiketa duen bihurkin batera lotuta.</media:description></media:content>
-  </item>
-  <item>
-    <title>Aplikazio batek 2x2 eta 3x3 ekuazio-sistemak ebazten ditu eta ariketak ausaz sortzen ditu</title>
-    <link>https://diarioiaeducativa.github.io/eu/2026-12-01/resolucion-de-sistemas-de-ecuaciones.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/eu/2026-12-01/resolucion-de-sistemas-de-ecuaciones.html</guid>
-    <pubDate>Wed, 02 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>«Resolución de Sistemas de Ecuaciones» aplikazioan koefizienteak eskuz idatz daitezke, edo sistema zehaztua, zehaztugabea edo bateraezina ausaz eskatu. Nabigatzailean irekitzen da, konturik gabe, gaztelaniaz, katalanez eta ingelesez.</description>
-    <media:content url="https://diarioiaeducativa.github.io/capturas/2026-12-01-resolucion-de-sistemas-de-ecuaciones.jpg" medium="image" type="image/png"><media:description>«Resolución de Sistemas de Ecuaciones» izenburua duen pantaila, tamainaren eta motaren menu zabalgarriak, ausaz sortzeko eta leheneratzeko botoiak, x eta y-rako kutxa hutsen bi errenkada eta Resolver botoia.</media:description></media:content>
   </item>
 </channel>
 </rss>

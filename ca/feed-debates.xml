@@ -6,8 +6,17 @@
   <atom:link href="https://diarioiaeducativa.github.io/ca/feed-debates.xml" rel="self" type="application/rss+xml"/>
   <description>La intel·ligència artificial, explicada des de tres comunitats docents</description>
   <language>ca</language>
-  <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
+  <copyright>© 2027 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Diari d&#x27;IA Educativa · Debats</title><link>https://diarioiaeducativa.github.io/ca/</link></image>
+  <item>
+    <title>Una coalició de Nova York demana dos anys sense IA generativa també als últims cursos</title>
+    <link>https://diarioiaeducativa.github.io/ca/2026-12-31/nueva-york-aprendizaje-analogico.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-31/nueva-york-aprendizaje-analogico.html</guid>
+    <pubDate>Fri, 01 Jan 2027 06:00:00 +0000</pubDate>
+    <category>Debats</category>
+    <description>La ciutat ja manté en pausa durant un any l&#x27;ús d&#x27;aquesta tecnologia per part de l&#x27;alumnat fins a 8è curs. Una coalició vol allargar la pausa, i moltes famílies i estudiants demanen cancel·lar els projectes de prova als instituts.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-12-31-nueva-york-aprendizaje-analogico.svg" medium="image" type="image/svg+xml"><media:description>Dos panells: a «Fins a 8è curs», un llibre obert i una pantalla amb el signe de pausa i el rètol «Pausa: un any»; a «Instituts», una pantalla i un signe d&#x27;interrogació. Una clau abraça els dos panells amb el rètol «Demanen dos anys».</media:description></media:content>
+  </item>
   <item>
     <title>A PISA 2025, l&#x27;alumnat que menys fa servir la IA per llegir obté millor puntuació en lectura</title>
     <link>https://diarioiaeducativa.github.io/ca/2026-12-29/pisa-uso-ia-lectura.html</link>

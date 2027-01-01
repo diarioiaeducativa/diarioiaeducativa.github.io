@@ -6,8 +6,50 @@
   <atom:link href="https://diarioiaeducativa.github.io/en/feed-vce.xml" rel="self" type="application/rss+xml"/>
   <description>Artificial intelligence, as told by three teaching communities</description>
   <language>en</language>
-  <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
+  <copyright>© 2027 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Educational AI Daily · Vibe Coding Educativo</title><link>https://diarioiaeducativa.github.io/en/</link></image>
+  <item>
+    <title>Vibe Coding Educativo’s repository now opens on a campus arranged by subject</title>
+    <link>https://diarioiaeducativa.github.io/en/2026-12-31/campus-repositorio-por-defecto.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-31/campus-repositorio-por-defecto.html</guid>
+    <pubDate>Fri, 01 Jan 2027 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>The group’s collection of apps, games and materials now opens with a drawing of a campus showing all its buildings, one per subject area. The familiar list and the 3D version are still available.</description>
+    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-12-31-campus-repositorio-por-defecto.svg" medium="image" type="image/svg+xml"><media:description>Under the label “Campus by subject”, three buildings, “Maths”, “Science” and “Languages”, with two figures between them and one of them marked “Resources by author”.</media:description></media:content>
+  </item>
+  <item>
+    <title>Sociograma maps the relationships in a class from pupils’ answers</title>
+    <link>https://diarioiaeducativa.github.io/en/2026-12-31/sociograma-relaciones-clase.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-31/sociograma-relaciones-clase.html</guid>
+    <pubDate>Fri, 01 Jan 2027 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>Felip Sarroca’s free app also suggests working teams and where each student should sit. It does not require an account and keeps names and answers in the teacher’s browser.</description>
+    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-12-31-sociograma-relaciones-clase.svg" medium="image" type="image/svg+xml"><media:description>A network of circles joined by arrows: most point to a central one, “Most choices”, and another stands apart, “No choices”. An arrow leads to two groups of three dots, “Proposed teams”.</media:description></media:content>
+  </item>
+  <item>
+    <title>Three free extensions (browser add-ons) by Felip Sarroca, previously available only for Chrome, can now be…</title>
+    <link>https://diarioiaeducativa.github.io/en/2026-12-31/breve-1.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-31/breve-1.html</guid>
+    <pubDate>Fri, 01 Jan 2027 06:00:00 +0000</pubDate>
+    <category>In brief</category>
+    <description>Three free extensions (browser add-ons) by Felip Sarroca, previously available only for Chrome, can now be installed in Firefox. They are Traces, for seeing how a document was written; Captura, for saving web pages as PDFs; and Pas a pas, for creating tutorials, adapted by Enrique Brito.</description>
+  </item>
+  <item>
+    <title>Luis Vilela Acuña has published a guide to help schools apply Galicia’s digital education law, covering…</title>
+    <link>https://diarioiaeducativa.github.io/en/2026-12-31/breve-2.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-31/breve-2.html</guid>
+    <pubDate>Fri, 01 Jan 2027 06:00:00 +0000</pubDate>
+    <category>In brief</category>
+    <description>Luis Vilela Acuña has published a guide to help schools apply Galicia’s digital education law, covering mobile phones, screens, AI and personal data. The author warns that it is for general information and is no substitute for legal advice.</description>
+  </item>
+  <item>
+    <title>“CSI Flors”, shared by Eboixader, is a detective game set on a map of Vila-real in which secondary school…</title>
+    <link>https://diarioiaeducativa.github.io/en/2026-12-31/breve-5.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-31/breve-5.html</guid>
+    <pubDate>Fri, 01 Jan 2027 06:00:00 +0000</pubDate>
+    <category>In brief</category>
+    <description>“CSI Flors”, shared by Eboixader, is a detective game set on a map of Vila-real in which secondary school students practise calculating speeds and converting units. The page does not mark the work: students write their answers in a report that the teacher checks.</description>
+  </item>
   <item>
     <title>Reviewing with AI in a new chat exposed a bug the tests had not detected</title>
     <link>https://diarioiaeducativa.github.io/en/2026-12-30/revisar-cambios-ia-sin-contexto.html</link>
@@ -404,50 +446,6 @@
     <category>Vibe coding</category>
     <description>Teachers who store AI-made web pages in Drive can see them running with one click. Google began rolling it out on 8 December and it takes up to 15 days to reach all accounts.</description>
     <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-12-11-drive-previsualiza-html.svg" medium="image" type="image/svg+xml"><media:description>A document with code labelled “HTML file”, a blue arrow labelled “One click” and a browser window labelled “Page up and running”.</media:description></media:content>
-  </item>
-  <item>
-    <title>Roblox begins rolling out Build, which creates games from text, in the United States</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-12-10/roblox-build-ia-juegos.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-10/roblox-build-ia-juegos.html</guid>
-    <pubDate>Fri, 11 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>The Roblox platform’s tool generates simple games from a phone without any programming knowledge. In the Vibe Coding Educativo group, people pointed out that it reaches primary-school pupils.</description>
-    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-12-10-roblox-build-ia-juegos.svg" medium="image" type="image/svg+xml"><media:description>A speech bubble, some AI sparkles and a game controller, joined by arrows. Labels: “Describe your idea”, “Build creates it” and “A game to share”.</media:description></media:content>
-  </item>
-  <item>
-    <title>The Vibe Coding Educativo app repository launches a 3D campus</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-12-09/campus-vce-3d.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-09/campus-vce-3d.html</guid>
-    <pubDate>Thu, 10 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>Each building at the campus is a topic and each room a section, with teachers’ apps hung like paintings. The classic version of the repository is still available.</description>
-    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-12-09-campus-vce-3d.svg" medium="image" type="image/svg+xml"><media:description>A diagram in three steps: a building labelled “Building: topic”, a room with two paintings labelled “Room: section”, and a hanging painting labelled “Painting: app”. Below, three faceless figures in a street, labelled “Nameless visitors”.</media:description></media:content>
-  </item>
-  <item>
-    <title>An app guides students through argumentative writing in six steps and doesn’t write for them</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-12-09/taller-texto-argumentativo.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-09/taller-texto-argumentativo.html</guid>
-    <pubDate>Thu, 10 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>The Taller del texto argumentativo takes Bachillerato students from a question to a text of 200 to 250 words. Its AI tutor asks questions but does not write.</description>
-    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-12-09-taller-texto-argumentativo.svg" medium="image" type="image/svg+xml"><media:description>A staircase of six steps rising to a text document labelled “200 to 250 words”. Above it, a speech bubble with a question mark labelled “The tutor asks”; under the staircase, “Six steps”. On the right, a pencil crossed out in red labelled “Doesn’t write”.</media:description></media:content>
-  </item>
-  <item>
-    <title>Aula TIC offers a game for learning to read in five languages and a guide to using AI</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-12-09/leo-paso-a-paso-aula-tic.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-09/leo-paso-a-paso-aula-tic.html</guid>
-    <pubDate>Thu, 10 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>Leo paso a paso goes from vowels to sentences in three kinds of lettering. Another page on the same site offers prompts that let students use AI to learn rather than to copy.</description>
-    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-12-09-leo-paso-a-paso-aula-tic.svg" medium="image" type="image/svg+xml"><media:description>On the left, four cards that get longer, from a single vowel to several lines of text, with an arrow and the label “From vowels to sentences”; below, the languages icon labelled “In five languages”. On the right, a pencil labelled “First, no AI”, an arrow and a speech bubble labelled “Then, with AI”.</media:description></media:content>
-  </item>
-  <item>
-    <title>TrazO, created by FiQuiPedia, is an optics simulator that traces rays through lenses and mirrors, and lets…</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-12-09/breve-2.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-09/breve-2.html</guid>
-    <pubDate>Thu, 10 Dec 2026 06:00:00 +0000</pubDate>
-    <category>In brief</category>
-    <description>TrazO, created by FiQuiPedia, is an optics simulator that traces rays through lenses and mirrors, and lets you export the diagram as SVG, a drawing format.</description>
   </item>
 </channel>
 </rss>

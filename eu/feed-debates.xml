@@ -6,8 +6,17 @@
   <atom:link href="https://diarioiaeducativa.github.io/eu/feed-debates.xml" rel="self" type="application/rss+xml"/>
   <description>Adimen artifiziala, hiru irakasle-komunitatetatik azaldua</description>
   <language>eu</language>
-  <copyright>© 2026 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
+  <copyright>© 2027 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Hezkuntzako AA Egunkaria · Eztabaidak</title><link>https://diarioiaeducativa.github.io/eu/</link></image>
+  <item>
+    <title>New Yorkeko koalizio batek bi urtez AA sortzailerik gabe nahi ditu goi-mailak ere</title>
+    <link>https://diarioiaeducativa.github.io/eu/2026-12-31/nueva-york-aprendizaje-analogico.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/eu/2026-12-31/nueva-york-aprendizaje-analogico.html</guid>
+    <pubDate>Fri, 01 Jan 2027 06:00:00 +0000</pubDate>
+    <category>Eztabaidak</category>
+    <description>Hiriak dagoeneko urtebetez etenda du ikasleek teknologia hori 8. mailara arte erabiltzea. Koalizio batek etena luzatu nahi du, eta familia eta ikasle askok institutuetako proba-proiektuak bertan behera uzteko eskatzen dute.</description>
+    <media:content url="https://diarioiaeducativa.github.io/eu/ilustraciones/2026-12-31-nueva-york-aprendizaje-analogico.svg" medium="image" type="image/svg+xml"><media:description>Bi panel: «8. mailara arte» panelean, liburu ireki bat eta pantaila bat eten-ikurrarekin eta «Etena: urtebete» errotuluarekin; «Institutuak» panelean, pantaila bat eta galdera-ikur bat. Giltza batek bi panelak biltzen ditu, «Bi urte eskatzen dituzte» errotuluarekin.</media:description></media:content>
+  </item>
   <item>
     <title>PISA 2025ean, irakurtzeko AA gutxien erabiltzen duten ikasleek lortzen dute irakurmen-puntuazio handiena</title>
     <link>https://diarioiaeducativa.github.io/eu/2026-12-29/pisa-uso-ia-lectura.html</link>
