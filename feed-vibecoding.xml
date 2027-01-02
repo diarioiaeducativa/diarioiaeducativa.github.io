@@ -9,6 +9,33 @@
   <copyright>© 2027 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Diario de IA Educativa · Vibe coding</title><link>https://diarioiaeducativa.github.io/</link></image>
   <item>
+    <title>Una aplicación con Firebase puede dejar de crear cuentas si la estrenan varias clases</title>
+    <link>https://diarioiaeducativa.github.io/2027-01-01/firebase-limite-cuentas-aula.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2027-01-01/firebase-limite-cuentas-aula.html</guid>
+    <pubDate>Sat, 02 Jan 2027 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>Firebase, un servicio de Google para crear aplicaciones, admite 100 cuentas nuevas por hora desde una misma conexión a internet, también las anónimas. En un centro educativo, muchos aparatos comparten esa conexión.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2027-01-01-firebase-limite-cuentas-aula.svg" medium="image" type="image/svg+xml"><media:description>«4 grupos de 30», cada uno con tres puntos, confluyen en un enrutador con el rótulo «Una conexión». Al otro lado, diez puntos entran en un recuadro, «100 cuentas por hora», y dos quedan fuera: «Sin cuenta».</media:description></media:content>
+  </item>
+  <item>
+    <title>Tres juegos nuevos permiten practicar el mol, el tiro parabólico y el plano inclinado</title>
+    <link>https://diarioiaeducativa.github.io/2027-01-01/juegos-mol-tiro-plano-inclinado.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2027-01-01/juegos-mol-tiro-plano-inclinado.html</guid>
+    <pubDate>Sat, 02 Jan 2027 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>Los ha creado Ernesto Boixader para Secundaria y Bachillerato. El alumnado entra con un código que le da su docente, sin escribir su nombre.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2027-01-01-juegos-mol-tiro-plano-inclinado.svg" medium="image" type="image/svg+xml"><media:description>Tres escenas: «Mol», unas partículas sobre una balanza de laboratorio; «Tiro parabólico», un jugador lanza un balón que describe un arco hacia la canasta; y «Plano inclinado», una caja que baja por una rampa.</media:description></media:content>
+  </item>
+  <item>
+    <title>IAGuar propone quién cubre cada guardia cuando falta un docente</title>
+    <link>https://diarioiaeducativa.github.io/2027-01-01/iaguar-implementacion-automatizada-de-gu.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2027-01-01/iaguar-implementacion-automatizada-de-gu.html</guid>
+    <pubDate>Sat, 02 Jan 2027 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>La aplicación de Dani García lleva el parte de ausencias y reparte las coberturas con un sistema de puntos. Cada centro monta su propia copia en Google Drive.</description>
+    <media:content url="https://diarioiaeducativa.github.io/capturas/2027-01-01-iaguar-implementacion-automatizada-de-gu.jpg" medium="image" type="image/png"><media:description>Página de IAGuar en la web El profe de la bata, con el dibujo de un jaguar bajo una torre, el nombre de la aplicación, dos párrafos que la describen y el comienzo de una pantalla de bienvenida.</media:description></media:content>
+  </item>
+  <item>
     <title>La portada del repositorio de Vibe Coding Educativo es ahora un campus por temas</title>
     <link>https://diarioiaeducativa.github.io/2026-12-31/campus-repositorio-por-defecto.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-31/campus-repositorio-por-defecto.html</guid>
@@ -430,33 +457,6 @@
     <category>Vibe coding</category>
     <description>La web, en catalán, está pensada para Primaria y las prepara a partir de unos pocos datos que elige cada docente.</description>
     <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-12-04-codiaula-robotica.svg" medium="image" type="image/svg+xml"><media:description>Una persona con la etiqueta «Docente elige» envía sus datos a unas chispas con la etiqueta «CodiAula», de las que salen tres resultados: un documento con la etiqueta «Actividad», una hoja de evaluación con la etiqueta «Rúbrica» y un grupo de personas con la etiqueta «Adaptación DUA».</media:description></media:content>
-  </item>
-  <item>
-    <title>Un gestor de proyectos y tareas guarda los datos en archivos del propio dispositivo</title>
-    <link>https://diarioiaeducativa.github.io/2026-12-03/gestor-de-proyectos.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-03/gestor-de-proyectos.html</guid>
-    <pubDate>Fri, 04 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>«Gestor de Proyectos», creado por Pablo G. Guízar con ayuda de Gemini, reúne proyectos, tareas y notas en una web que se abre en el navegador y está disponible en cinco lenguas.</description>
-    <media:content url="https://diarioiaeducativa.github.io/capturas/2026-12-03-gestor-de-proyectos.jpg" medium="image" type="image/png"><media:description>Pantalla de inicio del gestor: campo para añadir un proyecto, buscador con filtros y panel de próximas tareas a siete días.</media:description></media:content>
-  </item>
-  <item>
-    <title>Un análisis atribuye a las pausas el 23 % del gasto en Claude al programar con agentes</title>
-    <link>https://diarioiaeducativa.github.io/2026-12-02/cache-claude-coste-agentes.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-02/cache-claude-coste-agentes.html</guid>
-    <pubDate>Thu, 03 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>Requesty, una empresa que vende acceso a modelos de IA, midió 30 días de uso real: Claude guarda lo ya leído solo 5 minutos y, si la pausa es más larga, hay que volver a pagarlo.</description>
-    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-12-02-cache-claude-coste-agentes.svg" medium="image" type="image/svg+xml"><media:description>Dibujo de un documento rotulado «Contexto guardado», una flecha hacia un cronómetro rotulado «Pausa de 5 minutos» y otra hacia un documento tachado en rojo rotulado «Caché caducada»; debajo, en rojo, «Se paga de nuevo».</media:description></media:content>
-  </item>
-  <item>
-    <title>Vilamussol muestra en directo a agentes de IA como vecinos de un pueblo dibujado</title>
-    <link>https://diarioiaeducativa.github.io/2026-12-02/vilamussol-pueblo-agentes.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-02/vilamussol-pueblo-agentes.html</guid>
-    <pubDate>Thu, 03 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>Juan José de Haro, que firma este diario, ha publicado una web que representa a sus agentes como habitantes de un pueblo, con sus casas, una crónica de lo que hacen y reuniones semanales.</description>
-    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-12-02-vilamussol-pueblo-agentes.svg" medium="image" type="image/svg+xml"><media:description>Dibujo de un pueblo con cuatro casas en una calle y, en el centro, un grupo de personas; arriba, «Vecinos: agentes de IA», debajo del grupo «Reunión del lunes» y, junto a un ojo rojo, «En directo».</media:description></media:content>
   </item>
 </channel>
 </rss>

@@ -9,6 +9,15 @@
   <copyright>© 2027 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Educational AI Daily · Multimedia</title><link>https://diarioiaeducativa.github.io/en/</link></image>
   <item>
+    <title>The One Take series adds a New Year episode on a rollercoaster</title>
+    <link>https://diarioiaeducativa.github.io/en/2027-01-01/one-take-ano-nuevo.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2027-01-01/one-take-ano-nuevo.html</guid>
+    <pubDate>Sat, 02 Jan 2027 06:00:00 +0000</pubDate>
+    <category>Multimedia</category>
+    <description>Raül Torres sees in 2027 with the fourth instalment of his AI-made short films, accompanied by a video on how it was made.</description>
+    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2027-01-01-one-take-ano-nuevo.svg" medium="image" type="image/svg+xml"><media:description>A rollercoaster car with two people at the top of a “Rollercoaster” with a loop, and some “New Year” sparkles. Below, a camera and a continuous arrow: “A single take”, “45 seconds”.</media:description></media:content>
+  </item>
+  <item>
     <title>Raül Torres launches One Take, single-shot AI shorts, and shows how they are made</title>
     <link>https://diarioiaeducativa.github.io/en/2026-12-31/one-take-cortos-un-plano.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-31/one-take-cortos-un-plano.html</guid>
@@ -448,15 +457,6 @@
     <category>Multimedia</category>
     <description>ElevenLabs’ new speech-to-text models reduce word errors compared with Scribe v2. The figures are the company’s own.</description>
     <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-11-13-elevenlabs-scribe-v3.svg" medium="image" type="image/svg+xml"><media:description>On the left, a sound wave labelled “Voice” turns into a sheet with lines of text labelled “Text”; on the right, two columns labelled “Scribe v2” and “Scribe v3”, the second one shorter, with a red downward arrow and the label “−35%”.</media:description></media:content>
-  </item>
-  <item>
-    <title>Unreal Engine 5.9 Preview adds MCP so AI agents can create 3D environments</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-11-12/unreal-engine-5-9-ia.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-11-12/unreal-engine-5-9-ia.html</guid>
-    <pubDate>Fri, 13 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Multimedia</category>
-    <description>Epic Games has released a preview version of the engine with AI features, all of them experimental.</description>
-    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-11-12-unreal-engine-5-9-ia.svg" medium="image" type="image/svg+xml"><media:description>A terminal labelled “Agent” and a cube labelled “3D editor” joined by a double-headed arrow labelled “MCP”; beneath the cube, a red zigzag line and the label “Experimental”.</media:description></media:content>
   </item>
 </channel>
 </rss>

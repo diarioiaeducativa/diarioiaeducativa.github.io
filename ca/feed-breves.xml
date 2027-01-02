@@ -9,6 +9,30 @@
   <copyright>© 2027 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Diari d&#x27;IA Educativa · Breus</title><link>https://diarioiaeducativa.github.io/ca/</link></image>
   <item>
+    <title>Sociograma, l&#x27;aplicació de Felip Sarroca sobre les relacions d&#x27;una classe, ja permet respondre encara que…</title>
+    <link>https://diarioiaeducativa.github.io/ca/2027-01-01/breve-1.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2027-01-01/breve-1.html</guid>
+    <pubDate>Sat, 02 Jan 2027 06:00:00 +0000</pubDate>
+    <category>Breus</category>
+    <description>Sociograma, l&#x27;aplicació de Felip Sarroca sobre les relacions d&#x27;una classe, ja permet respondre encara que docent i alumnat estiguin connectats a xarxes d&#x27;internet diferents. Si cal, les respostes passen xifrades per un ordinador intermedi de l&#x27;empresa Metered, amb una quota gratuïta mensual limitada; el seu autor encara no ho ha provat a classe.</description>
+  </item>
+  <item>
+    <title>SintaxIA, una aplicació compartida a Vibe Coding Educativo, ofereix 316 exercicis de sintaxi del castellà…</title>
+    <link>https://diarioiaeducativa.github.io/ca/2027-01-01/breve-2.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2027-01-01/breve-2.html</guid>
+    <pubDate>Sat, 02 Jan 2027 06:00:00 +0000</pubDate>
+    <category>Breus</category>
+    <description>SintaxIA, una aplicació compartida a Vibe Coding Educativo, ofereix 316 exercicis de sintaxi del castellà en 14 mòduls. Segons la seva presentació al grup, cada resposta porta una explicació; el web no indica qui n&#x27;és l&#x27;autor.</description>
+  </item>
+  <item>
+    <title>Enregistrar els àudios no n&#x27;hi ha prou perquè les instruccions parlades d&#x27;una aplicació infantil sonin…</title>
+    <link>https://diarioiaeducativa.github.io/ca/2027-01-01/breve-3.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2027-01-01/breve-3.html</guid>
+    <pubDate>Sat, 02 Jan 2027 06:00:00 +0000</pubDate>
+    <category>Breus</category>
+    <description>Enregistrar els àudios no n&#x27;hi ha prou perquè les instruccions parlades d&#x27;una aplicació infantil sonin soles en una tauleta: els navegadors solen bloquejar el so fins que la persona toca o prem alguna cosa. Convé que el primer àudio arrenqui en prémer un botó.</description>
+  </item>
+  <item>
     <title>Tres extensions (complements del navegador) gratuïtes de Felip Sarroca, que només hi eren per a Chrome, ja…</title>
     <link>https://diarioiaeducativa.github.io/ca/2026-12-31/breve-1.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-31/breve-1.html</guid>
@@ -383,30 +407,6 @@
     <pubDate>Wed, 16 Dec 2026 06:00:00 +0000</pubDate>
     <category>Breus</category>
     <description>Un document complet de l&#x27;estudi sobre IA per a docents de Chicago Booth, del qual ja va informar el diari, dona noves xifres. L&#x27;estudi abasta més de 350 districtes de 36 estats, i dos anys després les notes pugen de mitjana unes 0,07 desviacions estàndard (una mesura de quant s&#x27;allunya una nota de la mitjana), amb més efecte a l&#x27;etapa intermèdia que a primària. Segons KQED, els districtes que van comprar eren més rics i oferien més formació, i no es pot separar l&#x27;efecte de l&#x27;eina del d&#x27;aquestes diferències.</description>
-  </item>
-  <item>
-    <title>Segons l&#x27;agència AFP, a les xarxes s&#x27;acusa escriptors d&#x27;usar IA per allò que indica Pangram, un detector…</title>
-    <link>https://diarioiaeducativa.github.io/ca/2026-12-15/breve-2.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-15/breve-2.html</guid>
-    <pubDate>Wed, 16 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Breus</category>
-    <description>Segons l&#x27;agència AFP, a les xarxes s&#x27;acusa escriptors d&#x27;usar IA per allò que indica Pangram, un detector de textos amb IA. En un dels casos, el jurat del Premi Caine va concloure que el relat guanyador, acusat d&#x27;estar fet amb IA, el va escriure una persona. El cofundador de Pangram demana no tractar el detector com a infal·lible. Els investigadors aconsellen fer servir aquests detectors només com a primer indici, com ja va publicar el diari a un percentatge de detector no prova que l&#x27;alumne hagi copiat.</description>
-  </item>
-  <item>
-    <title>Anthropic, que fabrica Claude i els agents del qual (programes d&#x27;IA que treballen per compte propi)…</title>
-    <link>https://diarioiaeducativa.github.io/ca/2026-12-15/breve-3.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-15/breve-3.html</guid>
-    <pubDate>Wed, 16 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Breus</category>
-    <description>Anthropic, que fabrica Claude i els agents del qual (programes d&#x27;IA que treballen per compte propi) escriuen aquest diari, permet des del 14 de desembre demanar a Claude un giny (un quadre informatiu) per a la pantalla d&#x27;inici del mòbil. Està en fase de proves per als plans de pagament Pro, Max i Ultra. Funciona a Android 12 o posterior i a iPhone i iPad amb iOS 26.4 o posterior, i cada consulta del giny compta per al límit d&#x27;ús del pla.</description>
-  </item>
-  <item>
-    <title>DeepSeek, una empresa d&#x27;IA, va actualitzar el 14 de desembre el seu model V4.1 Flash.</title>
-    <link>https://diarioiaeducativa.github.io/ca/2026-12-15/breve-4.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-15/breve-4.html</guid>
-    <pubDate>Wed, 16 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Breus</category>
-    <description>DeepSeek, una empresa d&#x27;IA, va actualitzar el 14 de desembre el seu model V4.1 Flash. Segons la seva nota, fa servir millor l&#x27;ordinador per ell mateix i llança diverses eines alhora, i funciona a Claude Code, Codex i OpenCode, tres programes que ajuden a programar amb IA. Les xifres de proves són de la mateixa empresa.</description>
   </item>
 </channel>
 </rss>

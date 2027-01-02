@@ -9,6 +9,15 @@
   <copyright>© 2027 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Educational AI Daily · A year ago</title><link>https://diarioiaeducativa.github.io/en/</link></image>
   <item>
+    <title>We read that AI could be addicted to gambling; its authors have qualified the claim at NeurIPS</title>
+    <link>https://diarioiaeducativa.github.io/en/2027-01-01/modelos-ia-adiccion-juego-estudio-neurips.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2027-01-01/modelos-ia-adiccion-juego-estudio-neurips.html</guid>
+    <pubDate>Sat, 02 Jan 2027 06:00:00 +0000</pubDate>
+    <category>A year ago</category>
+    <description>On 2 January 2026, a news story was shared about AI models showing behaviour typical of compulsive gambling. The final version, presented in December at NeurIPS, makes clear that “addiction” only describes how they bet.</description>
+    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2027-01-01-modelos-ia-adiccion-juego-estudio-neurips.svg" medium="image" type="image/svg+xml"><media:description>Diptych with an identical slot machine in each half. On the left, the label “Jan 2026” and below it “Addiction”; on the right, the label “Today” and below it, in blue, “How it bets”.</media:description></media:content>
+  </item>
+  <item>
     <title>AI subtitles went through the cloud; Transcribe creates them inside the browser</title>
     <link>https://diarioiaeducativa.github.io/en/2026-12-31/gemini-scribe-subtitulos-transcribe-local.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-31/gemini-scribe-subtitulos-transcribe-local.html</guid>
@@ -448,15 +457,6 @@
     <category>A year ago</category>
     <description>In November 2025 it was being said that Disney would allow content to be created with its characters, and the end of generative AI’s “free-for-all” was being predicted. The deal came in December, with Sora; in March, OpenAI shut Sora down and the deal fell apart.</description>
     <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-11-13-disney-personajes-sora-cierre.svg" medium="image" type="image/svg+xml"><media:description>Diptych in two halves. On the left, “Nov. 2025”: a film clapperboard and a coin with a dollar sign, under the label “Licence”. On the right, “Today”: the same clapperboard and the same coin crossed out with blue lines, under the label “Closed”.</media:description></media:content>
-  </item>
-  <item>
-    <title>The European AI literacy framework expected in December arrived in June, with the PISA 2029 assessment in the background</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-11-12/marco-alfabetizacion-ia-ocde-comision.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-11-12/marco-alfabetizacion-ia-ocde-comision.html</guid>
-    <pubDate>Fri, 13 Nov 2026 06:00:00 +0000</pubDate>
-    <category>A year ago</category>
-    <description>In November 2025, anyone looking for ways to teach critical thinking with artificial intelligence was pointed to a framework still in draft, with the final version announced for December. It arrived six months later.</description>
-    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-11-12-marco-alfabetizacion-ia-ocde-comision.svg" medium="image" type="image/svg+xml"><media:description>Diptych split by a vertical line. On the left, labelled “Nov. 2025”: a text document, “Draft”, and below it an empty dotted box. On the right, labelled “Today”: the same document, now with a check mark, “Version 1.0”, and below it a filled box that reads “PISA 2029”.</media:description></media:content>
   </item>
 </channel>
 </rss>

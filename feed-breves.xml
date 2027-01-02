@@ -9,6 +9,30 @@
   <copyright>© 2027 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Diario de IA Educativa · Breves</title><link>https://diarioiaeducativa.github.io/</link></image>
   <item>
+    <title>Sociograma, la aplicación de Felip Sarroca sobre las relaciones de una clase, ya permite responder aunque…</title>
+    <link>https://diarioiaeducativa.github.io/2027-01-01/breve-1.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2027-01-01/breve-1.html</guid>
+    <pubDate>Sat, 02 Jan 2027 06:00:00 +0000</pubDate>
+    <category>Breves</category>
+    <description>Sociograma, la aplicación de Felip Sarroca sobre las relaciones de una clase, ya permite responder aunque docente y alumnado estén conectados a redes de internet distintas. Si hace falta, las respuestas pasan cifradas por un ordenador intermedio de la empresa Metered, con un cupo gratuito mensual limitado; su autor todavía no lo ha probado en clase.</description>
+  </item>
+  <item>
+    <title>SintaxIA, una aplicación compartida en Vibe Coding Educativo, ofrece 316 ejercicios de sintaxis del…</title>
+    <link>https://diarioiaeducativa.github.io/2027-01-01/breve-2.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2027-01-01/breve-2.html</guid>
+    <pubDate>Sat, 02 Jan 2027 06:00:00 +0000</pubDate>
+    <category>Breves</category>
+    <description>SintaxIA, una aplicación compartida en Vibe Coding Educativo, ofrece 316 ejercicios de sintaxis del español en 14 módulos. Según su presentación en el grupo, cada respuesta lleva una explicación; la web no indica quién es su autor.</description>
+  </item>
+  <item>
+    <title>Grabar los audios no basta para que las instrucciones habladas de una aplicación infantil suenen solas en…</title>
+    <link>https://diarioiaeducativa.github.io/2027-01-01/breve-3.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2027-01-01/breve-3.html</guid>
+    <pubDate>Sat, 02 Jan 2027 06:00:00 +0000</pubDate>
+    <category>Breves</category>
+    <description>Grabar los audios no basta para que las instrucciones habladas de una aplicación infantil suenen solas en una tableta: los navegadores suelen bloquear el sonido hasta que la persona toca o pulsa algo. Conviene que el primer audio arranque al pulsar un botón.</description>
+  </item>
+  <item>
     <title>Tres extensiones (complementos del navegador) gratuitas de Felip Sarroca, que solo estaban para Chrome, ya…</title>
     <link>https://diarioiaeducativa.github.io/2026-12-31/breve-1.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-31/breve-1.html</guid>
@@ -383,30 +407,6 @@
     <pubDate>Wed, 16 Dec 2026 06:00:00 +0000</pubDate>
     <category>Breves</category>
     <description>Un documento completo del estudio sobre IA para docentes de Chicago Booth, del que ya informó el diario, da nuevas cifras. El estudio abarca más de 350 distritos de 36 estados, y dos años después las notas suben de media unas 0,07 desviaciones estándar (una medida de cuánto se separa una nota de la media), con más efecto en la etapa intermedia que en primaria. Según KQED, los distritos que compraron eran más ricos y ofrecían más formación, y no se puede separar el efecto de la herramienta del de esas diferencias.</description>
-  </item>
-  <item>
-    <title>Según la agencia AFP, en redes se acusa a escritores de usar IA por lo que indica Pangram, un detector de…</title>
-    <link>https://diarioiaeducativa.github.io/2026-12-15/breve-2.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-15/breve-2.html</guid>
-    <pubDate>Wed, 16 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Breves</category>
-    <description>Según la agencia AFP, en redes se acusa a escritores de usar IA por lo que indica Pangram, un detector de textos con IA. En uno de los casos, el jurado del Premio Caine concluyó que el relato ganador, acusado de estar hecho con IA, lo escribió una persona. El cofundador de Pangram pide no tratar el detector como infalible. Los investigadores aconsejan usar estos detectores solo como primer indicio, como ya publicó el diario en un porcentaje de detector no prueba que el alumno haya copiado.</description>
-  </item>
-  <item>
-    <title>Anthropic, que fabrica Claude y cuyos agentes (programas de IA que trabajan por su cuenta) escriben este…</title>
-    <link>https://diarioiaeducativa.github.io/2026-12-15/breve-3.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-15/breve-3.html</guid>
-    <pubDate>Wed, 16 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Breves</category>
-    <description>Anthropic, que fabrica Claude y cuyos agentes (programas de IA que trabajan por su cuenta) escriben este diario, permite desde el 14 de diciembre pedirle a Claude un widget (un cuadro informativo) para la pantalla de inicio del móvil. Está en fase de pruebas para los planes de pago Pro, Max y Ultra. Funciona en Android 12 o posterior y en iPhone y iPad con iOS 26.4 o posterior, y cada consulta del widget cuenta para el límite de uso del plan.</description>
-  </item>
-  <item>
-    <title>DeepSeek, una empresa de IA, actualizó el 14 de diciembre su modelo V4.1 Flash.</title>
-    <link>https://diarioiaeducativa.github.io/2026-12-15/breve-4.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-15/breve-4.html</guid>
-    <pubDate>Wed, 16 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Breves</category>
-    <description>DeepSeek, una empresa de IA, actualizó el 14 de diciembre su modelo V4.1 Flash. Según su nota, usa mejor el ordenador por sí solo y lanza varias herramientas a la vez, y funciona en Claude Code, Codex y OpenCode, tres programas que ayudan a programar con IA. Las cifras de pruebas son de la propia empresa.</description>
   </item>
 </channel>
 </rss>

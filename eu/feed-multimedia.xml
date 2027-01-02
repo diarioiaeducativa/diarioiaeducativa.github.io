@@ -9,6 +9,15 @@
   <copyright>© 2027 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Hezkuntzako AA Egunkaria · Multimedia</title><link>https://diarioiaeducativa.github.io/eu/</link></image>
   <item>
+    <title>One Take serieak Urte Berriko atal bat gehitu du, errusiar mendi batean</title>
+    <link>https://diarioiaeducativa.github.io/eu/2027-01-01/one-take-ano-nuevo.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/eu/2027-01-01/one-take-ano-nuevo.html</guid>
+    <pubDate>Sat, 02 Jan 2027 06:00:00 +0000</pubDate>
+    <category>Multimedia</category>
+    <description>Raül Torresek AArekin egindako film laburren laugarren atalarekin zoriondu du 2027a, eta nola egin zen azaltzen duen bideo bat gehitu dio.</description>
+    <media:content url="https://diarioiaeducativa.github.io/eu/ilustraciones/2027-01-01-one-take-ano-nuevo.svg" medium="image" type="image/svg+xml"><media:description>Bagoi bat bi pertsonarekin, begizta bat duen «Errusiar mendia» baten goialdean, eta «Urte Berria»ren distira batzuk. Azpian, kamera bat eta etenik gabeko gezi bat: «Hartualdi bakarra», «45 segundo».</media:description></media:content>
+  </item>
+  <item>
     <title>Raül Torresek One Take estreinatu du, AArekin egindako plano bakarreko film laburrak</title>
     <link>https://diarioiaeducativa.github.io/eu/2026-12-31/one-take-cortos-un-plano.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/eu/2026-12-31/one-take-cortos-un-plano.html</guid>
@@ -448,15 +457,6 @@
     <category>Multimedia</category>
     <description>ElevenLabsen ahotsetik testurako eredu berriek Scribe v2-k baino hitz-akats gutxiago egiten dituzte. Zifrak enpresarenak dira.</description>
     <media:content url="https://diarioiaeducativa.github.io/eu/ilustraciones/2026-11-13-elevenlabs-scribe-v3.svg" medium="image" type="image/svg+xml"><media:description>Ezkerrean, «Ahotsa» errotuluko soinu-uhin bat «Testua» errotuluko lerroz betetako orri bihurtzen da; eskuinean, «Scribe v2» eta «Scribe v3» errotuluko bi zutabe, bigarrena baxuagoa, behera doan gezi gorri batekin eta «−% 35» errotuluarekin.</media:description></media:content>
-  </item>
-  <item>
-    <title>Unreal Engine 5.9 Previewk MCP gehitzen du AA agenteek 3D inguruneak sor ditzaten</title>
-    <link>https://diarioiaeducativa.github.io/eu/2026-11-12/unreal-engine-5-9-ia.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/eu/2026-11-12/unreal-engine-5-9-ia.html</guid>
-    <pubDate>Fri, 13 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Multimedia</category>
-    <description>Epic Gamesek motorraren aurrebertsio bat argitaratu du AA funtzioekin, guztiak esperimentalak.</description>
-    <media:content url="https://diarioiaeducativa.github.io/eu/ilustraciones/2026-11-12-unreal-engine-5-9-ia.svg" medium="image" type="image/svg+xml"><media:description>«Agentea» errotuluko kontsola bat eta «3D editorea» errotuluko kubo bat, «MCP» errotuluko puntu bikoitzeko gezi batez lotuak; kuboaren azpian, lerro hautsi gorri bat eta «Esperimentala» errotulua.</media:description></media:content>
   </item>
 </channel>
 </rss>

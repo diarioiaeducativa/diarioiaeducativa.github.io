@@ -9,6 +9,49 @@
   <copyright>© 2027 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Educational AI Daily · Vibe Coding Educativo</title><link>https://diarioiaeducativa.github.io/en/</link></image>
   <item>
+    <title>A Firebase app can stop creating accounts if several classes start using it at once</title>
+    <link>https://diarioiaeducativa.github.io/en/2027-01-01/firebase-limite-cuentas-aula.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2027-01-01/firebase-limite-cuentas-aula.html</guid>
+    <pubDate>Sat, 02 Jan 2027 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>Firebase, a Google service for building apps, allows 100 new accounts an hour from the same internet connection, anonymous ones included. In a school, many devices share that connection.</description>
+    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2027-01-01-firebase-limite-cuentas-aula.svg" medium="image" type="image/svg+xml"><media:description>“4 groups of 30”, each with three dots, converge on a router labelled “One connection”. On the other side, ten dots go into a box, “100 accounts per hour”, and two are left outside: “No account”.</media:description></media:content>
+  </item>
+  <item>
+    <title>Three new games offer practice with the mole, projectile motion and inclined planes</title>
+    <link>https://diarioiaeducativa.github.io/en/2027-01-01/juegos-mol-tiro-plano-inclinado.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2027-01-01/juegos-mol-tiro-plano-inclinado.html</guid>
+    <pubDate>Sat, 02 Jan 2027 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>Ernesto Boixader created them for ESO (compulsory secondary education, ages 12 to 16) and Bachillerato (the final two years of secondary school, ages 16 to 18). Students get in with a code from their teacher, without typing their name.</description>
+    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2027-01-01-juegos-mol-tiro-plano-inclinado.svg" medium="image" type="image/svg+xml"><media:description>Three scenes: “Mole”, some particles on a laboratory balance; “Projectile motion”, a player throws a ball that traces an arc towards the basket; and “Inclined plane”, a box sliding down a ramp.</media:description></media:content>
+  </item>
+  <item>
+    <title>IAGuar suggests who should cover each class when a teacher is absent</title>
+    <link>https://diarioiaeducativa.github.io/en/2027-01-01/iaguar-implementacion-automatizada-de-gu.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2027-01-01/iaguar-implementacion-automatizada-de-gu.html</guid>
+    <pubDate>Sat, 02 Jan 2027 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>Dani García&#x27;s app keeps the absence log and shares out cover duties using a points system. Each school sets up its own copy in Google Drive.</description>
+    <media:content url="https://diarioiaeducativa.github.io/capturas/2027-01-01-iaguar-implementacion-automatizada-de-gu.jpg" medium="image" type="image/png"><media:description>IAGuar page on the El profe de la bata website, with a drawing of a jaguar under a tower, the name of the app, two paragraphs describing it and the top of a welcome screen.</media:description></media:content>
+  </item>
+  <item>
+    <title>Sociograma, Felip Sarroca’s app about the relationships in a class, now lets students answer even if…</title>
+    <link>https://diarioiaeducativa.github.io/en/2027-01-01/breve-1.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2027-01-01/breve-1.html</guid>
+    <pubDate>Sat, 02 Jan 2027 06:00:00 +0000</pubDate>
+    <category>In brief</category>
+    <description>Sociograma, Felip Sarroca’s app about the relationships in a class, now lets students answer even if teacher and students are connected to different internet networks. If necessary, the answers travel encrypted through a relay server run by the company Metered, with a limited free monthly allowance; its author has not yet tried it in class.</description>
+  </item>
+  <item>
+    <title>SintaxIA, an app shared in Vibe Coding Educativo, offers 316 Spanish syntax exercises in 14 modules.</title>
+    <link>https://diarioiaeducativa.github.io/en/2027-01-01/breve-2.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2027-01-01/breve-2.html</guid>
+    <pubDate>Sat, 02 Jan 2027 06:00:00 +0000</pubDate>
+    <category>In brief</category>
+    <description>SintaxIA, an app shared in Vibe Coding Educativo, offers 316 Spanish syntax exercises in 14 modules. According to its presentation in the group, every answer comes with an explanation; the website does not say who the author is.</description>
+  </item>
+  <item>
     <title>Vibe Coding Educativo’s repository now opens on a campus arranged by subject</title>
     <link>https://diarioiaeducativa.github.io/en/2026-12-31/campus-repositorio-por-defecto.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-31/campus-repositorio-por-defecto.html</guid>
@@ -402,50 +445,6 @@
     <category>Vibe coding</category>
     <description>Its author, who shared it in the Vibe Coding Educativo group, argues that simulations and exercise pages fall short on their own and should be combined with spoken explanations and animations.</description>
     <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-12-14-eduvers-leccion-densidad-video.svg" medium="image" type="image/svg+xml"><media:description>A screen with a play button, a blue flask and a clipboard with a list, joined by plus signs. Labels: “Density lesson”, “Video”, “Simulation” and “Exercises”.</media:description></media:content>
-  </item>
-  <item>
-    <title>A generator produces PDF library cards with a QR code for each person</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-12-13/generador-de-carnets-de-biblioteca-con-q.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-13/generador-de-carnets-de-biblioteca-con-q.html</guid>
-    <pubDate>Mon, 14 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>Àngel AC offers a web page that places a numbered QR code on card templates and returns A4 sheets ready to print and fold.</description>
-    <media:content url="https://diarioiaeducativa.github.io/capturas/2026-12-13-generador-de-carnets-de-biblioteca-con-q.jpg" medium="image" type="image/png"><media:description>The generator&#x27;s page with the CA, ES and EN language bar and, below it, the front and back templates of a sample card.</media:description></media:content>
-  </item>
-  <item>
-    <title>Gemini’s voices supported 24 languages; a year on, they have passed a hundred</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-12-13/voces-gemini-tts-24-idiomas-100.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-13/voces-gemini-tts-24-idiomas-100.html</guid>
-    <pubDate>Mon, 14 Dec 2026 06:00:00 +0000</pubDate>
-    <category>A year ago</category>
-    <description>In December 2025 Google had new voice models in preview, and the groups were sharing an app for reading texts aloud. A year on, their successors support more than a hundred languages and create voices from a description.</description>
-    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-12-13-voces-gemini-tts-24-idiomas-100.svg" medium="image" type="image/svg+xml"><media:description>Diptych split by a vertical line. On the left, “Dec. 2025”: a text document with an arrow pointing to a sound wave and the label “24 languages”. On the right, “Today”, in blue: a text bubble with an arrow pointing to a sound wave, and the labels “Voice from a description” and “Over 100 languages”.</media:description></media:content>
-  </item>
-  <item>
-    <title>Asked how to keep a tablet app and its web version in sync without spending many tokens (the units used to…</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-12-13/breve-2.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-13/breve-2.html</guid>
-    <pubDate>Mon, 14 Dec 2026 06:00:00 +0000</pubDate>
-    <category>In brief</category>
-    <description>Asked how to keep a tablet app and its web version in sync without spending many tokens (the units used to measure how much an AI model is used), the author of EDUmind MiClase replied in Vibe Coding Educativo that, without a server of your own, the data has to be passed from one device to another. His app does it with a QR code between devices on the same wifi network.</description>
-  </item>
-  <item>
-    <title>Joaquín Mesa publishes two scripts that move Google Forms quizzes into Moodle</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-12-12/mesa-forms-moodle.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-12/mesa-forms-moodle.html</guid>
-    <pubDate>Sun, 13 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>They save teachers from rewriting by hand in Moodle the questions already written in a Google form. One exports a single quiz and the other several at once.</description>
-    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-12-12-mesa-forms-moodle.svg" medium="image" type="image/svg+xml"><media:description>A form labelled “Google Forms” passes, with an arrow labelled “Script”, to a document labelled “GIFT file” and, with another arrow labelled “Import”, to a database labelled “Moodle”.</media:description></media:content>
-  </item>
-  <item>
-    <title>Google Drive now shows HTML files as web pages, without opening the code</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-12-11/drive-previsualiza-html.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-11/drive-previsualiza-html.html</guid>
-    <pubDate>Sat, 12 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>Teachers who store AI-made web pages in Drive can see them running with one click. Google began rolling it out on 8 December and it takes up to 15 days to reach all accounts.</description>
-    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-12-11-drive-previsualiza-html.svg" medium="image" type="image/svg+xml"><media:description>A document with code labelled “HTML file”, a blue arrow labelled “One click” and a browser window labelled “Page up and running”.</media:description></media:content>
   </item>
 </channel>
 </rss>

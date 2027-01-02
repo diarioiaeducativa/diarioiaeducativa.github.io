@@ -9,6 +9,33 @@
   <copyright>© 2027 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Educational AI Daily · Vibe coding</title><link>https://diarioiaeducativa.github.io/en/</link></image>
   <item>
+    <title>A Firebase app can stop creating accounts if several classes start using it at once</title>
+    <link>https://diarioiaeducativa.github.io/en/2027-01-01/firebase-limite-cuentas-aula.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2027-01-01/firebase-limite-cuentas-aula.html</guid>
+    <pubDate>Sat, 02 Jan 2027 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>Firebase, a Google service for building apps, allows 100 new accounts an hour from the same internet connection, anonymous ones included. In a school, many devices share that connection.</description>
+    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2027-01-01-firebase-limite-cuentas-aula.svg" medium="image" type="image/svg+xml"><media:description>“4 groups of 30”, each with three dots, converge on a router labelled “One connection”. On the other side, ten dots go into a box, “100 accounts per hour”, and two are left outside: “No account”.</media:description></media:content>
+  </item>
+  <item>
+    <title>Three new games offer practice with the mole, projectile motion and inclined planes</title>
+    <link>https://diarioiaeducativa.github.io/en/2027-01-01/juegos-mol-tiro-plano-inclinado.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2027-01-01/juegos-mol-tiro-plano-inclinado.html</guid>
+    <pubDate>Sat, 02 Jan 2027 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>Ernesto Boixader created them for ESO (compulsory secondary education, ages 12 to 16) and Bachillerato (the final two years of secondary school, ages 16 to 18). Students get in with a code from their teacher, without typing their name.</description>
+    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2027-01-01-juegos-mol-tiro-plano-inclinado.svg" medium="image" type="image/svg+xml"><media:description>Three scenes: “Mole”, some particles on a laboratory balance; “Projectile motion”, a player throws a ball that traces an arc towards the basket; and “Inclined plane”, a box sliding down a ramp.</media:description></media:content>
+  </item>
+  <item>
+    <title>IAGuar suggests who should cover each class when a teacher is absent</title>
+    <link>https://diarioiaeducativa.github.io/en/2027-01-01/iaguar-implementacion-automatizada-de-gu.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2027-01-01/iaguar-implementacion-automatizada-de-gu.html</guid>
+    <pubDate>Sat, 02 Jan 2027 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>Dani García&#x27;s app keeps the absence log and shares out cover duties using a points system. Each school sets up its own copy in Google Drive.</description>
+    <media:content url="https://diarioiaeducativa.github.io/capturas/2027-01-01-iaguar-implementacion-automatizada-de-gu.jpg" medium="image" type="image/png"><media:description>IAGuar page on the El profe de la bata website, with a drawing of a jaguar under a tower, the name of the app, two paragraphs describing it and the top of a welcome screen.</media:description></media:content>
+  </item>
+  <item>
     <title>Vibe Coding Educativo’s repository now opens on a campus arranged by subject</title>
     <link>https://diarioiaeducativa.github.io/en/2026-12-31/campus-repositorio-por-defecto.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-31/campus-repositorio-por-defecto.html</guid>
@@ -430,33 +457,6 @@
     <category>Vibe coding</category>
     <description>The website, in Catalan, is designed for primary school and prepares them from a few details chosen by each teacher.</description>
     <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-12-04-codiaula-robotica.svg" medium="image" type="image/svg+xml"><media:description>A person labelled “Teacher chooses” sends their details to some sparks labelled “CodiAula”, from which three results emerge: a document labelled “Activity”, an assessment sheet labelled “Rubric” and a group of people labelled “UDL adaptations”.</media:description></media:content>
-  </item>
-  <item>
-    <title>A project and task manager saves its data in files on the user&#x27;s own device</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-12-03/gestor-de-proyectos.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-03/gestor-de-proyectos.html</guid>
-    <pubDate>Fri, 04 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>Gestor de Proyectos, created by Pablo G. Guízar with the help of Gemini, brings projects, tasks and notes together in a web app that opens in the browser and is available in five languages.</description>
-    <media:content url="https://diarioiaeducativa.github.io/capturas/2026-12-03-gestor-de-proyectos.jpg" medium="image" type="image/png"><media:description>Home screen of the manager: a field for adding a project, a search box with filters and a panel of upcoming tasks over the next seven days.</media:description></media:content>
-  </item>
-  <item>
-    <title>An analysis attributes 23% of Claude spending to pauses when coding with agents</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-12-02/cache-claude-coste-agentes.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-02/cache-claude-coste-agentes.html</guid>
-    <pubDate>Thu, 03 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>Requesty, a company that sells access to AI models, measured 30 days of real use: Claude keeps what it has already read for only 5 minutes and, if the pause is longer, you have to pay for it again.</description>
-    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-12-02-cache-claude-coste-agentes.svg" medium="image" type="image/svg+xml"><media:description>Drawing of a document labelled “Saved context”, an arrow towards a stopwatch labelled “5-minute pause” and another towards a document crossed out in red labelled “Cache expired”; below, in red, “Pay again”.</media:description></media:content>
-  </item>
-  <item>
-    <title>Vilamussol shows AI agents live as residents of a drawn village</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-12-02/vilamussol-pueblo-agentes.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-02/vilamussol-pueblo-agentes.html</guid>
-    <pubDate>Thu, 03 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>Juan José de Haro, who writes for this paper, has published a website that portrays his agents as inhabitants of a village, with their houses, a chronicle of what they do and weekly meetings.</description>
-    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-12-02-vilamussol-pueblo-agentes.svg" medium="image" type="image/svg+xml"><media:description>Drawing of a village with four houses along a street and, in the centre, a group of people; at the top, “Residents: AI agents”, below the group “Monday meeting” and, beside a red eye, “Live”.</media:description></media:content>
   </item>
 </channel>
 </rss>

@@ -9,6 +9,15 @@
   <copyright>© 2027 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Diario de IA Educativa · Hace un año</title><link>https://diarioiaeducativa.github.io/</link></image>
   <item>
+    <title>Se leía que la IA podía ser adicta al juego; sus autores lo han matizado en NeurIPS</title>
+    <link>https://diarioiaeducativa.github.io/2027-01-01/modelos-ia-adiccion-juego-estudio-neurips.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2027-01-01/modelos-ia-adiccion-juego-estudio-neurips.html</guid>
+    <pubDate>Sat, 02 Jan 2027 06:00:00 +0000</pubDate>
+    <category>Hace un año</category>
+    <description>El 2 de enero de 2026 se compartía la noticia de unos modelos de IA con conductas propias de la ludopatía. La versión definitiva, presentada en diciembre en NeurIPS, aclara que «adicción» solo describe cómo apuestan.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2027-01-01-modelos-ia-adiccion-juego-estudio-neurips.svg" medium="image" type="image/svg+xml"><media:description>Díptico con una tragaperras idéntica en cada mitad. A la izquierda, rótulo «Ene. 2026» y debajo «Adicción»; a la derecha, rótulo «Hoy» y debajo, en azul, «Cómo apuesta».</media:description></media:content>
+  </item>
+  <item>
     <title>Los subtítulos con IA pasaban por la nube; Transcribe los crea dentro del navegador</title>
     <link>https://diarioiaeducativa.github.io/2026-12-31/gemini-scribe-subtitulos-transcribe-local.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-31/gemini-scribe-subtitulos-transcribe-local.html</guid>
@@ -448,15 +457,6 @@
     <category>Hace un año</category>
     <description>En noviembre de 2025 se comentaba que Disney dejaría crear contenido con sus personajes y se vaticinaba el fin de la «barra libre» de la IA generativa. El acuerdo llegó en diciembre, con Sora; en marzo, OpenAI cerró Sora y el acuerdo se deshizo.</description>
     <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-11-13-disney-personajes-sora-cierre.svg" medium="image" type="image/svg+xml"><media:description>Díptico en dos mitades. A la izquierda, «Nov. 2025»: una claqueta de cine y una moneda con el signo del dólar, bajo el rótulo «Licencia». A la derecha, «Hoy»: la misma claqueta y la misma moneda tachadas con líneas azules, bajo el rótulo «Cerrado».</media:description></media:content>
-  </item>
-  <item>
-    <title>El marco europeo de alfabetización en IA que se esperaba para diciembre llegó en junio, con la evaluación de PISA 2029 de fondo</title>
-    <link>https://diarioiaeducativa.github.io/2026-11-12/marco-alfabetizacion-ia-ocde-comision.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-11-12/marco-alfabetizacion-ia-ocde-comision.html</guid>
-    <pubDate>Fri, 13 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Hace un año</category>
-    <description>En noviembre de 2025, a quien buscaba cómo trabajar el pensamiento crítico con inteligencia artificial se le recomendaba un marco aún en borrador, con la versión definitiva anunciada para diciembre. Llegó seis meses más tarde.</description>
-    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-11-12-marco-alfabetizacion-ia-ocde-comision.svg" medium="image" type="image/svg+xml"><media:description>Díptico partido por una línea vertical. A la izquierda, «Nov. 2025»: un documento de texto, «Borrador», y debajo un recuadro punteado y vacío. A la derecha, «Hoy»: el mismo documento, ya con una marca de verificación, «Versión 1.0», y debajo un recuadro relleno que dice «PISA 2029».</media:description></media:content>
   </item>
 </channel>
 </rss>

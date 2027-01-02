@@ -1,0 +1,27 @@
+<svg class="ilu-d" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 340"><style>svg.ilu-d{background:var(--sec-tinte,#e2f1e8)}.ilu-d .t{stroke: var(--ilu-tinta,#16181d); fill: none; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round;}.ilu-d .a{stroke: var(--ilu-azul,#1d7547); fill: none; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round;}.ilu-d .r{stroke: var(--ilu-rojo,#c8202c); fill: none; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round;}.ilu-d .fa{fill: var(--ilu-relleno,#bfe0cc); stroke: none;}.ilu-d .ft{fill: var(--ilu-tinta,#16181d); stroke: none;}.ilu-d .fz{fill: var(--ilu-azul,#1d7547); stroke: none;}.ilu-d .sr{fill: #e0403a; stroke: none;}.ilu-d .sa{fill: #f2a516; stroke: none;}.ilu-d .sv{fill: #2fa84f; stroke: none;}.ilu-d .lbl{fill: var(--ilu-tinta,#16181d); font-family: 'Newsreader', Georgia, serif; font-style: italic; font-size: 18px;}.ilu-d .num{fill: var(--ilu-tinta,#16181d); font-family: 'Newsreader', Georgia, serif; font-size: 34px; font-weight: 600;}.ilu-d .num-tres{font-size: 38px; font-weight: 700;}.ilu-d .nom-chatgpt{fill: var(--c-herramientas,#1c3faa);}.ilu-d .nom-vce{fill: var(--c-comunidad,#1d7547);}.ilu-d .nom-edumedia{fill: var(--c-multimedia,#a8206f);}.ilu-d .total{fill: var(--ilu-tinta,#16181d); font-family: 'Newsreader', Georgia, serif; font-size: 60px; font-weight: 700;}.ilu-d g.li2{stroke-width: 1.25;}.ilu-d g.li3{stroke-width: 0.8333;}.ilu-d g.li4{stroke-width: 0.625;}</style>
+<!-- Cuatro grupos de 30: cada punto son diez personas -->
+<text class="lbl" x="92" y="34" text-anchor="middle">4 grupos de 30</text>
+<rect class="t" x="40" y="52" width="104" height="44" rx="10"/>
+<rect class="t" x="40" y="112" width="104" height="44" rx="10"/>
+<rect class="t" x="40" y="172" width="104" height="44" rx="10"/>
+<rect class="t" x="40" y="232" width="104" height="44" rx="10"/>
+<circle class="ft" cx="62" cy="74" r="9"/><circle class="ft" cx="92" cy="74" r="9"/><circle class="ft" cx="122" cy="74" r="9"/>
+<circle class="ft" cx="62" cy="134" r="9"/><circle class="ft" cx="92" cy="134" r="9"/><circle class="ft" cx="122" cy="134" r="9"/>
+<circle class="ft" cx="62" cy="194" r="9"/><circle class="ft" cx="92" cy="194" r="9"/><circle class="ft" cx="122" cy="194" r="9"/>
+<circle class="ft" cx="62" cy="254" r="9"/><circle class="ft" cx="92" cy="254" r="9"/><circle class="ft" cx="122" cy="254" r="9"/>
+<path class="t" d="M144 74C190 74 180 162 222 162M144 134C180 134 184 162 222 162M144 194C180 194 184 162 222 162M144 254C190 254 180 162 222 162"/>
+<g class="a li3" transform="translate(222 108) scale(3)"><!-- Lucide: router (ISC) --><rect width="20" height="8" x="2" y="14" rx="2"/><path d="M6.01 18H6"/><path d="M10.01 18H10"/><path d="M15 10v4"/><path d="M17.84 7.17a4 4 0 0 0-5.66 0"/><path d="M20.66 4.34a8 8 0 0 0-11.31 0"/></g>
+<text class="a lbl" x="258" y="212" text-anchor="middle">Una conexión</text>
+<path class="t" d="M298 162H354M344 154L354 162L344 170"/>
+<!-- Pasan cien: diez puntos -->
+<text class="lbl" x="466" y="48" text-anchor="middle">100 cuentas</text>
+<text class="lbl" x="466" y="72" text-anchor="middle">por hora</text>
+<rect class="fa" x="372" y="96" width="188" height="108" rx="12"/>
+<rect class="a" x="372" y="96" width="188" height="108" rx="12"/>
+<circle class="ft" cx="402" cy="130" r="9"/><circle class="ft" cx="434" cy="130" r="9"/><circle class="ft" cx="466" cy="130" r="9"/><circle class="ft" cx="498" cy="130" r="9"/><circle class="ft" cx="530" cy="130" r="9"/>
+<circle class="ft" cx="402" cy="170" r="9"/><circle class="ft" cx="434" cy="170" r="9"/><circle class="ft" cx="466" cy="170" r="9"/><circle class="ft" cx="498" cy="170" r="9"/><circle class="ft" cx="530" cy="170" r="9"/>
+<!-- Quedan veinte fuera: dos puntos -->
+<circle class="r" cx="450" cy="250" r="10" stroke-dasharray="6 5"/>
+<circle class="r" cx="482" cy="250" r="10" stroke-dasharray="6 5"/>
+<text class="r lbl" x="466" y="296" text-anchor="middle">Sin cuenta</text>
+</svg>

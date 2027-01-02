@@ -9,6 +9,15 @@
   <copyright>© 2027 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Educational AI Daily · ChatGPT-IA-edu</title><link>https://diarioiaeducativa.github.io/en/</link></image>
   <item>
+    <title>We read that AI could be addicted to gambling; its authors have qualified the claim at NeurIPS</title>
+    <link>https://diarioiaeducativa.github.io/en/2027-01-01/modelos-ia-adiccion-juego-estudio-neurips.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2027-01-01/modelos-ia-adiccion-juego-estudio-neurips.html</guid>
+    <pubDate>Sat, 02 Jan 2027 06:00:00 +0000</pubDate>
+    <category>A year ago</category>
+    <description>On 2 January 2026, a news story was shared about AI models showing behaviour typical of compulsive gambling. The final version, presented in December at NeurIPS, makes clear that “addiction” only describes how they bet.</description>
+    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2027-01-01-modelos-ia-adiccion-juego-estudio-neurips.svg" medium="image" type="image/svg+xml"><media:description>Diptych with an identical slot machine in each half. On the left, the label “Jan 2026” and below it “Addiction”; on the right, the label “Today” and below it, in blue, “How it bets”.</media:description></media:content>
+  </item>
+  <item>
     <title>New York coalition wants two years without generative AI, in upper grades too</title>
     <link>https://diarioiaeducativa.github.io/en/2026-12-31/nueva-york-aprendizaje-analogico.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-31/nueva-york-aprendizaje-analogico.html</guid>
@@ -431,14 +440,6 @@
     <pubDate>Wed, 23 Dec 2026 06:00:00 +0000</pubDate>
     <category>In brief</category>
     <description>Ethan Mollick writes on his blog that, with Claude’s new model Opus 5.6, he created a website that replaces the projects part of Canvas, the platform he uses to run his course, with an assistant that plays a simulated client; he left the sensitive information in Canvas. He advises spending the holidays on an ambitious project about something you know well enough to judge the result, and using the time to correct it.</description>
-  </item>
-  <item>
-    <title>On 21 December Anthropic published the results of a 14-day trial in which it limited its new internal…</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-12-22/breve-3.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-22/breve-3.html</guid>
-    <pubDate>Wed, 23 Dec 2026 06:00:00 +0000</pubDate>
-    <category>In brief</category>
-    <description>On 21 December Anthropic published the results of a 14-day trial in which it limited its new internal model’s use in research to improve AI capabilities (such as speeding up training): that use stayed at around 0.3% of computing capacity, compared with 12% for the previous model in its first 14 days. According to the company, it is a small trial, with a single model and rules written by the company itself.</description>
   </item>
 </channel>
 </rss>

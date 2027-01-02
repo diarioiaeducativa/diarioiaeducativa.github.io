@@ -9,6 +9,33 @@
   <copyright>© 2027 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Hezkuntzako AA Egunkaria · Vibe coding</title><link>https://diarioiaeducativa.github.io/eu/</link></image>
   <item>
+    <title>Firebase duen aplikazioak konturik ez sortzea gerta daiteke hainbat klasek estreinatzean</title>
+    <link>https://diarioiaeducativa.github.io/eu/2027-01-01/firebase-limite-cuentas-aula.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/eu/2027-01-01/firebase-limite-cuentas-aula.html</guid>
+    <pubDate>Sat, 02 Jan 2027 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>Firebase Googleren zerbitzu bat da, aplikazioak sortzeko, eta Internetera konexio beretik orduko 100 kontu berri onartzen ditu, anonimoak barne. Ikastetxe batean, gailu askok konexio hori partekatzen dute.</description>
+    <media:content url="https://diarioiaeducativa.github.io/eu/ilustraciones/2027-01-01-firebase-limite-cuentas-aula.svg" medium="image" type="image/svg+xml"><media:description>«30eko 4 talde», bakoitza hiru punturekin, «Konexio bat» errotulua duen bideratzaile batean elkartzen dira. Beste aldean, hamar puntu «orduko 100 kontu» dioen lauki batean sartzen dira, eta bi kanpoan geratzen dira: «Konturik gabe».</media:description></media:content>
+  </item>
+  <item>
+    <title>Hiru joko berrik molak, tiro parabolikoa eta plano inklinatua lantzeko aukera ematen dute</title>
+    <link>https://diarioiaeducativa.github.io/eu/2027-01-01/juegos-mol-tiro-plano-inclinado.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/eu/2027-01-01/juegos-mol-tiro-plano-inclinado.html</guid>
+    <pubDate>Sat, 02 Jan 2027 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>Ernesto Boixaderrek sortu ditu, Bigarren Hezkuntzarako eta Batxilergorako. Ikasleak irakasleak emandako kode batekin sartzen dira, izenik idatzi gabe.</description>
+    <media:content url="https://diarioiaeducativa.github.io/eu/ilustraciones/2027-01-01-juegos-mol-tiro-plano-inclinado.svg" medium="image" type="image/svg+xml"><media:description>Hiru eszena: «Mola», partikula batzuk laborategiko balantza baten gainean; «Tiro parabolikoa», jokalari batek baloia jaurtitzen du eta saskirantz arku bat egiten du; eta «Plano inklinatua», kutxa bat arrapala batean behera.</media:description></media:content>
+  </item>
+  <item>
+    <title>IAGuarrek proposatzen du nork hartu zaintza bakoitza irakasle bat falta denean</title>
+    <link>https://diarioiaeducativa.github.io/eu/2027-01-01/iaguar-implementacion-automatizada-de-gu.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/eu/2027-01-01/iaguar-implementacion-automatizada-de-gu.html</guid>
+    <pubDate>Sat, 02 Jan 2027 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>Dani Garcíaren aplikazioak hutsegiteen partea eramaten du, eta ordezkapenak puntu-sistema baten bidez banatzen ditu. Ikastetxe bakoitzak bere kopia muntatzen du Google Drive-n.</description>
+    <media:content url="https://diarioiaeducativa.github.io/capturas/2027-01-01-iaguar-implementacion-automatizada-de-gu.jpg" medium="image" type="image/png"><media:description>IAGuarren orria El profe de la bata webgunean: dorre baten azpian jaguar baten marrazkia, aplikazioaren izena, hura deskribatzen duten bi paragrafo eta ongietorri-pantaila baten hasiera.</media:description></media:content>
+  </item>
+  <item>
     <title>Vibe Coding Educativoren biltegiaren atari nagusia gaikako campusa da orain</title>
     <link>https://diarioiaeducativa.github.io/eu/2026-12-31/campus-repositorio-por-defecto.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/eu/2026-12-31/campus-repositorio-por-defecto.html</guid>
@@ -430,33 +457,6 @@
     <category>Vibe coding</category>
     <description>Katalanezko webgunea Lehen Hezkuntzarako pentsatuta dago, eta irakasle bakoitzak aukeratutako datu gutxi batzuetatik abiatuta prestatzen ditu jarduerak.</description>
     <media:content url="https://diarioiaeducativa.github.io/eu/ilustraciones/2026-12-04-codiaula-robotica.svg" medium="image" type="image/svg+xml"><media:description>«Irakasleak aukeratzen» etiketadun pertsona batek bere datuak «CodiAula» etiketadun txinpart batzuetara bidaltzen ditu, eta handik hiru emaitza ateratzen dira: «Jarduera» etiketadun dokumentu bat, «Errubrika» etiketadun ebaluazio-orri bat eta «DUA egokitzapena» etiketadun pertsona-talde bat.</media:description></media:content>
-  </item>
-  <item>
-    <title>Proiektu eta zeregin kudeatzaile batek datuak gailuaren beraren fitxategietan gordetzen ditu</title>
-    <link>https://diarioiaeducativa.github.io/eu/2026-12-03/gestor-de-proyectos.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/eu/2026-12-03/gestor-de-proyectos.html</guid>
-    <pubDate>Fri, 04 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>Pablo G. Guízarrek Gemini-ren laguntzaz sortutako «Gestor de Proyectos» aplikazioak proiektuak, zereginak eta oharrak biltzen ditu nabigatzailean irekitzen den web batean, eta bost hizkuntzatan dago eskuragarri.</description>
-    <media:content url="https://diarioiaeducativa.github.io/capturas/2026-12-03-gestor-de-proyectos.jpg" medium="image" type="image/png"><media:description>Kudeatzailearen hasierako pantaila: proiektu bat gehitzeko eremua, iragazkidun bilatzailea eta zazpi egunetarako hurrengo zereginen panela.</media:description></media:content>
-  </item>
-  <item>
-    <title>Analisi batek AArekin agenteekin programatzean Claude-n egiten den gastuaren % 23 etenaldiei egozten die</title>
-    <link>https://diarioiaeducativa.github.io/eu/2026-12-02/cache-claude-coste-agentes.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/eu/2026-12-02/cache-claude-coste-agentes.html</guid>
-    <pubDate>Thu, 03 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>Requestyk, AA ereduetarako sarbidea saltzen duen enpresak, benetako erabilera neurtu zuen 30 egunez: Claudek irakurritakoa 5 minutuz bakarrik gordetzen du eta, etenaldia luzeagoa bada, berriz ordaindu behar da.</description>
-    <media:content url="https://diarioiaeducativa.github.io/eu/ilustraciones/2026-12-02-cache-claude-coste-agentes.svg" medium="image" type="image/svg+xml"><media:description>Marrazkia: «Gordetako testuingurua» etiketa duen dokumentu bat, «5 minutuko etenaldia» etiketa duen kronometro baterako gezi bat eta «Cachea iraungita» etiketa duen gorriz marratutako dokumentu baterako beste bat; azpian, gorriz, «Berriz ordaintzen da».</media:description></media:content>
-  </item>
-  <item>
-    <title>Vilamussolek AA agenteak marraztutako herri bateko auzokide gisa erakusten ditu zuzenean</title>
-    <link>https://diarioiaeducativa.github.io/eu/2026-12-02/vilamussol-pueblo-agentes.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/eu/2026-12-02/vilamussol-pueblo-agentes.html</guid>
-    <pubDate>Thu, 03 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>Egunkari honetan sinatzen duen Juan José de Haro-k bere agenteak herri bateko biztanle gisa irudikatzen dituen webgune bat argitaratu du, etxeekin, egiten dutenaren kronika batekin eta asteroko bilerekin.</description>
-    <media:content url="https://diarioiaeducativa.github.io/eu/ilustraciones/2026-12-02-vilamussol-pueblo-agentes.svg" medium="image" type="image/svg+xml"><media:description>Marrazkia: lau etxe dituen kale bat eta, erdian, pertsona-talde bat; goian, «Auzokideak: AA agenteak», taldearen azpian «Asteleheneko bilera» eta, begi gorri baten ondoan, «Zuzenean».</media:description></media:content>
   </item>
 </channel>
 </rss>

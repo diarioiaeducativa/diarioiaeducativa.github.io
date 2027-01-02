@@ -9,6 +9,49 @@
   <copyright>© 2027 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Diari d&#x27;IA Educativa · Vibe Coding Educativo</title><link>https://diarioiaeducativa.github.io/ca/</link></image>
   <item>
+    <title>Una aplicació amb Firebase pot deixar de crear comptes si l&#x27;estrenen diverses classes</title>
+    <link>https://diarioiaeducativa.github.io/ca/2027-01-01/firebase-limite-cuentas-aula.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2027-01-01/firebase-limite-cuentas-aula.html</guid>
+    <pubDate>Sat, 02 Jan 2027 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>Firebase, un servei de Google per crear aplicacions, admet 100 comptes nous per hora des d&#x27;una mateixa connexió a internet, també els anònims. En un centre educatiu, molts aparells comparteixen aquesta connexió.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2027-01-01-firebase-limite-cuentas-aula.svg" medium="image" type="image/svg+xml"><media:description>«4 grups de 30», cadascun amb tres punts, conflueixen en un encaminador amb el rètol «Una connexió». A l&#x27;altre costat, deu punts entren en un requadre, «100 comptes per hora», i dos en queden fora: «Sense compte».</media:description></media:content>
+  </item>
+  <item>
+    <title>Tres jocs nous permeten practicar el mol, el tir parabòlic i el pla inclinat</title>
+    <link>https://diarioiaeducativa.github.io/ca/2027-01-01/juegos-mol-tiro-plano-inclinado.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2027-01-01/juegos-mol-tiro-plano-inclinado.html</guid>
+    <pubDate>Sat, 02 Jan 2027 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>Els ha creat Ernesto Boixader per a secundària i batxillerat. L&#x27;alumnat hi entra amb un codi que li dona el seu docent, sense escriure-hi el nom.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2027-01-01-juegos-mol-tiro-plano-inclinado.svg" medium="image" type="image/svg+xml"><media:description>Tres escenes: «Mol», unes partícules sobre una balança de laboratori; «Tir parabòlic», un jugador llança una pilota que descriu un arc cap a la cistella; i «Pla inclinat», una caixa que baixa per una rampa.</media:description></media:content>
+  </item>
+  <item>
+    <title>IAGuar proposa qui cobreix cada guàrdia quan falta un docent</title>
+    <link>https://diarioiaeducativa.github.io/ca/2027-01-01/iaguar-implementacion-automatizada-de-gu.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2027-01-01/iaguar-implementacion-automatizada-de-gu.html</guid>
+    <pubDate>Sat, 02 Jan 2027 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>L&#x27;aplicació de Dani García porta el registre d&#x27;absències i reparteix les cobertures amb un sistema de punts. Cada centre munta la seva pròpia còpia a Google Drive.</description>
+    <media:content url="https://diarioiaeducativa.github.io/capturas/2027-01-01-iaguar-implementacion-automatizada-de-gu.jpg" medium="image" type="image/png"><media:description>Pàgina d&#x27;IAGuar al web El profe de la bata, amb el dibuix d&#x27;un jaguar sota una torre, el nom de l&#x27;aplicació, dos paràgrafs que la descriuen i el començament d&#x27;una pantalla de benvinguda.</media:description></media:content>
+  </item>
+  <item>
+    <title>Sociograma, l&#x27;aplicació de Felip Sarroca sobre les relacions d&#x27;una classe, ja permet respondre encara que…</title>
+    <link>https://diarioiaeducativa.github.io/ca/2027-01-01/breve-1.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2027-01-01/breve-1.html</guid>
+    <pubDate>Sat, 02 Jan 2027 06:00:00 +0000</pubDate>
+    <category>Breus</category>
+    <description>Sociograma, l&#x27;aplicació de Felip Sarroca sobre les relacions d&#x27;una classe, ja permet respondre encara que docent i alumnat estiguin connectats a xarxes d&#x27;internet diferents. Si cal, les respostes passen xifrades per un ordinador intermedi de l&#x27;empresa Metered, amb una quota gratuïta mensual limitada; el seu autor encara no ho ha provat a classe.</description>
+  </item>
+  <item>
+    <title>SintaxIA, una aplicació compartida a Vibe Coding Educativo, ofereix 316 exercicis de sintaxi del castellà…</title>
+    <link>https://diarioiaeducativa.github.io/ca/2027-01-01/breve-2.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2027-01-01/breve-2.html</guid>
+    <pubDate>Sat, 02 Jan 2027 06:00:00 +0000</pubDate>
+    <category>Breus</category>
+    <description>SintaxIA, una aplicació compartida a Vibe Coding Educativo, ofereix 316 exercicis de sintaxi del castellà en 14 mòduls. Segons la seva presentació al grup, cada resposta porta una explicació; el web no indica qui n&#x27;és l&#x27;autor.</description>
+  </item>
+  <item>
     <title>La portada del repositori de Vibe Coding Educativo és ara un campus per temes</title>
     <link>https://diarioiaeducativa.github.io/ca/2026-12-31/campus-repositorio-por-defecto.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-31/campus-repositorio-por-defecto.html</guid>
@@ -402,50 +445,6 @@
     <category>Vibe coding</category>
     <description>El seu autor, que la va compartir al grup Vibe Coding Educativo, defensa que les simulacions i les pàgines d&#x27;exercicis es queden curtes i s&#x27;han de combinar amb explicacions amb veu i animacions.</description>
     <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-12-14-eduvers-leccion-densidad-video.svg" medium="image" type="image/svg+xml"><media:description>Una pantalla amb el botó de reproduir, un matràs en blau i un portapapers amb una llista, units per signes de suma. Rètols: «Lliçó de densitat», «Vídeo», «Simulació», «Exercicis».</media:description></media:content>
-  </item>
-  <item>
-    <title>Un generador prepara en PDF carnets de biblioteca amb un codi QR per a cada persona</title>
-    <link>https://diarioiaeducativa.github.io/ca/2026-12-13/generador-de-carnets-de-biblioteca-con-q.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-13/generador-de-carnets-de-biblioteca-con-q.html</guid>
-    <pubDate>Mon, 14 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>Àngel AC proposa una web que col·loca un codi QR numerat sobre les plantilles del carnet i retorna fulls A4 a punt per imprimir i doblegar.</description>
-    <media:content url="https://diarioiaeducativa.github.io/capturas/2026-12-13-generador-de-carnets-de-biblioteca-con-q.jpg" medium="image" type="image/png"><media:description>Pàgina del generador amb la barra d&#x27;idiomes CA, ES i EN i, a sota, les plantilles d&#x27;anvers i revers d&#x27;un carnet d&#x27;exemple.</media:description></media:content>
-  </item>
-  <item>
-    <title>Les veus de Gemini admetien 24 idiomes; un any després passen del centenar</title>
-    <link>https://diarioiaeducativa.github.io/ca/2026-12-13/voces-gemini-tts-24-idiomas-100.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-13/voces-gemini-tts-24-idiomas-100.html</guid>
-    <pubDate>Mon, 14 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Fa un any</category>
-    <description>Al desembre de 2025 Google tenia en versió preliminar nous models de veu, i als grups es compartia una aplicació per llegir textos en veu alta. Un any després, els seus successors admeten més de cent idiomes i creen veus a partir d&#x27;una descripció.</description>
-    <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-12-13-voces-gemini-tts-24-idiomas-100.svg" medium="image" type="image/svg+xml"><media:description>Díptic partit per una línia vertical. A l&#x27;esquerra, «Des. 2025»: un document de text amb una fletxa cap a una ona de so i el rètol «24 idiomes». A la dreta, «Avui», en blau: un globus de text amb una fletxa cap a una ona de so, els rètols «Veu per descripció» i «Més de 100 idiomes».</media:description></media:content>
-  </item>
-  <item>
-    <title>Davant la pregunta de com mantenir sincronitzades una aplicació de tauleta i la seva versió web sense…</title>
-    <link>https://diarioiaeducativa.github.io/ca/2026-12-13/breve-2.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-13/breve-2.html</guid>
-    <pubDate>Mon, 14 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Breus</category>
-    <description>Davant la pregunta de com mantenir sincronitzades una aplicació de tauleta i la seva versió web sense gastar gaires tokens (les unitats amb què es mesura l&#x27;ús d&#x27;un model d&#x27;IA), l&#x27;autor d&#x27;EDUmind MiClase va respondre a Vibe Coding Educativo que, sense servidor propi, cal passar les dades d&#x27;un dispositiu a un altre. La seva aplicació ho resol així: amb un codi QR entre dispositius de la mateixa xarxa wifi.</description>
-  </item>
-  <item>
-    <title>Joaquín Mesa publica dos scripts que passen qüestionaris de Google Forms a Moodle</title>
-    <link>https://diarioiaeducativa.github.io/ca/2026-12-12/mesa-forms-moodle.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-12/mesa-forms-moodle.html</guid>
-    <pubDate>Sun, 13 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>Eviten refer a mà a Moodle les preguntes ja escrites en un formulari de Google. Un exporta un qüestionari i l&#x27;altre diversos alhora.</description>
-    <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-12-12-mesa-forms-moodle.svg" medium="image" type="image/svg+xml"><media:description>Un formulari amb el rètol «Google Forms» passa, amb una fletxa retolada «Script», a un document amb el rètol «Arxiu GIFT» i, amb una altra fletxa retolada «Importar», a una base de dades amb el rètol «Moodle».</media:description></media:content>
-  </item>
-  <item>
-    <title>Google Drive mostra ja els fitxers HTML com a pàgines, sense obrir el codi</title>
-    <link>https://diarioiaeducativa.github.io/ca/2026-12-11/drive-previsualiza-html.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-11/drive-previsualiza-html.html</guid>
-    <pubDate>Sat, 12 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>El professorat que desa a Drive pàgines web fetes amb IA les pot veure funcionant amb un clic. Google ho desplega des del 8 de desembre i triga fins a 15 dies a arribar a tots els comptes.</description>
-    <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-12-11-drive-previsualiza-html.svg" medium="image" type="image/svg+xml"><media:description>Un document amb codi i el rètol «Fitxer HTML», una fletxa blava amb el rètol «Un clic» i una finestra de navegador amb el rètol «Pàgina funcionant».</media:description></media:content>
   </item>
 </channel>
 </rss>

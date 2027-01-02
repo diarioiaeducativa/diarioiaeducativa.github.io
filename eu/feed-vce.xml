@@ -9,6 +9,49 @@
   <copyright>© 2027 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Hezkuntzako AA Egunkaria · Vibe Coding Educativo</title><link>https://diarioiaeducativa.github.io/eu/</link></image>
   <item>
+    <title>Firebase duen aplikazioak konturik ez sortzea gerta daiteke hainbat klasek estreinatzean</title>
+    <link>https://diarioiaeducativa.github.io/eu/2027-01-01/firebase-limite-cuentas-aula.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/eu/2027-01-01/firebase-limite-cuentas-aula.html</guid>
+    <pubDate>Sat, 02 Jan 2027 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>Firebase Googleren zerbitzu bat da, aplikazioak sortzeko, eta Internetera konexio beretik orduko 100 kontu berri onartzen ditu, anonimoak barne. Ikastetxe batean, gailu askok konexio hori partekatzen dute.</description>
+    <media:content url="https://diarioiaeducativa.github.io/eu/ilustraciones/2027-01-01-firebase-limite-cuentas-aula.svg" medium="image" type="image/svg+xml"><media:description>«30eko 4 talde», bakoitza hiru punturekin, «Konexio bat» errotulua duen bideratzaile batean elkartzen dira. Beste aldean, hamar puntu «orduko 100 kontu» dioen lauki batean sartzen dira, eta bi kanpoan geratzen dira: «Konturik gabe».</media:description></media:content>
+  </item>
+  <item>
+    <title>Hiru joko berrik molak, tiro parabolikoa eta plano inklinatua lantzeko aukera ematen dute</title>
+    <link>https://diarioiaeducativa.github.io/eu/2027-01-01/juegos-mol-tiro-plano-inclinado.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/eu/2027-01-01/juegos-mol-tiro-plano-inclinado.html</guid>
+    <pubDate>Sat, 02 Jan 2027 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>Ernesto Boixaderrek sortu ditu, Bigarren Hezkuntzarako eta Batxilergorako. Ikasleak irakasleak emandako kode batekin sartzen dira, izenik idatzi gabe.</description>
+    <media:content url="https://diarioiaeducativa.github.io/eu/ilustraciones/2027-01-01-juegos-mol-tiro-plano-inclinado.svg" medium="image" type="image/svg+xml"><media:description>Hiru eszena: «Mola», partikula batzuk laborategiko balantza baten gainean; «Tiro parabolikoa», jokalari batek baloia jaurtitzen du eta saskirantz arku bat egiten du; eta «Plano inklinatua», kutxa bat arrapala batean behera.</media:description></media:content>
+  </item>
+  <item>
+    <title>IAGuarrek proposatzen du nork hartu zaintza bakoitza irakasle bat falta denean</title>
+    <link>https://diarioiaeducativa.github.io/eu/2027-01-01/iaguar-implementacion-automatizada-de-gu.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/eu/2027-01-01/iaguar-implementacion-automatizada-de-gu.html</guid>
+    <pubDate>Sat, 02 Jan 2027 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>Dani Garcíaren aplikazioak hutsegiteen partea eramaten du, eta ordezkapenak puntu-sistema baten bidez banatzen ditu. Ikastetxe bakoitzak bere kopia muntatzen du Google Drive-n.</description>
+    <media:content url="https://diarioiaeducativa.github.io/capturas/2027-01-01-iaguar-implementacion-automatizada-de-gu.jpg" medium="image" type="image/png"><media:description>IAGuarren orria El profe de la bata webgunean: dorre baten azpian jaguar baten marrazkia, aplikazioaren izena, hura deskribatzen duten bi paragrafo eta ongietorri-pantaila baten hasiera.</media:description></media:content>
+  </item>
+  <item>
+    <title>Sociograma, ikasgela bateko harremanei buruzko Felip Sarrocaren aplikazioa, erantzuteko aukera ematen du…</title>
+    <link>https://diarioiaeducativa.github.io/eu/2027-01-01/breve-1.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/eu/2027-01-01/breve-1.html</guid>
+    <pubDate>Sat, 02 Jan 2027 06:00:00 +0000</pubDate>
+    <category>Laburrak</category>
+    <description>Sociograma, ikasgela bateko harremanei buruzko Felip Sarrocaren aplikazioa, erantzuteko aukera ematen du jada irakaslea eta ikasleak Interneteko sare desberdinetara konektatuta egon arren. Behar izanez gero, erantzunak zifratuta pasatzen dira Metered enpresaren bitarteko ordenagailu batetik, hileko doako kupo mugatu batekin; egileak oraindik ez du ikasgelan probatu.</description>
+  </item>
+  <item>
+    <title>SintaxIA aplikazioak, Vibe Coding Educativo taldean partekatuak, gaztelaniaren sintaxiko 316 ariketa…</title>
+    <link>https://diarioiaeducativa.github.io/eu/2027-01-01/breve-2.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/eu/2027-01-01/breve-2.html</guid>
+    <pubDate>Sat, 02 Jan 2027 06:00:00 +0000</pubDate>
+    <category>Laburrak</category>
+    <description>SintaxIA aplikazioak, Vibe Coding Educativo taldean partekatuak, gaztelaniaren sintaxiko 316 ariketa eskaintzen ditu 14 modulutan. Taldean egindako aurkezpenaren arabera, erantzun bakoitzak azalpen bat du; webguneak ez du adierazten nor den egilea.</description>
+  </item>
+  <item>
     <title>Vibe Coding Educativoren biltegiaren atari nagusia gaikako campusa da orain</title>
     <link>https://diarioiaeducativa.github.io/eu/2026-12-31/campus-repositorio-por-defecto.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/eu/2026-12-31/campus-repositorio-por-defecto.html</guid>
@@ -402,50 +445,6 @@
     <category>Vibe coding</category>
     <description>Egileak, Vibe Coding Educativo taldean partekatu zuenak, dio simulazioak eta ariketa-orriak motz geratzen direla eta ahotsezko azalpenekin eta animazioekin uztartu behar direla.</description>
     <media:content url="https://diarioiaeducativa.github.io/eu/ilustraciones/2026-12-14-eduvers-leccion-densidad-video.svg" medium="image" type="image/svg+xml"><media:description>Erreproduzitzeko botoia duen pantaila bat, matraze urdin bat eta zerrenda bat duen paper-euskarri bat, batuketa-zeinuz lotuta. Etiketak: «Dentsitate-ikasgaia», «Bideoa», «Simulazioa», «Ariketak».</media:description></media:content>
-  </item>
-  <item>
-    <title>Sorgailu batek liburutegi-txartelak PDF formatuan prestatzen ditu, pertsona bakoitzarentzat QR kode batekin</title>
-    <link>https://diarioiaeducativa.github.io/eu/2026-12-13/generador-de-carnets-de-biblioteca-con-q.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/eu/2026-12-13/generador-de-carnets-de-biblioteca-con-q.html</guid>
-    <pubDate>Mon, 14 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>Àngel AC-k web bat proposatzen du, zenbakitutako QR kode bat txartelaren txantiloien gainean jartzen duena eta inprimatzeko eta tolesteko prest dauden A4 orriak itzultzen dituena.</description>
-    <media:content url="https://diarioiaeducativa.github.io/capturas/2026-12-13-generador-de-carnets-de-biblioteca-con-q.jpg" medium="image" type="image/png"><media:description>Sorgailuaren orria, CA, ES eta EN hizkuntza-barrarekin eta, azpian, adibide gisa hartutako txartel baten aurrealdeko eta atzealdeko txantiloiekin.</media:description></media:content>
-  </item>
-  <item>
-    <title>Geminiren ahotsek 24 hizkuntza onartzen zituzten; urtebete geroago ehundik gora dira</title>
-    <link>https://diarioiaeducativa.github.io/eu/2026-12-13/voces-gemini-tts-24-idiomas-100.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/eu/2026-12-13/voces-gemini-tts-24-idiomas-100.html</guid>
-    <pubDate>Mon, 14 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Duela urtebete</category>
-    <description>2025eko abenduan, Googlek ahots-eredu berriak zituen aurrebertsioan, eta taldeetan testuak ozen irakurtzeko aplikazio bat partekatu zen. Urtebete geroago, haien ondorengoek ehun hizkuntza baino gehiago onartzen dituzte, eta ahotsak deskribapen batetik sortzen dituzte.</description>
-    <media:content url="https://diarioiaeducativa.github.io/eu/ilustraciones/2026-12-13-voces-gemini-tts-24-idiomas-100.svg" medium="image" type="image/svg+xml"><media:description>Marra bertikal batek erditan banatutako diptikoa. Ezkerrean, «2025 abe.» errotuluarekin, testu-dokumentu bat soinu-uhin baterantz doan gezi batekin, eta «24 hizkuntza» errotulua. Eskuinean, «Gaur» errotuluarekin, urdinez, testu-globo bat soinu-uhin baterantz doan gezi batekin, eta «Ahotsa deskribapenetik» eta «100+ hizkuntza» errotuluak.</media:description></media:content>
-  </item>
-  <item>
-    <title>Tableta-aplikazio bat eta haren web-bertsioa sinkronizatuta nola mantendu token asko gastatu gabe (tokenak…</title>
-    <link>https://diarioiaeducativa.github.io/eu/2026-12-13/breve-2.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/eu/2026-12-13/breve-2.html</guid>
-    <pubDate>Mon, 14 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Laburrak</category>
-    <description>Tableta-aplikazio bat eta haren web-bertsioa sinkronizatuta nola mantendu token asko gastatu gabe (tokenak AA eredu baten erabilera neurtzeko unitateak dira) galdetuta, EDUmind MiClaseren egileak Vibe Coding Educativo taldean erantzun zuen, zerbitzari propiorik gabe datuak gailu batetik bestera pasatu behar direla. Haren aplikazioak honela konpontzen du: wifi-sare bereko gailuen artean QR kode baten bidez.</description>
-  </item>
-  <item>
-    <title>Joaquín Mesak Google Forms-eko galdetegiak Moodlera pasatzen dituzten bi script argitaratu ditu</title>
-    <link>https://diarioiaeducativa.github.io/eu/2026-12-12/mesa-forms-moodle.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/eu/2026-12-12/mesa-forms-moodle.html</guid>
-    <pubDate>Sun, 13 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>Google-ko inprimaki batean idatzitako galderak Moodlen eskuz berriz egitea saihesten dute. Batek galdetegi bat esportatzen du, eta besteak hainbat aldi berean.</description>
-    <media:content url="https://diarioiaeducativa.github.io/eu/ilustraciones/2026-12-12-mesa-forms-moodle.svg" medium="image" type="image/svg+xml"><media:description>«Google Forms» etiketadun inprimaki bat, «Script» etiketadun gezi batekin, «GIFT fitxategia» etiketadun dokumentu batera pasatzen da, eta, «Inportatu» etiketadun beste gezi batekin, «Moodle» etiketadun datu-base batera.</media:description></media:content>
-  </item>
-  <item>
-    <title>Google Drive-k HTML fitxategiak orri gisa erakusten ditu jada, kodea ireki gabe</title>
-    <link>https://diarioiaeducativa.github.io/eu/2026-12-11/drive-previsualiza-html.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/eu/2026-12-11/drive-previsualiza-html.html</guid>
-    <pubDate>Sat, 12 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>AArekin egindako web-orriak Drive-n gordetzen dituzten irakasleek klik batekin ikus ditzakete funtzionatzen. Googlek abenduaren 8an hasi da zabaltzen eta kontu guztietara iristeko 15 egun arte behar ditu.</description>
-    <media:content url="https://diarioiaeducativa.github.io/eu/ilustraciones/2026-12-11-drive-previsualiza-html.svg" medium="image" type="image/svg+xml"><media:description>Kodea duen dokumentu bat, «HTML fitxategia» etiketarekin, gezi urdin bat «Klik bat» etiketarekin eta nabigatzaile-leiho bat «Orria funtzionatzen» etiketarekin.</media:description></media:content>
   </item>
 </channel>
 </rss>

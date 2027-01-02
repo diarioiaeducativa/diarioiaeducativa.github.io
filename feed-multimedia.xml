@@ -9,6 +9,15 @@
   <copyright>© 2027 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Diario de IA Educativa · Multimedia</title><link>https://diarioiaeducativa.github.io/</link></image>
   <item>
+    <title>La serie One Take suma un episodio de Año Nuevo en una montaña rusa</title>
+    <link>https://diarioiaeducativa.github.io/2027-01-01/one-take-ano-nuevo.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2027-01-01/one-take-ano-nuevo.html</guid>
+    <pubDate>Sat, 02 Jan 2027 06:00:00 +0000</pubDate>
+    <category>Multimedia</category>
+    <description>Raül Torres felicita 2027 con el cuarto capítulo de sus cortos hechos con IA, acompañado de un vídeo sobre cómo se hizo.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2027-01-01-one-take-ano-nuevo.svg" medium="image" type="image/svg+xml"><media:description>Una vagoneta con dos personas en lo alto de una «Montaña rusa» con un rizo, y unos destellos de «Año Nuevo». Debajo, una cámara y una flecha continua: «Una sola toma», «45 segundos».</media:description></media:content>
+  </item>
+  <item>
     <title>Raül Torres estrena One Take, cortos con IA de un solo plano, y explica cómo se hacen</title>
     <link>https://diarioiaeducativa.github.io/2026-12-31/one-take-cortos-un-plano.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-31/one-take-cortos-un-plano.html</guid>
@@ -448,15 +457,6 @@
     <category>Multimedia</category>
     <description>Los nuevos modelos de voz a texto de ElevenLabs reducen los errores de palabras respecto a Scribe v2. Las cifras son de la propia empresa.</description>
     <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-11-13-elevenlabs-scribe-v3.svg" medium="image" type="image/svg+xml"><media:description>A la izquierda, una onda de sonido rotulada «Voz» se convierte en una hoja con líneas de texto rotulada «Texto»; a la derecha, dos columnas rotuladas «Scribe v2» y «Scribe v3», la segunda más baja, con una flecha roja hacia abajo y el rótulo «−35 %».</media:description></media:content>
-  </item>
-  <item>
-    <title>Unreal Engine 5.9 Preview incorpora MCP para que agentes de IA creen entornos 3D</title>
-    <link>https://diarioiaeducativa.github.io/2026-11-12/unreal-engine-5-9-ia.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-11-12/unreal-engine-5-9-ia.html</guid>
-    <pubDate>Fri, 13 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Multimedia</category>
-    <description>Epic Games ha publicado una versión preliminar del motor con funciones de IA, todas experimentales.</description>
-    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2026-11-12-unreal-engine-5-9-ia.svg" medium="image" type="image/svg+xml"><media:description>Una consola rotulada «Agente» y un cubo rotulado «Editor 3D» unidos por una flecha de doble punta con el rótulo «MCP»; bajo el cubo, una línea quebrada roja y el rótulo «Experimental».</media:description></media:content>
   </item>
 </channel>
 </rss>

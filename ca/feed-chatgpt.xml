@@ -9,6 +9,15 @@
   <copyright>© 2027 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Diari d&#x27;IA Educativa · ChatGPT-IA-edu</title><link>https://diarioiaeducativa.github.io/ca/</link></image>
   <item>
+    <title>Es llegia que la IA podia ser addicta al joc; els autors ho han matisat a NeurIPS</title>
+    <link>https://diarioiaeducativa.github.io/ca/2027-01-01/modelos-ia-adiccion-juego-estudio-neurips.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2027-01-01/modelos-ia-adiccion-juego-estudio-neurips.html</guid>
+    <pubDate>Sat, 02 Jan 2027 06:00:00 +0000</pubDate>
+    <category>Fa un any</category>
+    <description>El 2 de gener de 2026 es compartia la notícia d&#x27;uns models d&#x27;IA amb conductes pròpies de la ludopatia. La versió definitiva, presentada al desembre a NeurIPS, aclareix que «addicció» només descriu com aposten.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2027-01-01-modelos-ia-adiccion-juego-estudio-neurips.svg" medium="image" type="image/svg+xml"><media:description>Díptic amb una màquina escurabutxaques idèntica a cada meitat. A l&#x27;esquerra, rètol «Gen. 2026» i a sota «Addicció»; a la dreta, rètol «Avui» i a sota, en blau, «Com aposta».</media:description></media:content>
+  </item>
+  <item>
     <title>Una coalició de Nova York demana dos anys sense IA generativa també als últims cursos</title>
     <link>https://diarioiaeducativa.github.io/ca/2026-12-31/nueva-york-aprendizaje-analogico.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-31/nueva-york-aprendizaje-analogico.html</guid>
@@ -431,14 +440,6 @@
     <pubDate>Wed, 23 Dec 2026 06:00:00 +0000</pubDate>
     <category>Breus</category>
     <description>Ethan Mollick explica al seu blog que, amb el nou model de Claude Opus 5.6, va crear un web que substitueix la part de projectes de Canvas, la plataforma amb què gestiona el seu curs, amb un assistent que fa de client simulat; la informació sensible la va deixar a Canvas. Aconsella dedicar les vacances a un projecte ambiciós sobre alguna cosa que es conegui prou per jutjar el resultat, i fer servir el temps a corregir-lo.</description>
-  </item>
-  <item>
-    <title>Anthropic va publicar el 21 de desembre els resultats d&#x27;una prova de 14 dies en què va limitar l&#x27;ús del…</title>
-    <link>https://diarioiaeducativa.github.io/ca/2026-12-22/breve-3.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-22/breve-3.html</guid>
-    <pubDate>Wed, 23 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Breus</category>
-    <description>Anthropic va publicar el 21 de desembre els resultats d&#x27;una prova de 14 dies en què va limitar l&#x27;ús del seu nou model intern en la recerca per millorar les capacitats de la IA (com accelerar l&#x27;entrenament): aquest ús es va quedar en prop del 0,3 % de la capacitat de càlcul, davant del 12 % del model anterior en els seus primers 14 dies. Segons l&#x27;empresa, és una prova petita, amb un sol model i regles escrites per ella mateixa.</description>
   </item>
 </channel>
 </rss>

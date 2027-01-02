@@ -9,6 +9,75 @@
   <copyright>© 2027 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Educational AI Daily</title><link>https://diarioiaeducativa.github.io/en/</link></image>
   <item>
+    <title>A Firebase app can stop creating accounts if several classes start using it at once</title>
+    <link>https://diarioiaeducativa.github.io/en/2027-01-01/firebase-limite-cuentas-aula.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2027-01-01/firebase-limite-cuentas-aula.html</guid>
+    <pubDate>Sat, 02 Jan 2027 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>Firebase, a Google service for building apps, allows 100 new accounts an hour from the same internet connection, anonymous ones included. In a school, many devices share that connection.</description>
+    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2027-01-01-firebase-limite-cuentas-aula.svg" medium="image" type="image/svg+xml"><media:description>“4 groups of 30”, each with three dots, converge on a router labelled “One connection”. On the other side, ten dots go into a box, “100 accounts per hour”, and two are left outside: “No account”.</media:description></media:content>
+  </item>
+  <item>
+    <title>Three new games offer practice with the mole, projectile motion and inclined planes</title>
+    <link>https://diarioiaeducativa.github.io/en/2027-01-01/juegos-mol-tiro-plano-inclinado.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2027-01-01/juegos-mol-tiro-plano-inclinado.html</guid>
+    <pubDate>Sat, 02 Jan 2027 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>Ernesto Boixader created them for ESO (compulsory secondary education, ages 12 to 16) and Bachillerato (the final two years of secondary school, ages 16 to 18). Students get in with a code from their teacher, without typing their name.</description>
+    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2027-01-01-juegos-mol-tiro-plano-inclinado.svg" medium="image" type="image/svg+xml"><media:description>Three scenes: “Mole”, some particles on a laboratory balance; “Projectile motion”, a player throws a ball that traces an arc towards the basket; and “Inclined plane”, a box sliding down a ramp.</media:description></media:content>
+  </item>
+  <item>
+    <title>IAGuar suggests who should cover each class when a teacher is absent</title>
+    <link>https://diarioiaeducativa.github.io/en/2027-01-01/iaguar-implementacion-automatizada-de-gu.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2027-01-01/iaguar-implementacion-automatizada-de-gu.html</guid>
+    <pubDate>Sat, 02 Jan 2027 06:00:00 +0000</pubDate>
+    <category>Vibe coding</category>
+    <description>Dani García&#x27;s app keeps the absence log and shares out cover duties using a points system. Each school sets up its own copy in Google Drive.</description>
+    <media:content url="https://diarioiaeducativa.github.io/capturas/2027-01-01-iaguar-implementacion-automatizada-de-gu.jpg" medium="image" type="image/png"><media:description>IAGuar page on the El profe de la bata website, with a drawing of a jaguar under a tower, the name of the app, two paragraphs describing it and the top of a welcome screen.</media:description></media:content>
+  </item>
+  <item>
+    <title>The One Take series adds a New Year episode on a rollercoaster</title>
+    <link>https://diarioiaeducativa.github.io/en/2027-01-01/one-take-ano-nuevo.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2027-01-01/one-take-ano-nuevo.html</guid>
+    <pubDate>Sat, 02 Jan 2027 06:00:00 +0000</pubDate>
+    <category>Multimedia</category>
+    <description>Raül Torres sees in 2027 with the fourth instalment of his AI-made short films, accompanied by a video on how it was made.</description>
+    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2027-01-01-one-take-ano-nuevo.svg" medium="image" type="image/svg+xml"><media:description>A rollercoaster car with two people at the top of a “Rollercoaster” with a loop, and some “New Year” sparkles. Below, a camera and a continuous arrow: “A single take”, “45 seconds”.</media:description></media:content>
+  </item>
+  <item>
+    <title>We read that AI could be addicted to gambling; its authors have qualified the claim at NeurIPS</title>
+    <link>https://diarioiaeducativa.github.io/en/2027-01-01/modelos-ia-adiccion-juego-estudio-neurips.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2027-01-01/modelos-ia-adiccion-juego-estudio-neurips.html</guid>
+    <pubDate>Sat, 02 Jan 2027 06:00:00 +0000</pubDate>
+    <category>A year ago</category>
+    <description>On 2 January 2026, a news story was shared about AI models showing behaviour typical of compulsive gambling. The final version, presented in December at NeurIPS, makes clear that “addiction” only describes how they bet.</description>
+    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2027-01-01-modelos-ia-adiccion-juego-estudio-neurips.svg" medium="image" type="image/svg+xml"><media:description>Diptych with an identical slot machine in each half. On the left, the label “Jan 2026” and below it “Addiction”; on the right, the label “Today” and below it, in blue, “How it bets”.</media:description></media:content>
+  </item>
+  <item>
+    <title>Sociograma, Felip Sarroca’s app about the relationships in a class, now lets students answer even if…</title>
+    <link>https://diarioiaeducativa.github.io/en/2027-01-01/breve-1.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2027-01-01/breve-1.html</guid>
+    <pubDate>Sat, 02 Jan 2027 06:00:00 +0000</pubDate>
+    <category>In brief</category>
+    <description>Sociograma, Felip Sarroca’s app about the relationships in a class, now lets students answer even if teacher and students are connected to different internet networks. If necessary, the answers travel encrypted through a relay server run by the company Metered, with a limited free monthly allowance; its author has not yet tried it in class.</description>
+  </item>
+  <item>
+    <title>SintaxIA, an app shared in Vibe Coding Educativo, offers 316 Spanish syntax exercises in 14 modules.</title>
+    <link>https://diarioiaeducativa.github.io/en/2027-01-01/breve-2.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2027-01-01/breve-2.html</guid>
+    <pubDate>Sat, 02 Jan 2027 06:00:00 +0000</pubDate>
+    <category>In brief</category>
+    <description>SintaxIA, an app shared in Vibe Coding Educativo, offers 316 Spanish syntax exercises in 14 modules. According to its presentation in the group, every answer comes with an explanation; the website does not say who the author is.</description>
+  </item>
+  <item>
+    <title>Recording the audio is not enough to make the spoken instructions in a children’s app play by themselves…</title>
+    <link>https://diarioiaeducativa.github.io/en/2027-01-01/breve-3.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2027-01-01/breve-3.html</guid>
+    <pubDate>Sat, 02 Jan 2027 06:00:00 +0000</pubDate>
+    <category>In brief</category>
+    <description>Recording the audio is not enough to make the spoken instructions in a children’s app play by themselves on a tablet: browsers usually block sound until the person taps or presses something. It is advisable to have the first audio clip start when a button is pressed.</description>
+  </item>
+  <item>
     <title>New York coalition wants two years without generative AI, in upper grades too</title>
     <link>https://diarioiaeducativa.github.io/en/2026-12-31/nueva-york-aprendizaje-analogico.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-31/nueva-york-aprendizaje-analogico.html</guid>
@@ -806,75 +875,6 @@
     <pubDate>Thu, 24 Dec 2026 06:00:00 +0000</pubDate>
     <category>In brief</category>
     <description>Cambridge University Press &amp; Assessment has published six principles for using AI in education, signed by Rose Luckin and Jane Mann. Their central idea is that AI should improve students’ understanding and not just their submitted work. They are Cambridge’s own guidelines and are not binding on schools, according to the outlet ETIH EdTech News.</description>
-  </item>
-  <item>
-    <title>Anthropic launches two new Claude models, Opus 5.6 and Sonnet 5.6, at the same price</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-12-22/claude-opus-sonnet-5-6.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-22/claude-opus-sonnet-5-6.html</guid>
-    <pubDate>Wed, 23 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Tools</category>
-    <description>Anthropic unveiled two Claude models on 21 December which, according to the company, outperform their predecessors in its tests. The free plan switches to Sonnet 5.6, and several paid plans get up to double usage until 3 January.</description>
-    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-12-22-claude-opus-sonnet-5-6.svg" medium="image" type="image/svg+xml"><media:description>Two steps, “Sonnet 5.6” the low one and “Opus 5.6” the high one, with an identical price tag on each and the label “Same price”. Beside the high one, a barrier marked “Filter” and an arrow dropping down to a step labelled “Previous model”.</media:description></media:content>
-  </item>
-  <item>
-    <title>In the US, AI rules change from one district to another and from one classroom to another</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-12-22/normas-ia-distritos-eeuu.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-22/normas-ia-distritos-eeuu.html</guid>
-    <pubDate>Wed, 23 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Debates</category>
-    <description>A report by a US news outlet captures students’ bewilderment at rules that depend on the teacher. An analysis of the largest districts found that 44% had no formal policy.</description>
-    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-12-22-normas-ia-distritos-eeuu.svg" medium="image" type="image/svg+xml"><media:description>Three identical school buildings: above the first a tick and the label “Allowed”; above the second a prohibition sign and “Banned”; above the third an empty sign and “No rule”.</media:description></media:content>
-  </item>
-  <item>
-    <title>Claude lets you describe an object, tweak it and export it for 3D printing</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-12-22/claude-3d-builds.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-22/claude-3d-builds.html</guid>
-    <pubDate>Wed, 23 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Multimedia</category>
-    <description>Alongside its new models, Anthropic is introducing a new feature, Claude 3D Builds, for designing three-dimensional objects from a description.</description>
-    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-12-22-claude-3d-builds.svg" medium="image" type="image/svg+xml"><media:description>A speech bubble with lines, an arrow, a 3D cube and another arrow to a printer, labelled “Describe”, “Tweak” and “Print”.</media:description></media:content>
-  </item>
-  <item>
-    <title>An ecosystem simulator offers four activities for Biology and Geology in Spain’s ESO</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-12-22/simulador-ecosistema-biologia.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-22/simulador-ecosistema-biologia.html</guid>
-    <pubDate>Wed, 23 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Vibe coding</category>
-    <description>A newcomer to the Vibe Coding Educativo group shares an online simulator of plants, herbivores and carnivores, with activities for the classroom.</description>
-    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-12-22-simulador-ecosistema-biologia.svg" medium="image" type="image/svg+xml"><media:description>A chain of four drawings joined by arrows: a cloud with rain, a sprouting plant, a rabbit and a cat, labelled “Rain”, “Plants”, “Herbivores” and “Carnivores”.</media:description></media:content>
-  </item>
-  <item>
-    <title>Before taking an AI-made poster into class, it is worth covering the labels</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-12-22/laminas-ia-tapar-rotulos.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-22/laminas-ia-tapar-rotulos.html</guid>
-    <pubDate>Wed, 23 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Opinion</category>
-    <description>An arrow can point to the right place and carry the exact figure. Even so, the picture can prove a mistaken student right.</description>
-  </item>
-  <item>
-    <title>People wondered whether paying for Gemini widened its API; in 2026, AI Pro brings $10 in credits</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-12-22/api-gemini-20-peticiones-creditos-ai-pro.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-22/api-gemini-20-peticiones-creditos-ai-pro.html</guid>
-    <pubDate>Wed, 23 Dec 2026 06:00:00 +0000</pubDate>
-    <category>A year ago</category>
-    <description>In December 2025, a chatbot built on the free Gemini API ran, by the group’s account, into a cap of 20 requests a day, and nobody knew whether the subscription raised it. Since January 2026, Google AI Pro has included monthly credits for that API.</description>
-    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-12-22-api-gemini-20-peticiones-creditos-ai-pro.svg" medium="image" type="image/svg+xml"><media:description>Diptych. On the left, “Dec. 2025”: a chat with a cap of two rows of ten dots, “20 a day”, and another chat with the doubt “Will it go up?”. On the right, “Today”: the chat next to a payment card and a blue credit bar, “$10 a month”.</media:description></media:content>
-  </item>
-  <item>
-    <title>Anthropic warns that, from 16 February 2027, the automatic mode of its programming assistant Claude Code…</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-12-22/breve-1.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-22/breve-1.html</guid>
-    <pubDate>Wed, 23 Dec 2026 06:00:00 +0000</pubDate>
-    <category>In brief</category>
-    <description>Anthropic warns that, from 16 February 2027, the automatic mode of its programming assistant Claude Code will require security checks on the server and, therefore, version 2.1.345 or later. With older versions, programs that use it may fail, in some cases without a clear error message.</description>
-  </item>
-  <item>
-    <title>Ethan Mollick writes on his blog that, with Claude’s new model Opus 5.6, he created a website that…</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-12-22/breve-2.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-22/breve-2.html</guid>
-    <pubDate>Wed, 23 Dec 2026 06:00:00 +0000</pubDate>
-    <category>In brief</category>
-    <description>Ethan Mollick writes on his blog that, with Claude’s new model Opus 5.6, he created a website that replaces the projects part of Canvas, the platform he uses to run his course, with an assistant that plays a simulated client; he left the sensitive information in Canvas. He advises spending the holidays on an ambitious project about something you know well enough to judge the result, and using the time to correct it.</description>
   </item>
 </channel>
 </rss>

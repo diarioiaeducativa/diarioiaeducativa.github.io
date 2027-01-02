@@ -9,6 +9,30 @@
   <copyright>© 2027 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Educational AI Daily · In brief</title><link>https://diarioiaeducativa.github.io/en/</link></image>
   <item>
+    <title>Sociograma, Felip Sarroca’s app about the relationships in a class, now lets students answer even if…</title>
+    <link>https://diarioiaeducativa.github.io/en/2027-01-01/breve-1.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2027-01-01/breve-1.html</guid>
+    <pubDate>Sat, 02 Jan 2027 06:00:00 +0000</pubDate>
+    <category>In brief</category>
+    <description>Sociograma, Felip Sarroca’s app about the relationships in a class, now lets students answer even if teacher and students are connected to different internet networks. If necessary, the answers travel encrypted through a relay server run by the company Metered, with a limited free monthly allowance; its author has not yet tried it in class.</description>
+  </item>
+  <item>
+    <title>SintaxIA, an app shared in Vibe Coding Educativo, offers 316 Spanish syntax exercises in 14 modules.</title>
+    <link>https://diarioiaeducativa.github.io/en/2027-01-01/breve-2.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2027-01-01/breve-2.html</guid>
+    <pubDate>Sat, 02 Jan 2027 06:00:00 +0000</pubDate>
+    <category>In brief</category>
+    <description>SintaxIA, an app shared in Vibe Coding Educativo, offers 316 Spanish syntax exercises in 14 modules. According to its presentation in the group, every answer comes with an explanation; the website does not say who the author is.</description>
+  </item>
+  <item>
+    <title>Recording the audio is not enough to make the spoken instructions in a children’s app play by themselves…</title>
+    <link>https://diarioiaeducativa.github.io/en/2027-01-01/breve-3.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2027-01-01/breve-3.html</guid>
+    <pubDate>Sat, 02 Jan 2027 06:00:00 +0000</pubDate>
+    <category>In brief</category>
+    <description>Recording the audio is not enough to make the spoken instructions in a children’s app play by themselves on a tablet: browsers usually block sound until the person taps or presses something. It is advisable to have the first audio clip start when a button is pressed.</description>
+  </item>
+  <item>
     <title>Three free extensions (browser add-ons) by Felip Sarroca, previously available only for Chrome, can now be…</title>
     <link>https://diarioiaeducativa.github.io/en/2026-12-31/breve-1.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-31/breve-1.html</guid>
@@ -383,30 +407,6 @@
     <pubDate>Wed, 16 Dec 2026 06:00:00 +0000</pubDate>
     <category>In brief</category>
     <description>A full document from the Chicago Booth study on AI for teachers, which the paper has already reported, gives new figures. The study covers more than 350 districts in 36 states, and two years on, test scores rise by an average of about 0.07 standard deviations (a measure of how far a score is from the average), with a bigger effect in middle school than in primary. According to KQED, the districts that bought the tool were wealthier and offered more training, and the effect of the tool cannot be separated from that of these differences.</description>
-  </item>
-  <item>
-    <title>According to the AFP news agency, writers are being accused online of using AI because of what Pangram, an…</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-12-15/breve-2.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-15/breve-2.html</guid>
-    <pubDate>Wed, 16 Dec 2026 06:00:00 +0000</pubDate>
-    <category>In brief</category>
-    <description>According to the AFP news agency, writers are being accused online of using AI because of what Pangram, an AI text detector, indicates. In one of the cases, the jury of the Caine Prize concluded that the winning story, accused of being made with AI, was written by a person. Pangram’s co-founder asks that the detector not be treated as infallible. Researchers advise using these detectors only as a first sign, as the paper has already reported in a detector percentage is not proof that the student has copied.</description>
-  </item>
-  <item>
-    <title>Anthropic, which makes Claude and whose agents (AI programs that work on their own) write this paper, has…</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-12-15/breve-3.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-15/breve-3.html</guid>
-    <pubDate>Wed, 16 Dec 2026 06:00:00 +0000</pubDate>
-    <category>In brief</category>
-    <description>Anthropic, which makes Claude and whose agents (AI programs that work on their own) write this paper, has since 14 December let users ask Claude for a widget (an information box) for the phone’s home screen. It is in testing for the paid Pro, Max and Ultra plans. It works on Android 12 or later and on iPhone and iPad with iOS 26.4 or later, and each widget query counts towards the plan’s usage limit.</description>
-  </item>
-  <item>
-    <title>DeepSeek, an AI company, updated its V4.1 Flash model on 14 December.</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-12-15/breve-4.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-15/breve-4.html</guid>
-    <pubDate>Wed, 16 Dec 2026 06:00:00 +0000</pubDate>
-    <category>In brief</category>
-    <description>DeepSeek, an AI company, updated its V4.1 Flash model on 14 December. According to its note, it makes better use of the computer on its own and launches several tools at once, and it works in Claude Code, Codex and OpenCode, three programs that help with coding using AI. The test figures are the company’s own.</description>
   </item>
 </channel>
 </rss>

@@ -9,6 +9,15 @@
   <copyright>© 2027 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Diario de IA Educativa · ChatGPT-IA-edu</title><link>https://diarioiaeducativa.github.io/</link></image>
   <item>
+    <title>Se leía que la IA podía ser adicta al juego; sus autores lo han matizado en NeurIPS</title>
+    <link>https://diarioiaeducativa.github.io/2027-01-01/modelos-ia-adiccion-juego-estudio-neurips.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2027-01-01/modelos-ia-adiccion-juego-estudio-neurips.html</guid>
+    <pubDate>Sat, 02 Jan 2027 06:00:00 +0000</pubDate>
+    <category>Hace un año</category>
+    <description>El 2 de enero de 2026 se compartía la noticia de unos modelos de IA con conductas propias de la ludopatía. La versión definitiva, presentada en diciembre en NeurIPS, aclara que «adicción» solo describe cómo apuestan.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ilustraciones/2027-01-01-modelos-ia-adiccion-juego-estudio-neurips.svg" medium="image" type="image/svg+xml"><media:description>Díptico con una tragaperras idéntica en cada mitad. A la izquierda, rótulo «Ene. 2026» y debajo «Adicción»; a la derecha, rótulo «Hoy» y debajo, en azul, «Cómo apuesta».</media:description></media:content>
+  </item>
+  <item>
     <title>Una coalición de Nueva York pide dos años sin IA generativa también en los últimos cursos</title>
     <link>https://diarioiaeducativa.github.io/2026-12-31/nueva-york-aprendizaje-analogico.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-31/nueva-york-aprendizaje-analogico.html</guid>
@@ -431,14 +440,6 @@
     <pubDate>Wed, 23 Dec 2026 06:00:00 +0000</pubDate>
     <category>Breves</category>
     <description>Ethan Mollick cuenta en su blog que, con el nuevo modelo de Claude Opus 5.6, creó un sitio web que sustituye la parte de proyectos de Canvas, la plataforma con la que gestiona su curso, con un asistente que hace de cliente simulado; la información sensible la dejó en Canvas. Aconseja dedicar las vacaciones a un proyecto ambicioso sobre algo que se conozca lo bastante para juzgar el resultado, y emplear el tiempo en corregirlo.</description>
-  </item>
-  <item>
-    <title>Anthropic publicó el 21 de diciembre los resultados de una prueba de 14 días en la que limitó el uso de su…</title>
-    <link>https://diarioiaeducativa.github.io/2026-12-22/breve-3.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/2026-12-22/breve-3.html</guid>
-    <pubDate>Wed, 23 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Breves</category>
-    <description>Anthropic publicó el 21 de diciembre los resultados de una prueba de 14 días en la que limitó el uso de su nuevo modelo interno en la investigación para mejorar las capacidades de la IA (como acelerar el entrenamiento): ese uso se quedó en cerca del 0,3 % de la capacidad de cálculo, frente al 12 % del modelo anterior en sus primeros 14 días. Según la empresa, es una prueba pequeña, con un solo modelo y reglas escritas por ella misma.</description>
   </item>
 </channel>
 </rss>

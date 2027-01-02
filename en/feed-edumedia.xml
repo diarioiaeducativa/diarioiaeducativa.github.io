@@ -9,6 +9,23 @@
   <copyright>© 2027 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Educational AI Daily · EduMedia-IAG</title><link>https://diarioiaeducativa.github.io/en/</link></image>
   <item>
+    <title>The One Take series adds a New Year episode on a rollercoaster</title>
+    <link>https://diarioiaeducativa.github.io/en/2027-01-01/one-take-ano-nuevo.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2027-01-01/one-take-ano-nuevo.html</guid>
+    <pubDate>Sat, 02 Jan 2027 06:00:00 +0000</pubDate>
+    <category>Multimedia</category>
+    <description>Raül Torres sees in 2027 with the fourth instalment of his AI-made short films, accompanied by a video on how it was made.</description>
+    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2027-01-01-one-take-ano-nuevo.svg" medium="image" type="image/svg+xml"><media:description>A rollercoaster car with two people at the top of a “Rollercoaster” with a loop, and some “New Year” sparkles. Below, a camera and a continuous arrow: “A single take”, “45 seconds”.</media:description></media:content>
+  </item>
+  <item>
+    <title>Recording the audio is not enough to make the spoken instructions in a children’s app play by themselves…</title>
+    <link>https://diarioiaeducativa.github.io/en/2027-01-01/breve-3.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2027-01-01/breve-3.html</guid>
+    <pubDate>Sat, 02 Jan 2027 06:00:00 +0000</pubDate>
+    <category>In brief</category>
+    <description>Recording the audio is not enough to make the spoken instructions in a children’s app play by themselves on a tablet: browsers usually block sound until the person taps or presses something. It is advisable to have the first audio clip start when a button is pressed.</description>
+  </item>
+  <item>
     <title>Raül Torres launches One Take, single-shot AI shorts, and shows how they are made</title>
     <link>https://diarioiaeducativa.github.io/en/2026-12-31/one-take-cortos-un-plano.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-31/one-take-cortos-un-plano.html</guid>
@@ -429,24 +446,6 @@
     <category>Multimedia</category>
     <description>The announcement promises a format with more brightness and colour that is applied to a finished video, but gives no dates, prices or countries.</description>
     <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-12-02-kling-dolby-vision.svg" medium="image" type="image/svg+xml"><media:description>Drawing of a screen with a play button labelled “Finished video”, an arrow labelled “One click” towards another blue screen with sparkles labelled “Dolby Vision” and, below in red, “According to the company itself”.</media:description></media:content>
-  </item>
-  <item>
-    <title>Kling 2.6 spoke only English and Chinese; 3.0 added Spanish and 4.0 more languages</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-12-02/kling-voz-cinco-lenguas.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-02/kling-voz-cinco-lenguas.html</guid>
-    <pubDate>Thu, 03 Dec 2026 06:00:00 +0000</pubDate>
-    <category>A year ago</category>
-    <description>In December 2025, Kling’s first video model with built-in sound was billed as a rival to Veo 3, but its voices did not come out in Spanish. Since February 2026, Kling 3.0 generates dialogue in Spanish too.</description>
-    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-12-02-kling-voz-cinco-lenguas.svg" medium="image" type="image/svg+xml"><media:description>Diptych in two halves. On the left, “Nov. 2025”: a video camera with two speech bubbles and the label “English and Chinese”. On the right, “Today”: the same camera with five blue speech bubbles and the label “Five languages”.</media:description></media:content>
-  </item>
-  <item>
-    <title>Mistral releases Clipstral, an open model for searching videos and images with text</title>
-    <link>https://diarioiaeducativa.github.io/en/2026-12-01/clipstral-mistral.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/en/2026-12-01/clipstral-mistral.html</guid>
-    <pubDate>Wed, 02 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Multimedia</category>
-    <description>The model represents images, videos and text in several languages in a single shared form that lets them be compared with one another, so a clip can be found by describing what it shows.</description>
-    <media:content url="https://diarioiaeducativa.github.io/en/ilustraciones/2026-12-01-clipstral-mistral.svg" medium="image" type="image/svg+xml"><media:description>Three icons, a film strip labelled “Video”, an image labelled “Image” and a speech bubble labelled “Text”, lead to a blue circle with dots labelled “Same space”, and from there to a red magnifying glass labelled “Clip found”.</media:description></media:content>
   </item>
 </channel>
 </rss>

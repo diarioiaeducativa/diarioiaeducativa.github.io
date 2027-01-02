@@ -1,0 +1,22 @@
+<svg class="ilu-d" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 340"><style>svg.ilu-d{background:var(--sec-tinte,#fae4f0)}.ilu-d .t{stroke: var(--ilu-tinta,#16181d); fill: none; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round;}.ilu-d .a{stroke: var(--ilu-azul,#a8206f); fill: none; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round;}.ilu-d .r{stroke: var(--ilu-rojo,#c8202c); fill: none; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round;}.ilu-d .fa{fill: var(--ilu-relleno,#f2bedb); stroke: none;}.ilu-d .ft{fill: var(--ilu-tinta,#16181d); stroke: none;}.ilu-d .fz{fill: var(--ilu-azul,#a8206f); stroke: none;}.ilu-d .sr{fill: #e0403a; stroke: none;}.ilu-d .sa{fill: #f2a516; stroke: none;}.ilu-d .sv{fill: #2fa84f; stroke: none;}.ilu-d .lbl{fill: var(--ilu-tinta,#16181d); font-family: 'Newsreader', Georgia, serif; font-style: italic; font-size: 18px;}.ilu-d .num{fill: var(--ilu-tinta,#16181d); font-family: 'Newsreader', Georgia, serif; font-size: 34px; font-weight: 600;}.ilu-d .num-tres{font-size: 38px; font-weight: 700;}.ilu-d .nom-chatgpt{fill: var(--c-herramientas,#1c3faa);}.ilu-d .nom-vce{fill: var(--c-comunidad,#1d7547);}.ilu-d .nom-edumedia{fill: var(--c-multimedia,#a8206f);}.ilu-d .total{fill: var(--ilu-tinta,#16181d); font-family: 'Newsreader', Georgia, serif; font-size: 60px; font-weight: 700;}.ilu-d g.li2{stroke-width: 1.25;}.ilu-d g.li3{stroke-width: 0.8333;}.ilu-d g.li4{stroke-width: 0.625;}</style>
+<!-- La vía, sin cortes -->
+<path class="a" d="M30 240C90 240 110 100 180 100S260 230 330 230C400 230 452 195 452 155C452 105 388 105 388 155C388 200 440 230 500 230H570"/>
+<path class="t" d="M101 171V254M180 100V254M255 165V254M330 230V254M500 230V254M30 254H570"/>
+<!-- La vagoneta con las dos amigas -->
+<circle class="t" cx="165" cy="56" r="10"/>
+<circle class="t" cx="197" cy="56" r="10"/>
+<path class="t" d="M155 74C156 64 174 64 175 74M187 74C188 64 206 64 207 74"/>
+<path class="fa" d="M146 74H216L208 92H154Z"/>
+<path class="t" d="M146 74H216L208 92H154Z"/>
+<circle class="ft" cx="163" cy="96" r="5"/>
+<circle class="ft" cx="199" cy="96" r="5"/>
+<g class="r li3" transform="translate(478 58) scale(3)"><!-- Lucide: sparkles (ISC) --><path d="M11.017 2.814a1 1 0 0 1 1.966 0l1.051 5.558a2 2 0 0 0 1.594 1.594l5.558 1.051a1 1 0 0 1 0 1.966l-5.558 1.051a2 2 0 0 0-1.594 1.594l-1.051 5.558a1 1 0 0 1-1.966 0l-1.051-5.558a2 2 0 0 0-1.594-1.594l-5.558-1.051a1 1 0 0 1 0-1.966l5.558-1.051a2 2 0 0 0 1.594-1.594z"/><path d="M20 2v4"/><path d="M22 4h-4"/><circle cx="4" cy="20" r="2"/></g>
+<text class="lbl" x="514" y="38" text-anchor="middle">Año Nuevo</text>
+<text class="a lbl" x="306" y="74" text-anchor="middle">Montaña rusa</text>
+<!-- Una sola toma de principio a fin -->
+<g class="t li2" transform="translate(30 266) scale(2)"><!-- Lucide: video (ISC) --><path d="m16 13 5.223 3.482a.5.5 0 0 0 .777-.416V7.87a.5.5 0 0 0-.752-.432L16 10.5"/><rect x="2" y="6" width="14" height="12" rx="2"/></g>
+<path class="t" d="M90 290H562M552 282L562 290L552 298"/>
+<circle class="ft" cx="90" cy="290" r="6"/>
+<text class="lbl" x="250" y="326" text-anchor="middle">Una sola toma</text>
+<text class="lbl" x="500" y="326" text-anchor="middle">45 segundos</text>
+</svg>

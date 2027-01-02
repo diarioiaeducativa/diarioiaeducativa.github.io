@@ -9,6 +9,23 @@
   <copyright>© 2027 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Diari d&#x27;IA Educativa · EduMedia-IAG</title><link>https://diarioiaeducativa.github.io/ca/</link></image>
   <item>
+    <title>La sèrie One Take suma un episodi d&#x27;Any Nou en una muntanya russa</title>
+    <link>https://diarioiaeducativa.github.io/ca/2027-01-01/one-take-ano-nuevo.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2027-01-01/one-take-ano-nuevo.html</guid>
+    <pubDate>Sat, 02 Jan 2027 06:00:00 +0000</pubDate>
+    <category>Multimèdia</category>
+    <description>Raül Torres felicita el 2027 amb el quart capítol dels seus curts fets amb IA, acompanyat d&#x27;un vídeo sobre com es va fer.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2027-01-01-one-take-ano-nuevo.svg" medium="image" type="image/svg+xml"><media:description>Una vagoneta amb dues persones dalt d&#x27;una «Muntanya russa» amb un ris, i uns centelleigs d&#x27;«Any Nou». A sota, una càmera i una fletxa contínua: «Una sola presa», «45 segons».</media:description></media:content>
+  </item>
+  <item>
+    <title>Enregistrar els àudios no n&#x27;hi ha prou perquè les instruccions parlades d&#x27;una aplicació infantil sonin…</title>
+    <link>https://diarioiaeducativa.github.io/ca/2027-01-01/breve-3.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2027-01-01/breve-3.html</guid>
+    <pubDate>Sat, 02 Jan 2027 06:00:00 +0000</pubDate>
+    <category>Breus</category>
+    <description>Enregistrar els àudios no n&#x27;hi ha prou perquè les instruccions parlades d&#x27;una aplicació infantil sonin soles en una tauleta: els navegadors solen bloquejar el so fins que la persona toca o prem alguna cosa. Convé que el primer àudio arrenqui en prémer un botó.</description>
+  </item>
+  <item>
     <title>Raül Torres estrena One Take, curts amb IA d&#x27;un sol pla, i explica com es fan</title>
     <link>https://diarioiaeducativa.github.io/ca/2026-12-31/one-take-cortos-un-plano.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-31/one-take-cortos-un-plano.html</guid>
@@ -429,24 +446,6 @@
     <category>Multimèdia</category>
     <description>L&#x27;anunci promet un format amb més brillantor i color que s&#x27;aplica a un vídeo ja acabat, però no dona dates, preus ni països.</description>
     <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-12-02-kling-dolby-vision.svg" medium="image" type="image/svg+xml"><media:description>Dibuix d&#x27;una pantalla amb un botó de reproducció amb el rètol «Vídeo acabat», una fletxa amb el rètol «Un clic» cap a una altra pantalla blava amb espurnes amb el rètol «Dolby Vision» i, a baix en vermell, «Segons la mateixa empresa».</media:description></media:content>
-  </item>
-  <item>
-    <title>Kling 2.6 només parlava anglès i xinès; 3.0 hi va afegir l&#x27;espanyol i 4.0, més llengües</title>
-    <link>https://diarioiaeducativa.github.io/ca/2026-12-02/kling-voz-cinco-lenguas.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-02/kling-voz-cinco-lenguas.html</guid>
-    <pubDate>Thu, 03 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Fa un any</category>
-    <description>Al desembre de 2025, el primer model de vídeo de Kling amb so propi es presentava com a rival de Veo 3, però les seves veus no sortien en castellà. Des del febrer de 2026, Kling 3.0 genera diàlegs també en espanyol.</description>
-    <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-12-02-kling-voz-cinco-lenguas.svg" medium="image" type="image/svg+xml"><media:description>Díptic en dues meitats. A l&#x27;esquerra, «Nov. 2025»: una càmera de vídeo amb dos globus de veu i el rètol «Anglès i xinès». A la dreta, «Avui»: la mateixa càmera amb cinc globus en blau i el rètol «Cinc llengües».</media:description></media:content>
-  </item>
-  <item>
-    <title>Mistral publica Clipstral, un model obert per cercar en vídeos i imatges amb text</title>
-    <link>https://diarioiaeducativa.github.io/ca/2026-12-01/clipstral-mistral.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-01/clipstral-mistral.html</guid>
-    <pubDate>Wed, 02 Dec 2026 06:00:00 +0000</pubDate>
-    <category>Multimèdia</category>
-    <description>El model representa imatges, vídeos i text en diverses llengües d&#x27;una mateixa manera que permet comparar-los entre ells, de manera que es pot cercar un clip descrivint el que es veu.</description>
-    <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-12-01-clipstral-mistral.svg" medium="image" type="image/svg+xml"><media:description>Tres icones, una cinta de vídeo amb el rètol «Vídeo», una imatge amb el rètol «Imatge» i un globus amb el rètol «Text», porten a un cercle blau amb punts i el rètol «Mateix espai», i d&#x27;allà a una lupa vermella amb el rètol «Clip trobat».</media:description></media:content>
   </item>
 </channel>
 </rss>

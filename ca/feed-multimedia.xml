@@ -9,6 +9,15 @@
   <copyright>© 2027 Juan José de Haro, Raül Torres. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)</copyright>
   <image><url>https://diarioiaeducativa.github.io/icono-192.png</url><title>Diari d&#x27;IA Educativa · Multimèdia</title><link>https://diarioiaeducativa.github.io/ca/</link></image>
   <item>
+    <title>La sèrie One Take suma un episodi d&#x27;Any Nou en una muntanya russa</title>
+    <link>https://diarioiaeducativa.github.io/ca/2027-01-01/one-take-ano-nuevo.html</link>
+    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2027-01-01/one-take-ano-nuevo.html</guid>
+    <pubDate>Sat, 02 Jan 2027 06:00:00 +0000</pubDate>
+    <category>Multimèdia</category>
+    <description>Raül Torres felicita el 2027 amb el quart capítol dels seus curts fets amb IA, acompanyat d&#x27;un vídeo sobre com es va fer.</description>
+    <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2027-01-01-one-take-ano-nuevo.svg" medium="image" type="image/svg+xml"><media:description>Una vagoneta amb dues persones dalt d&#x27;una «Muntanya russa» amb un ris, i uns centelleigs d&#x27;«Any Nou». A sota, una càmera i una fletxa contínua: «Una sola presa», «45 segons».</media:description></media:content>
+  </item>
+  <item>
     <title>Raül Torres estrena One Take, curts amb IA d&#x27;un sol pla, i explica com es fan</title>
     <link>https://diarioiaeducativa.github.io/ca/2026-12-31/one-take-cortos-un-plano.html</link>
     <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-12-31/one-take-cortos-un-plano.html</guid>
@@ -448,15 +457,6 @@
     <category>Multimèdia</category>
     <description>Els nous models de veu a text d&#x27;ElevenLabs redueixen els errors de paraules respecte a Scribe v2. Les xifres són de la mateixa empresa.</description>
     <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-11-13-elevenlabs-scribe-v3.svg" medium="image" type="image/svg+xml"><media:description>A l&#x27;esquerra, una ona de so rotulada «Veu» es converteix en un full amb línies de text rotulat «Text»; a la dreta, dues columnes rotulades «Scribe v2» i «Scribe v3», la segona més baixa, amb una fletxa vermella cap avall i el rètol «−35 %».</media:description></media:content>
-  </item>
-  <item>
-    <title>Unreal Engine 5.9 Preview incorpora MCP perquè agents d&#x27;IA creïn entorns 3D</title>
-    <link>https://diarioiaeducativa.github.io/ca/2026-11-12/unreal-engine-5-9-ia.html</link>
-    <guid isPermaLink="true">https://diarioiaeducativa.github.io/ca/2026-11-12/unreal-engine-5-9-ia.html</guid>
-    <pubDate>Fri, 13 Nov 2026 06:00:00 +0000</pubDate>
-    <category>Multimèdia</category>
-    <description>Epic Games ha publicat una versió preliminar del motor amb funcions d&#x27;IA, totes experimentals.</description>
-    <media:content url="https://diarioiaeducativa.github.io/ca/ilustraciones/2026-11-12-unreal-engine-5-9-ia.svg" medium="image" type="image/svg+xml"><media:description>Una consola rotulada «Agent» i un cub rotulat «Editor 3D» units per una fletxa de doble punta amb el rètol «MCP»; sota el cub, una línia trencada vermella i el rètol «Experimental».</media:description></media:content>
   </item>
 </channel>
 </rss>
